@@ -89,6 +89,14 @@
       "voice_profile_zh": "标准机械电话客服提示音，带电话听筒窄带滤波音效",
       "emotion_modes": ["telecom_automated"],
       "tts_guidance_en": "Standard automated Chinese telecom female recording with narrowband phone receiver EQ: 对不起，您呼叫的用户已停机"
+    },
+    {
+      "character_slug": "narrator",
+      "name": "全知旁白（电影史诗叙事）",
+      "role_type": "narrator",
+      "voice_profile_zh": "深沉厚重、克制沧桑的电影预告片级旁白男声（亦可选用成年路明非低沉回忆声线），咬字舒缓有宿命回响",
+      "emotion_modes": ["epic_ominous", "calm_reflective"],
+      "tts_guidance_en": "Deep resonant cinematic male narrator voice, calm and fateful documentary-trailer delivery with slow measured cadence and subtle low-end warmth"
     }
   ]
 }

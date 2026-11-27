@@ -148,7 +148,26 @@ def main() -> None:
     )
     frames_ready = len([p for p in (ep_dir / "frames").glob("S*.png")])
     clips_ready = len([p for p in (ep_dir / "clips").glob("S*.mp4")])
-    audio_ready = len([p for p in (ep_dir / "audio").iterdir() if p.name != ".gitkeep"])
+    audio_dir = ep_dir / "audio"
+    audio_ready = len([p for p in audio_dir.iterdir() if p.is_file() and p.name != ".gitkeep"])
+
+    # Optional audio script & SRT consistency checks if dialogue-lines.json exists
+    voice_status = "not defined"
+    dialogue_path = audio_dir / "dialogue-lines.json"
+    if dialogue_path.exists():
+        for req_audio in ("timeline.srt", "voice-script.md", "tts-batch-manifest.json"):
+            if not (audio_dir / req_audio).exists():
+                errors.append(f"Missing compiled audio asset: audio/{req_audio}")
+        srt_path = audio_dir / "timeline.srt"
+        manifest_path = audio_dir / "tts-batch-manifest.json"
+        if srt_path.exists() and not srt_path.read_text(encoding="utf-8").strip():
+            errors.append("audio/timeline.srt is empty")
+        if manifest_path.exists():
+            manifest = load_json(manifest_path)
+            total_lines = len(manifest.get("lines", []))
+            lines_dir = audio_dir / "lines"
+            wavs_ready = len(list(lines_dir.glob("*.wav"))) if lines_dir.exists() else 0
+            voice_status = f"{total_lines} lines ({wavs_ready}/{total_lines} wav recorded) | SRT: ready"
 
     if errors:
         print("EPISODE VALIDATION FAILED:")
@@ -163,7 +182,8 @@ def main() -> None:
     print(f"  Referenced Props ({len(used_props)}): {sorted(used_props)}")
     print(
         f"  Media Readiness -> Char Portraits: {char_refs_ready}/{len(used_chars)} | "
-        f"Frames: {frames_ready}/{len(shots)} | Clips: {clips_ready}/{len(shots)} | Audio files: {audio_ready}"
+        f"Frames: {frames_ready}/{len(shots)} | Clips: {clips_ready}/{len(shots)} | "
+        f"Audio files: {audio_ready} | Voice Script: {voice_status}"
     )
 
 
