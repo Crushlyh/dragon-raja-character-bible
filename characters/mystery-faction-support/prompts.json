@@ -1,0 +1,40 @@
+{
+  "id": "mystery_faction_support",
+  "slug": "mystery-faction-support",
+  "name": "神秘阵营成员（三无少女 & 薯片女）",
+  "alias": "蒙面三无少女 / 幕后薯片女王",
+  "tier": 3,
+  "tier_label": "三梯队 · 神秘阵营",
+  "faction": "神秘雇主三人组（与酒德麻衣同队）",
+  "palette": [
+    "漆黑",
+    "炽白",
+    "香槟金"
+  ],
+  "symbols": [
+    "蒙面战术服与君焰",
+    "泡泡浴缸",
+    "膨化薯片袋",
+    "加密耳机"
+  ],
+  "visual_anchor": "蒙面黑衣三无少女+炽白君焰 / 奢华泡泡浴缸+薯片袋+战术耳机",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Split-screen cinematic dark fantasy concept art: left half shows a glamorous enigmatic woman relaxing in a lavish candlelit bubble bath eating potato chips while speaking calmly into a sleek tactical comms headset; right half shows a masked petite emotionless female warrior in black tactical gear unleashing a blinding white-gold fire shockwave inside a burning gothic chapel. Dramatic juxtaposition of luxury and apocalypse, semi-realistic anime painting --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Epic cinematic wide shot inside a historic gothic cathedral aisle at night. Two opposing blinding white-gold spherical flame shockwaves (Junyan) collide violently in midair between a masked petite female assassin in black tactical gear and a stoic dark-haired young man holding a katana. Shattering stained glass, flying wooden splinters, intense blinding core flash against pitch-black charcoal shadows, blockbuster action cinema --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/mystery-faction-support/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "泡泡浴薯片女 × 蒙面三无少女双人反差概念卡"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "哥特教堂双君焰正面碰撞宽银幕分镜"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lu_mingfei",
+  "slug": "lu-mingfei",
+  "name": "路明非",
+  "alias": "Ricardo M. Lu",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团",
+  "faction": "卡塞尔学院（学生会社团组织部 / 唯一S级新生）",
+  "palette": [
+    "灰蓝",
+    "墨绿",
+    "暗金"
+  ],
+  "symbols": [
+    "小红点笔记本",
+    "枯萎蒲公英",
+    "炼金短刀“贪婪”",
+    "生命刻度轮盘 iPhone"
+  ],
+  "visual_anchor": "深绿校服 + 玫瑰红领巾 + 银色世界树校徽 / 暗金炼金短刀（贪婪）",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept sheet of an 18-year-old slender Chinese boy, slightly messy black hair, tired yet secretly sharp dark eyes, subtle self-deprecating smirk. Wearing a tailored dark emerald green gothic academy blazer, crisp white shirt, deep rose-red cravat, silver World Tree crest embroidered on chest. Holding a one-foot slightly curved dark-gold alchemical dagger glowing faintly with runes. Moody rim lighting, gothic library background out of focus, semi-realistic anime cinematic painting style, intricate fabric texture, melancholic atmosphere, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic wide film still, 80 meters underwater in dark murky emerald river, dramatic low-angle shot. A slender Asian teenage boy in a tight black tactical diving suit, faint golden glow igniting in his dark pupils, gripping a glowing ancient dark-gold short dagger tightly. Above him, a faint rescue line ascends into the light; below him in the pitch-black abyss, a colossal silhouette of a bronze dragon with burning molten-gold eyes and underwater heat distortion lunges upward. Swirling silver air bubbles, intense chiaroscuro lighting, epic tragic sci-fi fantasy cinematography, IMAX, photorealistic textures --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/lu-mingfei/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "卡塞尔墨绿校服定妆立绘（手持炼金短刀“贪婪”）"
+      },
+      {
+        "filename": "portrait-casual.png",
+        "aspect_ratio": "2:3",
+        "description": "日常高中生/戴深紫胶框眼镜形态立绘（可选）"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "三峡水底孤身弑龙电影宽银幕分镜"
+      }
+    ]
+  }
+}

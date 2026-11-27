@@ -1,0 +1,40 @@
+{
+  "id": "ye_sheng",
+  "slug": "ye-sheng",
+  "name": "叶胜",
+  "alias": "执行部王牌深潜专员",
+  "tier": 2,
+  "tier_label": "二梯队 · 高人气配角",
+  "faction": "卡塞尔学院执行部（已牺牲）",
+  "palette": [
+    "幽蓝",
+    "青铜绿",
+    "暖金"
+  ],
+  "symbols": [
+    "纳米潜水服",
+    "淡金黄金瞳",
+    "幽蓝生物电流“蛇”",
+    "最后一瓶氧气"
+  ],
+  "visual_anchor": "英挺中国青年 + 高科技深色战术潜水服 + 淡金瞳 + 幽蓝生物电流蛇影",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Dual character cinematic illustration 50 meters underwater in deep eerie teal river water. A lean, handsome Chinese male agent with sharp eyebrows in a high-tech dark tactical diving suit extends his hand into the abyss, pale face glowing faintly with pale-gold dragon eyes as faint electric-blue bio-current serpents ripple outward into the water. Directly behind him, a gentle, determined Japanese female agent in a matching diving suit anchors her metallic fin-claws into riverbed rock, wrapping her arms tightly around his waist from behind to steady him like a guardian. Beams of xenon dive lights cutting through silt, poignant intimate sci-fi thriller mood --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heart-wrenching cinematic close-up underwater inside a collapsing ancient bronze city. Towering corroded bronze walls and serpent-headed statues topple in turbulent dark water behind them. A Japanese female diver holds her dive flashlight up to illuminate her own tear-streaked face inside her helmet glass, silently mouthing a final confession. Facing her, her Chinese partner tilts his mouth into a familiar roguish, reassuring smile, silently mouthing I love you too before pulling her into a fierce embrace. Floating bronze dust, fractured shafts of cold light, tragic romantic masterpiece --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/ye-sheng/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "水下释言灵·蛇双人默契对照立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "青铜地宫坍塌前最后的无声唇语告别分镜"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "zhao_menghua",
+  "slug": "zhao-menghua",
+  "name": "赵孟华",
+  "alias": "仕兰中学“楚子航第二”",
+  "tier": 3,
+  "tier_label": "三梯队 · 日常世界对照组",
+  "faction": "中国高中日常世界（仕兰中学）",
+  "palette": [
+    "深蓝",
+    "酒红",
+    "聚光白"
+  ],
+  "symbols": [
+    "剪裁西装",
+    "巨大深红玫瑰花束",
+    "电影院聚光灯"
+  ],
+  "visual_anchor": "阳光挺拔高中尖子生 + 西装手捧巨束深红玫瑰 + 电影院刺眼聚光灯",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character portrait of a confident, handsome Chinese high school top student (Zhao Menghua) in a sharp dark tailored suit holding a giant bouquet of deep red roses on a dim movie theater stage, bathed in blinding white spotlight glare, polished charismatic smile hiding subtle arrogance. Dramatic urban cinema lighting, semi-realistic anime painting --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Cinematic wide shot inside a crowded dimly lit Chinese movie theater during a high school graduation party. Under a bright stage spotlight, a handsome boy in a suit kneels holding a huge red rose bouquet toward a girl in white, while students cheer around them and a lonely boy holding a letter sign stands awkwardly in dark shadow at the edge. High contrast youthful drama --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/zhao-menghua/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "聚光灯下手捧深红玫瑰定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "电影院高调表白局对照分镜"
+      }
+    ]
+  }
+}

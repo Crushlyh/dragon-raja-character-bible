@@ -1,0 +1,40 @@
+{
+  "id": "guderian",
+  "slug": "guderian",
+  "name": "古德里安教授",
+  "alias": "路明非导师 / 教授铁三角之一",
+  "tier": 2,
+  "tier_label": "二梯队 · 高人气配角",
+  "faction": "卡塞尔学院（终身教授 / 教授铁三角）",
+  "palette": [
+    "铁灰",
+    "暗金",
+    "暖褐"
+  ],
+  "symbols": [
+    "一米九魁梧身形",
+    "凌乱银发",
+    "咖啡与甜点",
+    "龙族谱系典籍"
+  ],
+  "visual_anchor": "一米九魁梧银发怪老头 + 蓬乱银发 + 复古粗花呢西装",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character portrait of a burly 190cm eccentric silver-haired German university professor in his late 50s (Professor Guderian). Messy tousled silver hair he nervously scratches with one hand, warm expressive eyes behind crooked spectacles, wearing a slightly rumpled brown tweed academic suit and bowtie, cradling thick ancient leather-bound dragon genealogy tomes. Grand gothic library shelves bathed in warm amber sconce light behind him, semi-realistic cinematic painting style --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic three-character noir still inside a grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep blue shadows. On the left, stepping out of shadow, a gaunt menacing 50-year-old German man in a black suit wearing a black breathing mask over dark scarred skin, pulling a small wheeled oxygen tank cart, razor-cold steel-grey eyes (Professor Schneider). Center, a bald stern professor with round glasses smoking a pipe, trying to keep a poker face (Professor Manstein). On the right, a burly 190cm silver-haired eccentric professor scratching his messy hair nervously (Professor Guderian). Hitchcockian suspense atmosphere, rich wood and leather textures --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/guderian/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "复古粗花呢西装抓头憨厚定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "图书馆深夜教授铁三角对峙群像分镜"
+      }
+    ]
+  }
+}

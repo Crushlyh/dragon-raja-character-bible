@@ -1,0 +1,15 @@
+{
+  "id": "{{slug}}",
+  "name": "{{角色中文名}}",
+  "alias": "{{别名}}",
+  "tier": 1,
+  "faction": "{{所属阵营}}",
+  "palette": ["色板1", "色板2", "色板3"],
+  "symbols": ["核心意象1", "核心意象2"],
+  "portrait_prompt": "",
+  "storyboard_prompt": "",
+  "images": {
+    "portrait": "images/portrait-main.png",
+    "storyboard": "images/storyboard-01.png"
+  }
+}

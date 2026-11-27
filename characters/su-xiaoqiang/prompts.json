@@ -1,0 +1,39 @@
+{
+  "id": "su_xiaoqiang",
+  "slug": "su-xiaoqiang",
+  "name": "苏晓樯（小天女）",
+  "alias": "小天女",
+  "tier": 3,
+  "tier_label": "三梯队 · 日常世界对照组",
+  "faction": "中国高中日常世界（仕兰中学）",
+  "palette": [
+    "玫红",
+    "香槟金",
+    "午夜蓝"
+  ],
+  "symbols": [
+    "名牌服饰",
+    "宝马奔驰座驾",
+    "必胜客啤酒杯"
+  ],
+  "visual_anchor": "明艳骄傲高中千金 + 精致名牌穿搭 + 必胜客高举啤酒杯微醺双颊",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character portrait of a glamorous, proud Chinese high school heiress (Su Xiaoqiang), chic designer fashion outfit, bright expressive eyes full of fierce pride and subtle vulnerability, boldly raising a chilled beer glass in a warm bustling pizza restaurant with slightly flushed cheeks. Rich urban night bokeh through rain-flecked window, semi-realistic cinematic anime painting --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Cinematic medium shot inside a warmly lit Chinese Pizza Hut restaurant at night. A dazzling, proud Chinese high school girl in chic designer clothes stands up boldly raising a glass of beer with flushed cheeks and defiant sparkling eyes, stunning her classmates around the booth. Nostalgic youthful urban cinema lighting --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/su-xiaoqiang/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "明艳千金名牌穿搭定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "必胜客豪爽干杯立威名场面分镜"
+      }
+    ]
+  }
+}

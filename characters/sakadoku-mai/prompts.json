@@ -1,0 +1,41 @@
+{
+  "id": "sakadoku_mai",
+  "slug": "sakadoku-mai",
+  "name": "酒德麻衣",
+  "alias": "神秘阵营队长",
+  "tier": 2,
+  "tier_label": "二梯队 · 高人气配角",
+  "faction": "神秘雇主三人组（前线行动队长）",
+  "palette": [
+    "漆黑",
+    "绯红",
+    "银灰"
+  ],
+  "symbols": [
+    "高马尾与两尺长鬓",
+    "雕花银蝶发箍",
+    "绯红眼影",
+    "格洛克双枪",
+    "白玫瑰"
+  ],
+  "visual_anchor": "高马尾 + 两尺长黑鬓银蝶发箍 + 血色绯红眼影 + 黑色紧身战术服 + 格洛克双枪",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Full-body character design of a breathtakingly alluring, tall Japanese femme fatale assassin (175cm+) with an hourglass supermodel physique. Jet-black hair tied in a high ponytail with two striking two-foot-long side locks framing her sharp face, each tipped with an ornate silver butterfly hair clasp. Vivid crimson-red eyeshadow accenting her sharp mocking eyes. Wearing a sleek skin-tight matte black tactical ninja bodysuit, tactical thigh holsters with extended-barrel Glock pistols, holding dual sleek matte-black straight blades. Dark gothic hall shadows, high-fashion cyberpunk-fantasy painterly style --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Dramatic ultra-dark cinematic freeze-frame in a pitch-black gothic cathedral hall. A shower of bright orange sparks erupts from the clash of a black hunting knife and a Japanese tactical straight blade, momentarily illuminating the sharp smirking face and crimson eye makeup of a dark-haired female assassin leaning inches away from a blonde aristocratic young man. While her right hand locks his blade, her left hand presses the cold muzzle of a Glock pistol flush against his forehead. Faint silver butterfly hairpins glinting in the surrounding darkness on invisible threads. Intense neo-noir martial arts thriller style --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/sakadoku-mai/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "黑色忍者战术服+银蝶长鬓双刀定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "漆黑奥丁厅刀光迸火枪抵额心分镜"
+      }
+    ]
+  }
+}

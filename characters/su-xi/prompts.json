@@ -1,0 +1,38 @@
+{
+  "id": "su_xi",
+  "slug": "su-xi",
+  "name": "苏茜",
+  "alias": "狮心会副会长",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院功能配角",
+  "faction": "卡塞尔学院（狮心会副会长 / 三年级 A级）",
+  "palette": [
+    "玄黑",
+    "暖棕",
+    "绯红"
+  ],
+  "symbols": [
+    "战术狙击步枪",
+    "格子厨房围裙与披萨"
+  ],
+  "visual_anchor": "高挑黑发中国女生 + 黑色战术服狙击枪 / 日常格子围裙暖笑",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a tall, poised 21-year-old Chinese female elite student (Su Xi), sleek black hair tied neatly back, calm decisive dark eyes with a subtle warm resilience. Wearing sleek matte-black tactical combat gear holding a precision sniper rifle on a rain-damp gothic academy balcony at dusk, dark urban fantasy semi-realistic anime painting style, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Split-screen cinematic character study of a sleek black-haired Chinese female college student: left half shows her as a sharp focused sniper in black tactical gear aiming through a scope in blue moonlit gothic rain; right half shows her with a warm gentle smile wearing a cozy plaid kitchen apron holding a fresh homemade pizza in golden sunlit dorm light. Semi-realistic cinematic anime painting --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/su-xi/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "狮心会黑色战术服狙击手定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "战场狙击手与日常围裙反差对照图"
+      }
+    ]
+  }
+}

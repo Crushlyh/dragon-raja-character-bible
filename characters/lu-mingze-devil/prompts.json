@@ -1,0 +1,41 @@
+{
+  "id": "lu_mingze_devil",
+  "slug": "lu-mingze-devil",
+  "name": "路鸣泽（小魔鬼）",
+  "alias": "契约魔鬼",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团",
+  "faction": "神秘与龙族阵营（契约者）",
+  "palette": [
+    "漆黑",
+    "鎏金",
+    "夕阳血红"
+  ],
+  "symbols": [
+    "纯黑小西装",
+    "白丝绸领巾",
+    "白方口皮鞋",
+    "黑海白帆",
+    "血色残阳"
+  ],
+  "visual_anchor": "黑小西装 + 白丝绸领巾 + 白方口皮鞋 + 瓷白皮肤 + 熔金火焰瞳",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character design of an ethereal, breathtakingly handsome 10-year-old East Asian boy with porcelain skin and an ancient sorrowful yet mischievous smile. Wearing an aristocratic tailored jet-black miniature evening suit, white silk cravat, pristine white socks and vintage white square-toe leather shoes. Eyes glowing like pools of liquid molten gold. Sitting gracefully on an ivy-covered gothic stone ledge, golden sunset light casting a long shadow, eerie surreal dark fairy-tale aesthetic, ultra-detailed painting --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Surreal cinematic wide shot at the summit of a needle-like gothic clocktower against an impossibly colossal blood-red setting sun. A small aristocratic boy in a black suit and white silk cravat stands on the edge, backlit by blazing crimson light, gently waving goodbye with an expressionless beautiful face while two faint tears trace his cheeks. Below him is an endless abyss of jagged dark spires and swirling clouds. Dreamlike scale, haunting beauty, Guillermo del Toro meets Makoto Shinkai dark fantasy cinematography --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/lu-mingze-devil/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "纯黑礼服+白方口皮鞋哥特石台立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "血色残阳与尖塔含泪挥别梦境分镜"
+      }
+    ]
+  }
+}

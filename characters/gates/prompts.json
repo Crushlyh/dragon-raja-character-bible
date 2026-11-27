@@ -1,0 +1,40 @@
+{
+  "id": "gates",
+  "slug": "gates",
+  "name": "Gates（“钥匙”）",
+  "alias": "诺诺的婴儿弟弟 / 学院奇迹",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院功能配角",
+  "faction": "卡塞尔学院（特殊血统成员）",
+  "palette": [
+    "奶白",
+    "淡金",
+    "幽蓝"
+  ],
+  "symbols": [
+    "奶牛连身婴儿服",
+    "奶嘴",
+    "淡金黄金瞳",
+    "青铜城门扉"
+  ],
+  "visual_anchor": "奶牛连身婴儿服 + 奶嘴 + 淡金黄金瞳 + 潜水钟/船舱",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Surreal cinematic character concept of a tiny baby boy (Gates) with wispy baby hair wearing a cute black-and-white cow-print onesie and holding a pacifier, sitting inside a dimly lit metallic tactical diving pod. His eyes glow with ancient pale-gold dragon pupils, wearing an impossibly solemn priest-like gaze as faint golden alchemical runes shimmer in the air around a locked bronze hatch. Moody dark sci-fi fantasy painting --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Cinematic wide shot inside the dimly lit green-glowing sonar cabin of a stormy research vessel. A tiny infant in a cow-print onesie sits calmly on a steel chart table, pale-gold dragon eyes reflecting complex glowing ancient bronze labyrinth pathways while amazed tactical agents watch in hushed awe. Rain pounding portholes, dramatic sci-fi fantasy thriller lighting --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/gates/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "奶牛婴儿服+神父般淡金黄金瞳概念立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "船舱声呐屏前启门洞悉青铜城路径分镜"
+      }
+    ]
+  }
+}

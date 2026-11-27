@@ -1,0 +1,40 @@
+{
+  "id": "mans_rundstedt",
+  "slug": "mans-rundstedt",
+  "name": "曼斯·龙德施泰特",
+  "alias": "曼斯教授 / 摩尼亚赫号船长",
+  "tier": 2,
+  "tier_label": "二梯队 · 高人气配角",
+  "faction": "卡塞尔学院（魔动机械教授 / 摩尼亚赫号前船长 / 已牺牲）",
+  "palette": [
+    "深海蓝",
+    "烟褐",
+    "炽橙"
+  ],
+  "symbols": [
+    "点燃的昂贵雪茄",
+    "L115A3 狙击步枪",
+    "红漆灰锡瓶",
+    "摩尼亚赫号"
+  ],
+  "visual_anchor": "剃刀般锋利细眉 + 叼雪茄硬汉大叔 + 深蓝旧船长大衣 + L115A3 狙击枪与灰锡瓶",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character portrait of a rugged, commanding 45-year-old German sea captain and professor. Razor-thin sharp eyebrows, weathered resolute jaw, clenching a lit expensive cigar between his teeth. Wearing a dark navy weathered captain's greatcoat over tactical gear, resting a heavy British L115A3 sniper rifle over his shoulder, holding an antique red-painted grey-tin alchemical bottle in his other hand. Rain-lashed wheelhouse window glowing with green sonar screens behind him, gritty realistic thriller painterly style --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Apocalyptic cinematic wide shot in a raging thunderstorm at the Three Gorges Dam. A heavily armed tugboat launches airborne over a twenty-meter roaring waterfall as massive 2000-ton steel lock gates begin slamming shut behind it. Standing fearlessly on the stern deck, a bearded German captain roars an ancient incantation, generating a shimmering spherical invisible force-field that deflects a blinding blowtorch jet of orange explosion fire erupting from the jaws of a 15-meter black-scaled serpentine dragon lunging out of the foaming rapids. Lightning forks across pitch-black clouds, epic blockbuster disaster cinematography --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/mans-rundstedt/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "驾驶室声呐屏前叼雪茄扛狙击枪定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "三峡暴雨船闸释放言灵·无尘之地硬撼龙侍分镜"
+      }
+    ]
+  }
+}

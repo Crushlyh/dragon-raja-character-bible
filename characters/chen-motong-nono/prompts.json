@@ -1,0 +1,44 @@
+{
+  "id": "chen_motong_nono",
+  "slug": "chen-motong-nono",
+  "name": "陈墨瞳（诺诺）",
+  "alias": "Nono / 红发巫女",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团",
+  "faction": "卡塞尔学院（学生会社团组织部部长 / A级）",
+  "palette": [
+    "葡萄酒红",
+    "深紫",
+    "银白"
+  ],
+  "symbols": [
+    "10cm 玛丽珍高跟鞋",
+    "法拉利 599 GTB",
+    "银色嵌钻四叶草耳坠"
+  ],
+  "visual_anchor": "葡萄酒暗红微卷长发 + 深紫职业套裙 + 10cm 紫金玛丽珍高跟鞋 + 银色四叶草耳坠",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Full-body character design of a tall, striking 20-year-old Chinese-American young woman, wavy deep burgundy wine-red long hair, sharp alluring eyes with an arrogant playful smirk. Wearing a tailored dark purple skirt suit, moon-white silk blouse, sheer purple stockings, 10cm purple-gold Mary Jane high heels, sterling silver four-leaf clover diamond earrings, luxury silver watch. Standing confidently with one hand on hip, warm sunset rim light catching red hair highlights, sleek urban gothic fantasy art style, sharp painterly brushstrokes, high fashion detail --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic movie still, dramatic backlit entrance shot inside a dim movie theater. Double doors swing wide open, blinding golden-white light flooding the dark aisle. A stunning tall woman with dark crimson wavy hair in a sharp dark purple suit and high heels strides in like a descending avenging angel, fierce knife-like gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of a flame-red Ferrari 599 GTB supercar. Shocked high school students frozen in shadow in the foreground. Volumetric light rays, floating dust motes, Wong Kar-wai meets modern fantasy cinema --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/chen-motong-nono/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "深紫套裙正式定妆立绘"
+      },
+      {
+        "filename": "portrait-casual.png",
+        "aspect_ratio": "2:3",
+        "description": "棒球帽+牛仔裤+紫色慢跑鞋日常装（可选）"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "放映厅逆光推门“天使之门”名场面分镜"
+      }
+    ]
+  }
+}

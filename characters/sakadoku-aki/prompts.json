@@ -1,0 +1,40 @@
+{
+  "id": "sakadoku_aki",
+  "slug": "sakadoku-aki",
+  "name": "酒德亚纪",
+  "alias": "执行部王牌深潜专员",
+  "tier": 2,
+  "tier_label": "二梯队 · 高人气配角",
+  "faction": "卡塞尔学院执行部（已牺牲）",
+  "palette": [
+    "幽蓝",
+    "青铜绿",
+    "暖金"
+  ],
+  "symbols": [
+    "纳米潜水服",
+    "水下锚定钢爪",
+    "黄铜罐",
+    "遗像前的白玫瑰"
+  ],
+  "visual_anchor": "温婉坚毅日本女专员 + 纳米潜水服 + 锚定钢爪 + 潜水灯暖光",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a gentle yet fiercely determined Japanese female tactical diver (Sakadoku Aki), 50 meters underwater in deep eerie teal Yangtze River currents. Wearing a sleek dark high-tech nano diving suit with helmet visor glowing softly over her tear-bright resolute eyes, metallic anchor claws on her dive fins, clutching an ancient corroded bronze urn tightly to her chest. Beams of xenon dive light piercing swirling silt and rising silver bubbles, poignant tragic sci-fi fantasy painting --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heart-wrenching cinematic close-up underwater inside a collapsing ancient bronze city. Towering corroded bronze walls and serpent-headed statues topple in turbulent dark water behind them. A Japanese female diver holds her dive flashlight up to illuminate her own tear-streaked face inside her helmet glass, silently mouthing a final confession. Facing her, her Chinese partner tilts his mouth into a familiar roguish, reassuring smile, silently mouthing I love you too before pulling her into a fierce embrace. Floating bronze dust, fractured shafts of cold light, tragic romantic masterpiece --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/sakadoku-aki/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "水下怀抱黄铜罐坚毅定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "青铜地宫最后的无声唇语告别分镜（与叶胜共享）"
+      }
+    ]
+  }
+}

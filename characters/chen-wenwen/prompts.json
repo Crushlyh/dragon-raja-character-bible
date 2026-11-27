@@ -1,0 +1,41 @@
+{
+  "id": "chen_wenwen",
+  "slug": "chen-wenwen",
+  "name": "陈雯雯",
+  "alias": "文学社社长 / 青春白月光",
+  "tier": 3,
+  "tier_label": "三梯队 · 日常世界对照组",
+  "faction": "中国高中日常世界（仕兰中学文学社）",
+  "palette": [
+    "纯白",
+    "淡青",
+    "暖阳米"
+  ],
+  "symbols": [
+    "纯白棉布裙",
+    "HelloKitty 发卡",
+    "蕾丝白短袜",
+    "风铃草",
+    "杜拉斯《情人》"
+  ],
+  "visual_anchor": "黑长直发 + HelloKitty 发卡 + 纯白棉布裙 + 杜拉斯《情人》+ 午后走廊柔光",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character portrait of a delicate pale Chinese high school girl (Chen Wenwen) in a pure white cotton dress and white lace ankle socks, silky straight long black hair with a small cute hairpin, reading Marguerite Duras's The Lover on a sunlit old school corridor bench beside a bouquet of bellflowers. Drifting white curtains in warm afternoon breeze, nostalgic Wong Kar-wai warm-cyan sunlit soft focus, semi-realistic anime painting --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Nostalgic cinematic wide shot of a southern Chinese high school corridor in late afternoon sunlight. Billowing white cotton sheets drying in the breeze frame a delicate black-haired girl in a white dress reading quietly on a wooden bench, while in the shadowed foreground far away, an awkward shy teenage boy watches her silently. Golden dust motes, bittersweet coming-of-age cinema aesthetic --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/chen-wenwen/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "纯白棉布裙午后走廊怀旧定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "白床单午后走廊远远凝望对照分镜"
+      }
+    ]
+  }
+}

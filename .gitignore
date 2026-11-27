@@ -7,7 +7,7 @@ desktop.ini
 .vscode/
 .idea/
 
-# Generated assets / local drafts
+# Local drafts / temporary outputs (character assets live in characters/*/images/)
 output/
 generated_images/
 *.tmp

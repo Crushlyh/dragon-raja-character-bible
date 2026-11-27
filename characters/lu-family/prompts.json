@@ -1,0 +1,39 @@
+{
+  "id": "lu_family",
+  "slug": "lu-family",
+  "name": "路明非亲属组（叔叔、婶婶 & 堂弟路鸣泽）",
+  "alias": "寄居家庭对照组",
+  "tier": 3,
+  "tier_label": "三梯队 · 日常世界对照组",
+  "faction": "中国高中日常世界（家庭日常）",
+  "palette": [
+    "暖米黄",
+    "棕褐",
+    "荧光白"
+  ],
+  "symbols": [
+    "诺基亚手机/手表/打火机三件套",
+    "客厅餐桌",
+    "网名“寂寞的贪吃蛇”"
+  ],
+  "visual_anchor": "典型中国中产家庭客厅 + 精明婶婶 + 摩挲诺基亚的叔叔 + 胖墩痤疮堂弟",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Cinematic slice-of-life character group illustration inside a typical 2000s Chinese middle-class apartment living room under warm fluorescent lighting. A sharp-eyed nagging middle-aged aunt speaking assertively, a proud uncle admiring a sleek black Nokia phone and lighter, and a chubby teenage cousin with acne glued to a desktop monitor. Authentic everyday realism, expressive character acting, semi-realistic anime cinema style --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Comedic cinematic wide shot inside a luxury hotel suite in China. A stunned middle-class aunt and chubby teenage son freeze in disbelief with dropped jaws as a tall burgundy-haired young woman and a towering eccentric silver-haired European professor present an ornate dark-green admission portfolio to a scruffy bewildered teenage boy. Warm chandelier lighting, expressive comedic timing --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/lu-family/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "中国家庭客厅群像概念卡"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "酒店面试反转喜剧分镜"
+      }
+    ]
+  }
+}

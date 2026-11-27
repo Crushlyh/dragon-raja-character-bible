@@ -1,0 +1,40 @@
+{
+  "id": "zero",
+  "slug": "zero",
+  "name": "零",
+  "alias": "Zero",
+  "tier": 2,
+  "tier_label": "二梯队 · 高人气配角",
+  "faction": "卡塞尔学院（学生会成员 / A级新生）",
+  "palette": [
+    "霜白",
+    "冰青",
+    "血红"
+  ],
+  "symbols": [
+    "淡白金发髻",
+    "儿童尺码墨绿校服",
+    "Vertu 手机",
+    "流血的手语"
+  ],
+  "visual_anchor": "近白淡金发髻 + 霜白肤色 + 儿童号墨绿校服 + Vertu 手机",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept art of a petite, ethereal 18-year-old Russian girl looking like a porcelain Tsarina princess. Almost pure white-blonde hair braided and pinned into a neat bun, exposing a slender pale neck, translucent frost-white skin, completely emotionless icy pale eyes. Wearing a bespoke miniature-sized dark emerald green gothic academy uniform blazer and skirt. Holding a sleek luxury Vertu phone effortlessly. Standing completely still against a softly blurred gothic classroom background, cold silver-blue ambient lighting, semi-realistic anime cinematic painting style, crisp delicate textures --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic wide movie still on the tilting, fire-lit deck of a sinking ship at night. A tiny pale white-blonde girl in a torn black tactical diving suit sits against a scorched metal bulkhead, dark blood staining her abdomen from a glass shard wound, yet her face remains freezing calm. One hand grips a taut black rescue cable with desperate stubbornness, while her other hand gracefully forms sign language toward a wounded blonde young man sitting beside her. Sparks, orange flames, and cold rain swirling around them, quiet heartbreaking beauty, IMAX dark fantasy film --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/zero/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "儿童号卡塞尔墨绿校服冰山定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "燃烧甲板死攥缆绳流血比手语分镜"
+      }
+    ]
+  }
+}

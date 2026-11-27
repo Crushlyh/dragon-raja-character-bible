@@ -1,0 +1,40 @@
+{
+  "id": "caesar_gattuso",
+  "slug": "caesar-gattuso",
+  "name": "恺撒·加图索",
+  "alias": "Caesar Gattuso / 狄克推多 / 索尼克",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团",
+  "faction": "卡塞尔学院（学生会主席 / 三年级 A级）",
+  "palette": [
+    "璨金",
+    "纯白",
+    "冰蓝"
+  ],
+  "symbols": [
+    "双银色沙漠之鹰",
+    "黑色炼金猎刀“狄克推多”",
+    "红玫瑰",
+    "布加迪威龙"
+  ],
+  "visual_anchor": "璨金长发 + 冰蓝瞳孔 + 纯白高定礼服 / 双持银色沙漠之鹰与黑猎刀",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character portrait of a regal 20-year-old Italian aristocratic young man, radiant flowing golden hair, piercing ice-blue eyes, sculpted Greco-Roman facial features with a proud composed expression. Wearing an immaculate bespoke white formal suit with a crystal-embellished lace cravat. Dual-wielding customized silver Desert Eagle pistols with ebony and ivory grips, a matte black tactical hunting knife Dictator sheathed at his waist. Baroque gothic palace hall background with warm chandelier bokeh, dark luxury fantasy concept art, ultra-detailed --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic wide action still on the tilting deck of a burning ship in a torrential night storm on the Yangtze River. A handsome blonde young man in a drenched black tactical suit, a white silk handkerchief tied tightly over his eyes as a blindfold, golden hair plastered to his forehead. Standing fearlessly against roaring wind and dense white steam, aiming a heavy Barrett sniper rifle into the glowing boiling water. Subtle swirling wind currents and blue tracer rounds streaking into the dark waves, explosive orange firelight behind him, epic dark fantasy blockbuster --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/caesar-gattuso/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "纯白高定礼服+双沙鹰贵族定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "暴风雨摩尼亚赫号甲板蒙眼听风狙击分镜"
+      }
+    ]
+  }
+}

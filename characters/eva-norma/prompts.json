@@ -1,0 +1,40 @@
+{
+  "id": "eva_norma",
+  "slug": "eva-norma",
+  "name": "EVA / 诺玛",
+  "alias": "学院中央主机 / 冰海亡灵",
+  "tier": 2,
+  "tier_label": "二梯队 · 高人气配角",
+  "faction": "卡塞尔学院（地下六层中央人工智能主机）",
+  "palette": [
+    "荧光蓝",
+    "幽黑",
+    "银白"
+  ],
+  "symbols": [
+    "白纱赤足全息虚影",
+    "荧光尘埃雪",
+    "磁悬浮小丑傀儡亚当斯",
+    "莹蓝虚幻泪滴"
+  ],
+  "visual_anchor": "幽蓝光柱 + 白纱赤足长发全息少女 + 荧光雪 + 磁悬浮小丑傀儡",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Poetic sci-fi fantasy cinematic wide shot, 40 meters underground inside an immense pitch-black server vault filled with faintly blinking red and green server lights. A single beam of ethereal pale-blue light shines from above, filled with floating glowing dust like falling snow. Standing barefoot in the light beam is a translucent 3D holographic young woman with waist-to-ankle flowing black hair floating weightlessly and a sheer white silk nightgown, softly shedding a single glowing azure tear. At her feet on the dark metal floor, a knee-high quirky alchemical automaton made of magnetically floating steel spheres and rods with a clownish grin dances awkwardly, dropping scattered silver quarters to cheer her up. Haunting cyber-gothic beauty, Blade Runner meets anime realism --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic ultra-wide shot inside a cavernous subterranean gothic-cyberpunk server vault 40 meters underground. Towering monoliths of dark server racks blink with faint red and green LEDs into endless darkness. Centered in a solitary vertical shaft of pale-blue holographic light with drifting glowing dust snow, a barefoot translucent black-haired young woman in a white silk gown reaches a faint glowing hand toward a receding dark silhouette walking into the exit corridor, a single azure holographic tear falling from her cheek. Poetic melancholic sci-fi fantasy cinematography --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/eva-norma/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "地下机房光柱赤足全息少女与小丑傀儡定妆图"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "遥望故人背影远去的莹蓝之泪宽银幕分镜"
+      }
+    ]
+  }
+}

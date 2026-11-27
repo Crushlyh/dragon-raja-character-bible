@@ -1,0 +1,39 @@
+{
+  "id": "chu_zihang",
+  "slug": "chu-zihang",
+  "name": "楚子航",
+  "alias": "狮心会会长 / 村雨",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团",
+  "faction": "卡塞尔学院（狮心会会长 / 三年级 A级）",
+  "palette": [
+    "墨黑",
+    "熔金",
+    "炽白"
+  ],
+  "symbols": [
+    "永不熄灭的黄金瞳",
+    "日本名刀“村雨”",
+    "君焰火风暴"
+  ],
+  "visual_anchor": "黑发低眉 + 永不熄灭的熔金黄金瞳 + 墨绿校服 + 名刀“村雨”",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character illustration of a stoic 20-year-old Chinese young man, slightly long dark black hair partially shading his sharp cold face, emotionless composed expression, intensely glowing eternal molten-gold eyes (dragon pupils). Wearing a crisp dark green gothic academy uniform. Holding a sleek traditional Japanese katana Murasame vertically at his side, faint embers and heat shimmer rising subtly around him. Rain-streaked gothic cathedral archway background, cold blue-grey tone contrasting sharply with golden eyes, dark urban fantasy semi-realistic anime style --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Epic cinematic wide shot inside a historic gothic chapel at night. A solitary dark-haired young man stands calmly in the center aisle holding a katana, black hair whipping upward, blazing golden eyes piercing the dark. Suddenly an apocalyptic blinding welding-arc white-gold flame shockwave erupts outward, shattering stained-glass windows into flying shards and turning oak pews into ash. Intense contrast of blinding white-orange core fire and deep charcoal shadows, slow-motion debris, high-budget dark fantasy cinema --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/chu-zihang/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "卡塞尔校服持刀“村雨”+黄金瞳定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "哥特小教堂释放言灵·君焰电影分镜"
+      }
+    ]
+  }
+}

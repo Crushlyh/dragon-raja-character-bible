@@ -1,0 +1,45 @@
+{
+  "id": "norton_laotang",
+  "slug": "norton-laotang",
+  "name": "罗纳德·唐（老唐 / 龙王诺顿）",
+  "alias": "老唐 / 13号 / 龙王诺顿 / 李熊",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团",
+  "faction": "龙族阵营（青铜与火之王·兄）",
+  "palette": [
+    "焦黑",
+    "青铜绿",
+    "熔岩橙"
+  ],
+  "symbols": [
+    "青铜城齿轮",
+    "燃烧的白帝牌匾",
+    "布鲁克林皮夹克",
+    "炼金火焰龙躯"
+  ],
+  "visual_anchor": "人类态布鲁克林华裔青年皮夹克 / 龙王态青铜古甲与熔岩黄金瞳 / 白帝城白衣记忆",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Split-atmosphere cinematic concept art of an ancient Chinese pavilion in Baidi City. Inside, warm quiet sunlight falls on a low wooden table with a coarse porcelain vase holding a white camellia and a plate of emerald grapes; a pale, delicate boy in pure white ancient robes writes carefully with an ink brush, looking up with frightened trusting eyes toward his older brother in white robes. Through the half-open wooden doors behind them lies a raging apocalypse of towering flames, thousands of falling fiery arrows, and a massive burning wooden plaque reading 白帝. Poetic tragic Eastern fantasy painting, dramatic warm-versus-hellfire lighting --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic wide fantasy film still deep underwater in the dark Yangtze River abyss. A colossal ancient bronze-scaled dragon (Lord of Bronze and Fire, Norton) fused with molten lava fissures erupts through swirling boiling water and bronze temple ruins, blazing molten-gold eyes filled with grief and fury. Violent orange-gold underwater firelight clashes with deep murky emerald depths and rising silver bubbles. Epic tragic monster cinematography, IMAX, photorealistic scales and heat distortion --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/norton-laotang/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "白帝城最后茶会双生对照概念图"
+      },
+      {
+        "filename": "portrait-laotang.png",
+        "aspect_ratio": "2:3",
+        "description": "布鲁克林赏金猎人老唐现代人类态立绘（可选）"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "三峡江底龙王诺顿觉醒扑击宽银幕分镜"
+      }
+    ]
+  }
+}

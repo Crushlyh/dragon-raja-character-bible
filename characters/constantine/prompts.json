@@ -1,0 +1,40 @@
+{
+  "id": "constantine",
+  "slug": "constantine",
+  "name": "康斯坦丁",
+  "alias": "青铜与火之王·弟",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团",
+  "faction": "龙族阵营（青铜与火之王·弟）",
+  "palette": [
+    "炽白",
+    "灰烬黑",
+    "熔岩橙"
+  ],
+  "symbols": [
+    "白帝城白衣与毛笔",
+    "白茶花",
+    "弹痕累累的残破龙翼",
+    "炼钢炉般的燃烧躯体"
+  ],
+  "visual_anchor": "苍白瘦削少年 + 弹痕化灰的残破龙翼 / 白帝城纯白古袍与毛笔",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept art of a fragile, gaunt, pale teenage boy (Dragon Lord Constantine), delicate sorrowful eyes filled with childlike fear and longing. Wearing tattered translucent white ancient robes glowing faintly with internal molten-orange embers like a furnace, fragile dark leathery dragon wings unfolding behind him dissolving into glowing ash. Floating white camellia petals burning at the edges, dark poetic Eastern gothic fantasy painting, heartbreaking atmosphere, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heartbreaking cinematic wide still on a scorched dark campus lawn at night, heavy gunsmoke and glowing orange muzzle flashes from hundreds of rifles in the background. A gaunt, pale teenage boy with torn, bullet-riddled leathery dragon wings disintegrating into glowing ash stands tall like a martyred saint, shielding a terrified ordinary Chinese man slumped on the ground behind him. Through the hail of tracers and embers, the pale boy turns back with a faint, exhausted, tender smile. Extreme emotional tragedy, dark gothic fantasy cinema, high contrast --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/constantine/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "苍白燃烧残翼少年定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "卡塞尔草坪残破双翼守护哥哥殉道名场面分镜"
+      }
+    ]
+  }
+}
