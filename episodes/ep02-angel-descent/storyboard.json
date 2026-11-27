@@ -3,19 +3,21 @@
   "title": "EP02 · 天使降临",
   "source_ref": "source/chapters/02-act02-mystic-academy.txt (1.表白 + 2.天使降临)",
   "target_aspect_ratio": "16:9",
-  "estimated_duration_sec": 263,
+  "estimated_duration_sec": 294,
   "shots": [
     {
       "shot_id": "S01",
       "scene": "第一场：洗手间排练与“停机”幻想",
       "time_start": "00:00",
-      "duration_sec": 6,
+      "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "近景",
       "camera_move": "缓推",
       "location_id": "cinema-restroom",
-      "character_ids": ["lu-mingfei"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "路明非（旁白）：生命中最重要的这个傍晚，我在影院洗手间里听见自己的心怦怦乱跳。",
       "sfx": "老旧日光灯电流微响，急促心跳声",
@@ -27,15 +29,20 @@
     {
       "shot_id": "S02",
       "scene": "第一场：洗手间排练与“停机”幻想",
-      "time_start": "00:06",
+      "time_start": "00:07",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "特写叠化",
       "camera_move": "微俯摇",
       "location_id": "cinema-restroom",
-      "character_ids": ["lu-mingfei", "chen-wenwen"],
-      "prop_ids": ["paper-bag-dandelions"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-wenwen"
+      ],
+      "prop_ids": [
+        "paper-bag-dandelions"
+      ],
       "dialogue_or_vo": "路明非（旁白）：花没问题，下午去河边采的蒲公英，不用那个小巫婆再教我。",
       "sfx": "牛皮纸袋揉搓沙沙声",
       "bgm_mood": "轻柔怀旧单音点缀",
@@ -46,33 +53,39 @@
     {
       "shot_id": "S03",
       "scene": "第一场：洗手间排练与“停机”幻想",
-      "time_start": "00:12",
+      "time_start": "00:13",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中近景闪回",
       "camera_move": "快切横摇",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei"],
-      "prop_ids": ["fake-chunghwa-cigarettes"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "fake-chunghwa-cigarettes"
+      ],
       "dialogue_or_vo": "放映员大叔：放心！放映厅就是咱的地儿，片头给你切进去！",
       "sfx": "清脆打响指声",
       "bgm_mood": "俏皮市井喜剧节奏",
       "visual_description_zh": "快速闪回：路明非贼笑着把一包红色软包中华香烟塞给戴棒球帽的粗犷放映员大叔，大叔一脸江湖豪气地打了个响指。",
-      "image_prompt_en": "Flashback illustration of a cheeky Chinese teenage boy secretly slipping a red soft pack of Chinese cigarettes to a rugged middle-aged projectionist wearing a baseball cap in a dim projector booth, the projectionist snapping his fingers boastfully",
+      "image_prompt_en": "Flashback live-action film still of a cheeky Chinese teenage boy secretly slipping a red soft pack of Chinese cigarettes to a rugged middle-aged projectionist wearing a baseball cap in a dim projector booth, the projectionist snapping his fingers boastfully",
       "motion_prompt_en": "Snappy comic cut zoom-in on the cigarette pack and finger snap"
     },
     {
       "shot_id": "S04",
       "scene": "第一场：洗手间排练与“停机”幻想",
-      "time_start": "00:18",
+      "time_start": "00:19",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "特写",
       "camera_move": "急推",
       "location_id": "cinema-restroom",
-      "character_ids": ["lu-mingfei"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "路明非：闭嘴！我喜欢陈雯雯三年了！别是三年又三年，我可不想当一辈子好人！",
       "sfx": "水龙头滴水回声",
@@ -84,15 +97,20 @@
     {
       "shot_id": "S05",
       "scene": "第一场：洗手间排练与“停机”幻想",
-      "time_start": "00:25",
+      "time_start": "00:26",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中景",
       "camera_move": "左摇",
       "location_id": "cinema-restroom",
-      "character_ids": ["lu-mingfei", "zhao-menghua"],
-      "prop_ids": ["suits-comparison"],
+      "character_ids": [
+        "lu-mingfei",
+        "zhao-menghua"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "赵孟华：路明非你在干什么？给你衣服，陈雯雯说致辞的时候正式一点。",
       "sfx": "木门推开吱呀声，提袋塑料摩擦声",
       "bgm_mood": "轻缓试探弦乐",
@@ -103,15 +121,19 @@
     {
       "shot_id": "S06",
       "scene": "第一场：洗手间排练与“停机”幻想",
-      "time_start": "00:31",
+      "time_start": "00:32",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中近景",
       "camera_move": "缓升",
       "location_id": "cinema-restroom",
-      "character_ids": ["lu-mingfei"],
-      "prop_ids": ["suits-comparison"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "路明非（OS）：两粒扣黑西装……正好合身？难道陈雯雯知道我想要这一套？",
       "sfx": "衣物抖开声，轻快铃音",
       "bgm_mood": "梦幻暖调弦乐",
@@ -122,15 +144,19 @@
     {
       "shot_id": "S07",
       "scene": "第一场：洗手间排练与“停机”幻想",
-      "time_start": "00:37",
-      "duration_sec": 7,
+      "time_start": "00:38",
+      "duration_sec": 8,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "近景",
       "camera_move": "微推",
       "location_id": "cinema-restroom",
-      "character_ids": ["lu-mingfei"],
-      "prop_ids": ["cassell-voiceprint-phone"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
       "dialogue_or_vo": "运营商语音：对不起，您呼叫的用户已停机。｜路明非（OS）：我的另一个选择，真的消失了。",
       "sfx": "按键嘟嘟声，冷冰冰停机提示音",
       "bgm_mood": "音乐短暂抽空，只余水滴与微凉钢琴",
@@ -141,15 +167,20 @@
     {
       "shot_id": "S08",
       "scene": "第一场：洗手间排练与“停机”幻想",
-      "time_start": "00:44",
+      "time_start": "00:46",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "背影中景",
       "camera_move": "跟拍向前",
       "location_id": "cinema-restroom",
-      "character_ids": ["lu-mingfei"],
-      "prop_ids": ["suits-comparison", "paper-bag-dandelions"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "suits-comparison",
+        "paper-bag-dandelions"
+      ],
       "dialogue_or_vo": "路明非（OS）：没关系，今天过后，就是我和陈雯雯的幸福生活了。",
       "sfx": "皮鞋踏在走廊地板声",
       "bgm_mood": "重新响起略显单薄的鼓舞轻音乐",
@@ -160,15 +191,20 @@
     {
       "shot_id": "S09",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "00:50",
-      "duration_sec": 6,
+      "time_start": "00:52",
+      "duration_sec": 9,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "全景",
       "camera_move": "横摇",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "su-xiaoqiang"],
-      "prop_ids": ["suits-comparison"],
+      "character_ids": [
+        "lu-mingfei",
+        "su-xiaoqiang"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "苏晓樯：哈哈哈哈！你们看猴子穿西装！｜徐岩岩：我们不致辞，我们当群众演员有工资拿！",
       "sfx": "爆米花嚼声与一阵哄堂嘲笑",
       "bgm_mood": "闹哄哄的青春校园喧哗声",
@@ -179,15 +215,21 @@
     {
       "shot_id": "S10",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "00:56",
+      "time_start": "01:01",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中景",
       "camera_move": "俯摇对焦",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "zhao-menghua", "chen-wenwen"],
-      "prop_ids": ["suits-comparison"],
+      "character_ids": [
+        "lu-mingfei",
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "赵孟华：一会儿就踩这张白纸上致辞，别挡着屏幕中央啊。",
       "sfx": "脚步踩上木台吱嘎声",
       "bgm_mood": "紧张心跳低频渐强",
@@ -198,14 +240,16 @@
     {
       "shot_id": "S11",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "01:02",
+      "time_start": "01:07",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "I2V",
       "camera_shot": "特写仰拍",
       "camera_move": "光束冲击震颤",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "路明非（OS）：该死！怎么不是顶上聚光灯，也没有音乐？！",
       "sfx": "啪嗒熄灯巨响，放映机轰鸣声，台下起哄嘘声",
@@ -217,14 +261,16 @@
     {
       "shot_id": "S12",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "01:08",
-      "duration_sec": 7,
+      "time_start": "01:13",
+      "duration_sec": 9,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "大远景拉远",
       "camera_move": "急速拉远",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "徐岩岩：站回来！缺你一字母不成句！｜路明非（OS）：两个胖子是 o，我是那个小写的 i……最风骚的小写 i。",
       "sfx": "台下哄笑与呼喊声",
@@ -236,14 +282,17 @@
     {
       "shot_id": "S13",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "01:15",
+      "time_start": "01:22",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中景双人",
       "camera_move": "聚焦切换",
       "location_id": "cinema-hall",
-      "character_ids": ["zhao-menghua", "chen-wenwen"],
+      "character_ids": [
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "赵孟华：我喜欢一个人三年，总要赌一把！｜陈雯雯（蚊鸣般）：……我也喜欢赵孟华的。",
       "sfx": "聚光灯开启啪声，男生起哄欢呼",
@@ -255,14 +304,17 @@
     {
       "shot_id": "S14",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "01:22",
+      "time_start": "01:29",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "I2V",
       "camera_shot": "中景动态",
       "camera_move": "焦外穿梭",
       "location_id": "cinema-hall",
-      "character_ids": ["su-xiaoqiang", "lu-mingfei"],
+      "character_ids": [
+        "su-xiaoqiang",
+        "lu-mingfei"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "苏晓樯（痛哭）：哇……！｜路明非（OS）：只有我和苏晓樯，被蒙在鼓里。",
       "sfx": "女生掩面痛哭冲出木门撞击声，众人欢呼",
@@ -274,15 +326,19 @@
     {
       "shot_id": "S15",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "01:29",
+      "time_start": "01:36",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "特写切中景",
       "camera_move": "荒诞切镜",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei"],
-      "prop_ids": ["fake-chunghwa-cigarettes"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "fake-chunghwa-cigarettes"
+      ],
       "dialogue_or_vo": "路明非（OS）：连揪住他衣领的力气都没有了……",
       "sfx": "甜美复古爱情电影音乐轰然大作，打火机咔哒声",
       "bgm_mood": "极具讽刺反差的甜美复古浪漫管弦乐",
@@ -293,14 +349,16 @@
     {
       "shot_id": "S16",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "01:36",
+      "time_start": "01:43",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中近景",
       "camera_move": "缓慢下移",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei"],
+      "character_ids": [
+        "lu-mingfei"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "路明非（OS）：反正没人看那句话了，我缩成个小写 e 也没关系吧……",
       "sfx": "甜美配乐渐渐失真拉远",
@@ -312,14 +370,17 @@
     {
       "shot_id": "S17",
       "scene": "第二场：最蔫巴的小写“i”",
-      "time_start": "01:43",
+      "time_start": "01:50",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中景过肩",
       "camera_move": "微推",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "zhao-menghua"],
+      "character_ids": [
+        "lu-mingfei",
+        "zhao-menghua"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "赵孟华兄弟：字母别跑，群众演员都有红包！｜路明非：哦……",
       "sfx": "哄笑喊声",
@@ -331,15 +392,20 @@
     {
       "shot_id": "S18",
       "scene": "第三场：天使之门洞开",
-      "time_start": "01:50",
-      "duration_sec": 7,
+      "time_start": "01:57",
+      "duration_sec": 8,
       "aspect_ratio": "21:9",
       "motion_mode": "I2V",
       "camera_shot": "大远景低机位仰拍",
       "camera_move": "极速推近破门",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
-      "prop_ids": ["ferrari-599-gtb"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
       "dialogue_or_vo": "路明非（旁白）：人一生里总有几次看见天使之门洞开……在我最衰的那一刻，门终于开了。",
       "sfx": "双开门轰然推开巨响，暴雨风声灌入",
       "bgm_mood": "交响电音弦乐骤然爆发震撼全场",
@@ -350,14 +416,16 @@
     {
       "shot_id": "S19",
       "scene": "第三场：天使之门洞开",
-      "time_start": "01:57",
+      "time_start": "02:05",
       "duration_sec": 7,
       "aspect_ratio": "21:9",
       "motion_mode": "I2V",
       "camera_shot": "中近景仰拍",
       "camera_move": "逆光缓步推进",
       "location_id": "cinema-hall",
-      "character_ids": ["chen-motong-nono"],
+      "character_ids": [
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "诺诺：李嘉图，我们的时间不够了，还要继续参加活动吗？",
       "sfx": "清脆凌厉的十厘米高跟鞋叩击地板声",
@@ -369,14 +437,19 @@
     {
       "shot_id": "S20",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:04",
+      "time_start": "02:12",
       "duration_sec": 6,
       "aspect_ratio": "21:9",
       "motion_mode": "2.5D",
       "camera_shot": "全景",
       "camera_move": "横摇定格",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "chen-motong-nono", "zhao-menghua", "chen-wenwen"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono",
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "路明非：哦，我……",
       "sfx": "全场骤然死寂，落针可闻",
@@ -388,15 +461,20 @@
     {
       "shot_id": "S21",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:10",
+      "time_start": "02:18",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中景",
       "camera_move": "环绕微动",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
-      "prop_ids": ["suits-comparison"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "诺诺：表演用的衣服质量太差，换掉。这才是我们的李嘉图·M·路啊。",
       "sfx": "衣物窸窣更换声，梳子理发轻响",
       "bgm_mood": "优雅俏皮的贵族圆舞曲变奏",
@@ -407,15 +485,20 @@
     {
       "shot_id": "S22",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:17",
-      "duration_sec": 6,
+      "time_start": "02:25",
+      "duration_sec": 8,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "双人特写",
       "camera_move": "轻微手持晃动",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
-      "prop_ids": ["suits-comparison"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "诺诺：赵孟华存心整你诶，我用点美色就让小胖子全招了。你以为我对谁都像对你这么够兄弟？",
       "sfx": "捏脸咯吱搞笑音效",
       "bgm_mood": "俏皮灵动弦乐拨奏",
@@ -426,15 +509,21 @@
     {
       "shot_id": "S23",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:23",
-      "duration_sec": 6,
+      "time_start": "02:33",
+      "duration_sec": 8,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中景",
       "camera_move": "平摇",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "chen-motong-nono", "zhao-menghua"],
-      "prop_ids": ["suits-comparison"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono",
+        "zhao-menghua"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "诺诺：李嘉图晚上还有活动，大家慢慢玩。｜（低声）：走啦！昂首挺胸！",
       "sfx": "西式轻礼服摩擦声，干脆高跟鞋转身声",
       "bgm_mood": "高傲推进节奏",
@@ -445,15 +534,21 @@
     {
       "shot_id": "S24",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:29",
-      "duration_sec": 6,
+      "time_start": "02:41",
+      "duration_sec": 7,
       "aspect_ratio": "21:9",
       "motion_mode": "2.5D",
       "camera_shot": "全景",
       "camera_move": "缓推",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
-      "prop_ids": ["ferrari-599-gtb", "suits-comparison"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb",
+        "suits-comparison"
+      ],
       "dialogue_or_vo": "路明非（OS）：火焰般的法拉利 599 GTB……杂志上说要五百万！",
       "sfx": "雨滴砸在车漆与伞棚声，超跑车门解锁清脆电子音",
       "bgm_mood": "引擎低吼预备，电音节拍爬升",
@@ -464,15 +559,22 @@
     {
       "shot_id": "S25",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:35",
-      "duration_sec": 6,
+      "time_start": "02:48",
+      "duration_sec": 8,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中近景",
       "camera_move": "过肩切换",
       "location_id": "cinema-hall",
-      "character_ids": ["lu-mingfei", "chen-motong-nono", "zhao-menghua", "chen-wenwen"],
-      "prop_ids": ["ferrari-599-gtb"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono",
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
       "dialogue_or_vo": "诺诺：都看着你呢！摆出“法拉利算什么，我家里除了布加迪就是迈巴赫”的表情！",
       "sfx": "玻璃门推开杂沓脚步声",
       "bgm_mood": "蓄势鼓点密集加快",
@@ -483,15 +585,20 @@
     {
       "shot_id": "S26",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:41",
+      "time_start": "02:56",
       "duration_sec": 7,
       "aspect_ratio": "21:9",
       "motion_mode": "I2V",
       "camera_shot": "低角度追拍",
       "camera_move": "疾速跟拍甩尾",
       "location_id": "elevated-highway-night",
-      "character_ids": ["chen-motong-nono", "lu-mingfei"],
-      "prop_ids": ["ferrari-599-gtb"],
+      "character_ids": [
+        "chen-motong-nono",
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
       "dialogue_or_vo": "",
       "sfx": "V12 超跑引擎轰鸣炸裂，轮胎碾压积水嘶鸣",
       "bgm_mood": "狂飙电音交响高潮爆发",
@@ -502,15 +609,20 @@
     {
       "shot_id": "S27",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:48",
+      "time_start": "03:03",
       "duration_sec": 8,
       "aspect_ratio": "21:9",
       "motion_mode": "I2V",
       "camera_shot": "车内中近景",
       "camera_move": "流光环绕推镜",
       "location_id": "elevated-highway-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
-      "prop_ids": ["ferrari-599-gtb"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
       "dialogue_or_vo": "路明非（旁白）：我变成了光流里的一只小萤火虫……却不知道方向盘还握在谁手里。",
       "sfx": "高速风声与车流呼啸掠过声",
       "bgm_mood": "迷幻电子弦乐渐入空灵",
@@ -521,15 +633,20 @@
     {
       "shot_id": "S28",
       "scene": "第三场：天使之门洞开",
-      "time_start": "02:56",
+      "time_start": "03:11",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "远景",
       "camera_move": "左摇停驻",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
-      "prop_ids": ["ferrari-599-gtb"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
       "dialogue_or_vo": "",
       "sfx": "引擎突突喘息声，啪嗒彻底熄火",
       "bgm_mood": "飙车节奏戛然而止，回归寂静夜色",
@@ -540,15 +657,20 @@
     {
       "shot_id": "S29",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:02",
-      "duration_sec": 6,
+      "time_start": "03:17",
+      "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "车内双人近景",
       "camera_move": "微晃",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
-      "prop_ids": ["ferrari-599-gtb"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
       "dialogue_or_vo": "诺诺：没油了，我不会加油。｜路明非：你会开五百万的车但不会加油？！",
       "sfx": "拍打方向盘闷响",
       "bgm_mood": "冷幽默断音大提琴拨弦",
@@ -559,14 +681,17 @@
     {
       "shot_id": "S30",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:08",
+      "time_start": "03:24",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "全身中景",
       "camera_move": "低角度微仰",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "诺诺：我穿了高跟鞋不想走路！看，这样就和你差不多高。",
       "sfx": "高跟鞋踏上柏油路面声",
@@ -578,14 +703,17 @@
     {
       "shot_id": "S31",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:14",
-      "duration_sec": 7,
+      "time_start": "03:30",
+      "duration_sec": 8,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "双人中景",
       "camera_move": "缓推",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "诺诺：我穿T恤运动鞋出的门，看见你上台被整，临时去买了套衣服跑进去……时间刚好。",
       "sfx": "晚风吹过树叶沙沙声，远方稀疏虫鸣",
@@ -597,14 +725,17 @@
     {
       "shot_id": "S32",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:21",
-      "duration_sec": 7,
+      "time_start": "03:38",
+      "duration_sec": 8,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "双人近景",
       "camera_move": "正反微晃",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "诺诺：来，叫姐姐！｜路明非：姐姐。｜诺诺：乖——可我也不知道校长为什么非要招你。",
       "sfx": "轻拍头顶轻响",
@@ -616,14 +747,17 @@
     {
       "shot_id": "S33",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:28",
-      "duration_sec": 7,
+      "time_start": "03:46",
+      "duration_sec": 9,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中近景",
       "camera_move": "缓拉微动",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "路明非：午夜十二点一到，是不是一切都会变成泡沫？｜诺诺：来，小白兔拥抱一下！｜路明非：豆腐干也有豆腐干的尊严！",
       "sfx": "揉头发哗啦声",
@@ -635,14 +769,17 @@
     {
       "shot_id": "S34",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:35",
+      "time_start": "03:55",
       "duration_sec": 7,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中远景",
       "camera_move": "轻微跟摇",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "诺诺（轻声）：我以前……老是自己玩跳格子，没人陪我玩，规则都不熟悉。",
       "sfx": "轻盈袜底落地微响",
@@ -654,15 +791,21 @@
     {
       "shot_id": "S35",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:42",
-      "duration_sec": 7,
+      "time_start": "04:02",
+      "duration_sec": 10,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "中近景",
       "camera_move": "缓推特写",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "guderian", "chen-motong-nono"],
-      "prop_ids": ["cassell-voiceprint-phone"],
+      "character_ids": [
+        "lu-mingfei",
+        "guderian",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
       "dialogue_or_vo": "路明非：古德里安教授，我想好了……签字，当然是同意了。｜古德里安（电话）：太好了！我立刻切到诺玛帮你声纹授权！",
       "sfx": "拨号音，接通轻响，古德里安兴奋电流音",
       "bgm_mood": "低沉弦乐缓缓积蓄力量",
@@ -673,15 +816,20 @@
     {
       "shot_id": "S36",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:49",
-      "duration_sec": 7,
+      "time_start": "04:12",
+      "duration_sec": 10,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "大特写",
       "camera_move": "垂直推进屏幕",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["eva-norma", "lu-mingfei"],
-      "prop_ids": ["cassell-voiceprint-phone"],
+      "character_ids": [
+        "eva-norma",
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
       "dialogue_or_vo": "诺玛（AI女声）：声纹验证通过，获得本人亲自授权。路明非，编号 A.D.0013，接入卡塞尔学院。",
       "sfx": "清脆高频声纹解锁电子音",
       "bgm_mood": "冷冽科技电子脉冲接入弦乐",
@@ -692,15 +840,20 @@
     {
       "shot_id": "S37",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "03:56",
-      "duration_sec": 8,
+      "time_start": "04:22",
+      "duration_sec": 10,
       "aspect_ratio": "21:9",
       "motion_mode": "I2V",
       "camera_shot": "超现实特效远景",
       "camera_move": "穿梭数据洪流",
       "location_id": null,
-      "character_ids": ["eva-norma", "lu-mingfei"],
-      "prop_ids": ["cassell-voiceprint-phone"],
+      "character_ids": [
+        "eva-norma",
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
       "dialogue_or_vo": "诺玛（AI女声）：我是诺玛，您的机票、护照和签证将在三周内送达，卡塞尔学院欢迎您。",
       "sfx": "海量数据包高速流动的清越电子轰鸣与世界网络解锁音",
       "bgm_mood": "宏大震撼赛博史诗交响",
@@ -711,14 +864,17 @@
     {
       "shot_id": "S38",
       "scene": "第四场：24小时药店与隐藏选项",
-      "time_start": "04:04",
+      "time_start": "04:32",
       "duration_sec": 6,
       "aspect_ratio": "16:9",
       "motion_mode": "2.5D",
       "camera_shot": "双人中景",
       "camera_move": "微微仰摇",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "诺诺：一起来玩跳格子吧！｜路明非：好啊……等等，不会吧？！",
       "sfx": "远方夜空逐渐逼近的低沉旋翼轰鸣，骤起狂风",
@@ -730,14 +886,17 @@
     {
       "shot_id": "S39",
       "scene": "尾声与下集钩子",
-      "time_start": "04:10",
-      "duration_sec": 7,
+      "time_start": "04:38",
+      "duration_sec": 9,
       "aspect_ratio": "21:9",
       "motion_mode": "I2V",
       "camera_shot": "大远景仰拍",
       "camera_move": "巨鸟压境横掠",
       "location_id": "pharmacy-street-night",
-      "character_ids": ["lu-mingfei", "chen-motong-nono"],
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
       "prop_ids": [],
       "dialogue_or_vo": "旁白：公元2009年5月15日，星期五。黑色直升机如巨鸟般掠过南方小城的天空……",
       "sfx": "震耳欲聋的军用重型直升机旋翼破空声",
@@ -749,8 +908,8 @@
     {
       "shot_id": "S40",
       "scene": "尾声与下集钩子",
-      "time_start": "04:17",
-      "duration_sec": 6,
+      "time_start": "04:47",
+      "duration_sec": 7,
       "aspect_ratio": "21:9",
       "motion_mode": "2.5D",
       "camera_shot": "黑屏极端特写",

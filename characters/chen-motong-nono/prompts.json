@@ -16,11 +16,44 @@
     "法拉利 599 GTB",
     "银色嵌钻四叶草耳坠"
   ],
-  "visual_anchor": "葡萄酒暗红微卷长发 + 深紫职业套裙 + 10cm 紫金玛丽珍高跟鞋 + 银色四叶草耳坠",
+  "visual_anchor": "170cm/49kg 纤瘦20岁少女 + 顺直微垂葡萄酒暗红长发（非大波浪）+ 罕见暗红偏色瞳 + 略带男孩气修眉 + 深紫套裙/10cm紫金玛丽珍高跟鞋/黄金嵌紫晶首饰/银色四叶草耳坠",
+  "physical_profile": {
+    "age": "20岁（《龙族Ⅳ》22岁）",
+    "height_cm": 170,
+    "weight_kg": 49,
+    "measurements": "B34-W24-H34",
+    "hair": "顺直微垂葡萄酒暗红长发（绝非大波浪；行动高束马尾，礼服以银簪或红丝带盘发）",
+    "eyes": "罕见暗红偏色锐利瞳孔",
+    "brows": "略带男孩气的修长眉形",
+    "scar": "胸口愈合伤疤（三峡青铜城行动后）",
+    "accessories": [
+      "纯银嵌钻四叶草耳坠",
+      "银色嵌钻欧米茄腕表",
+      "黄金嵌紫晶定制首饰",
+      "银发簪"
+    ]
+  },
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Full-body character design of a tall, striking 20-year-old Chinese-American young woman, wavy deep burgundy wine-red long hair, sharp alluring eyes with an arrogant playful smirk. Wearing a tailored dark purple skirt suit, moon-white silk blouse, sheer purple stockings, 10cm purple-gold Mary Jane high heels, sterling silver four-leaf clover diamond earrings, luxury silver watch. Standing confidently with one hand on hip, warm sunset rim light catching red hair highlights, sleek urban gothic fantasy art style, sharp painterly brushstrokes, high fashion detail --ar 2:3 --v 6.1",
+  "portrait_prompt": "Live-action movie production still, full-body photograph shot on 35mm Kodak Vision3 film with a 50mm prime lens. A real-life 20-year-old slender Chinese actress (170cm, 49kg, slim waist and long straight legs) portraying Nono, standing confidently with one hand lightly resting on her hip on a concrete urban building rooftop at twilight. Sculpted refined youthful East Asian facial features, natural fair skin with subtle real pores and light makeup, slightly boyish crisp natural eyebrows, sharp expressive dark eyes with a rare subtle deep wine-red tint catching the dusk light, and a confident mischievous half-smile. Neatly combed long silky straight dark burgundy wine-red hair falling smoothly past her chest with natural individual strands and only slight organic softness at the tips, completely straight rather than curled or wavy. Wearing a real tailored dark purple wool skirt suit over a lustrous moon-white silk blouse, sheer dark purple nylon stockings, 10cm dark purple Mary Jane heels with metallic gold heels and straps, a delicate custom gold-and-amethyst pendant necklace and matching gold-amethyst bracelet, small sterling silver diamond four-leaf clover earrings, and a slim silver steel wristwatch. Practical twilight city skyline bokeh behind the metal railing with warm golden-hour rim light grazing her hair and shoulders, authentic live-action cinema photography, natural fabric creases, subtle film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "casual_portrait_prompt": "Keep the exact same real-life 20-year-old slender Chinese actress from <Picture 1>, preserving her exact real face, natural skin texture, slightly boyish crisp eyebrows, rare deep wine-red tinted sharp eyes, mischievous half-smile, tall slender build, and sleek straight dark burgundy wine-red long hair (no curls, no big waves). Change her outfit, pose, and location into a candid live-action full-body photograph shot on 35mm film with a 50mm prime lens: bare-faced clean natural look, wearing a dark casual cotton baseball cap with her sleek straight dark burgundy hair falling smoothly down her shoulders, a fitted white cotton sleeveless tank top layered under an unbuttoned light-blue vertical-striped short-sleeve button-up shirt with oversized dark sunglasses hooked casually on the neckline, fitted slim blue denim jeans showing long straight legs, purple athletic running sneakers with subtle dark woven pattern, her small sterling silver diamond four-leaf clover earrings, and her slim silver wristwatch. Standing in a relaxed, sprightly, slightly playful candid posture on a real sunlit tree-lined southern Chinese riverside walkway in warm late-afternoon golden light with scattered fallen white locust blossoms on the pavement and gentle lens bokeh, authentic live-action film photography, natural fabric folds, subtle 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic movie still, dramatic backlit entrance shot inside a dim movie theater. Double doors swing wide open, blinding golden-white light flooding the dark aisle. A stunning tall woman with dark crimson wavy hair in a sharp dark purple suit and high heels strides in like a descending avenging angel, fierce knife-like gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of a flame-red Ferrari 599 GTB supercar. Shocked high school students frozen in shadow in the foreground. Volumetric light rays, floating dust motes, Wong Kar-wai meets modern fantasy cinema --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Cinematic movie still, dramatic backlit entrance shot inside a dim movie theater. Double doors swing wide open, blinding golden-white light flooding the dark aisle. A tall slender 20-year-old girl with sleek straight dark burgundy wine-red long hair, slightly boyish crisp eyebrows and rare crimson-tinted sharp eyes in a sharp dark purple skirt suit and 10cm high heels strides in like a descending avenging angel, fierce knife-like gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of a flame-red Ferrari 599 GTB supercar. Shocked high school students frozen in shadow in the foreground. Volumetric light rays, floating dust motes, Wong Kar-wai meets modern fantasy cinema --ar 21:9 --v 6.1",
+  "canon_outfits": [
+    "龙一·初遇日常运动装：棒球帽 + 大墨镜 + 白小背心 + 蓝竖条纹短袖衬衣 + 贴身牛仔裤 + 紫暗纹慢跑鞋",
+    "龙一·天使降临深紫套裙装：顺直暗红长发 + 深紫套裙 + 月白丝绸衬衣 + 紫丝袜 + 10cm 紫金玛丽珍高跟鞋 + 黄金嵌紫晶首饰（雨夜撑黑伞）",
+    "龙一·自由一日深红作战服：深红作战服 + 高马尾 + 柯尔特手枪",
+    "龙一·3E考试混搭监考装：贴身牛仔裤 + 紫金色玛丽珍高跟鞋",
+    "龙一·卡塞尔校服裙：深绿学院校服裙",
+    "龙一·三峡深潜与火红比基尼：重型潜水服 / 火红色三点式比基尼",
+    "龙一·病愈热裤装：紧身白T恤 + 热裤 + 白色绷带纱布",
+    "龙二·温泉白泳衣与昆明湖夜泳：白色露肩泳衣（胸口伤疤）",
+    "龙二·学术妞与街巷私服：黑胶框眼镜 / 棒球帽牛仔裤吹泡泡糖 / 吧台披发",
+    "龙二·中式大红喜服战斗装：鲜红喜服 + 红丝带发髻 + 红漆皮踝靴 + 双持破拆钢管",
+    "龙三·旧影集造型：印度纱丽 / 雨夜湿透红裙 / 黑天鹅黑纱裙",
+    "龙四·马耳他淑媛学院系列：银簪盘发C形鬓角 + 白露背夏礼服 / 白沙滩裙 / 白芭蕾纱裙 / 围裙 / 超薄蕾丝睡袍",
+    "龙四·仕兰校服与高架雨夜战：白羊毛罩衫（仕兰校徽）+ 红格子短裙 + 黑长袜 + 方口皮鞋 + 高马尾",
+    "龙四·全红机车皮衣雨战装与终局装：深红短皮衣 + 高领白衬衫 + 深红修身长裤 + 高筒雨靴 + 深红马尾 + 双持沙漠之鹰与双短弧刀"
+  ],
   "images": {
     "directory": "characters/chen-motong-nono/images",
     "planned_assets": [

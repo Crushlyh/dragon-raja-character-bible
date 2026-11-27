@@ -9,17 +9,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MASTER_CHARS_PATH = ROOT / "prompts" / "characters-prompts.json"
-STYLE_PRESET = "semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k"
+STYLE_PRESET = (
+    "live-action prestige film still, photorealistic 35mm Kodak Vision3 cinema photography, "
+    "shot on ARRI Alexa and 50mm prime lens, real human actors with natural skin texture and fabric weave, "
+    "practical volumetric cinema lighting, subtle natural film grain, shallow depth of field, "
+    "dark urban fantasy blockbuster aesthetic, not anime, not illustration, not digital painting, not 3D CGI render"
+)
 
-# Concise visual identity anchors per character slug for multi-character scene consistency
+# Concise live-action visual identity anchors per character slug for multi-character scene consistency
 SHORT_CHARACTER_ANCHORS = {
-    "lu-mingfei": "Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit)",
-    "chen-motong-nono": "Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels)",
-    "chen-wenwen": "Chen Wenwen (delicate pale Chinese high school girl, straight long black hair, pure white cotton dress)",
-    "zhao-menghua": "Zhao Menghua (confident handsome Chinese high school boy in tailored suit)",
-    "su-xiaoqiang": "Su Xiaoqiang (glamorous proud Chinese high school heiress in chic designer clothes)",
-    "guderian": "Professor Guderian (burly 190cm eccentric silver-haired German professor)",
-    "eva-norma": "Norma AI (luminescent cyan holographic interface and World Tree emblem)",
+    "lu-mingfei": "Lu Mingfei (real-life 18yo 173cm very slender Chinese teenage actor, slightly relaxed shoulders, messy medium-short black hair, subtly downturned tired dark eyes, no glasses, wearing either a humble oversized T-shirt/simple black suit or tailored dark emerald Cassell blazer with rose-red cravat)",
+    "chen-motong-nono": "Nono / Chen Motong (real-life 20yo 170cm 49kg slender Chinese actress, sleek straight deep burgundy wine-red long hair with subtle natural tips, slightly boyish crisp eyebrows, rare deep wine-red tinted sharp eyes, tailored dark purple wool skirt suit, gold-and-amethyst custom jewelry, silver clover earrings and 10cm purple-gold Mary Jane heels)",
+    "chen-wenwen": "Chen Wenwen (real-life 18yo 165cm delicate pale Chinese actress, silky fine straight jet-black long hair with small cute hairpin, gentle clear dark eyes, pure white cotton dress and lace ankle socks)",
+    "zhao-menghua": "Zhao Menghua (real-life 18yo handsome athletic 180cm Chinese teenage actor, neat short dark hair, polished charismatic smile, tailored dark navy-black slim suit)",
+    "su-xiaoqiang": "Su Xiaoqiang (real-life 18yo stunning Chinese-Portuguese Eurasian actress blending European facial contours and East Asian delicacy, glossy jet-black long hair, expressive hazel-brown eyes with long lashes, chic designer outfit)",
+    "guderian": "Professor Guderian (real-life late-50s burly 190cm German actor, wild uncombed salt-and-pepper white-grey hair and short greying beard, thick-lens round metal-framed spectacles, rumpled brown herringbone tweed suit)",
+    "eva-norma": "Norma / EVA (translucent live-action 3D holographic 18yo delicate girl with ankle-length floating black hair and sheer white silk nightgown in a pale-blue beam, or luminescent cyan holographic interface)",
 }
 
 

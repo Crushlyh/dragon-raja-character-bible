@@ -1,7 +1,7 @@
 # EP02《天使降临》制片单（Pilot MVP）
 
 > **对应原文**：[02-act02-mystic-academy.txt](../../source/chapters/02-act02-mystic-academy.txt)（`1.表白` + `2.天使降临`，原底本 `L868–L1235`）  
-> **目标规格**：`16:9` 电影感中视频（高光镜头叠加 `21:9` 宽银幕遮幅）｜ **总时长**：`263 秒`（`4 分 23 秒`）｜ **总镜数**：`40 镜`（`32 镜 2.5D` + `8 镜 I2V`，I2V 占比 `20%`）
+> **目标规格**：`16:9` 电影感中视频（高光镜头叠加 `21:9` 宽银幕遮幅）｜ **校准总时长**：`294 秒`（`4 分 54 秒`）｜ **总镜数**：`40 镜`（`32 镜 2.5D` + `8 镜 I2V`，I2V 占比 `20%`）
 
 ## 目录结构
 
@@ -20,7 +20,8 @@ ep02-angel-descent/
 │   ├── tts-batch-manifest.json # 批量 TTS 队列清单
 │   ├── sound-design-sheet.md # BGM 7 段切点与全片 SFX 混音工程表
 │   ├── timeline.srt          # 标准剪辑中文字幕（可直接导入剪映 / PR / DaVinci）
-│   └── lines/                # 逐条生成的角色干声 .wav 存放目录
+│   ├── ep02-voice-master.mp3 # 整集 294 秒人声预览主轨（128kbps MP3，供剪辑试听对齐）
+│   └── lines/                # 已生成 53 条 24kHz 角色干声 .wav（含电话/AI/空间滤波）
 └── final/                    # 成片导出与剪辑工程说明
 ```
 
@@ -50,6 +51,7 @@ ep02-angel-descent/
 - [x] EP02 电影感漫剧台本定稿（`script.md`）
 - [x] 40 镜结构化分镜表与英文提示词编排校验通过
 - [x] EP02 配音台词表、BGM/SFX 音轨表与初始字幕 `timeline.srt` 已就绪（53 条对白 / 54 条字幕）
+- [x] EP02 53 条角色配音干声、后期滤波、整集试听轨（`ep02-voice-master.mp3`）及真实时长校准完成（`294s`）
 - [ ] Phase 2：补齐 7 名角色 `portrait-main.png` 与 4 场景 5 道具参考底图
-- [ ] Phase 3：生成 `frames/S01.png`–`S40.png`、`clips/S01.mp4`–`S40.mp4` 与逐条配音干声
-- [ ] Phase 3：合成配音、三段式 BGM、SFX 与中文字幕并导出 `final/`
+- [ ] Phase 3：生成 `frames/S01.png`–`S40.png` 与 `clips/S01.mp4`–`S40.mp4`
+- [ ] Phase 3：合成配音主轨、三段式 BGM、SFX 与中文字幕并导出 `final/`

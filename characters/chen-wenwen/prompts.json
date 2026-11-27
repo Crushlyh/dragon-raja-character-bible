@@ -18,9 +18,9 @@
     "风铃草",
     "杜拉斯《情人》"
   ],
-  "visual_anchor": "黑长直发 + HelloKitty 发卡 + 纯白棉布裙 + 杜拉斯《情人》+ 午后走廊柔光",
+  "visual_anchor": "165cm 纤弱素白少女 + 细软黑长直发（不戴棒球帽）+ 粉白发卡 + 纯白棉布裙与白蕾丝短袜 + 杜拉斯《情人》+ 午后走廊柔光",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character portrait of a delicate pale Chinese high school girl (Chen Wenwen) in a pure white cotton dress and white lace ankle socks, silky straight long black hair with a small cute hairpin, reading Marguerite Duras's The Lover on a sunlit old school corridor bench beside a bouquet of bellflowers. Drifting white curtains in warm afternoon breeze, nostalgic Wong Kar-wai warm-cyan sunlit soft focus, semi-realistic anime painting --ar 2:3 --v 6.1",
+  "portrait_prompt": "Live-action movie production still, three-quarter to full-body photograph shot on 35mm Kodak Portra film with a 50mm prime lens, Wong Kar-wai nostalgic warm-cyan cinematography. A real-life 18-year-old delicate Chinese actress (165cm, slender fragile frame) portraying Chen Wenwen, seated quietly on a worn wooden bench in a sunlit early-2000s southern Chinese high school concrete corridor. Pale fair natural skin with soft realistic texture, minimal bare-faced beauty, gentle clear dark eyes reflecting soft afternoon light, quiet wistful literary expression, silky fine straight long jet-black hair parted naturally and pinned on one side with a tiny cute white-and-pink hairpin. Wearing a pure white lightweight cotton knee-length dress glowing softly in backlit sunlight, delicate white lace-trimmed ankle socks, and plain flat black leather Mary Jane shoes. Holding an open worn vintage paperback novel gently in her hands, with a small tied bunch of pale blue bellflowers resting on the wooden bench beside her. Billowing translucent white cotton curtains fluttering in the warm afternoon breeze along the corridor windows, dappled golden-cyan sunlight and floating natural dust in the air, authentic live-action Chinese youth film photography, natural cotton creases, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "16:9",
   "storyboard_prompt": "Nostalgic cinematic wide shot of a southern Chinese high school corridor in late afternoon sunlight. Billowing white cotton sheets drying in the breeze frame a delicate black-haired girl in a white dress reading quietly on a wooden bench, while in the shadowed foreground far away, an awkward shy teenage boy watches her silently. Golden dust motes, bittersweet coming-of-age cinema aesthetic --ar 16:9 --v 6.1",
   "images": {
@@ -37,5 +37,18 @@
         "description": "白床单午后走廊远远凝望对照分镜"
       }
     ]
-  }
+  },
+  "physical_profile": {
+    "age": "18岁",
+    "height_cm": 165,
+    "build": "纤弱瘦白，略显病弱的素白肤色（中学曾患红斑狼疮住院）",
+    "hair": "细软笔直的漆黑长发，从不戴棒球帽遮掩",
+    "eyes": "温婉清澈如水面反射阳光，害羞时极易脸红到脖子"
+  },
+  "canon_outfits": [
+    "龙一·标志校园白裙装（主定妆）：纯白棉布裙（阳光下微透）+ 蕾丝花边白短袜 + 平底黑皮鞋/运动鞋 + Hello Kitty/白色蝴蝶发卡",
+    "龙一·面试正装：深蓝色套裙 + 白领巾 + 蕾丝白短袜 + 平底黑皮鞋 + 珍珠贝发卡",
+    "龙二·夏日外出：蓝白相间布裙 + 浅跟白色凉鞋",
+    "龙四·重逢装：披肩黑发 + 黑白极简穿搭 / 白T牛仔裤"
+  ]
 }

@@ -18,9 +18,9 @@
     "萨维尔街定制黑西装",
     "生命刻度轮盘 iPhone"
   ],
-  "visual_anchor": "深绿校服 + 玫瑰红领巾 + 银色世界树校徽 / 暗金炼金短刀（贪婪）",
+  "visual_anchor": "173cm/二尺一腰极消瘦塌肩少年 + 半长乱黑发 + 眼角微垂（原著不戴眼镜）+ 墨绿银边校服 + 玫瑰红领巾 + 暗金短刀（贪婪）",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept sheet of an 18-year-old slender Chinese boy, slightly messy black hair, tired yet secretly sharp dark eyes, subtle self-deprecating smirk. Wearing a tailored dark emerald green gothic academy blazer, crisp white shirt, deep rose-red cravat, silver World Tree crest embroidered on chest. Holding a one-foot slightly curved dark-gold alchemical dagger glowing faintly with runes. Moody rim lighting, gothic library background out of focus, semi-realistic anime cinematic painting style, intricate fabric texture, melancholic atmosphere, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Live-action movie production still, full-body photograph shot on 35mm Kodak Vision3 film with a 50mm prime lens. A real-life 18-year-old very slender Chinese teenage actor (about 173cm, thin lanky build, slightly relaxed shoulders) portraying Lu Mingfei, standing inside a real historic European gothic university library with towering dark oak bookshelves softly out of focus behind him. Unpretentious boy-next-door East Asian face with natural real skin texture, slightly messy medium-short unkempt black hair with loose bangs, subtly downturned tired dark brown eyes carrying quiet melancholy and hidden sharpness, no glasses, and a faint self-deprecating wry half-smile. Wearing an authentic tailored dark emerald-green wool academy blazer with fine silver lapel piping, polished brass-gold buttons, and a small silver-thread World Tree crest embroidered on the left chest pocket, crisp white cotton shirt, deep rose-red silk cravat tie, dark charcoal tailored wool trousers, and black leather derby shoes. Left hand tucked casually in his trouser pocket, right hand loosely holding an authentic weathered one-foot curved dark-bronze-gold antique dagger engraved with fine ancient runes. Natural moody directional window light and warm practical brass library lamp glow, authentic live-action cinema photography, realistic wool and metal textures, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Cinematic wide film still, 80 meters underwater in dark murky emerald river, dramatic low-angle shot. A slender Asian teenage boy in a tight black tactical diving suit, faint golden glow igniting in his dark pupils, gripping a glowing ancient dark-gold short dagger tightly. Above him, a faint rescue line ascends into the light; below him in the pitch-black abyss, a colossal silhouette of a bronze dragon with burning molten-gold eyes and underwater heat distortion lunges upward. Swirling silver air bubbles, intense chiaroscuro lighting, epic tragic sci-fi fantasy cinematography, IMAX, photorealistic textures --ar 21:9 --v 6.1",
   "images": {
@@ -43,5 +43,21 @@
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Epic cinematic widescreen illustration inside a rain-lashed hospital courtyard at night: a slender 20-year-old Chinese young man in tattered luxury black trench coat spreads both arms wide like a shield in front of a red-haired woman, taking the glowing cursed golden spear Gungnir straight through his torso as dark bronze-gold dragon scales and black wings erupt across his back under 16x fusion power, blinding lightning and crimson sparks tearing the storm apart, semi-realistic anime cinematic painting style, dark urban gothic fantasy, 8k --ar 21:9 --v 6.1"
+  "cross_book_storyboard_prompt": "Epic cinematic widescreen illustration inside a rain-lashed hospital courtyard at night: a slender 20-year-old Chinese young man in tattered luxury black trench coat spreads both arms wide like a shield in front of a red-haired woman, taking the glowing cursed golden spear Gungnir straight through his torso as dark bronze-gold dragon scales and black wings erupt across his back under 16x fusion power, blinding lightning and crimson sparks tearing the storm apart, semi-realistic anime cinematic painting style, dark urban gothic fantasy, 8k --ar 21:9 --v 6.1",
+  "physical_profile": {
+    "age": "18岁（《龙族Ⅳ》20岁）",
+    "height_cm": 173,
+    "build": "腰围二尺一，极度消瘦如“晒久了的芹菜”，平时塌肩垂首",
+    "hair": "半长不短、乱糟糟像鸡毛的黑发（《龙族Ⅳ》剪成层次分明的短发）",
+    "eyes": "大众脸，眼角微微下垂显慵懒丧气，但眼底藏着狮子般锐意",
+    "glasses": "原著全书日常与校服均不戴眼镜（仅《龙族Ⅲ》下水道临时伪装外无眼镜）"
+  },
+  "canon_outfits": [
+    "龙一·日常衰仔装：宽大白T恤 + 大裤衩 + 仿耐克鞋",
+    "龙一·表白局：两粒扣合身韩版黑西装 + 白衬衫 + 黑窄领带",
+    "龙一至三·卡塞尔校服（主定妆）：墨绿修身西装滚银边 + 金扣 + 白衬衣 + 深玫瑰红领巾 + 银线世界树校徽 + 短刀“贪婪”",
+    "龙一·三峡深潜装：紧身黑色战术潜水服",
+    "龙三·东京猎装：红线锁边赭色 Hugo Boss 猎装 + 擦亮皮鞋",
+    "龙四·主席正装：萨维尔街定制暗纹西装 + Burberry 黑风衣 + Corthay 手工皮鞋 / Tom Ford 成衣"
+  ]
 }

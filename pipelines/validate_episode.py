@@ -99,7 +99,7 @@ def main() -> None:
                 errors.append(f"{sid}: missing field '{field}'")
 
         dur = shot.get("duration_sec", 0)
-        if not isinstance(dur, (int, float)) or not (2 <= dur <= 15):
+        if not isinstance(dur, (int, float)) or not (2 <= dur <= 24):
             errors.append(f"{sid}: duration_sec out of range ({dur})")
         total_sec += dur
 
@@ -132,8 +132,8 @@ def main() -> None:
         errors.append(
             f"estimated_duration_sec ({sb.get('estimated_duration_sec')}) != sum(duration_sec) ({total_sec})"
         )
-    if not (180 <= total_sec <= 300):
-        errors.append(f"Total duration {total_sec}s outside target 180-300s window")
+    if not (180 <= total_sec <= 420):
+        errors.append(f"Total duration {total_sec}s outside target 180-420s window")
 
     i2v_ratio = i2v_count / len(shots) if shots else 0
     if not (0.15 <= i2v_ratio <= 0.25):

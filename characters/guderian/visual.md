@@ -1,22 +1,22 @@
 # 古德里安教授 — 视觉形象与 AI 分镜提示词
 
 > 全局统一画风规范请参阅：[prompts/style-guide.md](../../prompts/style-guide.md)  
-> **统一基调**：哥特暗黑奇幻 × 电影写实厚涂（适配 Midjourney v6 / Flux / 即梦）
+> **统一基调**：真人影视级电影实拍质感 × 哥特学院电影（35mm Kodak Vision3 500T 实拍风格）
 
 ## 一、视觉色板与锚点
 
 * **视觉主色调**：`铁灰` / `暗金` / `暖褐`
-* **核心意象符号**：一米九魁梧身形、凌乱银发、咖啡与甜点、龙族谱系典籍
-* **角色一致性锚点**：一米九魁梧银发怪老头 + 蓬乱银发 + 复古粗花呢西装
+* **核心意象符号**：一米九魁梧身形、蓬松花白乱发与短胡须、深度圆眼镜、龙族谱系典籍
+* **角色一致性锚点**：190cm 魁梧德国老演员 + 须发花白乱发 + 深度圆框眼镜 + 邋遢微皱粗花呢西装与肥大西裤
 
 ## 二、AI 绘图提示词
 
 ### A. 角色立绘人设卡（单人立绘）（建议比例 `--ar 2:3`）
 
-* **画面锚点**：身高一米九的魁梧银发欧洲老教授，神情急切又憨厚地抓挠蓬乱银发，穿略显褶皱的暖褐色复古粗花呢教授西装，怀里抱着厚重龙族谱系羊皮卷典籍，背景是高耸温暖的哥特图书馆书架。
+* **画面锚点**：190cm 魁梧德国老戏骨实拍剧照，满头蓬松未梳的花白乱发、花白短须与皱纹，鼻梁上架着厚镜片金属圆框眼镜（略歪），右手紧张抓挠花白头发，身穿微皱的棕色人字纹粗花呢学术西装、解扣马甲与肥大西裤，左臂夹着厚重古旧皮面参考典籍，置身实景欧洲古老哥特大学图书馆暖黄壁灯前。
 
 ```text
-Character portrait of a burly 190cm eccentric silver-haired German university professor in his late 50s (Professor Guderian). Messy tousled silver hair he nervously scratches with one hand, warm expressive eyes behind crooked spectacles, wearing a slightly rumpled brown tweed academic suit and bowtie, cradling thick ancient leather-bound dragon genealogy tomes. Grand gothic library shelves bathed in warm amber sconce light behind him, semi-realistic cinematic painting style --ar 2:3 --v 6.1
+Live-action movie production still, three-quarter portrait photograph shot on 35mm Kodak Vision3 500T film with a 50mm prime lens. A real-life late-50s burly 190cm tall German character actor portraying Professor Guderian, standing inside a real historic European gothic university library. Weathered warm expressive face with natural wrinkles, short untrimmed salt-and-pepper greying beard and mustache, thick-lens round metal-framed eyeglasses sitting slightly crooked on his nose, warm enthusiastic kindly eyes, and wild uncombed puffy salt-and-pepper white-grey hair that he nervously scratches with his right hand. Wearing a slightly rumpled, travel-worn brown herringbone tweed academic jacket, unbuttoned waistcoat, slightly askew dark tie over a crinkled off-white shirt, and loose baggy wool trousers, cradling two thick battered antique leather-bound reference volumes under his left arm. Towering real dark wooden library bookshelves receding into warm amber sconce light and cool shadow behind him. Authentic live-action cinema photography, rich realistic tweed wool, paper and skin textures, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark
 ```
 
 ### B. 教授铁三角合传分镜：图书馆深夜对峙（建议比例 `--ar 21:9`）

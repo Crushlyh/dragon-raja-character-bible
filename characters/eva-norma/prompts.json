@@ -17,9 +17,9 @@
     "磁悬浮小丑傀儡亚当斯",
     "莹蓝虚幻泪滴"
   ],
-  "visual_anchor": "幽蓝光柱 + 白纱赤足长发全息少女 + 荧光雪 + 磁悬浮小丑傀儡",
+  "visual_anchor": "地下四十米实景幽蓝光学光柱 + 3D 半透明真人少女（及踝漂浮黑长发、半透明白丝绸睡裙、赤足、莹蓝泪）+ 膝高磁悬浮钢球小丑傀儡 Adams",
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Poetic sci-fi fantasy cinematic wide shot, 40 meters underground inside an immense pitch-black server vault filled with faintly blinking red and green server lights. A single beam of ethereal pale-blue light shines from above, filled with floating glowing dust like falling snow. Standing barefoot in the light beam is a translucent 3D holographic young woman with waist-to-ankle flowing black hair floating weightlessly and a sheer white silk nightgown, softly shedding a single glowing azure tear. At her feet on the dark metal floor, a knee-high quirky alchemical automaton made of magnetically floating steel spheres and rods with a clownish grin dances awkwardly, dropping scattered silver quarters to cheer her up. Haunting cyber-gothic beauty, Blade Runner meets anime realism --ar 16:9 --v 6.1",
+  "portrait_prompt": "Live-action sci-fi movie production still, wide anamorphic cinematic photograph shot on ARRI Alexa 65 and 35mm lens, Denis Villeneuve Blade Runner 2049 cinematography. Forty meters underground inside an immense dark concrete and blackened-steel server vault lined with towering monolithic server racks covered in tiny real blinking red and green indicator LEDs. A single vertical optical beam of pale cyan-blue holographic projection light shines down from the high dark ceiling, illuminated with drifting tiny glowing dust motes like falling snow. Standing barefoot in the center of the light shaft is a translucent live-action 3D volumetric hologram of a real delicate 18-year-old slender girl with realistic human features, serene sorrowful gaze, and a single faint glowing pale-blue tear tracing her cheek; her ultra-long real black hair hangs all the way down to her ankles with weightless floating ends, wearing a translucent sheer white silk slip nightgown. On the dark cold metal-and-concrete floor beside her bare feet stands a knee-high real mechanical automaton made of magnetically levitating brushed steel spheres and short metal rods arranged into a quirky smiling clownish little humanoid figure holding a small tray with scattered real silver coins. Practical cinema optical haze, realistic reflections on dark steel flooring, subtle 35mm film grain, authentic big-budget live-action sci-fi film still, not anime, not illustration, not digital painting, not cartoon, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Cinematic ultra-wide shot inside a cavernous subterranean gothic-cyberpunk server vault 40 meters underground. Towering monoliths of dark server racks blink with faint red and green LEDs into endless darkness. Centered in a solitary vertical shaft of pale-blue holographic light with drifting glowing dust snow, a barefoot translucent black-haired young woman in a white silk gown reaches a faint glowing hand toward a receding dark silhouette walking into the exit corridor, a single azure holographic tear falling from her cheek. Poetic melancholic sci-fi fantasy cinematography --ar 21:9 --v 6.1",
   "images": {
@@ -37,5 +37,15 @@
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Epic sci-fi gothic wide shot inside the pitch-black subterranean vault: the translucent barefoot holographic girl EVA with waist-length luminous cyan-blue hair floating weightlessly rises into a massive blazing holographic globe of Tokyo and Rome tactical satellite grids, orchestrating orbital satellites and stealth bombers with solemn sorrowful beauty, Blade Runner meets anime realism, 8k --ar 21:9 --v 6.1"
+  "cross_book_storyboard_prompt": "Epic sci-fi gothic wide shot inside the pitch-black subterranean vault: the translucent barefoot holographic girl EVA with waist-length luminous cyan-blue hair floating weightlessly rises into a massive blazing holographic globe of Tokyo and Rome tactical satellite grids, orchestrating orbital satellites and stealth bombers with solemn sorrowful beauty, Blade Runner meets anime realism, 8k --ar 21:9 --v 6.1",
+  "physical_profile": {
+    "identity": "学院中央主机“诺玛”的少女人格 / 14万倍战争人格“EVA”（十年前冰海故人记忆投影）",
+    "appearance": "半透明 3D 光学全息少女，稚气温柔（战时瞳孔流动文字、冷如霜雪），素颜清丽",
+    "hair": "极长乌黑直发垂至脚底，发梢失重漂浮",
+    "attire": "半透明白色丝绸睡衣长裙，赤足",
+    "companion": "Adams——膝盖高、由磁悬浮拉丝钢球与金属短棍组成的逗乐小丑人形傀儡，托盘盛黑啤与25美分硬币"
+  },
+  "canon_outfits": [
+    "全书唯一核心投影形象：垂直幽蓝光柱与荧光尘埃雪中，赤足着半透明纯白丝绸睡衣长裙、及踝飘浮黑发的全息少女"
+  ]
 }

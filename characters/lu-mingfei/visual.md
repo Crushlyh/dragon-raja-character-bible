@@ -1,22 +1,22 @@
 # 路明非 — 视觉形象与 AI 分镜提示词
 
 > 全局统一画风规范请参阅：[prompts/style-guide.md](../../prompts/style-guide.md)  
-> **统一基调**：哥特暗黑奇幻 × 电影写实厚涂（适配 Midjourney v6 / Flux / 即梦）
+> **统一基调**：真人影视级电影实拍质感 × 暗黑都市奇幻（35mm Kodak Vision3 实拍风格）
 
 ## 一、视觉色板与锚点
 
 * **视觉主色调**：`灰蓝` / `墨绿` / `暗金`
 * **核心意象符号**：小红点笔记本、枯萎蒲公英、炼金短刀“贪婪”、生命刻度轮盘 iPhone
-* **角色一致性锚点**：深绿校服 + 玫瑰红领巾 + 银色世界树校徽 / 暗金炼金短刀（贪婪）
+* **角色一致性锚点**：173cm 极清瘦塌肩少年 + 半长乱黑发 + 眼角微垂（无眼镜）+ 墨绿银边校服 + 玫瑰红领巾 + 暗金炼金短刀（贪婪）
 
 ## 二、AI 绘图提示词
 
 ### A. 角色立绘人设卡（建议比例 `--ar 2:3`）
 
-* **画面锚点**：18岁消瘦中国少年，微乱黑发，微垂的倦怠眼神却暗藏锐意；身着剪裁合体的卡塞尔学院墨绿色修身西装校服、白衬衫、深玫瑰红领巾，左胸绣银色世界树校徽；单手插兜，另一手垂握一柄泛着暗金微光的一尺长曲刃炼金短刀（贪婪）。
+* **画面锚点**：18 岁极消瘦中国少年（约 173cm / 腰围二尺一），半长乱糟糟的黑发、眼角微垂带些倦怠自嘲的眼神（原著不戴眼镜）；身着剪裁合体的卡塞尔学院墨绿色修身羊毛西装校服滚银色细边、金色衣扣、白衬衫、深玫瑰红领巾，左胸绣银色世界树校徽；左手插兜，右手垂握一尺长微弯的暗金古铜炼金短刀（贪婪）。
 
 ```text
-Character concept sheet of an 18-year-old slender Chinese boy, slightly messy black hair, tired yet secretly sharp dark eyes, subtle self-deprecating smirk. Wearing a tailored dark emerald green gothic academy blazer, crisp white shirt, deep rose-red cravat, silver World Tree crest embroidered on chest. Holding a one-foot slightly curved dark-gold alchemical dagger glowing faintly with runes. Moody rim lighting, gothic library background out of focus, semi-realistic anime cinematic painting style, intricate fabric texture, melancholic atmosphere, 8k --ar 2:3 --v 6.1
+Live-action movie production still, full-body photograph shot on 35mm Kodak Vision3 film with a 50mm prime lens. A real-life 18-year-old very slender Chinese teenage actor (about 173cm, thin lanky build, slightly relaxed shoulders) portraying Lu Mingfei, standing inside a real historic European gothic university library with towering dark oak bookshelves softly out of focus behind him. Unpretentious boy-next-door East Asian face with natural real skin texture, slightly messy medium-short unkempt black hair with loose bangs, subtly downturned tired dark brown eyes carrying quiet melancholy and hidden sharpness, no glasses, and a faint self-deprecating wry half-smile. Wearing an authentic tailored dark emerald-green wool academy blazer with fine silver lapel piping, polished brass-gold buttons, and a small silver-thread World Tree crest embroidered on the left chest pocket, crisp white cotton shirt, deep rose-red silk cravat tie, dark charcoal tailored wool trousers, and black leather derby shoes. Left hand tucked casually in his trouser pocket, right hand loosely holding an authentic weathered one-foot curved dark-bronze-gold antique dagger engraved with fine ancient runes. Natural moody directional window light and warm practical brass library lamp glow, authentic live-action cinema photography, realistic wool and metal textures, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark
 ```
 
 ### B. 高光电影分镜：三峡水底·孤身弑龙（建议比例 `--ar 21:9`）

@@ -17,9 +17,9 @@
     "咖啡与甜点",
     "龙族谱系典籍"
   ],
-  "visual_anchor": "一米九魁梧银发怪老头 + 蓬乱银发 + 复古粗花呢西装",
+  "visual_anchor": "190cm 魁梧德国老教授 + 蓬松未梳的花白乱发与短胡须 + 深度金属圆框眼镜 + 邋遢微皱粗花呢西装肥大西裤",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character portrait of a burly 190cm eccentric silver-haired German university professor in his late 50s (Professor Guderian). Messy tousled silver hair he nervously scratches with one hand, warm expressive eyes behind crooked spectacles, wearing a slightly rumpled brown tweed academic suit and bowtie, cradling thick ancient leather-bound dragon genealogy tomes. Grand gothic library shelves bathed in warm amber sconce light behind him, semi-realistic cinematic painting style --ar 2:3 --v 6.1",
+  "portrait_prompt": "Live-action movie production still, three-quarter portrait photograph shot on 35mm Kodak Vision3 500T film with a 50mm prime lens. A real-life late-50s burly 190cm tall German character actor portraying Professor Guderian, standing inside a real historic European gothic university library. Weathered warm expressive face with natural wrinkles, short untrimmed salt-and-pepper greying beard and mustache, thick-lens round metal-framed eyeglasses sitting slightly crooked on his nose, warm enthusiastic kindly eyes, and wild uncombed puffy salt-and-pepper white-grey hair that he nervously scratches with his right hand. Wearing a slightly rumpled, travel-worn brown herringbone tweed academic jacket, unbuttoned waistcoat, slightly askew dark tie over a crinkled off-white shirt, and loose baggy wool trousers, cradling two thick battered antique leather-bound reference volumes under his left arm. Towering real dark wooden library bookshelves receding into warm amber sconce light and cool shadow behind him. Authentic live-action cinema photography, rich realistic tweed wool, paper and skin textures, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Cinematic three-character noir still inside a grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep blue shadows. On the left, stepping out of shadow, a gaunt menacing 50-year-old German man in a black suit wearing a black breathing mask over dark scarred skin, pulling a small wheeled oxygen tank cart, razor-cold steel-grey eyes (Professor Schneider). Center, a bald stern professor with round glasses smoking a pipe, trying to keep a poker face (Professor Manstein). On the right, a burly 190cm silver-haired eccentric professor scratching his messy hair nervously (Professor Guderian). Hitchcockian suspense atmosphere, rich wood and leather textures --ar 21:9 --v 6.1",
   "images": {
@@ -36,5 +36,17 @@
         "description": "图书馆深夜教授铁三角对峙群像分镜"
       }
     ]
-  }
+  },
+  "physical_profile": {
+    "age": "50多至60岁（德国血统）",
+    "height_cm": 190,
+    "build": "高大魁梧，充满生命力的德国老学者",
+    "hair_beard": "须发花白——一头不知多久未梳的蓬松花白乱发 + 花白短胡须",
+    "glasses": "鼻梁上架着厚镜片深度圆框眼镜（常略微歪斜）",
+    "mannerism": "满脸热情脱线表情，紧张、撒谎或兴奋时用力抓头"
+  },
+  "canon_outfits": [
+    "龙一至二·常态教授装（主定妆）：风尘仆仆、一身邋遢微皱的棕色粗花呢西装 + 肥大西裤 + 略歪领带，怀抱古旧龙族典籍",
+    "龙一·宿舍居家：红睡帽（酷似圣诞老人）"
+  ]
 }

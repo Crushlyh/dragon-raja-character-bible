@@ -16,9 +16,9 @@
     "宝马奔驰座驾",
     "必胜客啤酒杯"
   ],
-  "visual_anchor": "明艳骄傲高中千金 + 精致名牌穿搭 + 必胜客高举啤酒杯微醺双颊",
+  "visual_anchor": "18岁中葡混血明艳千金 + 漆黑长发 + 欧系立体轮廓与鸟翼般长睫毛 + 精致名牌穿搭 + 必胜客高举啤酒杯微醺双颊",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character portrait of a glamorous, proud Chinese high school heiress (Su Xiaoqiang), chic designer fashion outfit, bright expressive eyes full of fierce pride and subtle vulnerability, boldly raising a chilled beer glass in a warm bustling pizza restaurant with slightly flushed cheeks. Rich urban night bokeh through rain-flecked window, semi-realistic cinematic anime painting --ar 2:3 --v 6.1",
+  "portrait_prompt": "Live-action movie production still, medium three-quarter candid photograph shot on 35mm Kodak Vision3 500T film with a 50mm prime lens. A real-life 18-year-old stunning Chinese-Portuguese Eurasian actress portraying Su Xiaoqiang, blending crisp refined European facial contours with soft East Asian delicacy, fair natural skin with subtle realistic texture and light rosy flush on her cheeks, glossy jet-black long natural hair framing her shoulders, expressive dark hazel-brown eyes with long sweeping natural eyelashes full of fierce pride and subtle vulnerability. Wearing an authentic chic high-end designer outfit (fitted wine-magenta and champagne-cream boutique fashion top and dark designer jacket, delicate gold drop earrings and fine necklace), seated and leaning slightly forward inside a warm bustling urban restaurant booth at night while boldly raising a real condensation-beaded glass of cold golden beer. Practical warm tungsten pendant lights inside contrasting with rain-streaked glass window behind her showing out-of-focus midnight-blue city neon and car taillight bokeh. Authentic live-action Chinese urban film photography, natural fabric texture, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "16:9",
   "storyboard_prompt": "Cinematic medium shot inside a warmly lit Chinese Pizza Hut restaurant at night. A dazzling, proud Chinese high school girl in chic designer clothes stands up boldly raising a glass of beer with flushed cheeks and defiant sparkling eyes, stunning her classmates around the booth. Nostalgic youthful urban cinema lighting --ar 16:9 --v 6.1",
   "images": {
@@ -35,5 +35,18 @@
         "description": "必胜客豪爽干杯立威名场面分镜"
       }
     ]
-  }
+  },
+  "physical_profile": {
+    "age": "18岁（《龙族Ⅳ》22岁）",
+    "heritage": "中葡混血儿（母亲为葡萄牙人），既有欧洲人的清晰立体五官又有东方女孩的温润",
+    "hair": "漆黑亮泽的长发",
+    "eyes": "媚眼如丝，睫毛好像飞起的鸟翼",
+    "skin": "素白光洁（小腿与脸蛋极白皙）"
+  },
+  "canon_outfits": [
+    "龙一·高中名牌轻奢装（主定妆）：DKNY 等名牌时尚穿搭，奔驰 S500 接送，必胜客举啤酒杯",
+    "龙四·苏总高定装：Valentino 限量连衣裙 + Burberry 限量风衣 + Louboutin 红底高跟鞋",
+    "龙四·夜雨 Dior 套裙：漆黑 Dior 套裙 + 黑面红底高跟鞋（常脱鞋赤足而立）",
+    "龙四·FOX 酒吧聚会：仕兰中学女装校服"
+  ]
 }

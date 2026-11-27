@@ -27,12 +27,13 @@ dragon-raja-character-bible/
 ├── episodes/                              # 按集拆分的漫剧制片工作区
 │   ├── README.md                          # 第一季 18 集分集状态总控表 & S2-S4 展望
 │   ├── voice-casting.json                 # 角色配音音色与情感锚点基准表
-│   └── ep02-angel-descent/                # 先导试播集 Pilot：EP02《天使降临》（40镜 / 53对白 / 54字幕）
-├── pipelines/                             # 自动化清洗、拆书、分镜与校验脚本
+│   └── ep02-angel-descent/                # 先导试播集 Pilot：EP02《天使降临》（40镜 / 294s / 53条配音）
+├── pipelines/                             # 自动化清洗、拆书、分镜、配音与校验脚本
 │   ├── clean_source.py                    # 早期《龙族Ⅰ》清洗切分
 │   ├── split_omnibus.py                   # 《龙族Ⅰ–Ⅳ + 前传》全本7册无损拆分脚本
 │   ├── build_shot_prompts.py              # 自动拼装单集分镜 Prompt 与审阅表
 │   ├── build_audio_assets.py              # 校验对白并导出 timeline.srt / 配音台本 / TTS 清单
+│   ├── generate_tts.py                    # 批量合成角色干声 WAV、后期滤波与真实时长校准
 │   └── validate_episode.py                # 单集结构、引用、I2V 占比与就绪率校验
 ├── templates/                             # 新增角色标准模板
 │   └── character-template/                # 可直接复制扩展新角色的脚手架
@@ -56,7 +57,7 @@ dragon-raja-character-bible/
 
 * **总规划方案**：[docs/02-motion-comic-master-plan.md](docs/02-motion-comic-master-plan.md)（`16:9` 主画幅 + 高光 `21:9` 遮幅，`80% 2.5D + 20% I2V`，第一季共 4 单元 18 集，全底本已补齐）
 * **分集总控与配音表**：[episodes/README.md](episodes/README.md) ｜ [episodes/voice-casting.json](episodes/voice-casting.json)
-* **先导试播集（Pilot）**：[episodes/ep02-angel-descent/README.md](episodes/ep02-angel-descent/README.md) — **EP02《天使降临》**（40 镜 / 8 镜 I2V / 263 秒完整台本、分镜表、53 条配音台本与 `timeline.srt` 已就绪）
+* **先导试播集（Pilot）**：[episodes/ep02-angel-descent/README.md](episodes/ep02-angel-descent/README.md) — **EP02《天使降临》**（40 镜 / 8 镜 I2V / 294 秒完整台本、分镜表、53 条已合成配音干声、[试听主轨](episodes/ep02-angel-descent/audio/ep02-voice-master.mp3) 与 `timeline.srt` 已就绪）
 * **复用场景道具与管线**：[world/README.md](world/README.md) ｜ [pipelines/README.md](pipelines/README.md)
 
 ## 核心人物关系图谱（跨卷核心）

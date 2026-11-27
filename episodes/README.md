@@ -8,7 +8,7 @@
 | 集数 | 单元 | 剧集标题 | 对应原文底本 | 当前状态 | 制片入口 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | EP01 | Arc 1 | 白帝城与卡塞尔之门 | 序章 + 第一幕 | 待编写剧本 | — |
-| **EP02** | **Arc 1** | **天使降临（Pilot 先导片）** | **第二幕 1–2 节** | **脚本与分镜已就绪（40镜 / ~260s）** | [ep02-angel-descent/](ep02-angel-descent/README.md) |
+| **EP02** | **Arc 1** | **天使降临（Pilot 先导片）** | **第二幕 1–2 节** | **台本/分镜/53条配音/SRT 已就绪（40镜 / 294s）** | [ep02-angel-descent/](ep02-angel-descent/README.md) |
 | EP03 | Arc 1 | CC1000 次列车 | 第二幕 3 节 | 待编写剧本 | — |
 | EP04 | Arc 1 | 屠龙之言与黄金瞳 | 第二幕 4 节 | 待编写剧本 | — |
 | **EP05** | **Arc 2** | **自由一日与诺顿馆之夜** | [01 第二幕](../source/books/01-dragon-raja-1/chapters/02-act02-golden-eyes.txt) + [第三幕](../source/books/01-dragon-raja-1/chapters/03-act03-the-dictator.txt) | **正版原文已补齐（待写剧本）** | — |
