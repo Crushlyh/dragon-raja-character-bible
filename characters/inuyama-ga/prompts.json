@@ -1,0 +1,40 @@
+{
+  "id": "inuyama_ga",
+  "slug": "inuyama-ga",
+  "name": "犬山贺",
+  "alias": "剑圣 / 犬山家家主",
+  "tier": 3,
+  "tier_label": "三梯队 · 蛇岐八家老辈名宿",
+  "faction": "蛇岐八家（犬山家家主 / 初代日本分部长 / 已牺牲）",
+  "palette": [
+    "素白",
+    "暗金",
+    "靛青"
+  ],
+  "symbols": [
+    "白发剑道服",
+    "名刀“鬼丸国纲”",
+    "玉藻前俱乐部",
+    "九阶极速残影"
+  ],
+  "visual_anchor": "花白头发和蔼笑脸剑圣 + 复古和服剑道装 + 名刀“鬼丸国纲”",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a venerable silver-haired Japanese swordmaster (Inuyama Ga) wearing traditional dark indigo Hakama and white Haori inside an ornate wooden dojo, warm rugged laugh contrasting with razor-sharp kendo master aura, gripping the legendary katana Onimaru Kunitsuna with faint supersonic air distortion trails around his silhouette, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heartbreaking action wide shot inside a shattered glass-roofed Japanese club hall: heavy machine gun tracer fire rains down from above as silver-haired Inuyama Ga leaps midair holding Onimaru Kunitsuna to shield silver-haired Principal Anjou beneath him, bright orange sparks exploding across the katana blade in torrential rain, IMAX dark fantasy action, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/inuyama-ga/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "靛青剑道服按刀鬼丸国纲定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "以鬼丸国纲护心替昂热挡尽机枪弹雨分镜"
+      }
+    ]
+  }
+}

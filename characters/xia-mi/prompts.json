@@ -3,18 +3,20 @@
   "slug": "xia-mi",
   "name": "夏弥",
   "alias": "墓碑女主持 / 伏笔龙王",
-  "tier": 4,
-  "tier_label": "番外彩蛋 · 后续篇章伏笔",
-  "faction": "番外彩蛋 / 隐藏龙族阵营",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团（《龙族Ⅱ》核心女主角 / 大地与山之王）",
+  "faction": "龙族阵营（大地与山之王·耶梦加得）/ 卡塞尔中国预科班（A级）",
   "palette": [
     "青碧",
     "纯白",
-    "暗金"
+    "暗金",
+    "玄黑"
   ],
   "symbols": [
-    "墓碑主持人造型",
+    "白色吊带裙与热裤",
+    "31号楼15单元201空配电房",
     "言灵·风王之瞳",
-    "灵动马尾"
+    "十米死神巨镰"
   ],
   "visual_anchor": "清丽灵动黑发少女 + 狡黠傲娇微笑 + 微风青碧气流 + 隐现淡金瞳光",
   "portrait_aspect_ratio": "2:3",
@@ -35,5 +37,6 @@
         "description": "风起之时龙王伏笔概念分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Heartbreaking apocalyptic wide shot inside a collapsing subterranean Nibelungen subway tunnel: a slender girl in a flowing white bohemian dress hovering amidst raging cyan-gold wind currents and glowing crimson-hot twisted steel rails, wielding a ten-meter crackling magnetic metal scythe while confronting a blood-drenched black-haired young man with a shattered katana hilt, swirling rose petals and embers in moody chiaroscuro lighting, 8k --ar 21:9 --v 6.1"
 }

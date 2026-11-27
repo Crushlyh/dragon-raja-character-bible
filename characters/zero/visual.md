@@ -27,6 +27,12 @@ Character concept art of a petite, ethereal 18-year-old Russian girl looking lik
 Cinematic wide movie still on the tilting, fire-lit deck of a sinking ship at night. A tiny pale white-blonde girl in a torn black tactical diving suit sits against a scorched metal bulkhead, dark blood staining her abdomen from a glass shard wound, yet her face remains freezing calm. One hand grips a taut black rescue cable with desperate stubbornness, while her other hand gracefully forms sign language toward a wounded blonde young man sitting beside her. Sparks, orange flames, and cold rain swirling around them, quiet heartbreaking beauty, IMAX dark fantasy film --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：一万五千米云海·“心神”战机坠落拥抱（龙族Ⅲ下）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Breathtaking tragic-poetic wide shot 15,000 meters high above burning twilight clouds: inside the shattered cockpit of an experimental stealth fighter jet spinning out of control, a petite pale Russian girl with waist-length white-blonde hair and glowing golden-red Mirror Pupils clutches a worn cloth teddy bear, as an aristocratic young boy with glowing dragon wings crashes through the canopy to wrap her fiercely in his arms before deploying her parachute, Makoto Shinkai meets dark fantasy cinema, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

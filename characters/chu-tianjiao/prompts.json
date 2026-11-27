@@ -1,0 +1,40 @@
+{
+  "id": "chu_tianjiao",
+  "slug": "chu-tianjiao",
+  "name": "楚天骄（楚子航生父）",
+  "alias": "迈巴赫司机 / 隐秘守望者",
+  "tier": 2,
+  "tier_label": "二梯队 · 核心父辈传说",
+  "faction": "孤狼混血种守望者（《龙族Ⅱ》仅称“那个男人”，《龙族Ⅳ》明示姓名“楚天骄”）",
+  "palette": [
+    "鸦黑",
+    "暴雨银",
+    "赤金"
+  ],
+  "symbols": [
+    "900万迈巴赫62",
+    "长黑伞（御神刀·村雨）",
+    "红线命运墙",
+    "卤大肠与古巴雪茄"
+  ],
+  "visual_anchor": "暴雨迈巴赫旁西装司机 + 抽出黑伞化出长刀“村雨” + 淡然点烟的侧脸",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a ruggedly handsome 40-year-old Chinese man in a rain-damp black chauffeur suit standing beside a sleek black Maybach 62 luxury sedan at night, drawing a gleaming Japanese katana Murasame out of a black umbrella sheath with a fearless rogue smirk, storm rain dripping from his hair, golden eyes glowing faintly, dark urban gothic fantasy painting style, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Epic tragic cinematic wide shot on an endless rain-swept elevated highway in a raging typhoon at night: blinding headlights of a black Maybach 62 illuminate towering white storm mist where a terrifying armored god Odin atop an eight-legged golden-scaled stallion Sleipnir raises a glowing spear, while a lone Chinese father in a drenched black suit stands defiantly in front of the car gripping a katana to buy time for his son's escape, IMAX dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/chu-tianjiao/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "暴雨迈巴赫旁拔出长伞村雨定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "2004年雨夜高架桥独自迎战奥丁分镜"
+      }
+    ]
+  }
+}

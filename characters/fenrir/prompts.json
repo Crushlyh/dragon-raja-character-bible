@@ -1,0 +1,40 @@
+{
+  "id": "fenrir",
+  "slug": "fenrir",
+  "name": "芬里厄（Fenrisulfr）",
+  "alias": "大地与山之王·兄 / 死神海拉",
+  "tier": 2,
+  "tier_label": "二梯队 · 龙族Ⅱ核心君主",
+  "faction": "龙族阵营（大地与山之王·兄）",
+  "palette": [
+    "青黑",
+    "熔金",
+    "赤铜"
+  ],
+  "symbols": [
+    "石化岩壁巨龙躯",
+    "薯片与《赌圣》电视",
+    "北冰洋汽水瓶盖",
+    "湿婆业舞"
+  ],
+  "visual_anchor": "30米青黑石化半身巨龙 + 熔金猫瞳 + 身旁堆放老式电视与薯片袋",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Epic dark fantasy concept art inside a colossal cavernous subterranean abandoned military subway depot. A 35-meter slate-black dragon (Fenrir) whose lower body is petrified into ancient rock walls rests his horned head gently near an old glowing CRT television set, scattered potato chip bags and bottle caps, golden slit pupils filled with childlike innocence and profound loneliness, moody cyan-and-amber volumetric light, semi-realistic anime cinematic painting style, 8k --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Apocalyptic cinematic wide shot inside a collapsing subterranean Nibelungen cathedral. A colossal winged black-gold dragon fused into Death Goddess Hela dances midair releasing Shiva's Dance—blinding molten-gold firestorms and twisting steel subway tracks ripping apart reality—while a lone glowing-eyed teenage boy dragging a massive bronze greatsword leaps upward through the inferno, IMAX dark fantasy blockbuster, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/fenrir/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "尼伯龙根尽头守着电视与薯片的巨龙概念图"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "死神海拉腾空释放湿婆业舞宽银幕分镜"
+      }
+    ]
+  }
+}

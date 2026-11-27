@@ -27,6 +27,12 @@ Character portrait of a regal 20-year-old Italian aristocratic young man, radian
 Cinematic wide action still on the tilting deck of a burning ship in a torrential night storm on the Yangtze River. A handsome blonde young man in a drenched black tactical suit, a white silk handkerchief tied tightly over his eyes as a blindfold, golden hair plastered to his forehead. Standing fearlessly against roaring wind and dense white steam, aiming a heavy Barrett sniper rifle into the glowing boiling water. Subtle swirling wind currents and blue tracer rounds streaking into the dark waves, explosive orange firelight behind him, epic dark fantasy blockbuster --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：暴血“吸血镰”与双刀共鸣（龙族Ⅱ） / 罗马校董会议（龙族Ⅳ）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Cinematic wide shot inside a collapsing Beijing marble hall filled with swirling razor wind blades (Vampire Sickle). A regal golden-haired young aristocrat in a drenched white bespoke suit stands with blazing ice-blue eyes alongside a silver-haired secretary, crossing two twin black alchemical hunting knives (Dictator and Augustus) that erupt with crackling violet lightning domes, dark luxury fantasy painting, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

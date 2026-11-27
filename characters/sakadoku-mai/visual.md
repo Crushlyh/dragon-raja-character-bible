@@ -27,6 +27,12 @@ Full-body character design of a breathtakingly alluring, tall Japanese femme fat
 Dramatic ultra-dark cinematic freeze-frame in a pitch-black gothic cathedral hall. A shower of bright orange sparks erupts from the clash of a black hunting knife and a Japanese tactical straight blade, momentarily illuminating the sharp smirking face and crimson eye makeup of a dark-haired female assassin leaning inches away from a blonde aristocratic young man. While her right hand locks his blade, her left hand presses the cold muzzle of a Glock pistol flush against his forehead. Faint silver butterfly hairpins glinting in the surrounding darkness on invisible threads. Intense neo-noir martial arts thriller style --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：湮没之井·黄金瞳双剑战龙王（龙族Ⅱ）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Cinematic wide action shot inside a flooded 1200-ton mercury alchemy chamber: a tall alluring Japanese female ninja in black tactical bodysuit with flying long side-locks and blazing golden dragon eyes leaps across shimmering liquid silver, dual-wielding two glowing ancient Japanese spirit blades (Ame-no-Habakiri and Futsunomitama) that unleash intersecting violet lightning domains against a massive crimson bone scythe, ultra-detailed dark fantasy cinema, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

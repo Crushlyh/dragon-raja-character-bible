@@ -1,0 +1,40 @@
+{
+  "id": "su_enxi",
+  "slug": "su-enxi",
+  "name": "苏恩曦",
+  "alias": "薯片妞 / 管账丫鬟 / 黑金天鹅",
+  "tier": 2,
+  "tier_label": "二梯队 · 神秘阵营核心",
+  "faction": "老板神秘小队（财务总管兼战术统筹）",
+  "palette": [
+    "奶白",
+    "水洗蓝",
+    "香槟金"
+  ],
+  "symbols": [
+    "膨胀薯片袋",
+    "黑胶框眼镜",
+    "夹脚拖鞋",
+    "200亿欧元黑卡与战斧导弹控制台"
+  ],
+  "visual_anchor": "栗色长发 + 黑胶框眼镜 + 白衬衫牛仔裤拖鞋 + 薯片袋与全息金融/导弹光幕",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a clever, laid-back 22-year-old Chinese woman (Su Enxi), chestnut brown long hair shading half her face, black plastic-rimmed glasses, wearing an oversized white shirt, washed blue jeans and flip-flops, casually eating potato chips from a bag while reclining in a luxury leather armchair surrounded by glowing financial charts and satellite missile maps in a dark stone mansion, sleek urban gothic fantasy art style, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic wide shot inside a dark cliffside glass mansion overlooking a stormy night ocean: a relaxed bespectacled young woman in a white shirt holding a bag of potato chips watches calmly as a fleet of Tomahawk cruise missiles streaks across the lightning-lit horizon to obliterate monsters on the beach below, dramatic cyan screen glow and orange explosions, dark luxury thriller cinematography, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/su-enxi/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "黑框眼镜白衬衫盘腿吃薯片操盘手立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "黑石官邸落地窗前遥观战斧导弹清场分镜"
+      }
+    ]
+  }
+}

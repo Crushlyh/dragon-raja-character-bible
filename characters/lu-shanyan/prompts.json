@@ -1,0 +1,40 @@
+{
+  "id": "lu_shanyan",
+  "slug": "lu-shanyan",
+  "name": "路山彦",
+  "alias": "路明非曾曾祖父 / 1900中国外交随员",
+  "tier": 2,
+  "tier_label": "二梯队 · 《哀悼之翼》核心英雄",
+  "faction": "初代狮心会（中国革命党人 / 外交随员 / 已牺牲）",
+  "palette": [
+    "鸦黑",
+    "青铁",
+    "赤红"
+  ],
+  "symbols": [
+    "盘于绅士礼帽内的长辫",
+    "克虏伯特制40发双左轮",
+    "太极心法与蒙眼布",
+    "红青血管龙鳞"
+  ],
+  "visual_anchor": "鹿皮长风衣与高礼帽 + 40发特制克虏伯银色双左轮 + 铁青爆血龙鳞",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a poised, resolute 25-year-old 1900s Chinese gentleman diplomat (Lu Shanyan) in a dark suede long trench coat and tall top hat over a neat Chinese tunic on misty Hamburg docks, calm deep dark eyes faintly sparking gold, dual-wielding two heavy bespoke silver Krupp large-caliber revolvers with wrist-mounted 40-round magazines, subtle swirling wind blades around his sleeves, heroic historical dark fantasy, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heartbreaking heroic wide shot in mercury-mist covered manor lawns 1900: covered in iron-blue Blood Burst dragon scales and glowing crimson veins, blinded Lu Shanyan throws open his trench coat and locks his arms tightly around the spiked iron-scaled wings of the ancient dragon Li Wuyue, standing unbowed amidst raging hurricane blades of Blood-Sucking Sickle to create a one-second shot window, tragic historical dark fantasy, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/lu-shanyan/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "1900鹿皮风衣持克虏伯双左轮定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "自毁双目抱住龙翼争取一秒分镜"
+      }
+    ]
+  }
+}

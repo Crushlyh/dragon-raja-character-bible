@@ -5,7 +5,7 @@
   "alias": "学院中央主机 / 冰海亡灵",
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
-  "faction": "卡塞尔学院（地下六层中央人工智能主机）",
+  "faction": "卡塞尔学院（中央AI：理性秘书诺玛 / 14万倍战争人格 EVA）",
   "palette": [
     "荧光蓝",
     "幽黑",
@@ -36,5 +36,6 @@
         "description": "遥望故人背影远去的莹蓝之泪宽银幕分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Epic sci-fi gothic wide shot inside the pitch-black subterranean vault: the translucent barefoot holographic girl EVA with waist-length luminous cyan-blue hair floating weightlessly rises into a massive blazing holographic globe of Tokyo and Rome tactical satellite grids, orchestrating orbital satellites and stealth bombers with solemn sorrowful beauty, Blade Runner meets anime realism, 8k --ar 21:9 --v 6.1"
 }

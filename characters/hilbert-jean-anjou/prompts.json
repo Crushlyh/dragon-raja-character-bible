@@ -5,7 +5,7 @@
   "alias": "昂热校长 / 屠龙复仇者",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
-  "faction": "卡塞尔学院（校长 / 秘党领袖）",
+  "faction": "卡塞尔学院（百年校长 / 初代狮心会唯二生还者）",
   "palette": [
     "鸦黑",
     "银白",
@@ -35,5 +35,6 @@
         "description": "三峡暴雨船闸倾翻船腹撑伞孤立分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Dramatic cinematic wide duel shot inside an opulent wooden Japanese kendo hall as rain falls outside. A century-old silver-haired British gentleman in a bespoke black three-piece suit with a crimson rose in his breast pocket moves like a phantom blur (Time Zero), parrying a lightning-fast Iaido slash from a white-haired old Japanese swordmaster wielding Onimaru Kunitsuna, suspended raindrops and flying wood splinters frozen in midair, IMAX neo-noir action, 8k --ar 21:9 --v 6.1"
 }

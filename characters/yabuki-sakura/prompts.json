@@ -1,0 +1,40 @@
+{
+  "id": "yabuki_sakura",
+  "slug": "yabuki-sakura",
+  "name": "矢吹樱",
+  "alias": "樱 / 源稚生贴身女助理",
+  "tier": 2,
+  "tier_label": "二梯队 · 蛇岐八家忠烈",
+  "faction": "蛇岐八家（执行局直属小姓 / 风魔忍者出身）",
+  "palette": [
+    "玄黑",
+    "樱粉",
+    "冷银"
+  ],
+  "symbols": [
+    "高马尾黑西装平光镜",
+    "金属丝连身忍者内甲",
+    "30克涂毒银蝶飞刃",
+    "东京塔250米避雷针"
+  ],
+  "visual_anchor": "高挑黑西装马尾冷艳秘书 + 平光眼镜 + 环绕周身盘旋的银蝶飞刃",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a tall, slender, pale Japanese female ninja assistant (Yabuki Sakura) wearing a sharp tailored black pantsuit over a sleek metallic-weave stealth undersuit, high black ponytail, thin-rimmed glasses, dozens of razor-sharp tiny silver throwing blades hovering magically in gentle wind currents around her fingertips, cold plum-blossom moonlight atmosphere, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heartbreaking cinematic wide shot at the stormy 250-meter spire of Tokyo Tower at night: a wounded black-suited Japanese female assassin bleeding from her sleeve stands on the narrow steel antenna beam surrounded by leaping monsters, bowing gracefully with a serene farewell smile before falling backward into glowing neon Tokyo clouds below, IMAX tragic action cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/yabuki-sakura/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "高马尾黑西装操控银刃悬浮立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "东京塔 250 米塔尖含笑鞠躬坠落分镜"
+      }
+    ]
+  }
+}

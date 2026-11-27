@@ -27,6 +27,12 @@ Character design of a tall, lanky 26-year-old German young man with wildly messy
 Cinematic medium shot inside a dimly lit, chaotic college newsroom packed with glowing computer monitors and tangled cables. A tall, scruffy bearded German man with wild hair leaps onto a desk, holding two overlapping transparent blueprint slides of an ancient bronze labyrinth up against a harsh overhead fluorescent lamp. His usual goofy demeanor is completely gone—his silver-grey eyes are fiercely focused and dripping with sweat as he shouts into a headset. Blue monitor glow, dramatic high-stakes thriller cinematography --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：暴雨高架路·黑炎“暝杀炎魔刀”（龙族Ⅳ尾声）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Cinematic wide shot on a torrential rain-lashed urban highway overpass at night. A tall, scruffy bearded German man with wild windswept hair stands beside a masked female ninja assassin, lighting a cigar while gripping a transformed ancient katana whose elongated twisted pitch-black blade erupts with raging black flames that vaporize falling rain droplets, slicing the concrete highway bridge cleanly in two, neon dark fantasy cinema, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

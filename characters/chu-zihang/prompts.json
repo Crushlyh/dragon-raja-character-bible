@@ -5,7 +5,7 @@
   "alias": "狮心会会长 / 村雨",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
-  "faction": "卡塞尔学院（狮心会会长 / 三年级 A级）",
+  "faction": "卡塞尔学院（前狮心会会长 / 超A级）",
   "palette": [
     "墨黑",
     "熔金",
@@ -35,5 +35,6 @@
         "description": "哥特小教堂释放言灵·君焰电影分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Epic cinematic wide shot under glowing green northern aurora lights on a frozen surreal island coast in the Greenland Sea. A solitary stoic Chinese young man with long black hair, tearing off his contact lenses to reveal blazing eternal crimson-gold eyes, dual-wields two legendary Japanese katanas (Onikiri and Doujikiri) and leaps fearlessly across dark water toward an approaching lantern-lit boat carrying a white-shrouded Death god figure, freezing mist and embers swirling, IMAX dark fantasy cinema, 8k --ar 21:9 --v 6.1"
 }

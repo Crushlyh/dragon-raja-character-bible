@@ -1,0 +1,41 @@
+{
+  "id": "odin",
+  "slug": "odin",
+  "name": "奥丁（Odin）",
+  "alias": "神王 / 死神 / 昆古尼尔执掌者",
+  "tier": 1,
+  "tier_label": "一梯队 · 跨全系终极天敌",
+  "faction": "龙族神王 / 独立于黑王或与之抗衡的至高存在",
+  "palette": [
+    "白银",
+    "深宝蓝",
+    "熔岩橙",
+    "裹尸布白"
+  ],
+  "symbols": [
+    "白银面具熔岩瞳",
+    "深蓝风氅与红符白裹尸布",
+    "八足金鳞天马斯莱普尼尔",
+    "神枪昆古尼尔"
+  ],
+  "visual_anchor": "白银面具喷熔岩金光 + 血符白裹尸布与深蓝风氅 + 八足金鳞天马 + 枯枝神枪昆古尼尔",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of the terrifying Dragon Lord Odin astride his eight-legged golden-scaled stallion Sleipnir with lightning sparking from its nostrils on a boiling mist-shrouded highway storm: draped in a deep royal blue cloak over dark-gold armor and blood-runed white mummy wrappings, wearing a smooth silver mask whose eye and mouth slits blaze with molten lava light, holding the jagged glowing twig-like spear Gungnir, surrounding storm rain instantly vaporizing into white steam, dark mythic fantasy art, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Epic apocalyptic cinematic wide shot in a rain-drenched hospital garden where flowers blacken and wither instantaneously: Odin astride eight-legged lightning horse Sleipnir hurls the radiant cursed spear Gungnir tethered by an unbreakable fate thread toward a red-haired woman, as a lone dragon-winged boy leaps into its path taking the divine strike head-on, blinding crimson-gold impact, IMAX mythic dark fantasy, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/odin/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "白银面具深蓝风氅八足天马执昆古尼尔立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "奥丁投出昆古尼尔与路明非硬接对撞分镜"
+      }
+    ]
+  }
+}

@@ -27,6 +27,12 @@ Character design of an ethereal, breathtakingly handsome 10-year-old East Asian 
 Surreal cinematic wide shot at the summit of a needle-like gothic clocktower against an impossibly colossal blood-red setting sun. A small aristocratic boy in a black suit and white silk cravat stands on the edge, backlit by blazing crimson light, gently waving goodbye with an expressionless beautiful face while two faint tears trace his cheeks. Below him is an endless abyss of jagged dark spires and swirling clouds. Dreamlike scale, haunting beauty, Guillermo del Toro meets Makoto Shinkai dark fantasy cinematography --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：三万米高空·熔翼斩白王（龙族Ⅲ下）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Apocalyptic cinematic wide shot in the near-space black stratosphere 30,000 meters above glowing night Tokyo and the sea. A regal boy covered in radiant bronze-and-gold dragon scales with tattered glowing wings locks in midair combat against a monstrous pale-gold winged White King dragon, while six blinding orbital kinetic tungsten rods (Sky Punishment) streak downward from space like judgment spears, epic tragic sci-fi fantasy, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

@@ -5,7 +5,7 @@
   "alias": "Nono / 红发巫女",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
-  "faction": "卡塞尔学院（学生会社团组织部部长 / A级）",
+  "faction": "卡塞尔学院（社团组织部部长 / 加图索家准新娘 / A级）",
   "palette": [
     "葡萄酒红",
     "深紫",
@@ -40,5 +40,6 @@
         "description": "放映厅逆光推门“天使之门”名场面分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Cinematic wide action still inside a dim marble building corridor under swarming pale winged monsters (Kamaitachi). A striking burgundy-haired young woman in a crimson Lionheart dress stands back-to-back in defiance, dual-wielding two broken steel pipes like dual katanas with fierce arrogant eyes, sparks and feathers flying in moody volumetric light, semi-realistic anime cinematic painting style, 8k --ar 21:9 --v 6.1"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "meineke_cassell",
+  "slug": "meineke-cassell",
+  "name": "梅涅克·卡塞尔",
+  "alias": "初代狮心会领袖 / 秘党百年第一精英",
+  "tier": 2,
+  "tier_label": "二梯队 · 《哀悼之翼》传奇灵魂",
+  "faction": "秘党（新任领袖）/ 初代狮心会领袖（已牺牲）",
+  "palette": [
+    "暗金",
+    "铁青",
+    "炭黑"
+  ],
+  "symbols": [
+    "茶色眼镜与金色眼瞳",
+    "冷缎花纹钢亚特坎长刀",
+    "古银狮心会戒指",
+    "长风衣与焦土庄园"
+  ],
+  "visual_anchor": "茶色眼镜金色眼瞳 + 1900年黑皮手套长风衣 + 亚特坎长刀与铁青龙翼",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a slender, dashing 1900s German aristocratic youth (Menelik Cassell) standing on rain-slicked stone steps of a gothic Hamburg manor, wearing a vintage long dark trench coat, black leather gloves with an antique silver ring, and amber-tinted spectacles partially hiding glowing golden eyes, resting one hand on an Ottoman Yatagan sword forged of Damascus steel, heroic melancholic dark fantasy painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Apocalyptic tragic wide shot at the burning ruins of Cassell Manor in 1900: one-armed Menelik Cassell, dark iron-blue draconic wings tearing from his back under Blood Burst, charges midair gripping his Yatagan blade in his left hand against the winged ancient Tangut dragon Li Wuyue as a blinding miniature-sun explosion (Rhine / Zhulong) begins erupting across the manor grounds, IMAX historical dark fantasy, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/meineke-cassell/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "1900年茶色眼镜亚特坎长刀初代领袖立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "断臂爆血决战李雾月庄园焦土分镜"
+      }
+    ]
+  }
+}

@@ -27,6 +27,12 @@ Character portrait of a distinguished century-old British gentleman, impeccably 
 Epic cinematic wide shot on a stormy night at the Three Gorges Dam lock. A capsized ship hull floats in churning black rainwater. Standing completely alone and composed on the slick hull is a slender silver-haired old gentleman in a black suit holding a black umbrella, cradling a crying infant gently against his chest. Dozens of blinding white searchlights from surrounding military helicopters and patrol boats converge on him through sheets of driving rain. Stark noir contrast, majestic solitude, masterpiece film cinematography --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：玉藻前剑决“时间零 vs 九阶刹那”（龙族Ⅲ中）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Dramatic cinematic wide duel shot inside an opulent wooden Japanese kendo hall as rain falls outside. A century-old silver-haired British gentleman in a bespoke black three-piece suit with a crimson rose in his breast pocket moves like a phantom blur (Time Zero), parrying a lightning-fast Iaido slash from a white-haired old Japanese swordmaster wielding Onimaru Kunitsuna, suspended raindrops and flying wood splinters frozen in midair, IMAX neo-noir action, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

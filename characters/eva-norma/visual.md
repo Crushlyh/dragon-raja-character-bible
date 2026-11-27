@@ -27,6 +27,12 @@ Poetic sci-fi fantasy cinematic wide shot, 40 meters underground inside an immen
 Cinematic ultra-wide shot inside a cavernous subterranean gothic-cyberpunk server vault 40 meters underground. Towering monoliths of dark server racks blink with faint red and green LEDs into endless darkness. Centered in a solitary vertical shaft of pale-blue holographic light with drifting glowing dust snow, a barefoot translucent black-haired young woman in a white silk gown reaches a faint glowing hand toward a receding dark silhouette walking into the exit corridor, a single azure holographic tear falling from her cheek. Poetic melancholic sci-fi fantasy cinematography --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：战争人格觉醒·天基网络接管（龙族Ⅲ/Ⅳ）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Epic sci-fi gothic wide shot inside the pitch-black subterranean vault: the translucent barefoot holographic girl EVA with waist-length luminous cyan-blue hair floating weightlessly rises into a massive blazing holographic globe of Tokyo and Rome tactical satellite grids, orchestrating orbital satellites and stealth bombers with solemn sorrowful beauty, Blade Runner meets anime realism, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

@@ -1,0 +1,41 @@
+{
+  "id": "minamoto_chime",
+  "slug": "minamoto-chime",
+  "name": "源稚女（风间琉璃）",
+  "alias": "风间琉璃 / 猛鬼众龙王",
+  "tier": 1,
+  "tier_label": "一梯队 · 龙族Ⅲ核心双生反派与悲剧灵魂",
+  "faction": "猛鬼众（龙王 / 胚胎 ω）",
+  "palette": [
+    "雪白",
+    "曼珠沙华绯红",
+    "幽紫"
+  ],
+  "symbols": [
+    "白面歌舞伎浓妆",
+    "血红彼岸花广袖和服",
+    "春桃花发簪",
+    "樱红色刀鞘长刀",
+    "白纸扇"
+  ],
+  "visual_anchor": "敷白粉俊美花魁 + 血红曼珠沙华和服 + 春桃花发簪 + 樱红长刀",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a breathtakingly alluring yet lethal male Kabuki Onnagata (Kazama Ruri / Minamoto Chime) under cold moonlight in a traditional Japanese tatami chamber, porcelain white-powdered face, flowing jet-black hair pinned with an unopened spring peach-blossom branch, wearing an opulent silk kimono embroidered with vivid blood-red spider lilies (Higanbana), holding a white folding fan beside a cherry-red scabbard katana, eerie tragic gothic elegance, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heart-wrenching cinematic wide shot inside an endless collapsing Japanese wooden corridor dreamscape (Baku illusion): crimson kimono sleeves torn and stained with blood, Kazama Ruri breaks down weeping as the innocent boy Minamoto Chime, cradling his dying brother Minamoto Chisei while shattered shoji doors and ghostly red spider-lily petals swirl into darkness, devastating tragic dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/minamoto-chime/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "曼珠沙华和服执白扇樱红长刀定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "梦貘崩塌后抱着源稚生痛哭的红井分镜"
+      }
+    ]
+  }
+}

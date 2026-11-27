@@ -1,0 +1,39 @@
+{
+  "id": "yasha_and_karasu",
+  "slug": "yasha-and-karasu",
+  "name": "夜叉 & 乌鸦",
+  "alias": "执行局双雄 / 源稚生左右护法",
+  "tier": 3,
+  "tier_label": "三梯队 · 蛇岐八家执行局搭档",
+  "faction": "蛇岐八家执行局（源稚生直属部下）",
+  "palette": [
+    "浮世绘黑",
+    "鳄鱼皮棕",
+    "火药灰"
+  ],
+  "symbols": [
+    "45码鳄鱼皮鞋与双管猎枪（夜叉）",
+    "细框眼镜与绑胶带双弹匣冲锋枪（乌鸦）",
+    "防晒油笑话"
+  ],
+  "visual_anchor": "一壮一瘦黑西装浮世绘内衬搭档 + 双管猎枪与加长弹匣冲锋枪",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Dual character concept art on a rain-slicked Shinjuku alley at night: left, a massive rugged Yakuza enforcer (Yasha) in black suit with alligator loafers and a double-barreled shotgun grinning wildly; right, a pale lean sharp-eyed tactician (Karasu) in thin glasses holding a dual-taped submachine gun and katana cleaning kit, both wearing coats lined with subtle Ukiyo-e silk, darkly comedic Yakuza thriller painting style, 8k --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heroic explosive wide shot inside the glowing blue Kaguyahime server vault buried under Genji Heavy Industries: bruised and laughing defiantly with a cigar between his teeth, giant Yasha detonates C4 charges across towering server racks to engulf swarming monsters in blinding orange-blue fire, sacrificing himself to protect the family secrets, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/yasha-and-karasu/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "新宿街头执行局双雄并肩定妆照"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "夜叉死守辉夜姬机房自爆分镜"
+      }
+    ]
+  }
+}

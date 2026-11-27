@@ -1,0 +1,47 @@
+{
+  "id": "uesugi_erii",
+  "slug": "uesugi-erii",
+  "name": "上杉绘梨衣",
+  "alias": "月读命 / 上杉家家主 / 小怪兽",
+  "tier": 1,
+  "tier_label": "一梯队 · 核心主角团（《龙族Ⅲ》绝对女主角）",
+  "faction": "蛇岐八家（上杉家家主 / 编号胚胎 ξ）",
+  "palette": [
+    "绯红",
+    "纯白",
+    "樱粉",
+    "暗褐"
+  ],
+  "symbols": [
+    "手写小本子",
+    "红白巫女服 / 白塔夫绸裙",
+    "橡皮小黄鸭",
+    "樱红色长刀",
+    "东京天空树明信片"
+  ],
+  "visual_anchor": "暗红/淡褐长发 + 深红镜面瞳 + 红白巫女服或白塔夫绸裙 + 小黄鸭与手写本",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a breathtakingly delicate yet haunting 19-year-old Japanese maiden (Uesugi Erii) standing on an ancient wooden Shinto shrine veranda in rain, ankle-length dark crimson hair, deep ruby-red glasslike eyes with faint innocent sorrow, wearing ornate crimson-and-white traditional Miko priestess robes, holding a small handwritten notebook and a tiny yellow rubber duck while a cherry-red katana leans beside her, soft lantern light, semi-realistic anime cinematic painting style, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Heartbreaking poetic cinematic wide shot overlooking glowing neon Tokyo and the pink-lit Tokyo Skytree at twilight after rain: Uesugi Erii in a white off-shoulder taffeta dress and white ribbon headband smiles softly while holding up a small notebook toward Lu Mingfei, glowing pink clouds and distant cherry blossom petals drifting in warm sunset rim light, Makoto Shinkai meets dark urban fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/uesugi-erii/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "红白巫女服手写本与小黄鸭定妆立绘"
+      },
+      {
+        "filename": "portrait-date.png",
+        "aspect_ratio": "2:3",
+        "description": "淡褐短刘海+白色露肩塔夫绸裙东京约会装（可选）"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "东京天空树下“世界上最暖和的地方”电影分镜"
+      }
+    ]
+  }
+}

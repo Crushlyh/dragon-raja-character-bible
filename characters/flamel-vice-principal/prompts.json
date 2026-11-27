@@ -1,0 +1,40 @@
+{
+  "id": "flamel_vice_principal",
+  "slug": "flamel-vice-principal",
+  "name": "尼古拉斯·弗拉梅尔（副校长）",
+  "alias": "守夜人 / 老梅 / 莱昂纳多",
+  "tier": 2,
+  "tier_label": "二梯队 · 学院隐藏巅峰战力",
+  "faction": "卡塞尔学院（副校长 / 秘党首席炼金大师）",
+  "palette": [
+    "绯红花格",
+    "暗金",
+    "烟褐"
+  ],
+  "symbols": [
+    "大红夏威夷花衬衫",
+    "啤酒肚与塑料墨镜",
+    "钟楼阁楼DVD堆",
+    "30年 Talisker 威士忌"
+  ],
+  "visual_anchor": "大红夏威夷花衬衫 + 塑料墨镜 + 啤酒肚 + 钟楼海报与威士忌酒瓶",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of an eccentric, scruffy older European alchemy master (Night Watch / Flamel) with a beer belly, wearing a loud red Hawaiian floral shirt and plastic sunglasses inside a cluttered gothic bell-tower attic packed with vintage western movie posters, glowing computer monitors, alchemy brass instruments and whisky bottles, sly roguish grin, moody amber-and-blue lighting, semi-realistic cinematic painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Dramatic cinematic wide shot inside a frost-rimmed subterranean ice vault: the Hawaiian-shirted Vice Principal sits composedly on an ancient stone stair as glowing bronze Sumerian alchemy chains (Dragon Binders) coil tightly around his chest and arms, raising a half-empty whisky bottle in an unbothered toast toward stunned academy elders, icy cyan lighting, dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/flamel-vice-principal/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "夏威夷花衬衫钟楼酒鬼定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "冰窖自锁龙之束缚者从容举杯分镜"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "frost_gattuso",
+  "slug": "frost-gattuso",
+  "name": "弗罗斯特·加图索",
+  "alias": "加图索代理家长",
+  "tier": 3,
+  "tier_label": "三梯队 · 校董会与加图索家族",
+  "faction": "秘党校董会 / 加图索家族代理家长（《龙族Ⅳ》殉职）",
+  "palette": [
+    "寒霜银",
+    "暗灰",
+    "熔钻白"
+  ],
+  "symbols": [
+    "银柄手杖",
+    "冰封肃穆神情",
+    "罗马地下800米金库",
+    "碳晶格化白雕像"
+  ],
+  "visual_anchor": "秃顶严峻老贵族 + 黑色高定长风衣 + 银柄手杖 + 罗马幽暗地下金库",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a stern, frost-faced balding elderly Italian aristocrat (Frost Gattuso) leaning on an ornate silver-headed walking cane, dressed in an immaculate dark charcoal velvet-trimmed formal coat inside a shadowy Baroque marble hall, cold calculating steel eyes, severe noble authority, dark luxury gothic painting style, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Dramatic tragic wide shot 800 meters underground inside a colossal gold-bullion bank vault in Rome: elderly Frost Gattuso stands calmly leaning on his cane against blinding supernatural heat waves radiating from an approaching white-shrouded Death god figure, speaking into a glowing terminal to lock the vault forever as golden dust swirls around him, dark thriller cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/frost-gattuso/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "扶银柄手杖冷峻贵族定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "罗马金库直面死神锁死通道分镜"
+      }
+    ]
+  }
+}

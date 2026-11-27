@@ -5,7 +5,7 @@
   "alias": "契约魔鬼",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
-  "faction": "神秘与龙族阵营（契约者）",
+  "faction": "神秘阵营（“老板” / 前黑天鹅港“零号”）",
   "palette": [
     "漆黑",
     "鎏金",
@@ -37,5 +37,6 @@
         "description": "血色残阳与尖塔含泪挥别梦境分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Apocalyptic cinematic wide shot in the near-space black stratosphere 30,000 meters above glowing night Tokyo and the sea. A regal boy covered in radiant bronze-and-gold dragon scales with tattered glowing wings locks in midair combat against a monstrous pale-gold winged White King dragon, while six blinding orbital kinetic tungsten rods (Sky Punishment) streak downward from space like judgment spears, epic tragic sci-fi fantasy, 8k --ar 21:9 --v 6.1"
 }

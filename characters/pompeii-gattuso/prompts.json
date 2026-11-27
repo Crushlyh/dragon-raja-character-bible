@@ -1,0 +1,39 @@
+{
+  "id": "pompeii_gattuso",
+  "slug": "pompeii-gattuso",
+  "name": "庞贝·加图索",
+  "alias": "加图索家主 / 恺撒生父",
+  "tier": 3,
+  "tier_label": "三梯队 · 校董会与加图索家族",
+  "faction": "秘党校董会 / 加图索家族家主",
+  "palette": [
+    "纯白",
+    "金棕",
+    "海洋蓝"
+  ],
+  "symbols": [
+    "白泳裤与防晒油沙滩椅",
+    "加图索凤凰徽章",
+    "南太平洋游艇"
+  ],
+  "visual_anchor": "南太平洋阳光游艇 + 金棕色皮肤 + 白衬衫/泳裤 + 全息投影红酒杯",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a flamboyant, charmingly reckless middle-aged Italian aristocrat (Pompeii Gattuso) reclining on a sunlit Mediterranean luxury yacht deck, unbuttoned white linen shirt, designer sunglasses, tousled golden-streaked hair and tanned features, raising a glass of red wine toward a glowing holographic conference emitter with a roguish grin, semi-realistic cinematic painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Cinematic wide shot on a yacht bridge overlooking sapphire South Pacific waters: Pompeii Gattuso inserts an ornate gold Gattuso Phoenix key into a military satellite uplink console displaying orbital tungsten weapon trajectories over Tokyo, sunlit luxury contrasting with deadly global power, 8k --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/pompeii-gattuso/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "地中海游艇花花公子家主定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "插入凤凰密钥授权“天谴”概念分镜"
+      }
+    ]
+  }
+}

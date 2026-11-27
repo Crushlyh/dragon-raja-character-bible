@@ -27,6 +27,12 @@ Character illustration of a stoic 20-year-old Chinese young man, slightly long d
 Epic cinematic wide shot inside a historic gothic chapel at night. A solitary dark-haired young man stands calmly in the center aisle holding a katana, black hair whipping upward, blazing golden eyes piercing the dark. Suddenly an apocalyptic blinding welding-arc white-gold flame shockwave erupts outward, shattering stained-glass windows into flying shards and turning oak pews into ash. Intense contrast of blinding white-orange core fire and deep charcoal shadows, slow-motion debris, high-budget dark fantasy cinema --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：格陵兰阿瓦隆·双刀迎战死神（龙族Ⅳ楔子）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Epic cinematic wide shot under glowing green northern aurora lights on a frozen surreal island coast in the Greenland Sea. A solitary stoic Chinese young man with long black hair, tearing off his contact lenses to reveal blazing eternal crimson-gold eyes, dual-wields two legendary Japanese katanas (Onikiri and Doujikiri) and leaps fearlessly across dark water toward an approaching lantern-lit boat carrying a white-shrouded Death god figure, freezing mist and embers swirling, IMAX dark fantasy cinema, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

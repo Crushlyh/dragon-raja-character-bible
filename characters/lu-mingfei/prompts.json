@@ -5,16 +5,17 @@
   "alias": "Ricardo M. Lu",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
-  "faction": "卡塞尔学院（学生会社团组织部 / 唯一S级新生）",
+  "faction": "卡塞尔学院（学生会主席 / S级）",
   "palette": [
     "灰蓝",
     "墨绿",
-    "暗金"
+    "暗金",
+    "赤金"
   ],
   "symbols": [
     "小红点笔记本",
-    "枯萎蒲公英",
-    "炼金短刀“贪婪”",
+    "炼金武器“七宗罪”",
+    "萨维尔街定制黑西装",
     "生命刻度轮盘 iPhone"
   ],
   "visual_anchor": "深绿校服 + 玫瑰红领巾 + 银色世界树校徽 / 暗金炼金短刀（贪婪）",
@@ -41,5 +42,6 @@
         "description": "三峡水底孤身弑龙电影宽银幕分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Epic cinematic widescreen illustration inside a rain-lashed hospital courtyard at night: a slender 20-year-old Chinese young man in tattered luxury black trench coat spreads both arms wide like a shield in front of a red-haired woman, taking the glowing cursed golden spear Gungnir straight through his torso as dark bronze-gold dragon scales and black wings erupt across his back under 16x fusion power, blinding lightning and crimson sparks tearing the storm apart, semi-realistic anime cinematic painting style, dark urban gothic fantasy, 8k --ar 21:9 --v 6.1"
 }

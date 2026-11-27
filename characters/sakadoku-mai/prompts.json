@@ -5,7 +5,7 @@
   "alias": "神秘阵营队长",
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
-  "faction": "神秘雇主三人组（前线行动队长）",
+  "faction": "老板神秘小队（“长腿妞” / 前线执行队长）",
   "palette": [
     "漆黑",
     "绯红",
@@ -37,5 +37,6 @@
         "description": "漆黑奥丁厅刀光迸火枪抵额心分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Cinematic wide action shot inside a flooded 1200-ton mercury alchemy chamber: a tall alluring Japanese female ninja in black tactical bodysuit with flying long side-locks and blazing golden dragon eyes leaps across shimmering liquid silver, dual-wielding two glowing ancient Japanese spirit blades (Ame-no-Habakiri and Futsunomitama) that unleash intersecting violet lightning domains against a massive crimson bone scythe, ultra-detailed dark fantasy cinema, 8k --ar 21:9 --v 6.1"
 }

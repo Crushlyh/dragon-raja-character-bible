@@ -1,0 +1,40 @@
+{
+  "id": "minamoto_chisei",
+  "slug": "minamoto-chisei",
+  "name": "源稚生",
+  "alias": "天照命 / 蛇岐八家大家长",
+  "tier": 1,
+  "tier_label": "一梯队 · 龙族Ⅲ核心主角",
+  "faction": "蛇岐八家（源家家主 / 执行局局长 / 代理大家长 / 胚胎 π）",
+  "palette": [
+    "墨黑",
+    "鎏金",
+    "血红"
+  ],
+  "symbols": [
+    "内衬浮世绘黑长风衣",
+    "龙胆纹银戒",
+    "双刀蜘蛛切·童子切",
+    "防晒油与象龟"
+  ],
+  "visual_anchor": "苍白俊美冷脸 + 浮世绘内衬黑风衣 + 蜘蛛切与童子切双刀",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a strikingly handsome, pale marble-skinned Japanese Yakuza young patriarch (Minamoto Chisei) standing on a rain-soaked Tokyo skyscraper rooftop at night, wearing a tailored black trench coat whose open lining reveals vivid Ukiyo-e artwork of a golden-haired goddess, holding a cigarette gently while gripping the scabbards of twin legendary katanas (Onikiri and Doujikiri), moody neon-and-rain backlighting, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Epic cinematic wide shot inside a crimson-lit subterranean temple hall: Minamoto Chisei unleashes Yanling 91 King's Authority with blazing golden eyes and dual katanas drawn, a crushing invisible gravity shockwave shattering stone tiles and forcing dozens of monsters to their knees while embers and blood rain swirling around him, IMAX dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/minamoto-chisei/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "浮世绘内衬黑风衣双刀少主定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "释放言灵王权压碎大地宽银幕分镜"
+      }
+    ]
+  }
+}

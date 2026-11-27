@@ -1,0 +1,40 @@
+{
+  "id": "uesugi_etsu",
+  "slug": "uesugi-etsu",
+  "name": "上杉越",
+  "alias": "前代影皇 / 东京拉面师傅",
+  "tier": 2,
+  "tier_label": "二梯队 · 旧时代传奇影皇",
+  "faction": "前代蛇岐八家影皇（已牺牲）",
+  "palette": [
+    "炽金",
+    "煤黑",
+    "琥珀棕"
+  ],
+  "symbols": [
+    "白发围裙拉面摊大叔",
+    "整袋日本名刀（三日月宗近等）",
+    "言灵·黑日",
+    "12亿美元教会地皮"
+  ],
+  "visual_anchor": "围裙白发老拉面师 / 背负一布袋名刀 / 日全食黑炎“黑日”光环站化",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a weathered, charismatic elderly half-Japanese ramen stall master (Uesugi Etsu) untying his flour-dusted apron in rain, carrying a long cloth bundle brimming with legendary antique Japanese katana hilts over one shoulder, molten-gold eyes blazing as a terrifying black-flame solar eclipse halo (Black Sun) begins forming behind him, heroic tragic dark fantasy art style, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Apocalyptic heroic wide shot on the wave-battered Umihotaru artificial island highway in Tokyo Bay: a colossal swirling sphere of pitch-black solar eclipse fire (Black Sun) draws in and vaporizes a surging tsunami of monstrous sea-dragons while at its blinding fiery core, Uesugi Etsu stands immortalized as a proud bronze skeleton gripping dual legendary katanas, IMAX epic tragedy, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/uesugi-etsu/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "拉面围裙与整袋传世名刀“黑日”定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "海萤岛黑日焚尽龙蝰银河站化分镜"
+      }
+    ]
+  }
+}

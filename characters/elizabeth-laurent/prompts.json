@@ -1,0 +1,39 @@
+{
+  "id": "elizabeth_laurent",
+  "slug": "elizabeth-laurent",
+  "name": "伊丽莎白·洛朗",
+  "alias": "洛朗女爵 / 年轻校董（附主席秘书伊莎贝拉）",
+  "tier": 3,
+  "tier_label": "三梯队 · 校董会与《龙族Ⅳ》配角",
+  "faction": "卡塞尔学院校董会 / 洛朗家族",
+  "palette": [
+    "冷银",
+    "黑曜石",
+    "玫金"
+  ],
+  "symbols": [
+    "黑纱礼服与洛朗家徽",
+    "元老会全息席位",
+    "尼伯龙根计划绝密卷宗"
+  ],
+  "visual_anchor": "冷傲欧洲年轻女爵 + 黑金高级礼服 + 坐于垂暮白发元老群中的鲜花",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a poised, coldly aristocratic 23-year-old European noblewoman (Elizabeth Laurent) seated inside the shadowy gothic Valhalla council chamber among faint blurred silhouettes of ancient elderly board members, wearing a sleek black-and-gold couture mourning dress, porcelain complexion, aloof intelligent gaze, dark luxury fantasy painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic wide shot inside the gothic Valhalla hall at night: young noblewoman Elizabeth Laurent, scarred ancient Beowulf and young acting patriarch Caesar Gattuso sit around an antique oak council table as glowing cyan holographic projections of EVA replay assassin surveillance footage above the table, intense political thriller tension, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/elizabeth-laurent/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "英灵殿冷傲年轻女校董黑金礼服立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "龙四元老会全息复盘对峙分镜"
+      }
+    ]
+  }
+}

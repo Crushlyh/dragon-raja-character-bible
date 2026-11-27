@@ -27,6 +27,12 @@ Full-body character design of a tall, striking 20-year-old Chinese-American youn
 Cinematic movie still, dramatic backlit entrance shot inside a dim movie theater. Double doors swing wide open, blinding golden-white light flooding the dark aisle. A stunning tall woman with dark crimson wavy hair in a sharp dark purple suit and high heels strides in like a descending avenging angel, fierce knife-like gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of a flame-red Ferrari 599 GTB supercar. Shocked high school students frozen in shadow in the foreground. Volumetric light rays, floating dust motes, Wong Kar-wai meets modern fantasy cinema --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：昆明湖订婚 / 婚庆大厦双管拒镰鼬（龙族Ⅱ）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Cinematic wide action still inside a dim marble building corridor under swarming pale winged monsters (Kamaitachi). A striking burgundy-haired young woman in a crimson Lionheart dress stands back-to-back in defiance, dual-wielding two broken steel pipes like dual katanas with fierce arrogant eyes, sparks and feathers flying in moody volumetric light, semi-realistic anime cinematic painting style, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

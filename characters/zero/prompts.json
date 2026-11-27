@@ -5,17 +5,18 @@
   "alias": "Zero",
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
-  "faction": "卡塞尔学院（学生会成员 / A级新生）",
+  "faction": "卡塞尔学院（A级 / 神秘老板同盟“盾”）",
   "palette": [
     "霜白",
     "冰青",
+    "赤金",
     "血红"
   ],
   "symbols": [
-    "淡白金发髻",
-    "儿童尺码墨绿校服",
-    "Vertu 手机",
-    "流血的手语"
+    "淡白金长发/发髻",
+    "言灵·镜瞳",
+    "布袋小熊“佐罗”与北极罂粟",
+    "心神原型机"
   ],
   "visual_anchor": "近白淡金发髻 + 霜白肤色 + 儿童号墨绿校服 + Vertu 手机",
   "portrait_aspect_ratio": "2:3",
@@ -36,5 +37,6 @@
         "description": "燃烧甲板死攥缆绳流血比手语分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Breathtaking tragic-poetic wide shot 15,000 meters high above burning twilight clouds: inside the shattered cockpit of an experimental stealth fighter jet spinning out of control, a petite pale Russian girl with waist-length white-blonde hair and glowing golden-red Mirror Pupils clutches a worn cloth teddy bear, as an aristocratic young boy with glowing dragon wings crashes through the canopy to wrap her fiercely in his arms before deploying her parachute, Makoto Shinkai meets dark fantasy cinema, 8k --ar 21:9 --v 6.1"
 }

@@ -7,6 +7,7 @@
 | 脚本 | 用途 | 典型命令 |
 | :--- | :--- | :--- |
 | [clean_source.py](clean_source.py) | 只读清洗 [source/dragon-raja-original.txt](../source/dragon-raja-original.txt)，剔除广告水印并按幕切分至 `source/chapters/` | `python pipelines/clean_source.py` |
+| [split_omnibus.py](split_omnibus.py) | 将《龙族Ⅰ–Ⅳ + 前传》全本无损切分为 `source/books/` 下 7 册及《龙族Ⅰ》12 幕 | `python pipelines/split_omnibus.py` |
 | [build_shot_prompts.py](build_shot_prompts.py) | 合并画风规范、角色锚点、场景/道具锚点与分镜英文描述，输出 `compiled-prompts.json` 与 `storyboard.md` | `python pipelines/build_shot_prompts.py --episode ep02-angel-descent` |
 | [build_audio_assets.py](build_audio_assets.py) | 校验对白时间码零重叠并输出 `timeline.srt`、配音台本 `voice-script.md` 与 `tts-batch-manifest.json` | `python pipelines/build_audio_assets.py --episode ep02-angel-descent` |
 | [validate_episode.py](validate_episode.py) | 校验单集制片包文件完整度、角色/场景/道具 ID 有效性、I2V 占比（15%–25%）、时长范围及媒体就绪率 | `python pipelines/validate_episode.py --episode ep02-angel-descent` |

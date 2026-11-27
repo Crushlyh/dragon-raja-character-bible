@@ -1,0 +1,40 @@
+{
+  "id": "herzog_tachibana",
+  "slug": "herzog-tachibana",
+  "name": "赫尔佐格（橘政宗 / 王将）",
+  "alias": "橘政宗 / 王将 / 荣格·冯·赫尔佐格博士 / 新白王",
+  "tier": 2,
+  "tier_label": "二梯队 · 龙族Ⅲ终极幕后黑手",
+  "faction": "黑天鹅港 / 蛇岐八家（前大家长）/ 猛鬼众（王将）",
+  "palette": [
+    "纯白",
+    "公卿黑金",
+    "苍白电青"
+  ],
+  "symbols": [
+    "能剧公卿面具",
+    "印第安催眠木梆子",
+    "白麻衣与KGB伪装",
+    "白王圣骸与天丛云"
+  ],
+  "visual_anchor": "白发苍瞳白麻衣长者 / 手持公卿能剧面具与木梆子 / 蜕变苍白圣翼新白王",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a cunning, ageless silver-haired villain (Dr. Herzog / Tachibana Masamune / Osho) combining weathered nobility with sinister youthful sharpness, wearing traditional white linen robes inside a shadowy Japanese forge, holding a pale Noh courtier mask in one hand and a wooden clapper in the other while spectral electric-white skeletal dragon shadows loom behind, chilling dark fantasy aesthetic, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Epic dark fantasy wide shot inside a cavernous subterranean volcanic shaft wrapped in glowing white silk cocoons: Dr. Herzog ascends as the newly reborn White King with colossal pale-gold crystalline wings wielding the ancient sword Ame-no-Murakumo, surrounded by crackling lightning and blood-transfusion tubes, terrifying divine apocalypse, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/herzog-tachibana/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "白麻衣手提能剧面具与木梆子双面人设立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "红井底蜕变新白王升空分镜"
+      }
+    ]
+  }
+}

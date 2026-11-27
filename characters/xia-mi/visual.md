@@ -27,6 +27,12 @@ Character concept portrait of a dazzling, lively 18-year-old Chinese girl (Xia M
 Cinematic wide foreshadowing shot on a windswept gothic clocktower terrace at twilight. A charming young Chinese girl turns back with a bright playful smile, yet behind her swirling translucent cyan-gold wind currents (Eye of the Wind King) spiral violently through drifting clouds and autumn leaves, casting a faint dragon-like shadow. Poetic mysterious urban fantasy cinema --ar 16:9 --v 6.1
 ```
 
+### C. 高光电影分镜：000号尼伯龙根·金属红热铁轨与死神巨镰（龙族Ⅱ）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Heartbreaking apocalyptic wide shot inside a collapsing subterranean Nibelungen subway tunnel: a slender girl in a flowing white bohemian dress hovering amidst raging cyan-gold wind currents and glowing crimson-hot twisted steel rails, wielding a ten-meter crackling magnetic metal scythe while confronting a blood-drenched black-haired young man with a shattered katana hilt, swirling rose petals and embers in moody chiaroscuro lighting, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

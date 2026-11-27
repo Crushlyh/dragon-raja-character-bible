@@ -1,0 +1,40 @@
+{
+  "id": "pacy_gattuso",
+  "slug": "pacy-gattuso",
+  "name": "帕西·加图索",
+  "alias": "加图索王牌秘书 / 异色双瞳",
+  "tier": 3,
+  "tier_label": "三梯队 · 校董会与加图索家族",
+  "faction": "加图索家族（家族秘书兼王牌执行者）",
+  "palette": [
+    "冰蓝",
+    "暗金",
+    "银白"
+  ],
+  "symbols": [
+    "遮眼长刘海",
+    "左冰蓝右暗金异色瞳",
+    "黑色猎刀“奥古斯都”",
+    "燧发枪与贤者之石弹"
+  ],
+  "visual_anchor": "柔和清秀银灰/浅发青年 + 拨开长刘海的冰蓝/暗金异色瞳 + 黑猎刀“奥古斯都”",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a gentle, refined young Italian aristocratic secretary (Pacy Gattuso) in a sharp black formal suit, brushing aside long bangs to reveal striking heterochromatic eyes—one ice-blue, one glowing molten dark-gold—holding a matte-black twin hunting knife Augustus and an antique flintlock pistol loaded with glowing Philosopher's Stone ammunition, dark Baroque luxury gothic painting style, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Cinematic wide action still inside a dark marble hall under storming razor monsters: Pacy Gattuso stands calmly back-to-back with golden-haired Caesar, expanding a shimmering spherical invisible barrier (Dust-Free Land) while firing an antique flintlock pistol whose glowing Philosopher's Stone bullet tears a blinding blue-gold streak through darkness, dark urban fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/pacy-gattuso/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "拨刘海露异色瞳手持奥古斯都立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "无尘之地护住恺撒开火分镜"
+      }
+    ]
+  }
+}

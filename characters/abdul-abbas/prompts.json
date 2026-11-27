@@ -1,0 +1,40 @@
+{
+  "id": "abdul_abbas",
+  "slug": "abdul-abbas",
+  "name": "阿卜杜拉·阿巴斯",
+  "alias": "篡改时间线中的前狮心会长",
+  "tier": 3,
+  "tier_label": "三梯队 · 《龙族Ⅳ》关键配角",
+  "faction": "卡塞尔学院（已毕业前任狮心会会长）",
+  "palette": [
+    "翡翠绿",
+    "沙金",
+    "纯白"
+  ],
+  "symbols": [
+    "波斯猫般碧绿瞳孔",
+    "阿拉伯髭须与英灵殿奢华寝室",
+    "柑橘薄荷水烟壶",
+    "狮心会王旗"
+  ],
+  "visual_anchor": "碧绿如波斯猫瞳孔 + 漂亮髭须阿拉伯肌肉猛男 + 金绿波斯地毯与水烟壶",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a handsome, powerfully built young Arab elite warrior (Abdul Abbas) with neat mustache and piercing emerald-green catlike eyes, lounging gracefully like a poised desert tiger on ornate gold-and-emerald Persian carpets in a luxurious Valhalla suite, citrus hookah smoke drifting through warm chandelier light, dark luxury fantasy painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "16:9",
+  "storyboard_prompt": "Cinematic wide shot on a dark rain-slicked private airfield tarmac at night: emerald-eyed Arab warrior Abdul Abbas carrying an aluminum weapon case meets golden-haired Caesar Gattuso at the boarding stairs of a sleek Gulfstream jet, former rivals nodding with fierce mutual respect before flying into the storm, 8k --ar 16:9 --v 6.1",
+  "images": {
+    "directory": "characters/abdul-abbas/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "碧绿眼瞳金绿英灵殿寝室定妆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "16:9",
+        "description": "与恺撒并肩登机飞往中国分镜"
+      }
+    ]
+  }
+}

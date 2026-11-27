@@ -5,7 +5,7 @@
   "alias": "Jumanji / 废柴师兄",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
-  "faction": "卡塞尔学院（新闻部主编 / F级八年级留级生）",
+  "faction": "卡塞尔学院（G级留级生 / 新闻部部长 / 副校长隐藏王牌）",
   "palette": [
     "脏绿",
     "灰褐",
@@ -36,5 +36,6 @@
         "description": "午夜新闻室高举青铜城胶片黑客救场分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Cinematic wide shot on a torrential rain-lashed urban highway overpass at night. A tall, scruffy bearded German man with wild windswept hair stands beside a masked female ninja assassin, lighting a cigar while gripping a transformed ancient katana whose elongated twisted pitch-black blade erupts with raging black flames that vaporize falling rain droplets, slicing the concrete highway bridge cleanly in two, neon dark fantasy cinema, 8k --ar 21:9 --v 6.1"
 }

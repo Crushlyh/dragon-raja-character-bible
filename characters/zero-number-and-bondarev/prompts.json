@@ -1,0 +1,41 @@
+{
+  "id": "zero_number_and_bondarev",
+  "slug": "zero-number-and-bondarev",
+  "name": "零号 & 邦达列夫",
+  "alias": "黑天鹅港往事核心（《冰海王座》）",
+  "tier": 3,
+  "tier_label": "三梯队 · 《冰海王座》关键人物",
+  "faction": "黑天鹅港 / 苏维埃克格勃（前传人物组）",
+  "palette": [
+    "冰海白",
+    "铁灰",
+    "暗金",
+    "煤黑"
+  ],
+  "symbols": [
+    "铁丝面罩与拘束衣（零号）",
+    "红旗勋章与马卡洛夫手枪（邦达列夫）",
+    "列宁号核动力破冰船",
+    "天鹅之死燃烧港"
+  ],
+  "visual_anchor": "拘束衣解脱展开骨翼的零号 / 严寒短袖滑雪的铁灰发军官邦达列夫",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Dual historical dark fantasy concept art in the burning Arctic ruins of Black Swan Harbor 1991: left, a frail pale Asian boy (Zero Number) tearing free from white straitjacket straps with blazing molten-gold eyes and white bone wings erupting as a massive azure dragon rises from frozen waves behind; right, a cold iron-haired KGB major (Bondarev) in grey military greatcoat holding a Makarov pistol beside a frozen steel cryo-capsule, gripping snowstorm realism, 8k --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Apocalyptic cinematic wide shot on the frozen Arctic ocean at midnight 1991: behind a rising vacuum-bomb mushroom cloud over Black Swan Harbor, a slender boy with white bone wings levitates a ring of heavy 12.7mm brass machine-gun bullets in midair, blasting down supersonic Su-27 fighter jets as a colossal 60-meter pale-cyan dragon bursts out of shattering ice waves, IMAX sci-fi dark fantasy, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/zero-number-and-bondarev/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "黑天鹅港零号与邦达列夫对照概念卡"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "1991圣诞夜零号悬浮子弹击落战机与黑蛇苏醒分镜"
+      }
+    ]
+  }
+}

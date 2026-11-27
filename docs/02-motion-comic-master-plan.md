@@ -13,7 +13,7 @@
 | **先导试播集（Pilot）** | **EP02《天使降临》** | 取材原文第二幕 `1.表白` + `2.天使降临`（`40` 镜，约 `4 分 22 秒`） |
 | **动态化比例** | **80% 2.5D 动态漫 + 20% 高光 I2V** | 每集严格控制在 **7–9 镜 I2V 图生视频**，集中用于破门、飙车、言灵与终战爆发 |
 | **统一视觉风格** | **哥特暗黑奇幻 × 电影写实厚涂** | 严格遵循 [prompts/style-guide.md](../prompts/style-guide.md) 的三段式场景色板 |
-| **原文策略** | **只读原始档 + 清洗切分底本** | `source/dragon-raja-original.txt` 保持只读，[source/chapters/](../source/chapters/README.md) 供剧本改编使用；缺幕（第三幕、第七幕）待后续补充 |
+| **原文策略** | **全本七册官方归档 + 分幕底本** | `source/books/` 已补齐《龙族Ⅰ–Ⅳ + 前传》全本（包括此前缺失的《龙族Ⅰ》自由一日与第七幕《弟弟》）；`source/dragon-raja-original.txt` 与 `source/chapters/` 继续只读保留以稳定支撑 EP02 |
 
 ---
 
@@ -22,18 +22,18 @@
 | 单元（Arc） | 集数 | 对应分幕底本 | 核心剧情与高光情绪钩子 | 状态 / 依赖 |
 | :--- | :--- | :--- | :--- | :--- |
 | **Arc 1：破界篇** | **EP01** | [00 序章](../source/chapters/00-prologue-baidi-city.txt) + [01 第一幕](../source/chapters/01-act01-cassell-gate.txt) | 白帝城孤童楔子 + 路明非衰仔日常、丽晶面试与卡塞尔来信 | 底本就绪 |
-| **Arc 1：破界篇** | **EP02（Pilot）** | [02 第二幕（1–2节）](../source/chapters/02-act02-mystic-academy.txt) | 电影院表白羞辱（小写 `i`）→ **诺诺红发紫裙法拉利“天使降临”** → 诺玛声纹接入 | **脚本与分镜已就绪**（[查看制片包](../episodes/ep02-angel-descent/README.md)） |
+| **Arc 1：破界篇** | **EP02（Pilot）** | [02 第二幕（1–2节）](../source/chapters/02-act02-mystic-academy.txt) | 电影院表白羞辱（小写 `i`）→ **诺诺红发紫裙法拉利“天使降临”** → 诺玛声纹接入 | **脚本、分镜、配音表与 SRT 已就绪**（[查看制片包](../episodes/ep02-angel-descent/README.md)） |
 | **Arc 1：破界篇** | **EP03** | [02 第二幕（3节）](../source/chapters/02-act02-mystic-academy.txt) | 芝加哥 CC1000 次列车启程，楚子航初登场与学院神秘氛围 | 底本就绪 |
 | **Arc 1：破界篇** | **EP04** | [02 第二幕（4节）](../source/chapters/02-act02-mystic-academy.txt) | 列车黑夜对话，“屠龙”二字响起，黑暗中末世黄金瞳缓缓张开 | 底本就绪 |
-| **Arc 2：学院与夜袭篇** | **EP05** | [03 第三幕占位](../source/chapters/03-act03-free-day-PLACEHOLDER.md) | **自由一日**混战，路明非两枪终结恺撒与楚子航 | **依赖补充第三幕原文** |
+| **Arc 2：学院与夜袭篇** | **EP05** | [正版第二幕](../source/books/01-dragon-raja-1/chapters/02-act02-golden-eyes.txt) + [第三幕](../source/books/01-dragon-raja-1/chapters/03-act03-the-dictator.txt) | **自由一日**混战（诺诺暗箭/苏茜狙击/路明非两枪终结恺撒与楚子航）与诺顿馆之夜 | **正版原文已补齐（底本就绪）** |
 | **Arc 2：学院与夜袭篇** | **EP06** | [04 第四幕](../source/chapters/04-act04-3e-and-intruders.txt) | 3E 考试危机，**小魔鬼路鸣泽首次现身签约**（四次愿望 / 75% 生命） | 底本就绪 |
-| **Arc 2：学院与夜袭篇** | **EP07** | [04 第四幕](../source/chapters/04-act04-3e-and-intruders.txt) | 神秘三人组夜袭卡塞尔，小教堂**楚子航 vs 三无少女双君焰对轰** | 底本就绪（注 L2482 缺段） |
+| **Arc 2：学院与夜袭篇** | **EP07** | [04 第四幕](../source/chapters/04-act04-3e-and-intruders.txt) | 神秘三人组夜袭卡塞尔，小教堂**楚子航 vs 三无少女双君焰对轰** | 底本就绪 |
 | **Arc 2：学院与夜袭篇** | **EP08** | [04 第四幕](../source/chapters/04-act04-3e-and-intruders.txt) | 漆黑奥丁厅**酒德麻衣刃旋岚枪抵恺撒额心**，白玫瑰暗线埋下 | 底本就绪 |
 | **Arc 3：夔门悲歌篇** | **EP09** | [05 第五幕](../source/chapters/05-act05-three-gorges-bronze-city.txt) | 摩尼亚赫号启航三峡，叶胜 & 亚纪深潜触发青铜城“言灵·蛇” | 底本就绪 |
 | **Arc 3：夔门悲歌篇** | **EP10** | [05 第五幕](../source/chapters/05-act05-three-gorges-bronze-city.txt) | 青铜地宫坍塌，**叶胜 & 酒德亚纪“最后的唇语”告白与牺牲** | 底本就绪 |
 | **Arc 3：夔门悲歌篇** | **EP11** | [06 第六幕](../source/chapters/06-act06-reversal-and-banquet.txt) | **曼斯船长言灵·无尘之地硬撼龙侍**，直撞三峡船闸殉道，昂热撑伞抱婴 | 底本就绪 |
 | **Arc 3：夔门悲歌篇** | **EP12** | [06 第六幕](../source/chapters/06-act06-reversal-and-banquet.txt) | 暴风雨后的社交晚宴与地下四十米 **EVA 莹蓝之泪** | 底本就绪 |
-| **Arc 4：兄弟与弑龙篇** | **EP13** | [07 占位](../source/chapters/07-act07-PLACEHOLDER.md) + [08 第八幕](../source/chapters/08-act08-brothers-constantine.txt) | 13 号老唐潜入地宫，冥冥中的“哥哥”呼唤 | **前半段依赖补充第七幕** |
+| **Arc 4：兄弟与弑龙篇** | **EP13** | [正版第七幕](../source/books/01-dragon-raja-1/chapters/07-act07-little-brother.txt) + [第八幕](../source/books/01-dragon-raja-1/chapters/08-act08-big-brother.txt) | 13 号老唐潜入三女神地下迷宫，触动 1912 铜门与七号水生态池、“哥哥”呼唤 | **正版原文已补齐（底本就绪）** |
 | **Arc 4：兄弟与弑龙篇** | **EP14** | [08 第八幕](../source/chapters/08-act08-brothers-constantine.txt) | 康斯坦丁孵化攻陷学院，**残破双翼替哥哥挡下漫天弹雨** | 底本就绪 |
 | **Arc 4：兄弟与弑龙篇** | **EP15** | [09 第九幕](../source/chapters/09-act09-three-gorges-final-battle.txt) | 诺顿彻底觉醒融合参孙，卡塞尔重返三峡，路明非与诺诺共潜青铜城 | 底本就绪 |
 | **Arc 4：兄弟与弑龙篇** | **EP16** | [09 第九幕](../source/chapters/09-act09-three-gorges-final-battle.txt) | **芬格尔午夜黑客救场** + **恺撒蒙眼盲射** + **零重伤流血比手语** | 底本就绪 |

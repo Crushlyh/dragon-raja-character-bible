@@ -27,6 +27,12 @@ Character concept sheet of an 18-year-old slender Chinese boy, slightly messy bl
 Cinematic wide film still, 80 meters underwater in dark murky emerald river, dramatic low-angle shot. A slender Asian teenage boy in a tight black tactical diving suit, faint golden glow igniting in his dark pupils, gripping a glowing ancient dark-gold short dagger tightly. Above him, a faint rescue line ascends into the light; below him in the pitch-black abyss, a colossal silhouette of a bronze dragon with burning molten-gold eyes and underwater heat distortion lunges upward. Swirling silver air bubbles, intense chiaroscuro lighting, epic tragic sci-fi fantasy cinematography, IMAX, photorealistic textures --ar 21:9 --v 6.1
 ```
 
+### C. 跨卷高光分镜：东京红井与三万米天谴（龙族Ⅲ） / 硬接昆古尼尔（龙族Ⅳ）（跨卷高光补充 · `--ar 21:9`）
+
+```text
+Epic cinematic widescreen illustration inside a rain-lashed hospital courtyard at night: a slender 20-year-old Chinese young man in tattered luxury black trench coat spreads both arms wide like a shield in front of a red-haired woman, taking the glowing cursed golden spear Gungnir straight through his torso as dark bronze-gold dragon scales and black wings erupt across his back under 16x fusion power, blinding lightning and crimson sparks tearing the storm apart, semi-realistic anime cinematic painting style, dark urban gothic fantasy, 8k --ar 21:9 --v 6.1
+```
+
 ## 三、图片形象存放清单
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：

@@ -1,0 +1,40 @@
+{
+  "id": "sakurai_komure",
+  "slug": "sakurai-komure",
+  "name": "樱井小暮",
+  "alias": "猛鬼众“龙马” / 极乐馆老板娘",
+  "tier": 3,
+  "tier_label": "三梯队 · 猛鬼众悲情人物",
+  "faction": "猛鬼众（“龙马” / 大阪极乐馆主持人 / 已牺牲）",
+  "palette": [
+    "妃红",
+    "金绣",
+    "深紫"
+  ],
+  "symbols": [
+    "层层华贵十二单和服",
+    "白色高跟鞋",
+    "极乐馆火海",
+    "《杨贵妃》清歌与彩虹针剂"
+  ],
+  "visual_anchor": "十二单华贵紫红金绣和服 + 白色高跟鞋 + 燃烧极乐馆纸灯笼",
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Character concept portrait of a tragically alluring 24-year-old Japanese woman (Sakurai Komure) wearing an opulent twelve-layered crimson, purple and gold-embroidered Junihitoe royal kimono paired unexpectedly with sleek white high heels inside a burning luxurious wooden Japanese mansion, holding a small dark rosewood box of iridescent vials, bitter ecstatic smile in blazing firelight, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Tragic dramatic wide shot inside the roaring inferno of Gokurakukan palace: swirling multi-layered silk sleeves of a Junihitoe kimono flare like phoenix wings as Sakurai Komure dances through falling burning beams toward Minamoto Chisei holding the blue-gleaming katana Onikiri, bittersweet peaceful smile amidst apocalyptic embers, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/sakurai-komure/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "十二单和服配白高跟鞋极乐馆立绘"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "极乐馆火海盛装赴死分镜"
+      }
+    ]
+  }
+}

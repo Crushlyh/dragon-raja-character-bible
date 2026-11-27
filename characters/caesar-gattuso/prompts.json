@@ -5,7 +5,7 @@
   "alias": "Caesar Gattuso / 狄克推多 / 索尼克",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
-  "faction": "卡塞尔学院（学生会主席 / 三年级 A级）",
+  "faction": "加图索家代理家长 & 校董 / 前学生会主席（A级）",
   "palette": [
     "璨金",
     "纯白",
@@ -36,5 +36,6 @@
         "description": "暴风雨摩尼亚赫号甲板蒙眼听风狙击分镜"
       }
     ]
-  }
+  },
+  "cross_book_storyboard_prompt": "Cinematic wide shot inside a collapsing Beijing marble hall filled with swirling razor wind blades (Vampire Sickle). A regal golden-haired young aristocrat in a drenched white bespoke suit stands with blazing ice-blue eyes alongside a silver-haired secretary, crossing two twin black alchemical hunting knives (Dictator and Augustus) that erupt with crackling violet lightning domes, dark luxury fantasy painting, 8k --ar 21:9 --v 6.1"
 }

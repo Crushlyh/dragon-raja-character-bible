@@ -1,0 +1,41 @@
+{
+  "id": "lionheart_1900_and_li_wuyue",
+  "slug": "lionheart-1900-and-li-wuyue",
+  "name": "1900 初代狮心会群像 & 古龙李雾月",
+  "alias": "夏洛子爵 / 甘贝特 / 鬼 / 烟灰 / 酋长 / 老虎 / 李雾月 / 弗里德里希",
+  "tier": 3,
+  "tier_label": "三梯队 · 《哀悼之翼》全员群像与宿敌",
+  "faction": "1900 秘党三长老与初代狮心会 / 西夏古龙李雾月",
+  "palette": [
+    "银灰",
+    "朱砂红",
+    "铁青",
+    "白衣金锦"
+  ],
+  "symbols": [
+    "百利金钢笔与铜片档案",
+    "燧发枪纯银弹与“贤者之石”步枪",
+    "西夏开旗咒银牌与莲花黑棺",
+    "慕尼黑大学七人相框"
+  ],
+  "visual_anchor": "1900 慕尼黑大学校门前夏日八人勾肩合照 / 西夏白衣金锦男孩展开铁青骨翼",
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Split-atmosphere historical dark fantasy concept art: left, warm sepia-gold 1900 summer photograph outside Munich University ivy gates showing a diverse joyful band of young mixed-blood elites—an Indian woman in sunhat, cigar-smoking veteran, Menelik pulling Lu Shanyan's braid, African and Indian youths, young Anjou and handsome white-clad Friedrich laughing arm-in-arm; right, inside a dark wine cellar a pale Tangut boy in gold-brocade robes bursts out of a black lotus coffin unfolding massive iron-blue bone wings, 8k --ar 16:9 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Tragic 1900 battlefield wide shot in driving European rain: an elderly nobleman drives a four-horse carriage straight into a towering roaring dust-free tornado vortex around an assassin leader, while far across the muddy field a young Native American female sniper in soaked braids weeps silently behind her rifle scope unable to pull the trigger, heartbreaking historical dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "images": {
+    "directory": "characters/lionheart-1900-and-li-wuyue/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "1900慕尼黑大学初代狮心会合照与李雾月概念卡"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "荒野甘贝特驾马车撞风眼与“鬼”殉情分镜"
+      }
+    ]
+  }
+}
