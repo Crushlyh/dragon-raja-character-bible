@@ -1,0 +1,37 @@
+{
+  "scope": "ep02-angel-descent",
+  "locations": [
+    {
+      "id": "cinema-restroom",
+      "name": "老旧南方影院洗手间",
+      "mood_palette": ["微冷青绿", "惨白荧光", "暗瓷砖灰"],
+      "lighting": "老旧微闪的冷白荧光灯管、瓷砖反光、镜面轻薄水雾",
+      "prompt_anchor_en": "inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism",
+      "reference_image": "world/locations/images/cinema-restroom.png"
+    },
+    {
+      "id": "cinema-hall",
+      "name": "老旧影院小放映厅",
+      "mood_palette": ["昏暗酒红", "投影冷蓝", "天使圣白金"],
+      "lighting": "黑暗中只有正面放映机射出的尘埃光束，推门瞬间双开门外倾泻炽白金色体积光",
+      "prompt_anchor_en": "inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle",
+      "reference_image": "world/locations/images/cinema-hall.png"
+    },
+    {
+      "id": "elevated-highway-night",
+      "name": "南方小城夜色高架路",
+      "mood_palette": ["霓虹绯红", "暖青夜色", "流光金"],
+      "lighting": "雨后湿润柏油路面反射高架桥橙黄路灯与密集车流霓虹拖影",
+      "prompt_anchor_en": "modern elevated urban highway at night in a southern Chinese city, rain-slicked dark asphalt reflecting glowing amber streetlights and neon city skyline bokeh, streaking red and gold traffic light trails, Wong Kar-wai cinematic night speed aesthetic",
+      "reference_image": "world/locations/images/elevated-highway-night.png"
+    },
+    {
+      "id": "pharmacy-street-night",
+      "name": "24小时药店孤灯空街",
+      "mood_palette": ["冷清夜青", "药店绿白微光", "路灯暖橘"],
+      "lighting": "整条无人的小巷仅有一家 24 小时药店灯箱透出绿白灯光，远端路灯晕开孤寂光圈",
+      "prompt_anchor_en": "empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude",
+      "reference_image": "world/locations/images/pharmacy-street-night.png"
+    }
+  ]
+}

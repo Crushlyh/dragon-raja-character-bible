@@ -1,0 +1,94 @@
+{
+  "project": "Dragon Raja Motion Comic Season 1",
+  "scope": "Pilot EP02 (and reusable Season 1 anchors)",
+  "characters": [
+    {
+      "character_slug": "lu-mingfei",
+      "name": "路明非",
+      "role_type": "main",
+      "voice_profile_zh": "18岁略带沙哑的懒散少年吐槽音；日常碎快自嘲，心碎与接电话瞬间转为极低克制气声",
+      "emotion_modes": ["self_deprecating_comic", "humiliated_numb", "quiet_vulnerable", "resolving_calm"],
+      "tts_guidance_en": "18-year-old slender Chinese male voice, slightly raspy and lazy everyday tone, fast self-mocking delivery for inner monologue, dropping into hushed restrained breathy calm during heartbreak and phone authorization"
+    },
+    {
+      "character_slug": "chen-motong-nono",
+      "name": "陈墨瞳（诺诺）",
+      "role_type": "main",
+      "voice_profile_zh": "20岁清亮御姐声线带锋利戏谑感；推门喊“李嘉图”冰冽清晰，路边跳格子时陡然柔和孤单",
+      "emotion_modes": ["icy_commanding", "playful_teasing", "cool_butler_polite", "soft_lonely"],
+      "tts_guidance_en": "20-year-old bright crisp young woman voice, sharp teasing arrogance with playful cadence, commanding icy clarity when entering the theater, shifting unexpectedly gentle and faintly lonely while playing hopscotch"
+    },
+    {
+      "character_slug": "chen-wenwen",
+      "name": "陈雯雯",
+      "role_type": "supporting",
+      "voice_profile_zh": "轻柔细软、带文艺距离感的少女音；答应表白时如蚊鸣般羞怯轻声",
+      "emotion_modes": ["gentle_literary", "shy_whisper"],
+      "tts_guidance_en": "Soft delicate Chinese high school girl voice, breathy gentle cadence with polite distance, dropping to a shy faint whisper during the confession response"
+    },
+    {
+      "character_slug": "zhao-menghua",
+      "name": "赵孟华",
+      "role_type": "supporting",
+      "voice_profile_zh": "饱满阳光、极具舞台表演感的高中男神音，私下暗藏居高临下的得意",
+      "emotion_modes": ["stage_charismatic", "smug_casual"],
+      "tts_guidance_en": "Polished confident Chinese high school male voice, charismatic public-speaking projection on stage, subtle smug condescension in private"
+    },
+    {
+      "character_slug": "su-xiaoqiang",
+      "name": "苏晓樯（小天女）",
+      "role_type": "supporting",
+      "voice_profile_zh": "清脆泼辣、傲娇直爽的千金少女音，破防逃离时爆发真性情痛哭哽咽",
+      "emotion_modes": ["brash_mocking", "heartbroken_sobbing"],
+      "tts_guidance_en": "Crisp spirited tsundere Chinese high school girl voice, sharp loud teasing tone shifting to genuine raw sobbing when running out"
+    },
+    {
+      "character_slug": "guderian",
+      "name": "古德里安教授",
+      "role_type": "supporting",
+      "voice_profile_zh": "热情浑厚、语速急切甚至略显滑稽的欧式老教授音，喜出望外且极度紧张",
+      "emotion_modes": ["eager_eccentric", "overjoyed_urgent"],
+      "tts_guidance_en": "Warm resonant eccentric older European professor voice, hurried enthusiastic cadence overflowing with nervous relief and joy over the phone"
+    },
+    {
+      "character_slug": "eva-norma",
+      "name": "诺玛（EVA 表层人格）",
+      "role_type": "main_system",
+      "voice_profile_zh": "绝对清越、标准冷静、带轻微电子滤波混响的礼宾级超级 AI 女声",
+      "emotion_modes": ["calm_concierge_ai"],
+      "tts_guidance_en": "Crystal-clear, calm, emotionless high-tech concierge female AI voice with subtle sterile electronic reverb for voiceprint authorization"
+    },
+    {
+      "character_slug": "projectionist-uncle",
+      "name": "放映员大叔（功能角色）",
+      "role_type": "minor_ep02",
+      "voice_profile_zh": "接地气、豪爽自信又带点粗犷江湖气的中年大叔音",
+      "emotion_modes": ["boastful_casual"],
+      "tts_guidance_en": "Earthy boastful middle-aged Chinese projectionist voice, relaxed confident swagger"
+    },
+    {
+      "character_slug": "xu-yanyan",
+      "name": "徐岩岩（功能角色）",
+      "role_type": "minor_ep02",
+      "voice_profile_zh": "憨直、无辜、略带圆润懒散感的胖男生声线",
+      "emotion_modes": ["innocent_matter_of_fact", "panicked_whisper"],
+      "tts_guidance_en": "Chubby cheerful teenage boy voice, innocent matter-of-fact tone and hurried stage whisper"
+    },
+    {
+      "character_slug": "classmate-boys",
+      "name": "文学社与赵孟华兄弟团（群杂）",
+      "role_type": "crowd_ep02",
+      "voice_profile_zh": "起哄欢呼、嬉笑嘲弄的青春期男生群声",
+      "emotion_modes": ["mocking_laughter", "cheering_crowd"],
+      "tts_guidance_en": "Teenage classmates crowd chatter, mocking laughter, impatient shouting, and enthusiastic cheering"
+    },
+    {
+      "character_slug": "carrier-voice",
+      "name": "运营商停机语音提示（功能角色）",
+      "role_type": "system_ep02",
+      "voice_profile_zh": "标准机械电话客服提示音，带电话听筒窄带滤波音效",
+      "emotion_modes": ["telecom_automated"],
+      "tts_guidance_en": "Standard automated Chinese telecom female recording with narrowband phone receiver EQ: 对不起，您呼叫的用户已停机"
+    }
+  ]
+}

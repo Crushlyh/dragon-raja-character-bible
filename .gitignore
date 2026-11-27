@@ -12,3 +12,7 @@ output/
 generated_images/
 *.tmp
 *.bak
+
+# Python cache
+__pycache__/
+*.pyc

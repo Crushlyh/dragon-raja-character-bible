@@ -7,28 +7,49 @@
 ```text
 dragon-raja-character-bible/
 ├── README.md                              # 项目总览、架构说明与角色导航
-├── .gitignore                             # Git 忽略规则（支持追踪角色图片形象）
-├── source/                                # 原文归档
+├── .gitignore                             # Git 忽略规则（支持追踪角色与剧集资产）
+├── source/                                # 原文归档与清洗分幕底本
 │   ├── README.md                          # 原文版本、章节与编码说明
-│   └── dragon-raja-original.txt           # 《龙族》小说原文（UTF-8 无损转换）
-├── docs/                                  # 全局世界观与总纲
-│   └── 01-character-bible-overview.md     # 全书底层母题与全员总设定集（链接至各角色目录）
+│   ├── dragon-raja-original.txt           # 《龙族》小说原文（只读归档）
+│   └── chapters/                          # 清洗水印并按幕切分后的纯净底本（含缺幕占位）
+├── docs/                                  # 全局世界观、总纲与漫剧制作规划
+│   ├── 01-character-bible-overview.md     # 全书底层母题与全员总设定集（链接至各角色目录）
+│   └── 02-motion-comic-master-plan.md     # 16:9 电影感漫剧工业化制作总规划（4 单元 18 集）
 ├── prompts/                               # 全局画风与汇总提示词库
 │   ├── style-guide.md                     # 全局统一画风与色彩锚点规范
 │   └── characters-prompts.json            # 全 26 个角色结构化提示词总表（适配 MJ / Flux / SD）
+├── world/                                 # 跨集复用的场景卡、道具卡与 VFX 特效规范
+│   ├── locations/                         # 复用场景锚点与参考图目录
+│   ├── props/                             # 关键道具锚点与参考图目录
+│   └── vfx/                               # 特效与转场视觉规范
+├── episodes/                              # 按集拆分的漫剧制片工作区
+│   ├── README.md                          # 第一季 18 集分集状态总控表
+│   ├── voice-casting.json                 # 角色配音音色与情感锚点基准表
+│   └── ep02-angel-descent/                # 先导试播集 Pilot：EP02《天使降临》（40镜 / 263s）
+├── pipelines/                             # 自动化清洗、分镜编排与校验脚本
+│   ├── clean_source.py                    # 原文清洗与按幕切分
+│   ├── build_shot_prompts.py              # 自动拼装单集分镜 Prompt 与审阅表
+│   └── validate_episode.py                # 单集结构、引用、I2V 占比与就绪率校验
 ├── templates/                             # 新增角色标准模板
 │   └── character-template/                # 可直接复制扩展新角色的脚手架
 └── characters/                            # 按角色拆分的独立资产目录（共 26 个）
     ├── README.md                          # 全角色目录总索引表
     └── <character-slug>/                  # 单个角色目录结构
         ├── README.md                      # 角色概览卡片（阵营 / 色板 / 意象 / 快捷导航）
-        ├── bio.md                         # 基础档案、能力装备、性格对照剧本小传与人物关系
+        ├── bio.md                         # 基础档案、能力装备、性格对照剧本小传与配音锚点
         ├── visual.md                      # 视觉锚点、AI 立绘人设卡与高光电影分镜提示词
         ├── prompts.json                   # 单角色结构化 AI 绘图提示词
         └── images/                        # 角色图片形象资产目录（定妆立绘 / 三视图 / 分镜）
             ├── .gitkeep
             └── README.md                  # 该角色图片资产规划清单与命名规范
 ```
+
+## 漫剧制作进度（16:9 电影感中视频）
+
+* **总规划方案**：[docs/02-motion-comic-master-plan.md](docs/02-motion-comic-master-plan.md)（`16:9` 主画幅 + 高光 `21:9` 遮幅，`80% 2.5D + 20% I2V`，第一季共 4 单元 18 集）
+* **分集总控与配音表**：[episodes/README.md](episodes/README.md) ｜ [episodes/voice-casting.json](episodes/voice-casting.json)
+* **先导试播集（Pilot）**：[episodes/ep02-angel-descent/README.md](episodes/ep02-angel-descent/README.md) — **EP02《天使降临》**（40 镜 / 8 镜 I2V / 263 秒完整台本与分镜包已就绪，[查看完整分镜表](episodes/ep02-angel-descent/storyboard.md)）
+* **复用场景道具与特效**：[world/README.md](world/README.md) ｜ [pipelines/README.md](pipelines/README.md)
 
 ## 核心人物关系图谱
 

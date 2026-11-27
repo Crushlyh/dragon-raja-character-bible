@@ -1,0 +1,40 @@
+{
+  "scope": "ep02-angel-descent",
+  "props": [
+    {
+      "id": "paper-bag-dandelions",
+      "name": "牛皮纸袋里的河边蒲公英",
+      "owner_slug": "lu-mingfei",
+      "prompt_anchor_en": "crumpled brown kraft paper bag holding a messy crushed bouquet of wild white puffball dandelions with bent green stems, pathetic yet tender homemade gift",
+      "reference_image": "world/props/images/paper-bag-dandelions.png"
+    },
+    {
+      "id": "fake-chunghwa-cigarettes",
+      "name": "软包假中华香烟",
+      "owner_slug": "lu-mingfei",
+      "prompt_anchor_en": "classic red-and-gold soft pack Chinese cigarette box slightly crushed in hand, subtle cheap street-stall counterfeit print sheen",
+      "reference_image": "world/props/images/fake-chunghwa-cigarettes.png"
+    },
+    {
+      "id": "suits-comparison",
+      "name": "两套黑西装对照（韩版廉价西装 vs 高定西装与口袋方巾）",
+      "owner_slug": "lu-mingfei",
+      "prompt_anchor_en": "either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square",
+      "reference_image": "world/props/images/suits-comparison.png"
+    },
+    {
+      "id": "ferrari-599-gtb",
+      "name": "火焰红法拉利 599 GTB Fiorano",
+      "owner_slug": "chen-motong-nono",
+      "prompt_anchor_en": "sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain",
+      "reference_image": "world/props/images/ferrari-599-gtb.png"
+    },
+    {
+      "id": "cassell-voiceprint-phone",
+      "name": "卡塞尔学院专用手机（诺玛声纹界面）",
+      "owner_slug": "lu-mingfei",
+      "prompt_anchor_en": "sleek dark metallic smartphone screen glowing with futuristic cyan-blue voiceprint waveform graphics and subtle silver World Tree emblem watermark",
+      "reference_image": "world/props/images/cassell-voiceprint-phone.png"
+    }
+  ]
+}

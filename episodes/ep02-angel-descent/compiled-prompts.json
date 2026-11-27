@@ -1,0 +1,1122 @@
+{
+  "episode_id": "ep02-angel-descent",
+  "title": "EP02 · 天使降临",
+  "target_aspect_ratio": "16:9",
+  "total_shots": 40,
+  "i2v_count": 8,
+  "estimated_duration_sec": 263,
+  "shots": [
+    {
+      "shot_id": "S01",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:00",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "近景",
+      "camera_move": "缓推",
+      "location_id": "cinema-restroom",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "路明非（旁白）：生命中最重要的这个傍晚，我在影院洗手间里听见自己的心怦怦乱跳。",
+      "sfx": "老旧日光灯电流微响，急促心跳声",
+      "bgm_mood": "轻快略带滑稽感的木吉他前奏",
+      "visual_description_zh": "路明非戴着深紫色胶框眼镜站在影院洗手间镜前，反复整理衣领并对镜练习表情，神情既紧张又带着几分装腔作势。",
+      "image_prompt_en": "An 18-year-old slender Chinese boy wearing dark purple plastic-rimmed glasses standing in front of a water-spotted mirror, practicing an awkward fierce smirk while straightening his collar, tense yet comical",
+      "motion_prompt_en": "Slow push-in toward mirror reflection, subtle fluorescent flicker and chest breathing motion",
+      "final_image_prompt": "An 18-year-old slender Chinese boy wearing dark purple plastic-rimmed glasses standing in front of a water-spotted mirror, practicing an awkward fierce smirk while straightening his collar, tense yet comical, Setting: inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S02",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:06",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "特写叠化",
+      "camera_move": "微俯摇",
+      "location_id": "cinema-restroom",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-wenwen"
+      ],
+      "prop_ids": [
+        "paper-bag-dandelions"
+      ],
+      "dialogue_or_vo": "路明非（旁白）：花没问题，下午去河边采的蒲公英，不用那个小巫婆再教我。",
+      "sfx": "牛皮纸袋揉搓沙沙声",
+      "bgm_mood": "轻柔怀旧单音点缀",
+      "visual_description_zh": "洗手台边放着一只皱巴巴的牛皮纸袋，里面露出一束揉得歪斜的白色蒲公英；画面角落柔焦叠现午后河边白裙陈雯雯满怀蒲公英的记忆片段。",
+      "image_prompt_en": "Close-up of a crumpled brown kraft paper bag resting on a wet porcelain sink holding crushed wild white dandelions, with a soft dreamy translucent memory overlay of a pure-white-dressed Chinese girl smiling by a sunlit river holding dandelions",
+      "motion_prompt_en": "Gentle parallax pan across dandelions with fading warm sunlit memory overlay",
+      "final_image_prompt": "Close-up of a crumpled brown kraft paper bag resting on a wet porcelain sink holding crushed wild white dandelions, with a soft dreamy translucent memory overlay of a pure-white-dressed Chinese girl smiling by a sunlit river holding dandelions, Setting: inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Chen Wenwen (delicate pale Chinese high school girl, straight long black hair, pure white cotton dress), Props: crumpled brown kraft paper bag holding a messy crushed bouquet of wild white puffball dandelions with bent green stems, pathetic yet tender homemade gift, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-wenwen/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S03",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:12",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中近景闪回",
+      "camera_move": "快切横摇",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "fake-chunghwa-cigarettes"
+      ],
+      "dialogue_or_vo": "放映员大叔：放心！放映厅就是咱的地儿，片头给你切进去！",
+      "sfx": "清脆打响指声",
+      "bgm_mood": "俏皮市井喜剧节奏",
+      "visual_description_zh": "快速闪回：路明非贼笑着把一包红色软包中华香烟塞给戴棒球帽的粗犷放映员大叔，大叔一脸江湖豪气地打了个响指。",
+      "image_prompt_en": "Flashback illustration of a cheeky Chinese teenage boy secretly slipping a red soft pack of Chinese cigarettes to a rugged middle-aged projectionist wearing a baseball cap in a dim projector booth, the projectionist snapping his fingers boastfully",
+      "motion_prompt_en": "Snappy comic cut zoom-in on the cigarette pack and finger snap",
+      "final_image_prompt": "Flashback illustration of a cheeky Chinese teenage boy secretly slipping a red soft pack of Chinese cigarettes to a rugged middle-aged projectionist wearing a baseball cap in a dim projector booth, the projectionist snapping his fingers boastfully, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: classic red-and-gold soft pack Chinese cigarette box slightly crushed in hand, subtle cheap street-stall counterfeit print sheen, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S04",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:18",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "特写",
+      "camera_move": "急推",
+      "location_id": "cinema-restroom",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "路明非：闭嘴！我喜欢陈雯雯三年了！别是三年又三年，我可不想当一辈子好人！",
+      "sfx": "水龙头滴水回声",
+      "bgm_mood": "搞笑热血鼓点戛然而止",
+      "visual_description_zh": "路明非对着洗手间镜子故意挤出《无间道》硬汉般的狰狞表情，眼神却透着掩饰不住的傻气与中二。",
+      "image_prompt_en": "Dramatic close-up of the teenage boy grimacing fiercely into the restroom mirror trying to act like a tough Hong Kong movie gangster, yet looking hilariously awkward and naive under flickering fluorescent light",
+      "motion_prompt_en": "Quick comedic push-in on mirror reflection, slight lip-sync mouth motion",
+      "final_image_prompt": "Dramatic close-up of the teenage boy grimacing fiercely into the restroom mirror trying to act like a tough Hong Kong movie gangster, yet looking hilariously awkward and naive under flickering fluorescent light, Setting: inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S05",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:25",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中景",
+      "camera_move": "左摇",
+      "location_id": "cinema-restroom",
+      "character_ids": [
+        "lu-mingfei",
+        "zhao-menghua"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "赵孟华：路明非你在干什么？给你衣服，陈雯雯说致辞的时候正式一点。",
+      "sfx": "木门推开吱呀声，提袋塑料摩擦声",
+      "bgm_mood": "轻缓试探弦乐",
+      "visual_description_zh": "阳光挺拔的赵孟华推门走入洗手间，眼神礼貌中带一丝玩味，将一只黑色西装提袋递给扭头装滑稽的路明非。",
+      "image_prompt_en": "Medium shot inside the restroom as a handsome polished Chinese top student walks through the doorway smiling politely with subtle amusement, handing a black garment bag to the startled boy by the sink",
+      "motion_prompt_en": "Gentle camera pan from doorway to garment bag exchange",
+      "final_image_prompt": "Medium shot inside the restroom as a handsome polished Chinese top student walks through the doorway smiling politely with subtle amusement, handing a black garment bag to the startled boy by the sink, Setting: inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Zhao Menghua (confident handsome Chinese high school boy in tailored suit), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/zhao-menghua/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S06",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:31",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中近景",
+      "camera_move": "缓升",
+      "location_id": "cinema-restroom",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "路明非（OS）：两粒扣黑西装……正好合身？难道陈雯雯知道我想要这一套？",
+      "sfx": "衣物抖开声，轻快铃音",
+      "bgm_mood": "梦幻暖调弦乐",
+      "visual_description_zh": "路明非捧出合身的韩版两粒扣黑西装、白衬衫和窄领带，眼睛瞬间亮起，整个人仿佛被巨大幸福砸晕。",
+      "image_prompt_en": "Medium close-up of the teenage boy holding up a slim two-button Korean-style black suit jacket and crisp white shirt in awe, eyes sparkling with overwhelming naive happiness and disbelief",
+      "motion_prompt_en": "Slow upward camera drift with soft warm bloom glow around the suit",
+      "final_image_prompt": "Medium close-up of the teenage boy holding up a slim two-button Korean-style black suit jacket and crisp white shirt in awe, eyes sparkling with overwhelming naive happiness and disbelief, Setting: inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S07",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:37",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "近景",
+      "camera_move": "微推",
+      "location_id": "cinema-restroom",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
+      "dialogue_or_vo": "运营商语音：对不起，您呼叫的用户已停机。｜路明非（OS）：我的另一个选择，真的消失了。",
+      "sfx": "按键嘟嘟声，冷冰冰停机提示音",
+      "bgm_mood": "音乐短暂抽空，只余水滴与微凉钢琴",
+      "visual_description_zh": "路明非独自站在隔间暗角将手机贴在耳边，听着电话里传来的冰冷停机提示，脸上的喜悦一寸寸冷却、慢慢合上手机。",
+      "image_prompt_en": "Close shot of the boy standing in a dimly lit corner holding a dark phone to his ear, his excited smile fading into quiet emptiness as the harsh automated message plays, cold teal fluorescent shadows across his face",
+      "motion_prompt_en": "Slow push-in as his hand slowly lowers and closes the phone",
+      "final_image_prompt": "Close shot of the boy standing in a dimly lit corner holding a dark phone to his ear, his excited smile fading into quiet emptiness as the harsh automated message plays, cold teal fluorescent shadows across his face, Setting: inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: sleek dark metallic smartphone screen glowing with futuristic cyan-blue voiceprint waveform graphics and subtle silver World Tree emblem watermark, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S08",
+      "scene": "第一场：洗手间排练与“停机”幻想",
+      "time_start": "00:44",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "背影中景",
+      "camera_move": "跟拍向前",
+      "location_id": "cinema-restroom",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "suits-comparison",
+        "paper-bag-dandelions"
+      ],
+      "dialogue_or_vo": "路明非（OS）：没关系，今天过后，就是我和陈雯雯的幸福生活了。",
+      "sfx": "皮鞋踏在走廊地板声",
+      "bgm_mood": "重新响起略显单薄的鼓舞轻音乐",
+      "visual_description_zh": "换上黑西装的路明非重新扬起笑脸，怀揣牛皮纸袋，从洗手间背影昂然走向前方亮着微光的放映厅门。",
+      "image_prompt_en": "Rear medium tracking shot of the slim boy now wearing the black Korean suit and narrow tie, carrying the crumpled brown paper bag, walking purposefully out of the restroom corridor toward the dim double doors of the auditorium",
+      "motion_prompt_en": "Forward tracking motion following his back toward the doorway",
+      "final_image_prompt": "Rear medium tracking shot of the slim boy now wearing the black Korean suit and narrow tie, carrying the crumpled brown paper bag, walking purposefully out of the restroom corridor toward the dim double doors of the auditorium, Setting: inside an old 2000s southern Chinese movie theater restroom, slightly damp teal-grey ceramic tile walls, flickering cool-white overhead fluorescent light, water-spotted mirror above a worn porcelain sink, melancholic Wong Kar-wai tinted urban realism, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square; crumpled brown kraft paper bag holding a messy crushed bouquet of wild white puffball dandelions with bent green stems, pathetic yet tender homemade gift, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S09",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "00:50",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "全景",
+      "camera_move": "横摇",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "su-xiaoqiang"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "苏晓樯：哈哈哈哈！你们看猴子穿西装！｜徐岩岩：我们不致辞，我们当群众演员有工资拿！",
+      "sfx": "爆米花嚼声与一阵哄堂嘲笑",
+      "bgm_mood": "闹哄哄的青春校园喧哗声",
+      "visual_description_zh": "昏暗放映厅内，捧着可乐的苏晓樯笑得前仰后合，周围同学哄笑；不远处两名同样穿黑西装的圆胖孪生兄弟像两颗篮球般呆立着，路明非脸涨得通红。",
+      "image_prompt_en": "Wide shot inside the dim red-seated movie auditorium where a proud glamorous Chinese girl laughs mockingly pointing at Lu Mingfei, surrounded by laughing classmates holding popcorn, while two identical chubby twin boys stand nearby in the exact same black suits",
+      "motion_prompt_en": "Horizontal pan from laughing classmates across the twin boys to embarrassed Lu Mingfei",
+      "final_image_prompt": "Wide shot inside the dim red-seated movie auditorium where a proud glamorous Chinese girl laughs mockingly pointing at Lu Mingfei, surrounded by laughing classmates holding popcorn, while two identical chubby twin boys stand nearby in the exact same black suits, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Su Xiaoqiang (glamorous proud Chinese high school heiress in chic designer clothes), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/su-xiaoqiang/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S10",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "00:56",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中景",
+      "camera_move": "俯摇对焦",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "赵孟华：一会儿就踩这张白纸上致辞，别挡着屏幕中央啊。",
+      "sfx": "脚步踩上木台吱嘎声",
+      "bgm_mood": "紧张心跳低频渐强",
+      "visual_description_zh": "赵孟华手指着巨大银幕正前方的白复印纸，台下陈雯雯似乎惊讶地抬头望了一眼穿西装的路明非；路明非深呼吸跳上舞台踩上白纸。",
+      "image_prompt_en": "Medium shot on the theater stage as Zhao Menghua points to a single white A4 sheet taped to the wooden floor in front of the projection screen; in the dim seats, Chen Wenwen glances up in mild surprise as Lu Mingfei steps nervously onto the paper marker",
+      "motion_prompt_en": "Subtle tilt-down onto the white paper marker on the dark stage floor",
+      "final_image_prompt": "Medium shot on the theater stage as Zhao Menghua points to a single white A4 sheet taped to the wooden floor in front of the projection screen; in the dim seats, Chen Wenwen glances up in mild surprise as Lu Mingfei steps nervously onto the paper marker, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Zhao Menghua (confident handsome Chinese high school boy in tailored suit); Chen Wenwen (delicate pale Chinese high school girl, straight long black hair, pure white cotton dress), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/zhao-menghua/images/portrait-main.png",
+        "characters/chen-wenwen/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S11",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "01:02",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "I2V",
+      "camera_shot": "特写仰拍",
+      "camera_move": "光束冲击震颤",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "路明非（OS）：该死！怎么不是顶上聚光灯，也没有音乐？！",
+      "sfx": "啪嗒熄灯巨响，放映机轰鸣声，台下起哄嘘声",
+      "bgm_mood": "音乐骤然断电切断",
+      "visual_description_zh": "厅内所有顶灯骤熄，正面放映机陡然射出一束刺目冷白光柱迎面轰在路明非脸上，他本能抬起手臂遮挡强光，灰尘在光线里狂乱飞舞。",
+      "image_prompt_en": "Dramatic close-up inside pitch-black theater as a blinding cold white projector beam blasts directly into Lu Mingfei's face from the front, forcing him to raise his arm to shield his eyes amidst swirling illuminated dust motes",
+      "motion_prompt_en": "Sudden harsh projector beam flare erupting across screen, intense dust turbulence and blinking reaction of the boy raising his arm",
+      "final_image_prompt": "Dramatic close-up inside pitch-black theater as a blinding cold white projector beam blasts directly into Lu Mingfei's face from the front, forcing him to raise his arm to shield his eyes amidst swirling illuminated dust motes, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S12",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "01:08",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "大远景拉远",
+      "camera_move": "急速拉远",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "徐岩岩：站回来！缺你一字母不成句！｜路明非（OS）：两个胖子是 o，我是那个小写的 i……最风骚的小写 i。",
+      "sfx": "台下哄笑与呼喊声",
+      "bgm_mood": "冰冷空洞的低频耳鸣与单音钢琴",
+      "visual_description_zh": "镜头从银幕急退揭示全景：巨大银幕投影着“陈雯雯，lve，yu！”，徐氏双胞胎胖子木然充当两个“o”，而黑西装的路明非站在白纸上刚好补齐“i love you”中最卑微的小写“i”。",
+      "image_prompt_en": "Wide revealing shot from the back of the auditorium showing the giant projection screen reading 陈雯雯，lve，yu! while two chubby black-suited twins act as human letter o's and lonely slim Lu Mingfei stands on the white floor spot completing the lowercase letter i in i love you",
+      "motion_prompt_en": "Rapid dolly-out revealing the cruel human-letter prank across the entire glowing screen",
+      "final_image_prompt": "Wide revealing shot from the back of the auditorium showing the giant projection screen reading 陈雯雯，lve，yu! while two chubby black-suited twins act as human letter o's and lonely slim Lu Mingfei stands on the white floor spot completing the lowercase letter i in i love you, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S13",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "01:15",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中景双人",
+      "camera_move": "聚焦切换",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "赵孟华：我喜欢一个人三年，总要赌一把！｜陈雯雯（蚊鸣般）：……我也喜欢赵孟华的。",
+      "sfx": "聚光灯开启啪声，男生起哄欢呼",
+      "bgm_mood": "刺耳的青春热血讽刺弦乐",
+      "visual_description_zh": "一束炽热追光打在舞台中央：赵孟华手捧巨束深红玫瑰自信单膝表白，纯白连衣裙的陈雯雯双颊绯红、眼里闪着露水般欢喜轻声答应，周围兄弟拍掌叫好。",
+      "image_prompt_en": "Medium spotlight shot on stage center: handsome Zhao Menghua in a sharp suit holds a giant bouquet of deep red roses proposing boldly as delicate white-dressed Chen Wenwen blushes sweetly with shining joyful eyes amidst cheering classmates",
+      "motion_prompt_en": "Soft golden spotlight bloom expanding around Zhao Menghua and Chen Wenwen while background fades",
+      "final_image_prompt": "Medium spotlight shot on stage center: handsome Zhao Menghua in a sharp suit holds a giant bouquet of deep red roses proposing boldly as delicate white-dressed Chen Wenwen blushes sweetly with shining joyful eyes amidst cheering classmates, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Zhao Menghua (confident handsome Chinese high school boy in tailored suit); Chen Wenwen (delicate pale Chinese high school girl, straight long black hair, pure white cotton dress), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/zhao-menghua/images/portrait-main.png",
+        "characters/chen-wenwen/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S14",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "01:22",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "I2V",
+      "camera_shot": "中景动态",
+      "camera_move": "焦外穿梭",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "su-xiaoqiang",
+        "lu-mingfei"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "苏晓樯（痛哭）：哇……！｜路明非（OS）：只有我和苏晓樯，被蒙在鼓里。",
+      "sfx": "女生掩面痛哭冲出木门撞击声，众人欢呼",
+      "bgm_mood": "冰冷空寂大提琴长音覆盖喧嚣",
+      "visual_description_zh": "人群狂欢的边缘，骄傲的小天女苏晓樯“哇”地崩溃捂脸哭着冲出过道；另一侧站在白纸上的路明非纹丝不动，死死低着头，整个人彻底石化。",
+      "image_prompt_en": "Dynamic emotional medium shot in the shadowy aisle: proud heiress Su Xiaoqiang bursts into tears covering her face and runs rapidly toward the exit, while in the background corner Lu Mingfei remains frozen like stone with head bowed as the lowercase letter i",
+      "motion_prompt_en": "Su Xiaoqiang sobbing and running swiftly past static frozen Lu Mingfei in slow-motion contrast",
+      "final_image_prompt": "Dynamic emotional medium shot in the shadowy aisle: proud heiress Su Xiaoqiang bursts into tears covering her face and runs rapidly toward the exit, while in the background corner Lu Mingfei remains frozen like stone with head bowed as the lowercase letter i, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Su Xiaoqiang (glamorous proud Chinese high school heiress in chic designer clothes); Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/su-xiaoqiang/images/portrait-main.png",
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S15",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "01:29",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "特写切中景",
+      "camera_move": "荒诞切镜",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "fake-chunghwa-cigarettes"
+      ],
+      "dialogue_or_vo": "路明非（OS）：连揪住他衣领的力气都没有了……",
+      "sfx": "甜美复古爱情电影音乐轰然大作，打火机咔哒声",
+      "bgm_mood": "极具讽刺反差的甜美复古浪漫管弦乐",
+      "visual_description_zh": "大银幕忽然放出原创致敬小动画（两只风格化小机器人携星光冲破云层）；侧门探出叼着假中华的放映员大叔，仰头四十五度得意竖起大拇指邀功。",
+      "image_prompt_en": "Darkly comedic shot: the theater screen behind projects a glowing stylized original tribute animation of two cute tiny robots soaring hand-in-hand through starry clouds, while at the side door the middle-aged projectionist clenches a fake Chunghwa cigarette and gives a proud 45-degree-chin-up thumbs up",
+      "motion_prompt_en": "Gentle animated shimmer on background screen and comic zoom onto the proud projectionist",
+      "final_image_prompt": "Darkly comedic shot: the theater screen behind projects a glowing stylized original tribute animation of two cute tiny robots soaring hand-in-hand through starry clouds, while at the side door the middle-aged projectionist clenches a fake Chunghwa cigarette and gives a proud 45-degree-chin-up thumbs up, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: classic red-and-gold soft pack Chinese cigarette box slightly crushed in hand, subtle cheap street-stall counterfeit print sheen, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S16",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "01:36",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中近景",
+      "camera_move": "缓慢下移",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "路明非（OS）：反正没人看那句话了，我缩成个小写 e 也没关系吧……",
+      "sfx": "甜美配乐渐渐失真拉远",
+      "bgm_mood": "甜美配乐与失落低频混响交织",
+      "visual_description_zh": "在台上相拥的赵陈与浪漫小机器人映照下，路明非贴着发亮的白银幕无力滑坐蹲下，蜷缩成卑微的小写“e”，随即悄悄起身走向出口。",
+      "image_prompt_en": "Poignant medium shot as Lu Mingfei slides down slowly against the glowing screen edge, crouching hunched like a tiny lowercase letter e beneath the romantic starry screen glow while everyone crowds around the stage couple",
+      "motion_prompt_en": "Slow vertical camera drop following him crouching down in deep blue shadow",
+      "final_image_prompt": "Poignant medium shot as Lu Mingfei slides down slowly against the glowing screen edge, crouching hunched like a tiny lowercase letter e beneath the romantic starry screen glow while everyone crowds around the stage couple, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S17",
+      "scene": "第二场：最蔫巴的小写“i”",
+      "time_start": "01:43",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中景过肩",
+      "camera_move": "微推",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "zhao-menghua"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "赵孟华兄弟：字母别跑，群众演员都有红包！｜路明非：哦……",
+      "sfx": "哄笑喊声",
+      "bgm_mood": "万籁俱寂前的低沉预兆",
+      "visual_description_zh": "走到过道边的路明非被喊住回头，台上赵孟华眯着眼对他比了个得意的鬼脸；路明非习惯性地耷拉肩膀“哦”了一声，认命转身往回走。",
+      "image_prompt_en": "Over-the-shoulder shot from behind Lu Mingfei near the rear aisle looking back at stage: Zhao Menghua squints and pulls a smug mocking face at him; defeated, Lu Mingfei slumps his shoulders and turns back obediently",
+      "motion_prompt_en": "Slow tense push-in as Lu Mingfei turns his head back toward the dark rear doors",
+      "final_image_prompt": "Over-the-shoulder shot from behind Lu Mingfei near the rear aisle looking back at stage: Zhao Menghua squints and pulls a smug mocking face at him; defeated, Lu Mingfei slumps his shoulders and turns back obediently, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Zhao Menghua (confident handsome Chinese high school boy in tailored suit), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/zhao-menghua/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S18",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "01:50",
+      "duration_sec": 7,
+      "aspect_ratio": "21:9",
+      "motion_mode": "I2V",
+      "camera_shot": "大远景低机位仰拍",
+      "camera_move": "极速推近破门",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
+      "dialogue_or_vo": "路明非（旁白）：人一生里总有几次看见天使之门洞开……在我最衰的那一刻，门终于开了。",
+      "sfx": "双开门轰然推开巨响，暴雨风声灌入",
+      "bgm_mood": "交响电音弦乐骤然爆发震撼全场",
+      "visual_description_zh": "21:9 电影遮幅压入！影院双开门从路明非背后轰然推开，刺目暖金白光如圣光倾泻过道，门外雨夜隐现火焰红法拉利轮廓，红发高挑的诺诺剪影逆光现身！",
+      "image_prompt_en": "Cinematic widescreen backlit entrance inside the dim movie theater: heavy double doors swing wide open behind Lu Mingfei, blinding golden-white volumetric god rays flooding the dark aisle, rain-slicked night outside revealing the glowing silhouette of a flame-red Ferrari 599 GTB and a tall wavy-haired woman stepping into the threshold",
+      "motion_prompt_en": "Doors burst open dynamically, blinding volumetric light beams flood forward with swirling dust motes, crimson hair swaying in rain wind",
+      "final_image_prompt": "Cinematic widescreen backlit entrance inside the dim movie theater: heavy double doors swing wide open behind Lu Mingfei, blinding golden-white volumetric god rays flooding the dark aisle, rain-slicked night outside revealing the glowing silhouette of a flame-red Ferrari 599 GTB and a tall wavy-haired woman stepping into the threshold, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S19",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "01:57",
+      "duration_sec": 7,
+      "aspect_ratio": "21:9",
+      "motion_mode": "I2V",
+      "camera_shot": "中近景仰拍",
+      "camera_move": "逆光缓步推进",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "诺诺：李嘉图，我们的时间不够了，还要继续参加活动吗？",
+      "sfx": "清脆凌厉的十厘米高跟鞋叩击地板声",
+      "bgm_mood": "华丽高傲的女王弦乐主旋律",
+      "visual_description_zh": "诺诺踩着十厘米紫金玛丽珍高跟鞋大步踏入！深紫套裙、月白真丝衬衣、黄金紫晶首饰、暗红卷发齐整如火，锋利如刀的目光扫过全厅。",
+      "image_prompt_en": "Dramatic widescreen low-angle shot of Nono striding powerfully down the theater aisle in a sharp tailored dark purple skirt suit, moon-white silk blouse, 10cm purple-gold Mary Jane heels, crystal-gold jewelry and sleek burgundy hair, fierce knife-like gaze silencing the room",
+      "motion_prompt_en": "Confident runway-like stride forward, wine-red hair catching golden rim light, sharp penetrating eye focus",
+      "final_image_prompt": "Dramatic widescreen low-angle shot of Nono striding powerfully down the theater aisle in a sharp tailored dark purple skirt suit, moon-white silk blouse, 10cm purple-gold Mary Jane heels, crystal-gold jewelry and sleek burgundy hair, fierce knife-like gaze silencing the room, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S20",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:04",
+      "duration_sec": 6,
+      "aspect_ratio": "21:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "全景",
+      "camera_move": "横摇定格",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono",
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "路明非：哦，我……",
+      "sfx": "全场骤然死寂，落针可闻",
+      "bgm_mood": "高贵悬念弦乐余韵",
+      "visual_description_zh": "舞台上的赵孟华、陈雯雯与台下全班同学在压迫感下彻底失声僵直；被光芒笼罩的路明非差点腿软，被诺诺单手稳稳托住站定。",
+      "image_prompt_en": "Wide dramatic shot showing the entire theater audience, Zhao Menghua and Chen Wenwen frozen in stunned silence under the blinding doorway glow as towering Nono casually steadies bewildered Lu Mingfei by his arm",
+      "motion_prompt_en": "Slow dramatic pan across stunned faces settling on Nono supporting Lu Mingfei",
+      "final_image_prompt": "Wide dramatic shot showing the entire theater audience, Zhao Menghua and Chen Wenwen frozen in stunned silence under the blinding doorway glow as towering Nono casually steadies bewildered Lu Mingfei by his arm, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels); Zhao Menghua (confident handsome Chinese high school boy in tailored suit); Chen Wenwen (delicate pale Chinese high school girl, straight long black hair, pure white cotton dress), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png",
+        "characters/zhao-menghua/images/portrait-main.png",
+        "characters/chen-wenwen/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S21",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:10",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中景",
+      "camera_move": "环绕微动",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "诺诺：表演用的衣服质量太差，换掉。这才是我们的李嘉图·M·路啊。",
+      "sfx": "衣物窸窣更换声，梳子理发轻响",
+      "bgm_mood": "优雅俏皮的贵族圆舞曲变奏",
+      "visual_description_zh": "两名妆容精致的女店员迅速上前替路明非换上剪裁考究的深色高定西装并塞好真丝口袋方巾；诺诺拿着小梳子，神情温柔又得意地亲手为他梳理黑发。",
+      "image_prompt_en": "Medium shot as two stylish boutique assistants swiftly dress Lu Mingfei in an immaculate luxury tailored black suit with a folded silk pocket square, while Nono stands right before him gently combing his messy hair with a small brush and a proud playful smile",
+      "motion_prompt_en": "Smooth subtle camera drift around Nono combing Lu Mingfei's hair",
+      "final_image_prompt": "Medium shot as two stylish boutique assistants swiftly dress Lu Mingfei in an immaculate luxury tailored black suit with a folded silk pocket square, while Nono stands right before him gently combing his messy hair with a small brush and a proud playful smile, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S22",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:17",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "双人特写",
+      "camera_move": "轻微手持晃动",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "诺诺：赵孟华存心整你诶，我用点美色就让小胖子全招了。你以为我对谁都像对你这么够兄弟？",
+      "sfx": "捏脸咯吱搞笑音效",
+      "bgm_mood": "俏皮灵动弦乐拨奏",
+      "visual_description_zh": "背对着同学们的角度里，诺诺得意地把路明非沮丧的脸捏成刚挨过揍的大雄，路明非苦着脸却心里发暖。",
+      "image_prompt_en": "Close-up of Nono playfully pinching both cheeks of Lu Mingfei's gloomy face into a comical squished expression while whispering smugly with sparkling eyes, his back turned toward the stunned audience behind",
+      "motion_prompt_en": "Playful micro-zoom and slight expressive bounce on cheek pinch",
+      "final_image_prompt": "Close-up of Nono playfully pinching both cheeks of Lu Mingfei's gloomy face into a comical squished expression while whispering smugly with sparkling eyes, his back turned toward the stunned audience behind, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S23",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:23",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中景",
+      "camera_move": "平摇",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono",
+        "zhao-menghua"
+      ],
+      "prop_ids": [
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "诺诺：李嘉图晚上还有活动，大家慢慢玩。｜（低声）：走啦！昂首挺胸！",
+      "sfx": "西式轻礼服摩擦声，干脆高跟鞋转身声",
+      "bgm_mood": "高傲推进节奏",
+      "visual_description_zh": "诺诺对着台上呆若木鸡的赵孟华等人优雅欠身，露出西方资深管家般无暇又冰冷的笑，随即暗中在路明非腰间狠捅一把催他昂首大步往外走。",
+      "image_prompt_en": "Medium shot as Nono offers a coldly immaculate Western butler-style bow toward the dumbfounded stage crowd, then subtly nudges bespoke-suited Lu Mingfei's waist so he marches tall and proud toward the exit",
+      "motion_prompt_en": "Smooth horizontal pan following them walking past the silenced crowd",
+      "final_image_prompt": "Medium shot as Nono offers a coldly immaculate Western butler-style bow toward the dumbfounded stage crowd, then subtly nudges bespoke-suited Lu Mingfei's waist so he marches tall and proud toward the exit, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels); Zhao Menghua (confident handsome Chinese high school boy in tailored suit), Props: either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png",
+        "characters/zhao-menghua/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S24",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:29",
+      "duration_sec": 6,
+      "aspect_ratio": "21:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "全景",
+      "camera_move": "缓推",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb",
+        "suits-comparison"
+      ],
+      "dialogue_or_vo": "路明非（OS）：火焰般的法拉利 599 GTB……杂志上说要五百万！",
+      "sfx": "雨滴砸在车漆与伞棚声，超跑车门解锁清脆电子音",
+      "bgm_mood": "引擎低吼预备，电音节拍爬升",
+      "visual_description_zh": "微雨夜色的影院大门台阶下，一辆湿亮如火焰的红色法拉利 599 GTB 静候灯影中；诺诺优雅替身穿高定西装的路明非拉开车门。",
+      "image_prompt_en": "Cinematic wide shot outside the rain-slicked movie theater entrance at night: a gleaming flame-red Ferrari 599 GTB Fiorano waits under warm porch lamps as Nono opens the passenger door with poised grace for Lu Mingfei in his tailored luxury suit",
+      "motion_prompt_en": "Slow push-in as rain streaks shimmer over the glossy red Ferrari hood",
+      "final_image_prompt": "Cinematic wide shot outside the rain-slicked movie theater entrance at night: a gleaming flame-red Ferrari 599 GTB Fiorano waits under warm porch lamps as Nono opens the passenger door with poised grace for Lu Mingfei in his tailored luxury suit, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain; either an affordable slim two-button Korean-style black suit with narrow black tie OR an immaculate bespoke Italian tailored charcoal-black luxury suit with folded crisp white silk pocket square, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S25",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:35",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中近景",
+      "camera_move": "过肩切换",
+      "location_id": "cinema-hall",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono",
+        "zhao-menghua",
+        "chen-wenwen"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
+      "dialogue_or_vo": "诺诺：都看着你呢！摆出“法拉利算什么，我家里除了布加迪就是迈巴赫”的表情！",
+      "sfx": "玻璃门推开杂沓脚步声",
+      "bgm_mood": "蓄势鼓点密集加快",
+      "visual_description_zh": "玻璃门内追出来的赵孟华、陈雯雯与同学们彻底看傻；车门边诺诺唇瓣翕动悄悄使坏提点，路明非僵硬地努力摆出“豪门少爷”冷漠脸。",
+      "image_prompt_en": "Medium over-the-shoulder shot from beside the open Ferrari door: classmates including Zhao Menghua and Chen Wenwen crowd behind the glass entrance staring in utter shock while Nono leans slightly whispering slyly to stiffly composed Lu Mingfei",
+      "motion_prompt_en": "Subtle rack focus from shocked background students to Nono's sly smirking lips",
+      "final_image_prompt": "Medium over-the-shoulder shot from beside the open Ferrari door: classmates including Zhao Menghua and Chen Wenwen crowd behind the glass entrance staring in utter shock while Nono leans slightly whispering slyly to stiffly composed Lu Mingfei, Setting: inside a dim nostalgic small Chinese movie theater auditorium with worn red velvet seats, a faded projection screen at the front with a single white A4 paper marker on the wooden stage floor, dusty cold projector beam cutting through the dark, heavy double entrance doors at the rear aisle, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels); Zhao Menghua (confident handsome Chinese high school boy in tailored suit); Chen Wenwen (delicate pale Chinese high school girl, straight long black hair, pure white cotton dress), Props: sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png",
+        "characters/zhao-menghua/images/portrait-main.png",
+        "characters/chen-wenwen/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S26",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:41",
+      "duration_sec": 7,
+      "aspect_ratio": "21:9",
+      "motion_mode": "I2V",
+      "camera_shot": "低角度追拍",
+      "camera_move": "疾速跟拍甩尾",
+      "location_id": "elevated-highway-night",
+      "character_ids": [
+        "chen-motong-nono",
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
+      "dialogue_or_vo": "",
+      "sfx": "V12 超跑引擎轰鸣炸裂，轮胎碾压积水嘶鸣",
+      "bgm_mood": "狂飙电音交响高潮爆发",
+      "visual_description_zh": "红色法拉利猛然轰鸣起步，轮胎溅起大片积水，车尾红色尾灯拖出炽烈光痕，把陈旧的影院与过往彻底抛在黑暗身后。",
+      "image_prompt_en": "Low-angle dynamic action shot as the flame-red Ferrari 599 GTB roars away from the rain-wet theater curb, tires spraying water droplets and crimson taillights streaking boldly into the dark night street",
+      "motion_prompt_en": "Explosive car launch acceleration, spraying rainwater droplets, dynamic motion blur and glowing red taillight trails",
+      "final_image_prompt": "Low-angle dynamic action shot as the flame-red Ferrari 599 GTB roars away from the rain-wet theater curb, tires spraying water droplets and crimson taillights streaking boldly into the dark night street, Setting: modern elevated urban highway at night in a southern Chinese city, rain-slicked dark asphalt reflecting glowing amber streetlights and neon city skyline bokeh, streaking red and gold traffic light trails, Wong Kar-wai cinematic night speed aesthetic, Characters: Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels); Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/chen-motong-nono/images/portrait-main.png",
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S27",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:48",
+      "duration_sec": 8,
+      "aspect_ratio": "21:9",
+      "motion_mode": "I2V",
+      "camera_shot": "车内中近景",
+      "camera_move": "流光环绕推镜",
+      "location_id": "elevated-highway-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
+      "dialogue_or_vo": "路明非（旁白）：我变成了光流里的一只小萤火虫……却不知道方向盘还握在谁手里。",
+      "sfx": "高速风声与车流呼啸掠过声",
+      "bgm_mood": "迷幻电子弦乐渐入空灵",
+      "visual_description_zh": "高架桥上车灯霓虹如王家卫电影般疯狂流淌，诺诺眼神炽热专注地疾驰超车；副驾玻璃倒映出路明非茫然梦幻的侧脸。",
+      "image_prompt_en": "Inside the sleek leather Ferrari cockpit speeding down a neon-lit urban elevated highway at night: Nono grips the steering wheel fiercely with flying crimson hair while streaks of amber and cyan city lights wash across the side window reflecting dreamy dazed Lu Mingfei",
+      "motion_prompt_en": "High-speed neon traffic light trails rushing continuously outside the window, subtle hair movement and hypnotic light reflections across faces",
+      "final_image_prompt": "Inside the sleek leather Ferrari cockpit speeding down a neon-lit urban elevated highway at night: Nono grips the steering wheel fiercely with flying crimson hair while streaks of amber and cyan city lights wash across the side window reflecting dreamy dazed Lu Mingfei, Setting: modern elevated urban highway at night in a southern Chinese city, rain-slicked dark asphalt reflecting glowing amber streetlights and neon city skyline bokeh, streaking red and gold traffic light trails, Wong Kar-wai cinematic night speed aesthetic, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S28",
+      "scene": "第三场：天使之门洞开",
+      "time_start": "02:56",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "远景",
+      "camera_move": "左摇停驻",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
+      "dialogue_or_vo": "",
+      "sfx": "引擎突突喘息声，啪嗒彻底熄火",
+      "bgm_mood": "飙车节奏戛然而止，回归寂静夜色",
+      "visual_description_zh": "法拉利拐下高架驶入空无一人的寂静小巷，灯火熄灭，最终无声滑停在一家孤零零亮着绿白招牌的 24 小时药店门前。",
+      "image_prompt_en": "Wide shot on an empty dark side street late at night as the sleek red Ferrari coasts to a silent stop directly under the lone cool mint-green and white glow of a 24-hour pharmacy storefront",
+      "motion_prompt_en": "Gentle horizontal pan settling onto the stalled car under the lonely pharmacy sign",
+      "final_image_prompt": "Wide shot on an empty dark side street late at night as the sleek red Ferrari coasts to a silent stop directly under the lone cool mint-green and white glow of a 24-hour pharmacy storefront, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S29",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:02",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "车内双人近景",
+      "camera_move": "微晃",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "ferrari-599-gtb"
+      ],
+      "dialogue_or_vo": "诺诺：没油了，我不会加油。｜路明非：你会开五百万的车但不会加油？！",
+      "sfx": "拍打方向盘闷响",
+      "bgm_mood": "冷幽默断音大提琴拨弦",
+      "visual_description_zh": "车厢幽暗仪表盘油量指针死死掉到底；诺诺理直气壮一掌拍在方向盘上叹气，身旁的路明非一脸遭雷劈般的茫然吐槽。",
+      "image_prompt_en": "Interior shot inside the stalled Ferrari lit by the green pharmacy sign: Nono slaps the steering wheel with an unapologetic aristocratic sigh while Lu Mingfei points down at the empty fuel gauge looking utterly bewildered",
+      "motion_prompt_en": "Comedic micro-shake on steering wheel slap and slight eye blink",
+      "final_image_prompt": "Interior shot inside the stalled Ferrari lit by the green pharmacy sign: Nono slaps the steering wheel with an unapologetic aristocratic sigh while Lu Mingfei points down at the empty fuel gauge looking utterly bewildered, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: sleek flame-red Ferrari 599 GTB Fiorano luxury supercar with gleaming wet metallic paint, aggressive headlights cutting through dark night rain, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S30",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:08",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "全身中景",
+      "camera_move": "低角度微仰",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "诺诺：我穿了高跟鞋不想走路！看，这样就和你差不多高。",
+      "sfx": "高跟鞋踏上柏油路面声",
+      "bgm_mood": "轻松温和钢琴前奏",
+      "visual_description_zh": "药店冷绿灯光下，穿着十厘米紫金玛丽珍高跟鞋的诺诺骄傲地贴着路明非站直比身高，路明非无奈翻起白眼。",
+      "image_prompt_en": "Full-body shot on the empty night sidewalk outside the glowing pharmacy: Nono in her dark purple suit and 10cm Mary Jane heels proudly stands shoulder-to-shoulder comparing height with eye-rolling Lu Mingfei",
+      "motion_prompt_en": "Gentle upward pan highlighting the 10cm heels and playful height comparison",
+      "final_image_prompt": "Full-body shot on the empty night sidewalk outside the glowing pharmacy: Nono in her dark purple suit and 10cm Mary Jane heels proudly stands shoulder-to-shoulder comparing height with eye-rolling Lu Mingfei, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S31",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:14",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "双人中景",
+      "camera_move": "缓推",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "诺诺：我穿T恤运动鞋出的门，看见你上台被整，临时去买了套衣服跑进去……时间刚好。",
+      "sfx": "晚风吹过树叶沙沙声，远方稀疏虫鸣",
+      "bgm_mood": "温柔清澈的独奏钢琴",
+      "visual_description_zh": "两人并肩坐在冰凉马路牙子上，路明非抱膝低头，诺诺漫不经心拨弄额前碎发坦白实情；夜风撩起两人的发丝，路明非偷偷憋住微红眼眶。",
+      "image_prompt_en": "Medium shot of Lu Mingfei and Nono sitting side by side on the concrete street curb under cool pharmacy neon and warm distant streetlamp glow, night breeze gently lifting her burgundy hair and his bangs as Lu Mingfei hides silent emotion",
+      "motion_prompt_en": "Soft breeze moving hair strands, slow intimate push-in",
+      "final_image_prompt": "Medium shot of Lu Mingfei and Nono sitting side by side on the concrete street curb under cool pharmacy neon and warm distant streetlamp glow, night breeze gently lifting her burgundy hair and his bangs as Lu Mingfei hides silent emotion, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S32",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:21",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "双人近景",
+      "camera_move": "正反微晃",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "诺诺：来，叫姐姐！｜路明非：姐姐。｜诺诺：乖——可我也不知道校长为什么非要招你。",
+      "sfx": "轻拍头顶轻响",
+      "bgm_mood": "温暖略带俏皮的钢琴和弦",
+      "visual_description_zh": "诺诺侧过明媚脸庞露出一丝小狐狸般狡黠笑意诱哄路明非叫“姐姐”，随后却一摊手大言不惭气得路明非翻白眼。",
+      "image_prompt_en": "Close two-shot on the curb: Nono leans sideways with a sly foxy smirk asking Lu Mingfei to call her big sister, then mischievously pats his head and shrugs while Lu Mingfei stares speechless",
+      "motion_prompt_en": "Subtle dialogue acting motion, playful head-pat parallax",
+      "final_image_prompt": "Close two-shot on the curb: Nono leans sideways with a sly foxy smirk asking Lu Mingfei to call her big sister, then mischievously pats his head and shrugs while Lu Mingfei stares speechless, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S33",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:28",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中近景",
+      "camera_move": "缓拉微动",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "路明非：午夜十二点一到，是不是一切都会变成泡沫？｜诺诺：来，小白兔拥抱一下！｜路明非：豆腐干也有豆腐干的尊严！",
+      "sfx": "揉头发哗啦声",
+      "bgm_mood": "温柔忧伤转入轻快拌嘴",
+      "visual_description_zh": "路明非落寞低头自嘲“男版灰姑娘”；诺诺心里一软一把把他的头发揉成乱草，张开双臂要抱他，路明非却像受惊仓鼠一样护胸缩到一旁。",
+      "image_prompt_en": "Medium close-up on the curb: Nono softens seeing Lu Mingfei's sad downcast eyes, playfully ruffles his black hair into a bird's nest and opens her arms for a hug, while flustered Lu Mingfei crosses his arms tightly guarding his chest and recoils",
+      "motion_prompt_en": "Gentle camera pullback as Lu Mingfei recoils comedically from her open arms",
+      "final_image_prompt": "Medium close-up on the curb: Nono softens seeing Lu Mingfei's sad downcast eyes, playfully ruffles his black hair into a bird's nest and opens her arms for a hug, while flustered Lu Mingfei crosses his arms tightly guarding his chest and recoils, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S34",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:35",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中远景",
+      "camera_move": "轻微跟摇",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "诺诺（轻声）：我以前……老是自己玩跳格子，没人陪我玩，规则都不熟悉。",
+      "sfx": "轻盈袜底落地微响",
+      "bgm_mood": "空灵孤独的极简高音钢琴",
+      "visual_description_zh": "诺诺把高跟鞋甩在马路边，只穿着紫色丝袜独自在空旷药店灯光下轻盈地单双脚跳格子；前景马路牙子上的路明非默默看着她莫名孤单的背影。",
+      "image_prompt_en": "Poignant medium-wide shot: Nono leaves her purple-gold Mary Jane heels by the curb and hops lightly in stocking feet across imaginary hopscotch squares on the deserted asphalt street, wine-red hair bouncing softly; foreground Lu Mingfei watches her strangely lonely silhouette",
+      "motion_prompt_en": "Soft drifting pan following Nono's hopping silhouette under the lonely mint-green light",
+      "final_image_prompt": "Poignant medium-wide shot: Nono leaves her purple-gold Mary Jane heels by the curb and hops lightly in stocking feet across imaginary hopscotch squares on the deserted asphalt street, wine-red hair bouncing softly; foreground Lu Mingfei watches her strangely lonely silhouette, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S35",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:42",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "中近景",
+      "camera_move": "缓推特写",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "guderian",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
+      "dialogue_or_vo": "路明非：古德里安教授，我想好了……签字，当然是同意了。｜古德里安（电话）：太好了！我立刻切到诺玛帮你声纹授权！",
+      "sfx": "拨号音，接通轻响，古德里安兴奋电流音",
+      "bgm_mood": "低沉弦乐缓缓积蓄力量",
+      "visual_description_zh": "路明非拿出黑色学院专用手机拨通电话，舔了舔嘴唇坚定说出“同意”，背景虚焦中跳格子的诺诺回头冲他比了个鬼脸。",
+      "image_prompt_en": "Medium close-up of Lu Mingfei holding the dark Cassell phone to his ear with quiet resolve in his eyes as he speaks his consent, while out of focus in the background Nono turns mid-hop and pulls a playful face at him",
+      "motion_prompt_en": "Steady push-in onto Lu Mingfei's resolute expression as background softly blurs",
+      "final_image_prompt": "Medium close-up of Lu Mingfei holding the dark Cassell phone to his ear with quiet resolve in his eyes as he speaks his consent, while out of focus in the background Nono turns mid-hop and pulls a playful face at him, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Professor Guderian (burly 190cm eccentric silver-haired German professor); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), Props: sleek dark metallic smartphone screen glowing with futuristic cyan-blue voiceprint waveform graphics and subtle silver World Tree emblem watermark, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/guderian/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S36",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:49",
+      "duration_sec": 7,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "大特写",
+      "camera_move": "垂直推进屏幕",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "eva-norma",
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
+      "dialogue_or_vo": "诺玛（AI女声）：声纹验证通过，获得本人亲自授权。路明非，编号 A.D.0013，接入卡塞尔学院。",
+      "sfx": "清脆高频声纹解锁电子音",
+      "bgm_mood": "冷冽科技电子脉冲接入弦乐",
+      "visual_description_zh": "手机屏幕上骤然跳动荧光蓝正弦声纹波纹，中央浮现银色世界树徽记与 `A.D.0013` 编号，映亮路明非微微屏息的双眼。",
+      "image_prompt_en": "Extreme close-up of the Cassell smartphone screen held in Lu Mingfei's hand, glowing brightly with futuristic cyan-blue voiceprint waveforms, silver World Tree crest and code A.D.0013 illuminating his wide attentive eyes in the night dark",
+      "motion_prompt_en": "Animated pulsing cyan voiceprint waveform pushing straight into the glowing screen",
+      "final_image_prompt": "Extreme close-up of the Cassell smartphone screen held in Lu Mingfei's hand, glowing brightly with futuristic cyan-blue voiceprint waveforms, silver World Tree crest and code A.D.0013 illuminating his wide attentive eyes in the night dark, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Norma AI (luminescent cyan holographic interface and World Tree emblem); Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: sleek dark metallic smartphone screen glowing with futuristic cyan-blue voiceprint waveform graphics and subtle silver World Tree emblem watermark, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/eva-norma/images/portrait-main.png",
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S37",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "03:56",
+      "duration_sec": 8,
+      "aspect_ratio": "21:9",
+      "motion_mode": "I2V",
+      "camera_shot": "超现实特效远景",
+      "camera_move": "穿梭数据洪流",
+      "location_id": null,
+      "character_ids": [
+        "eva-norma",
+        "lu-mingfei"
+      ],
+      "prop_ids": [
+        "cassell-voiceprint-phone"
+      ],
+      "dialogue_or_vo": "诺玛（AI女声）：我是诺玛，您的机票、护照和签证将在三周内送达，卡塞尔学院欢迎您。",
+      "sfx": "海量数据包高速流动的清越电子轰鸣与世界网络解锁音",
+      "bgm_mood": "宏大震撼赛博史诗交响",
+      "visual_description_zh": "超现实全球网络蒙太奇：漆黑深邃的赛博空间内，荧光蓝数据洪流越过太平洋，重铸路明非的履历与电子护照，数千机密网关围绕世界树同时点亮！",
+      "image_prompt_en": "Epic cyber-gothic data montage inside a vast pitch-black digital world map: glowing cyan-blue holographic data packets surge across oceans, rewriting passport credentials and transcripts around an enormous luminescent World Tree emblem as thousands of secret global gateways ignite simultaneously",
+      "motion_prompt_en": "Camera flies rapidly through glowing cyan holographic data streams, pulsing world map nodes and cascading encrypted records",
+      "final_image_prompt": "Epic cyber-gothic data montage inside a vast pitch-black digital world map: glowing cyan-blue holographic data packets surge across oceans, rewriting passport credentials and transcripts around an enormous luminescent World Tree emblem as thousands of secret global gateways ignite simultaneously, Characters: Norma AI (luminescent cyan holographic interface and World Tree emblem); Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit), Props: sleek dark metallic smartphone screen glowing with futuristic cyan-blue voiceprint waveform graphics and subtle silver World Tree emblem watermark, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/eva-norma/images/portrait-main.png",
+        "characters/lu-mingfei/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S38",
+      "scene": "第四场：24小时药店与隐藏选项",
+      "time_start": "04:04",
+      "duration_sec": 6,
+      "aspect_ratio": "16:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "双人中景",
+      "camera_move": "微微仰摇",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "诺诺：一起来玩跳格子吧！｜路明非：好啊……等等，不会吧？！",
+      "sfx": "远方夜空逐渐逼近的低沉旋翼轰鸣，骤起狂风",
+      "bgm_mood": "悬念铜管低鸣迅速攀升",
+      "visual_description_zh": "路明非刚收起手机笑着走向跳格子的诺诺，突然夜空狂风大作，两人发丝衣物被吹得狂舞，惊愕同时抬头望向墨黑天际。",
+      "image_prompt_en": "Medium shot on the quiet night street: just as Lu Mingfei steps forward smiling to join Nono in hopscotch, sudden strong rotor wind whips their hair and clothes wildly as both look up in astonishment toward the pitch-black sky",
+      "motion_prompt_en": "Rising wind gust shaking hair and jacket edges, camera tilting up toward dark sky",
+      "final_image_prompt": "Medium shot on the quiet night street: just as Lu Mingfei steps forward smiling to join Nono in hopscotch, sudden strong rotor wind whips their hair and clothes wildly as both look up in astonishment toward the pitch-black sky, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 16:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S39",
+      "scene": "尾声与下集钩子",
+      "time_start": "04:10",
+      "duration_sec": 7,
+      "aspect_ratio": "21:9",
+      "motion_mode": "I2V",
+      "camera_shot": "大远景仰拍",
+      "camera_move": "巨鸟压境横掠",
+      "location_id": "pharmacy-street-night",
+      "character_ids": [
+        "lu-mingfei",
+        "chen-motong-nono"
+      ],
+      "prop_ids": [],
+      "dialogue_or_vo": "旁白：公元2009年5月15日，星期五。黑色直升机如巨鸟般掠过南方小城的天空……",
+      "sfx": "震耳欲聋的军用重型直升机旋翼破空声",
+      "bgm_mood": "史诗宿命交响全奏冲击",
+      "visual_description_zh": "21:9 电影遮幅！一架涂装漆黑的重型直升机如巨大夜枭低空压境掠过南方小城楼宇，刺目探照灯扫过街面上并肩仰望的少年与红发少女。",
+      "image_prompt_en": "Epic widescreen low-angle shot above a southern Chinese city street at night: a sleek matte-black heavy helicopter swoops low overhead like a giant dark bird of prey, powerful white searchlight cutting through swirling night mist across tiny Lu Mingfei and Nono looking up from below",
+      "motion_prompt_en": "Black helicopter swooping smoothly across dark night sky with spinning rotor blur and sweeping volumetric searchlight beam",
+      "final_image_prompt": "Epic widescreen low-angle shot above a southern Chinese city street at night: a sleek matte-black heavy helicopter swoops low overhead like a giant dark bird of prey, powerful white searchlight cutting through swirling night mist across tiny Lu Mingfei and Nono looking up from below, Setting: empty deserted narrow asphalt side street late at night in China, only a single 24-hour pharmacy storefront casting cool mint-green and white neon glow onto the concrete curb and sidewalk, faint warm distant streetlamp halo, quiet poignant solitude, Characters: Lu Mingfei (18yo slender Chinese boy, slightly messy black hair, dark purple plastic-rimmed glasses when casual or tailored dark suit); Nono / Chen Motong (tall 20yo Chinese-American woman, wavy deep burgundy wine-red long hair, sharp alluring eyes, tailored dark purple skirt suit and 10cm purple-gold Mary Jane heels), semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": [
+        "characters/lu-mingfei/images/portrait-main.png",
+        "characters/chen-motong-nono/images/portrait-main.png"
+      ]
+    },
+    {
+      "shot_id": "S40",
+      "scene": "尾声与下集钩子",
+      "time_start": "04:17",
+      "duration_sec": 6,
+      "aspect_ratio": "21:9",
+      "motion_mode": "2.5D",
+      "camera_shot": "黑屏极端特写",
+      "camera_move": "极缓微推后全黑",
+      "location_id": null,
+      "character_ids": [],
+      "prop_ids": [],
+      "dialogue_or_vo": "旁白：隐藏在历史中的那场战争，拉开帷幕。｜字幕：下集预告 · CC1000 次列车",
+      "sfx": "古老钢铁列车轰鸣铁轨声与悠长沉重汽笛，随后彻底静默",
+      "bgm_mood": "骤然切断留白，余下一声低沉大提琴拨弦",
+      "visual_description_zh": "画面切入绝对黑暗，正中央一双令人心悸的末世熔融黄金瞳骤然睁开微亮 0.6 秒后隐入黑暗，浮现白色电影字幕与下集 EP03 预告。",
+      "image_prompt_en": "Pitch-black cinematic screen with a solitary pair of haunting, apocalyptic molten-gold dragon eyes faintly igniting in the center darkness with subtle heat shimmer, dramatic dark fantasy title-card aesthetic",
+      "motion_prompt_en": "Golden dragon eyes glowing briefly in darkness then fading to black with clean episode title card reveal",
+      "final_image_prompt": "Pitch-black cinematic screen with a solitary pair of haunting, apocalyptic molten-gold dragon eyes faintly igniting in the center darkness with subtle heat shimmer, dramatic dark fantasy title-card aesthetic, semi-realistic anime cinematic painting style, dark urban gothic fantasy, volumetric lighting, 8k --ar 21:9 --v 6.1",
+      "missing_character_refs": []
+    }
+  ]
+}
