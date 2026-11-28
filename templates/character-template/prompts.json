@@ -1,15 +1,86 @@
 {
-  "id": "{{slug}}",
+  "id": "{{character_id}}",
+  "slug": "{{slug}}",
   "name": "{{角色中文名}}",
   "alias": "{{别名}}",
-  "tier": 1,
+  "tier": 2,
+  "tier_label": "{{梯队定位}}",
   "faction": "{{所属阵营}}",
-  "palette": ["色板1", "色板2", "色板3"],
-  "symbols": ["核心意象1", "核心意象2"],
+  "palette": ["{{色板1}}", "{{色板2}}", "{{色板3}}"],
+  "symbols": ["{{核心意象1}}", "{{核心意象2}}"],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "{{中文短视觉锚点}}",
+  "short_anchor_en": "{{Concise English live-action actor and outfit visual lock}}",
+  "physical_profile": {
+    "age": "{{年龄}}",
+    "height_cm": 175,
+    "height_with_shoes_cm": 177,
+    "build": "{{体型}}",
+    "hair": "{{发色与发型}}",
+    "eyes": "{{瞳色与眼神}}",
+    "distinctive_marks": "{{体表标志/配饰}}"
+  },
+  "negative_anchors": [
+    "anime, illustration, digital painting, 3D CGI render",
+    "{{角色专属视觉禁忌}}"
+  ],
+  "portrait_aspect_ratio": "2:3",
   "portrait_prompt": "",
+  "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "",
+  "outfit_states": [
+    {
+      "state_id": "{{slug}}@default",
+      "label_zh": "{{主定妆造型}}",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": ""
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "neutral_default",
+      "label_zh": "常态沉静",
+      "prompt_snippet_en": ""
+    }
+  ],
+  "signature_sfx": [],
+  "copyright_substitutions": [],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "{{slug}}",
+    "name": "{{角色中文名}}",
+    "role_type": "supporting",
+    "voice_profile_zh": "",
+    "emotion_modes": ["calm_default", "intense_resolve"],
+    "tts_guidance_en": "",
+    "minimax_voice_anchor_en": "",
+    "audio_fx_filter": "none",
+    "language_notes": "",
+    "sub_voices": []
+  },
   "images": {
-    "portrait": "images/portrait-main.png",
-    "storyboard": "images/storyboard-01.png"
+    "directory": "characters/{{slug}}/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "真人主定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人角色三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心情绪表情表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "高光宽银幕实拍分镜"
+      }
+    ]
   }
 }

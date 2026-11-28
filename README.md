@@ -41,9 +41,9 @@ dragon-raja-character-bible/
     ├── README.md                          # 全角色目录总索引表
     └── <character-slug>/                  # 单个角色目录结构
         ├── README.md                      # 角色概览卡片（阵营 / 色板 / 意象 / 快捷导航）
-        ├── bio.md                         # 基础档案、能力装备、剧本小传、声线锚点与跨部演进
-        ├── visual.md                      # 视觉锚点、AI 立绘人设卡与高光电影分镜提示词
-        ├── prompts.json                   # 单角色结构化 AI 绘图提示词
+        ├── bio.md                         # 全维度人物档案与漫剧制片导演执行卡（9大模块）
+        ├── visual.md                      # 视觉锚点、色板规范与全员统一 35mm 真人实拍提示词
+        ├── prompts.json                   # 单角色实拍绘图、状态锁、SFX、版权脱敏与配音元数据 JSON
         └── images/                        # 角色图片形象资产目录（定妆立绘 / 三视图 / 分镜）
 ```
 

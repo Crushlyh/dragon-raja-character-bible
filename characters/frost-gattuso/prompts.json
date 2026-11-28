@@ -6,6 +6,7 @@
   "tier": 3,
   "tier_label": "三梯队 · 校董会与加图索家族",
   "faction": "秘党校董会 / 加图索家族代理家长（《龙族Ⅳ》殉职）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "寒霜银",
     "暗灰",
@@ -17,23 +18,136 @@
     "罗马地下800米金库",
     "碳晶格化白雕像"
   ],
-  "visual_anchor": "秃顶严峻老贵族 + 黑色高定长风衣 + 银柄手杖 + 罗马幽暗地下金库",
+  "visual_anchor": "180cm 秃顶银灰鬓角严峻意大利老贵族 + 深炭黑高定西装大衣配深红手帕 + 银柄手杖 + 罗马地下800米金库",
+  "short_anchor_en": "Frost Gattuso (real-life gaunt austere elderly 180cm Italian aristocrat actor, receding silver-grey hair, cold steel-grey eyes, immaculate dark charcoal Italian formal suit with a crimson silk pocket square and velvet-collared dark overcoat, gripping an ornate silver-headed walking cane)",
+  "physical_profile": {
+    "age": "老年（65至70岁，严苛自律、患心脏病却仍具爆发冲刺体能）",
+    "height_cm": 180,
+    "height_with_shoes_cm": 182,
+    "build": "消瘦笔挺如铁尺的老年欧洲贵族体格，枯瘦却在生死关头具猎豹般冲刺力量",
+    "hair": "头顶微秃，两鬓梳理得一丝不苟的寒霜银灰短发",
+    "eyes": "深邃冷削如万年冰封的铁灰色眼眸",
+    "distinctive_marks": "左胸袋深红色真丝手帕、雕花银柄手杖、加密卫星手机、罗马地下金库殉职白色碳晶化"
+  },
+  "negative_anchors": [
+    "greedy fat tycoon or melodramatic caricature villain",
+    "flashy modern streetwear or unkempt sloppy beard",
+    "thick lustrous youth hair",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a stern, frost-faced balding elderly Italian aristocrat (Frost Gattuso) leaning on an ornate silver-headed walking cane, dressed in an immaculate dark charcoal velvet-trimmed formal coat inside a shadowy Baroque marble hall, cold calculating steel eyes, severe noble authority, dark luxury gothic painting style, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international dark-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A stern, gaunt, frost-faced elderly 180cm Italian aristocratic male actor portraying Frost Gattuso, with receding silver-grey hair at the temples, deep-set cold steel-grey eyes, severe noble facial bone structure, and marble-like frozen composure. Wearing an immaculate tailored dark charcoal Italian formal suit beneath a black velvet-collared formal overcoat with a neatly folded deep crimson silk pocket square, gripping an ornate brushed-silver-headed walking cane. Set inside a shadowy European baroque marble council hall with soft cool north-window light and distant warm candlelight bokeh, authentic heavy wool and velvet textures, natural aged skin detail, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Dramatic tragic wide shot 800 meters underground inside a colossal gold-bullion bank vault in Rome: elderly Frost Gattuso stands calmly leaning on his cane against blinding supernatural heat waves radiating from an approaching white-shrouded Death god figure, speaking into a glowing terminal to lock the vault forever as golden dust swirls around him, dark thriller cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens 800 meters underground inside a colossal granite-and-steel bank vault corridor in Rome lined with stacked gold bullion. Elderly Frost Gattuso in his dark formal coat stands unflinchingly leaning on his silver-headed cane against blinding white supernatural heat-haze distortion radiating from an indistinct white-shrouded silhouette down the corridor. Holding an unbranded glowing encrypted mobile terminal in one hand to lock the vault with EVA while reaching calmly inside his coat, sparkling white carbon-crystal ash and fine metallic dust swirl through harsh fluorescent ceiling lights and searing white backlight. Hollywood practical pyrotechnic heat distortion and debris VFX, anamorphic lens flares, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy political thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the shadowy candlelit boardroom of the Splendid Hotel. Frost Gattuso sits rigid and commanding in his tailored dark suit with crimson silk pocket square, gripping his silver-headed cane and resting one hand beside a brass table bell and thick budget dossiers across the long dark oak table from Hilbert Jean Anjou. Venetian-blind twilight streaks cut through warm amber candelabra shadows, intense boardroom power tension, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "frost-gattuso@boardroom_default",
+      "label_zh": "校董会深炭黑西装与银柄手杖态（主定妆）",
+      "arc_scope": "龙族Ⅱ–Ⅳ",
+      "prompt_snippet_en": "gaunt austere elderly 180cm Italian aristocrat with receding silver-grey hair wearing a tailored dark charcoal suit, black velvet-collared formal coat, deep crimson silk pocket square, and gripping an ornate silver-headed walking cane"
+    },
+    {
+      "state_id": "frost-gattuso@rome_castle_breakfast",
+      "label_zh": "罗马古堡早餐晨礼服态",
+      "arc_scope": "龙族Ⅲ·上",
+      "prompt_snippet_en": "wearing a dark pinstripe Italian morning suit over a crisp white shirt seated at a sunlit Roman stone castle breakfast table with porcelain plates"
+    },
+    {
+      "state_id": "frost-gattuso@rome_vault_final",
+      "label_zh": "罗马地下800米金库殉职态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "windswept dark formal coat inside a fluorescent underground granite vault, holding an encrypted mobile phone transferring lock control while reaching inside his coat amidst blinding white thermal haze and swirling carbon-crystal ash"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "frozen_parliamentary_glare",
+      "label_zh": "万年冰封议会冷眸",
+      "prompt_snippet_en": "marble-like frozen aristocratic composure with cold calculating steel-grey eyes slightly raised in parliamentary judgment"
+    },
+    {
+      "expression_id": "weary_patriarch_sigh",
+      "label_zh": "幽幽长叹隐忍疲惫",
+      "prompt_snippet_en": "half-lidded eyes and deeply furrowed brow exhaling a slow weary sigh of restrained familial burden"
+    },
+    {
+      "expression_id": "apoplectic_table_slam",
+      "label_zh": "闻讯震怒拍翻餐桌",
+      "prompt_snippet_en": "rare apoplectic fury with clenched jaw and flaring temples as restraint shatters over Caesar's peril"
+    },
+    {
+      "expression_id": "tragic_recognition_resolve",
+      "label_zh": "金库识破死神视死如归",
+      "prompt_snippet_en": "stunned recognition ('It's you!') hardening instantly into solemn, fearless dragon-slayer resolve under blinding white heat"
+    }
+  ],
+  "signature_sfx": [
+    "silver_cane_marble_tap",
+    "boardroom_brass_bell_sharp_ring",
+    "porcelain_cheese_plate_shatter_on_table_slam",
+    "subterranean_vault_hydraulic_seal_and_crystal_ash_crumble"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "高定西装与加密通讯终端",
+      "safe_visual_substitute": "unbranded bespoke dark Italian wool suit and unbranded rugged matte-black encrypted terminal"
+    },
+    {
+      "canon_item": "现实罗马银行徽标",
+      "safe_visual_substitute": "fictional Gattuso granite subterranean vault crest without real-world bank insignia"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙二·Splendid酒店校董会正装（主定妆）：深炭黑高定西装 + 黑色丝绒领大衣 + 深红色胸袋真丝手帕 + 银柄手杖",
+    "龙三·罗马古堡早餐礼服：深灰宽条纹晨礼服 + 洁白衬衣",
+    "龙四·罗马地下800米金库殉职态：敞飞黑色大衣 + 加密手机 + 白色碳晶格化粉末"
+  ],
+  "voice_casting": {
+    "character_slug": "frost-gattuso",
+    "name": "弗罗斯特·加图索",
+    "role_type": "supporting",
+    "voice_profile_zh": "低哑冰冷、咬字沉稳如大理石摩擦的老年欧洲贵族男声；平日语速平直冷硬带议会威压，危急护短与金库绝唱时爆发出铁血决绝",
+    "emotion_modes": [
+      "parliamentary_frost",
+      "bitter_elder_sigh",
+      "explosive_patriarch_fury",
+      "final_vault_resolve"
+    ],
+    "tts_guidance_en": "Cold, gravelly, authoritative elderly Italian aristocrat voice, measured parliamentary cadence like scraping marble, restrained menacing gravity that erupts into fierce protective fury during crisis and solemn tragic resolve at his final stand.",
+    "minimax_voice_anchor_en": "Gravelly cold 68yo European aristocrat bass-baritone, measured parliamentary authority erupting into fierce protective command and tragic solemnity",
+    "audio_fx_filter": "clean_boardroom_stone_acoustics or subterranean_granite_reverb in vault climax",
+    "language_notes": "Formal measured Mandarin Chinese or crisp aristocratic Italian-accented English",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/frost-gattuso/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "扶银柄手杖冷峻贵族定妆立绘"
+        "description": "扶银柄手杖冷峻老贵族定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与高定黑西装/银杖服化道参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "罗马金库直面死神锁死通道分镜"
+        "description": "罗马地下800米金库直面死神锁死通道宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》Splendid酒店校董会对峙宽银幕分镜"
       }
     ]
   }

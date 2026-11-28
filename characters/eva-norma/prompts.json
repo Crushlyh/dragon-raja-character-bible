@@ -6,10 +6,11 @@
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "卡塞尔学院（中央AI：理性秘书诺玛 / 14万倍战争人格 EVA）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "荧光蓝",
-    "幽黑",
-    "银白"
+    "深海蓝",
+    "珍珠白"
   ],
   "symbols": [
     "白纱赤足全息虚影",
@@ -17,35 +18,146 @@
     "磁悬浮小丑傀儡亚当斯",
     "莹蓝虚幻泪滴"
   ],
-  "visual_anchor": "地下四十米实景幽蓝光学光柱 + 3D 半透明真人少女（及踝漂浮黑长发、半透明白丝绸睡裙、赤足、莹蓝泪）+ 膝高磁悬浮钢球小丑傀儡 Adams",
+  "visual_anchor": "地下四十米实景幽蓝光学光柱 + 3D 半透明真人少女（及踝后飘黑长发、半透明珠光白丝绸睡裙、赤足、温柔微笑与莹蓝泪）+ 膝高磁悬浮钢球小丑傀儡 Adams",
+  "short_anchor_en": "Norma / EVA (translucent live-action 3D holographic 18yo delicate girl with warm serene frost-bright smile, ankle-length backward-floating black hair and sheer pearlescent white silk gown in a luminous sapphire-blue light column, accompanied by knee-high levitating silver-sphere automaton Adams)",
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Live-action sci-fi movie production still, wide anamorphic cinematic photograph shot on ARRI Alexa 65 and 35mm lens, Denis Villeneuve Blade Runner 2049 cinematography. Forty meters underground inside an immense dark concrete and blackened-steel server vault lined with towering monolithic server racks covered in tiny real blinking red and green indicator LEDs. A single vertical optical beam of pale cyan-blue holographic projection light shines down from the high dark ceiling, illuminated with drifting tiny glowing dust motes like falling snow. Standing barefoot in the center of the light shaft is a translucent live-action 3D volumetric hologram of a real delicate 18-year-old slender girl with realistic human features, serene sorrowful gaze, and a single faint glowing pale-blue tear tracing her cheek; her ultra-long real black hair hangs all the way down to her ankles with weightless floating ends, wearing a translucent sheer white silk slip nightgown. On the dark cold metal-and-concrete floor beside her bare feet stands a knee-high real mechanical automaton made of magnetically levitating brushed steel spheres and short metal rods arranged into a quirky smiling clownish little humanoid figure holding a small tray with scattered real silver coins. Practical cinema optical haze, realistic reflections on dark steel flooring, subtle 35mm film grain, authentic big-budget live-action sci-fi film still, not anime, not illustration, not digital painting, not cartoon, no text, no watermark",
+  "portrait_prompt": "Prestige Chinese live-action sci-fi drama film still, cinematic medium-wide anamorphic shot from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens, poetic luminous sci-fi aesthetics inspired by Blade Runner 2049. Inside a sleek deep-navy subterranean high-tech server room lined with softly glowing sapphire, emerald, and warm-amber server rack light bokeh. A soft vertical optical beam of pale sapphire-cyan projection light descends from above, filled with subtle drifting luminous dust motes. Standing inside the soft blue optical projection beam in a graceful three-quarter turn is a real-life 20-year-old tall slender Chinese lead actress (normal 170cm adult human proportions, photorealistic real human face and skin texture) portraying the AI hologram EVA, her translucent optical projection subtly glowing at the edges of her silhouette while preserving natural harmonious East Asian facial proportions, clear expressive eyes with a tiny subtle crystal-blue tear catchlight, and a tender, serene, frost-bright half-smile. Her silky straight jet-black long hair sweeps gently backward in a soft breeze cleanly away from her face, wearing a flowing translucent pearlescent white silk slip dress. Beside her at knee height hovers a real brushed-aluminum mechanical spherical automaton gadget with small articulated metal arms holding a metallic tray of silver coins. Flattering soft cinema key light on her face, realistic dark metal reflections, creamy shallow depth of field, subtle organic 35mm film grain, not child, not doll, not 3D CGI render, not Pixar, not horror, not ghost, not anime, not illustration, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic ultra-wide shot inside a cavernous subterranean gothic-cyberpunk server vault 40 meters underground. Towering monoliths of dark server racks blink with faint red and green LEDs into endless darkness. Centered in a solitary vertical shaft of pale-blue holographic light with drifting glowing dust snow, a barefoot translucent black-haired young woman in a white silk gown reaches a faint glowing hand toward a receding dark silhouette walking into the exit corridor, a single azure holographic tear falling from her cheek. Poetic melancholic sci-fi fantasy cinematography --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy sci-fi blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a cavernous high-tech subterranean server vault 40 meters underground. Towering monoliths of sleek dark server racks glow softly with sapphire, emerald, and faint warm-amber fiber-optic bokeh receding into depth. Centered in a solitary radiant vertical shaft of sapphire-blue holographic light filled with drifting luminous stardust snow, a barefoot translucent 18-year-old girl in a pearlescent white silk gown with silky black hair floating gracefully behind her extends a gentle glowing hand toward a receding dark male silhouette in the lit exit corridor, wearing a tender bittersweet smile as a single luminous azure tear falls from her cheek beside her small levitating silver-sphere automaton Adams. Poetic luminous cinema lighting, rich practical floor reflections, subtle organic 35mm film grain, not horror, not ghost, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action sci-fi blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the colossal dark-navy subterranean supercomputer chamber. The translucent barefoot 18-year-old holographic young woman EVA, wearing a glowing pearlescent white silk gown with waist-length silky black hair floating gracefully backward, stands suspended inside a vast luminous sapphire holographic globe of Tokyo and Rome orbital satellite grids and tactical flight trajectories. Her serene luminous face is solemn and frost-clear with tiny glowing cyan script reflected in her clear eyes as she orchestrates global satellite links with a poised gentle gesture, surrounded by hovering brushed-silver steel spheres of Adams and shimmering fiber-optic bokeh. Hollywood practical optical VFX and anamorphic lens flare, subtle organic 35mm film grain, not horror, not ghost, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/eva-norma/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "16:9",
-        "description": "地下机房光柱赤足全息少女与小丑傀儡定妆图"
+        "description": "地下机房光柱赤足全息少女与小丑傀儡定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "全息光学投影三视图定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联神态与泪光表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
         "description": "遥望故人背影远去的莹蓝之泪宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅲ/Ⅳ》战争人格觉醒天基网络接管宽银幕分镜"
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Epic sci-fi gothic wide shot inside the pitch-black subterranean vault: the translucent barefoot holographic girl EVA with waist-length luminous cyan-blue hair floating weightlessly rises into a massive blazing holographic globe of Tokyo and Rome tactical satellite grids, orchestrating orbital satellites and stealth bombers with solemn sorrowful beauty, Blade Runner meets anime realism, 8k --ar 21:9 --v 6.1",
   "physical_profile": {
+    "age": "2001年建成的AI主机（投影呈现18岁清丽少女外貌）",
+    "height_cm": 165,
+    "height_with_shoes_cm": null,
+    "build": "纤细柔美的半透明 3D 光学全息少女身形，常赤足轻立于幽蓝光柱中",
+    "hair": "极长乌黑直发垂至脚底，向后优雅失重漂浮且绝不遮面",
+    "eyes": "清澈温柔的双眸，常含微弱晶蓝泪光；战争人格下瞳孔流动微光数据文字",
+    "distinctive_marks": "半透明珠光白丝裙虚影、荧光尘埃雪、莹蓝全息泪滴、伴生磁悬浮钢球小丑傀儡 Adams",
     "identity": "学院中央主机“诺玛”的少女人格 / 14万倍战争人格“EVA”（十年前冰海故人记忆投影）",
     "appearance": "半透明 3D 光学全息少女，稚气温柔（战时瞳孔流动文字、冷如霜雪），素颜清丽",
-    "hair": "极长乌黑直发垂至脚底，发梢失重漂浮",
     "attire": "半透明白色丝绸睡衣长裙，赤足",
-    "companion": "Adams——膝盖高、由磁悬浮拉丝钢球与金属短棍组成的逗乐小丑人形傀儡，托盘盛黑啤与25美分硬币"
+    "companion": "Adams——膝盖高、由磁悬浮拉丝钢球与金属短棍组成的逗乐小丑人形傀儡，托盘盛无标深棕啤酒与银色硬币"
   },
+  "negative_anchors": [
+    "horror movie ghost vibe",
+    "creepy black hair covering face",
+    "unsettling zombie or corpse pallor",
+    "glitchy low-res pixelated noise",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "eva-norma@white_silk_beam",
+      "label_zh": "白纱赤足全息投影态（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅳ",
+      "prompt_snippet_en": "translucent 3D live-action holographic 18yo girl standing barefoot in a sapphire-cyan light column with stardust snow, wearing a sheer pearlescent white silk nightgown, ankle-length black hair floating gently backward"
+    },
+    {
+      "state_id": "eva-norma@cassell_uniform_rain",
+      "label_zh": "墨绿校服全息投影态",
+      "arc_scope": "龙族Ⅱ–Ⅲ",
+      "prompt_snippet_en": "translucent live-action holographic girl wearing a dark emerald Cassell academy blazer with crisp white lace cravat, softly glowing amidst midnight rain reflections"
+    },
+    {
+      "state_id": "eva-norma@war_matrix",
+      "label_zh": "战争人格全息星图矩阵态",
+      "arc_scope": "龙族Ⅲ–Ⅳ",
+      "prompt_snippet_en": "translucent holographic girl suspended inside glowing sapphire orbital satellite tactical grids of Tokyo and Rome, frost-clear solemn gaze with tiny cyan data scripts reflecting in her irises"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "norma_serene_concierge",
+      "label_zh": "诺玛礼宾从容微笑态",
+      "prompt_snippet_en": "poised serene high-tech concierge smile, calm clear eyes, gentle luminous sapphire facial lighting"
+    },
+    {
+      "expression_id": "eva_frost_bright_smile",
+      "label_zh": "明净如霜雪温柔浅笑态",
+      "prompt_snippet_en": "tender bittersweet frost-bright smile with head tilted slightly, warm angelic eyes free of any eerie shadow"
+    },
+    {
+      "expression_id": "eva_azure_tear",
+      "label_zh": "目送故人莹蓝落泪态",
+      "prompt_snippet_en": "quiet wistful longing expression as a single luminous azure holographic tear catchlight slides down her cheek"
+    },
+    {
+      "expression_id": "eva_war_protocol",
+      "label_zh": "战争人格冷冽推演态",
+      "prompt_snippet_en": "solemn frost-clear authoritative gaze, tiny glowing cyan data scripts shimmering subtly inside her irises"
+    }
+  ],
+  "signature_sfx": [
+    "voiceprint_auth_crystal_chime",
+    "hologram_light_column_hum",
+    "adams_magnetic_spheres_clink",
+    "orbital_satellite_uplink_pulse",
+    "azure_tear_soft_droplet"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "Samual Adams 黑啤酒",
+      "safe_visual_substitute": "unbranded dark amber glass craft bottle with blank metallic silver cap on a brushed-metal tray"
+    },
+    {
+      "canon_item": "25 美分硬币",
+      "safe_visual_substitute": "unmarked gleaming silver metallic tokens"
+    },
+    {
+      "canon_item": "《星际争霸》局域网对战界面",
+      "safe_visual_substitute": "generic sci-fi real-time strategy space tactical grid interface"
+    }
+  ],
+  "sub_entities": [],
   "canon_outfits": [
-    "全书唯一核心投影形象：垂直幽蓝光柱与荧光尘埃雪中，赤足着半透明纯白丝绸睡衣长裙、及踝飘浮黑发的全息少女"
-  ]
+    "全书唯一核心投影形象：垂直幽蓝光柱与荧光尘埃雪中，赤足着半透明纯白丝绸睡衣长裙、及踝后飘黑发的全息少女",
+    "《龙族Ⅱ–Ⅲ》差分：卡塞尔学院墨绿校服配素白蕾丝领巾全息投影",
+    "《龙族Ⅲ–Ⅳ》战时矩阵态：环绕全球卫星轨道全息星图与数据流"
+  ],
+  "voice_casting": {
+    "character_slug": "eva-norma",
+    "name": "诺玛（EVA 表层人格）",
+    "role_type": "main_system",
+    "voice_profile_zh": "绝对清越、标准冷静、带轻微电子滤波混响的礼宾级超级 AI 女声",
+    "emotion_modes": [
+      "calm_concierge_ai",
+      "eva_gentle_hologram",
+      "eva_war_protocol"
+    ],
+    "tts_guidance_en": "Crystal-clear, calm, emotionless high-tech concierge female AI voice with subtle sterile electronic reverb for voiceprint authorization",
+    "minimax_voice_anchor_en": "Crystal-clear 18-to-20yo feminine voice: sterile ultra-precise concierge cadence for Norma, softening into warm airy bittersweet human girl whispers for EVA hologram scenes, and crisp authoritative frost-clear command for war protocol",
+    "audio_fx_filter": "subtle_sterile_hologram_reverb_for_norma_clean_airy_for_eva",
+    "language_notes": "Broadcast-standard Mandarin Chinese or crisp neutral English for voiceprint authorization and orbital telemetry readouts",
+    "sub_voices": []
+  }
 }

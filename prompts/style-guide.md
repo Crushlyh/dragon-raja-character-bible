@@ -7,20 +7,24 @@
 * **先考据、后出图**：在为任何角色（`characters/<slug>/`）生成定妆立绘或分镜图之前，**必须**先在 `source/books/` 全本原文中检索整理该角色的年龄、身高体型、发色发型、五官瞳色、体表印记、全部登场服饰及常驻配饰/武器，并将考据结果写入该角色的 `bio.md`（`全书形象与造型档案`）、`visual.md` 与 `prompts.json`（`physical_profile`、`canon_outfits`）。
 * **严格纠偏**：严禁仅凭早期草稿或刻板印象出图（如原著路明非**不戴眼镜**、苏晓樯为**中葡混血黑发**、诺诺为**顺直葡萄酒暗红长发而非大波浪**且**瞳孔偏暗红**、古德里安**须发花白戴深度眼镜**等），每次出图后须逐张人工/视觉质检是否符合真人电影摄影质感与原著锚点。
 
-## 1. 核心画风锚点（真人影视级电影实拍质感）
+## 1. 核心画风锚点（15–30 岁青春文学影视级真人剧照美学）
 
-* **画风定位**：`live-action prestige film still, photorealistic 35mm Kodak Vision3 cinema photography, shot on ARRI Alexa and 50mm prime lens, real human actors with natural skin texture and fabric weave, practical volumetric cinema lighting, subtle natural film grain, shallow depth of field, dark urban fantasy blockbuster aesthetic, not anime, not illustration, not digital painting, not 3D CGI render`
+* **画风定位**：`prestige Chinese youth-fantasy live-action drama still, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, photogenic youthful lead actors with natural harmonious human facial proportions and relaxed candid expressions, flattering soft directional cinema lighting, luminous natural skin, authentic tailored fabrics, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render`
+* **构图与选角原则**：
+  * **中景 / 七分身人像为主**：角色定妆采用 `85mm f/1.4` 中近景/七分身（大腿中部或腰部以上）自然微侧身构图，保证面部占幅充足、五官比例自然协调、神态松弛鲜活，避免僵硬正面小头全身照。
+  * **青春剧主角级颜值与年龄贴合**：诺诺需呈现轰动卡塞尔学院的小巫女校花气场；路明非严格保持 **18 岁清澈少年感**（柔和少年下颌线、无皱纹、不显老气）；陈雯雯、赵孟华、苏晓樯均按一线青春影视主角选角。
+  * **EVA / 诺玛唯美科幻光影**：采用柔美星尘与宝石蓝全息光学特效、温和明净如霜雪的微笑与后掠飘浮黑发，**严禁恐怖片/女鬼阴森氛围**。
 * **场景氛围**：
-  * **卡塞尔学院篇**：欧洲实景哥特石砌校园、暖黄铁壁灯实景光、墨绿羊毛西装校服、真实雨水与薄雾、35mm 胶片复古学院质感。
+  * **卡塞尔学院篇**：欧洲实景哥特石砌校园、暖黄铁壁灯实景光、墨绿羊毛西装校服、真实雨水与薄雾、胶片复古学院质感。
   * **三峡青铜城篇**：幽暗墨绿深水、斑驳青铜铜锈、真实水下气泡、炽烈火光与冷峻暗水的高对比电影级摄影布光。
-  * **日常中国篇**：2000 年代南方城市实景走廊午后阳光、高架桥车灯流光、略带王家卫式怀旧暖青胶片色调。
+  * **日常中国篇**：2000 年代南方城市实景走廊午后阳光、高架桥车灯流光、略带岩井俊二与王家卫式通透怀旧胶片色调。
 
 ## 2. 建议比例与工具参数
 
 | 用途 | 推荐宽高比 | 实拍摄影参数参考 | 适用场景 |
 | :--- | :--- | :--- | :--- |
-| 角色定妆剧照 / 人设卡 | `2:3` | `35mm Kodak Vision3, 50mm f/1.8`（`1664×2496`） | 真人角色定妆剧照、角色百科卡片 |
-| 双人 / 记忆对照剧照 | `16:9` | `ARRI Alexa, 35mm`（`2560×1440`） | 场景概念剧照、全息机房/剧集分镜 |
+| 角色定妆剧照 / 人设卡 | `2:3` | `ARRI Alexa Mini LF, Cooke 85mm f/1.4`（`1664×2496`） | 真人中景/七分身角色定妆剧照、角色百科卡片 |
+| 双人 / 记忆对照剧照 | `16:9` | `ARRI Alexa 65, 50mm`（`2560×1440`） | 场景概念剧照、全息机房/剧集分镜 |
 | 电影宽银幕高光分镜 | `21:9` | `Anamorphic 2.39:1` | 动态分镜关键帧、预告片 PV |
 
 ## 3. 角色一致性保持技巧
@@ -37,3 +41,11 @@
    * 古德里安：190cm 魁梧德国老教授 + **花白乱发与短胡须** + **深度圆框眼镜** + 皱巴粗花呢西装
    * 酒德麻衣：高马尾 + 两尺长黑鬓银蝶发箍 + 血色绯红眼影
 3. **图片形象归档位置**：生成的真人定妆剧照、日常差分与电影分镜请统一存入对应角色的 `characters/<slug>/images/` 目录（详见各角色目录下的 `images/README.md` 与 `visual.md`）。
+
+## 4. 全员实拍级奇幻视效（VFX）与版权脱敏规范
+
+* **言灵、巨龙与超自然实拍摄影原则**：全库 **49 个角色**统一锁定为 **35mm 真人电影实拍美学**（`ARRI Alexa Mini LF` / `ARRI Alexa 65 2.39:1`），严禁回退为二次元插画或厚涂概念画风。
+  * **巨龙与畸变体**：按《权力的游戏 / 龙之家族》《沙丘》级实拍特效逻辑描述质感——青黑铁鳞热胀微光、熔岩裂隙蒸腾江水雾气、物理压碎柏油路面与实体金属碰撞。
+  * **言灵光影**：一律表现为真实摄影光学与物理现象（如`君焰`的电焊白炽耀斑与热浪折射、`时间零`的悬停水珠与光学残影、`王权`的重力震碎地砖、`冥照`的棱镜式光学隐匿折射），严禁动漫光柱或浮夸手绘魔法阵。
+* **版权安全脱敏（Copyright-Safe Substitution）**：
+  * 涉现实名车、奢牌成衣/包袋、数码/腕表及第三方动漫游戏 IP（如法拉利、迈巴赫、ThinkPad、Dior/Valentino、Hello Kitty、轻松熊、奥特曼、《WALL-E》《星际争霸》等），在 `prompts.json` 与 `bio.md` 第九章中统一记录**去 Logo 定制替代描述或原创致敬形态**，确保成片商用安全。

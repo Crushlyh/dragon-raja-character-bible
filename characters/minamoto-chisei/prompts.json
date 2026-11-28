@@ -6,6 +6,7 @@
   "tier": 1,
   "tier_label": "一梯队 · 龙族Ⅲ核心主角",
   "faction": "蛇岐八家（源家家主 / 执行局局长 / 代理大家长 / 胚胎 π）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "墨黑",
     "鎏金",
@@ -17,24 +18,146 @@
     "双刀蜘蛛切·童子切",
     "防晒油与象龟"
   ],
-  "visual_anchor": "苍白俊美冷脸 + 浮世绘内衬黑风衣 + 蜘蛛切与童子切双刀",
+  "visual_anchor": "苍白俊美冷脸 + 浮世绘内衬黑风衣 + 龙胆纹银戒 + 蜘蛛切与童子切双刀",
+  "short_anchor_en": "Minamoto Chisei (real-life 26yo 181cm strikingly handsome pale marble-skinned Japanese lead actor, stoic cold gaze, tailored black long trench coat with vivid Ukiyo-e silk lining depicting a golden-haired goddess holding the sun, gentian-crest silver ring on left hand, twin Japanese katanas Onikiri and Doujikiri)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a strikingly handsome, pale marble-skinned Japanese Yakuza young patriarch (Minamoto Chisei) standing on a rain-soaked Tokyo skyscraper rooftop at night, wearing a tailored black trench coat whose open lining reveals vivid Ukiyo-e artwork of a golden-haired goddess, holding a cigarette gently while gripping the scabbards of twin legendary katanas (Onikiri and Doujikiri), moody neon-and-rain backlighting, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese crime-fantasy live-action cinema still, medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens on a rain-drenched Tokyo skyscraper rooftop at night. A strikingly handsome, stoic 26-year-old 181cm Japanese lead male actor portraying Minamoto Chisei with pale marble skin, sharp aristocratic cold features, and slightly calloused slender hands wearing a gentian-crest silver ring. He wears a tailored black wool long trench coat over a crisp black suit and white shirt; as wind parts the coat hem, its vivid silk Ukiyo-e lining depicting a golden-haired goddess holding the sun flashes briefly. Holding an unbranded cigarette gently in one hand while gripping the crimson-and-black scabbards of twin forged Japanese katanas (Onikiri and Doujikiri), distant Tokyo neon bokeh shimmering through real falling rain, authentic wool and forged steel textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Epic cinematic wide shot inside a crimson-lit subterranean temple hall: Minamoto Chisei unleashes Yanling 91 King's Authority with blazing golden eyes and dual katanas drawn, a crushing invisible gravity shockwave shattering stone tiles and forcing dozens of monsters to their knees while embers and blood rain swirling around him, IMAX dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a vast subterranean ancient stone mural temple lit by flickering crimson-amber firelight. The stoic 26-year-old Japanese actor portraying Minamoto Chisei stands at the center with his black trench coat billowing open to reveal the Ukiyo-e golden goddess lining, blazing molten-gold royal pupils flaring and dark capillaries surfacing along his neck as he draws twin katanas Onikiri and Doujikiri. Unleashing Yanling 91 King's Authority, a massive invisible gravity pressure shockwave cracks and flattens the heavy stone floor tiles radially downward in realistic slow-motion fracture ripples, forcing dozens of monstrous subterranean creatures and flying debris violently onto their knees in swirling dust and ember sparks. Hollywood practical physical destruction VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/minamoto-chisei/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "浮世绘内衬黑风衣双刀少主定妆立绘"
+        "description": "浮世绘内衬黑风衣双刀大家长天台雨夜定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "黑风衣双刀演员全身三视图定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联情绪与王权/血泪特写表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "释放言灵王权压碎大地宽银幕分镜"
+        "description": "壁画厅言灵·王权重力碎地压制宽银幕分镜"
       }
     ]
+  },
+  "physical_profile": {
+    "age": "26–27岁（日本籍，胚胎 π）",
+    "height_cm": 181,
+    "height_with_shoes_cm": 184,
+    "build": "修长挺拔、冷峻威严的东方武士体型，吞服古龙胎血后体格会暴涨如披甲将军",
+    "hair": "利落微长的乌黑短碎发，雨夜微湿贴额更显冷冽",
+    "eyes": "含着冷锐清光的黑瞳（平日极少正眼看人）；催动皇血与言灵·王权时化作熔铁般炽亮暗金黄金瞳",
+    "distinctive_marks": "苍白如上等大理石的肌肤、左手指间佩戴龙胆纹银戒、修长却因长年握刀磨出砂岩般粗糙茧纹的掌指"
+  },
+  "negative_anchors": [
+    "flamboyant loud street gangster swagger",
+    "flashy brightly colored casual streetwear",
+    "flamboyant feminine makeup (belongs to twin Kazama Ruri)",
+    "flashy neon gravity laser beams",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "minamoto-chisei@ukiyoe_trench_default",
+      "label_zh": "浮世绘内衬黑长风衣执法者态（主定妆）",
+      "arc_scope": "龙族Ⅲ全卷",
+      "prompt_snippet_en": "wearing a tailored black long trench coat with vivid silk Ukiyo-e golden goddess lining over a black suit and white shirt, gentian-crest silver ring on left hand, twin katanas Onikiri and Doujikiri at waist"
+    },
+    {
+      "state_id": "minamoto-chisei@mural_hall_yoroi",
+      "label_zh": "源氏重工古代战国黑铁甲胄态",
+      "arc_scope": "龙族Ⅲ中壁画厅",
+      "prompt_snippet_en": "clad in finely crafted traditional Japanese black-iron samurai yoroi armor with twin katanas Onikiri and Doujikiri at waist and an antique pistol tucked across his sash"
+    },
+    {
+      "state_id": "minamoto-chisei@tokyo_tower_rain",
+      "label_zh": "东京塔暴雨孤皇决战态",
+      "arc_scope": "龙族Ⅲ下",
+      "prompt_snippet_en": "rain-soaked black long trench coat whipping wildly like a dark battle banner at the top of Tokyo Tower, molten-gold royal eyes blazing, dual-wielding Onikiri and Doujikiri in mid-air leap"
+    },
+    {
+      "state_id": "minamoto-chisei@red_well_bone_demon",
+      "label_zh": "红井古龙胎血半鬼骨甲态",
+      "arc_scope": "龙族Ⅲ下红井终局",
+      "prompt_snippet_en": "hulking draconic armor transformation covered in jagged pale-white bone plating across torso and face, facial bone armor cracking to spill crimson blood tears"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "cold_patriarch_averted_gaze",
+      "label_zh": "垂眸避视冷面大家长态",
+      "prompt_snippet_en": "stoic pale marble face with cold lowered eyes avoiding direct eye contact, composed unapproachable patriarch authority"
+    },
+    {
+      "expression_id": "weary_sunscreen_wistful",
+      "label_zh": "法国防晒油向往倦怠苦笑态",
+      "prompt_snippet_en": "unexpectedly soft, fleeting wistful half-smile around his eyes while talking quietly about opening a sunscreen stand on a sunny French beach"
+    },
+    {
+      "expression_id": "king_authority_golden_wrath",
+      "label_zh": "言灵王权熔金爆发压迫态",
+      "prompt_snippet_en": "blazing molten-gold royal pupils flaring sharply, dark purple-black capillaries surfacing along neck and temples under crushing gravity strain"
+    },
+    {
+      "expression_id": "red_well_blood_tears",
+      "label_zh": "红井骨甲碎裂血泪解脱态",
+      "prompt_snippet_en": "cracked pale facial bone armor weeping vivid crimson blood tears, eyes softening in silent heartbreaking peace"
+    }
+  ],
+  "signature_sfx": [
+    "onikiri_doujikiri_unsheathe_moonlight_ring",
+    "dragon_bone_state_joint_lock_snap",
+    "yanling_91_kings_authority_gravity_slam_and_tile_shatter",
+    "cigarette_crushed_in_calloused_palm"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "柔和七星（Mild Seven）香烟",
+      "safe_visual_substitute": "unbranded slim silver-and-blue Japanese cigarette box"
+    },
+    {
+      "canon_item": "18 年山崎威士忌",
+      "safe_visual_substitute": "unbranded square amber glass bottle of aged Japanese single-malt whisky"
+    },
+    {
+      "canon_item": "红色法拉利 599 GTB",
+      "safe_visual_substitute": "unbranded crimson-red Italian V12 two-door grand tourer sports coupe"
+    },
+    {
+      "canon_item": "各国防晒油木箱",
+      "safe_visual_substitute": "wooden beach crate filled with unbranded colorful tropical sunscreen bottles"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙三·浮世绘黑风衣主造型：紧扣黑色长风衣（内衬金发太阳女神浮世绘）+ 黑西装白衬衫 + 龙胆纹银戒 + 蜘蛛切与童子切",
+    "龙三中·壁画厅战国大名态：传统日本黑铁甲胄 + 双刀 + 前腹古董手枪",
+    "龙三下·红井半鬼态：古龙胎血强化的苍白骨骼甲胄与面甲（碎裂流血泪）"
+  ],
+  "voice_casting": {
+    "character_slug": "minamoto-chisei",
+    "name": "源稚生",
+    "role_type": "main",
+    "voice_profile_zh": "26岁清冷克制、微带疲惫沙哑与贵公子倦怠感的青年男中音；命令果断冷冽，聊起法国海滩时微软苦笑，王权爆发时低沉如神罚，红井临终只剩轻微气声",
+    "emotion_modes": [
+      "patriarch_command",
+      "weary_beach_dream",
+      "kings_authority_wrath",
+      "red_well_redemption"
+    ],
+    "tts_guidance_en": "26-year-old composed, cool, slightly raspy Japanese Yakuza patriarch Chinese male voice; calm commanding clarity with subtle world-weary elegance, softening into rare wistful warmth when dreaming of selling sunscreen in France, surging into thunderous mythic gravity when unleashing King's Authority, and breaking into hollow devastated silence in his twin's arms.",
+    "minimax_voice_anchor_en": "26-year-old cool restrained aristocratic Chinese baritone with subtle cigarette rasp, quiet commanding cadence, weary dry humor, and heavy visceral restraint in battle",
+    "audio_fx_filter": "clean_close_mic_with_sub_bass_chest_compression_on_kings_authority",
+    "language_notes": "Composed Mandarin Chinese with measured formal samurai restraint; occasional Japanese honorific terms or dry understated sarcasm",
+    "sub_voices": []
   }
 }

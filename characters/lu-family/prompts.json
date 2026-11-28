@@ -6,33 +6,184 @@
   "tier": 3,
   "tier_label": "三梯队 · 日常世界对照组",
   "faction": "中国高中日常世界（家庭日常）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "暖米黄",
     "棕褐",
     "荧光白"
   ],
   "symbols": [
-    "诺基亚手机/手表/打火机三件套",
-    "客厅餐桌",
+    "无商标手机/机械表/打火机三件套",
+    "经济适用房拥挤客厅餐桌",
     "网名“寂寞的贪吃蛇”"
   ],
-  "visual_anchor": "典型中国中产家庭客厅 + 精明婶婶 + 摩挲诺基亚的叔叔 + 胖墩痤疮堂弟",
+  "visual_anchor": "典型2000年代中国家庭客厅 + 精明婶婶 + 摩挲复古手机与打火机的叔叔 + 160cm/80kg胖墩痤疮堂弟",
+  "short_anchor_en": "Lu Family trio in 2000s southern China: late-40s slightly chubby ordinary dad Lu Gucheng (174cm, slick side-parted hair) clutching an unbranded vintage black mobile phone, silver wristwatch, and heavy metal lighter; late-40s calculating Chinese aunt (162cm) in everyday house clothes and apron at a crowded dining table; and 17yo 160cm/80kg chubby acne-faced cousin Lu Mingze glued to a desktop monitor wearing a silver mechanical watch.",
+  "physical_profile": {
+    "age": "叔叔路谷城与婶婶约46–49岁（《龙族Ⅳ》显出白发老态）；堂弟路鸣泽约17–19岁",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "叔叔约174cm中年微发福带肚腩；婶婶约162cm普通微胖家庭主妇体型；堂弟路鸣泽160cm、体重80kg（160斤）矮胖敦实",
+    "hair": "叔叔油亮小分头（后期夹杂显眼白发）；婶婶普通中年妇人齐耳短发或低盘发；堂弟普通短黑发常油腻微汗",
+    "eyes": "全员普通黑色人眼（无龙血黄金瞳）；婶婶眼角精明挑剔，叔叔世故圆滑",
+    "distinctive_marks": "堂弟满脸明显青春期痤疮且极易出汗，腕戴银色梅花款机械表；叔叔右手常盘握手机与重型打火机"
+  },
+  "negative_anchors": [
+    "no handsome slim devil-boy silhouette, white silk cravat, or golden eyes on cousin Lu Mingze (must remain 160cm/80kg chubby acne-faced teenager)",
+    "no cartoon caricature exaggeration or supernatural glow",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "lu-family@everyday_living_room",
+      "label_zh": "2000年代经济适用房日常居家态",
+      "arc_scope": "龙族Ⅰ–Ⅳ",
+      "prompt_snippet_en": "2000s Chinese apartment everyday home wear: late-40s dad in loose cotton short-sleeve shirt checking vintage black phone and metal lighter, late-40s aunt in casual knitwear and floral apron beside crowded dining dishes, and 160cm/80kg chubby acne-faced cousin in oversized T-shirt glued to a boxy desktop monitor"
+    },
+    {
+      "state_id": "lu-family@hotel_banquet_suit",
+      "label_zh": "丽晶酒店与东京联姻体面正装态",
+      "arc_scope": "龙族Ⅰ & 龙族Ⅲ下",
+      "prompt_snippet_en": "dressed up for formal hotel dining: dad in crisp black suit and dress shirt showing off his silver wristwatch and heavy metal lighter, aunt in neat patterned dress and low heels, and chubby acne-faced cousin in a slightly tight black suit"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "uncle_boastful_smug",
+      "label_zh": "叔叔拍桌亮三件套得意吹牛",
+      "prompt_snippet_en": "late-40s Chinese dad raising eyebrows with smug self-satisfied pride while tapping his phone and metal lighter on the dining table"
+    },
+    {
+      "expression_id": "uncle_panic_protective",
+      "label_zh": "叔叔东京街头急塞日元护短",
+      "prompt_snippet_en": "flustered anxious late-40s Chinese dad in night rain urgently shoving folded banknotes into his nephew's hand with genuine family care"
+    },
+    {
+      "expression_id": "aunt_sharp_scold",
+      "label_zh": "婶婶市井精明算计训斥",
+      "prompt_snippet_en": "late-40s Chinese aunt glaring with sharp scrutinizing eyes and mid-sentence nagging gesture about electricity bills and groceries"
+    },
+    {
+      "expression_id": "aunt_jaw_dropped_shock",
+      "label_zh": "婶婶丽晶酒店惊掉下巴崩盘",
+      "prompt_snippet_en": "middle-aged aunt frozen mid-bite with dropped jaw and wide incredulous eyes staring at an international scholarship check"
+    },
+    {
+      "expression_id": "cousin_melancholy_gaze",
+      "label_zh": "堂弟桌前中二忧郁装深沉",
+      "prompt_snippet_en": "160cm/80kg chubby acne-faced teen boy staring into a desktop monitor glow with exaggerated pretentious adolescent melancholy"
+    }
+  ],
+  "signature_sfx": [
+    "Heavy unbranded metal flip lighter crisp metallic clink onto glass dining table",
+    "Ceiling fluorescent pull-cord switch sharp click followed by pressure cooker steam hiss",
+    "Heavy mechanical mouse clicks and old boxy computer fan hum in quiet apartment night"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "诺基亚 N96 / iPhone 4S / 三星手机",
+      "safe_visual_substitute": "无品牌标识 2000 年代黑色滑盖手机与经典黑框触屏手机（unbranded 2000s black slide phone and classic dark smartphone）"
+    },
+    {
+      "canon_item": "万宝龙 / 浪琴 / 梅花表 & 都彭打火机",
+      "safe_visual_substitute": "无商标经典银盘机械腕表与无徽记雕花重型金属翻盖打火机（unbranded classic silver mechanical wristwatches and heavy engraved metal flip lighter）"
+    },
+    {
+      "canon_item": "真软包中华烟 & QQ空间 & Chateau Joel Robuchon",
+      "safe_visual_substitute": "无商标红金软包香烟、2000 年代复古蓝色网页空间界面与无招牌东京高端法式餐厅（unbranded red-gold cigarette pack, retro 2000s web chat UI, unbranded Tokyo French restaurant）"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "lu-family:uncle",
+      "name": "叔叔（路谷城）",
+      "short_anchor_en": "Lu Gucheng (late-40s 174cm ordinary Chinese dad with slight belly and slick side-parted hair graying slightly in later arcs, wearing casual home polo or formal dark suit, clutching an unbranded vintage black mobile phone, classic silver wristwatch, and heavy metal flip lighter)."
+    },
+    {
+      "sub_id": "lu-family:aunt",
+      "name": "婶婶",
+      "short_anchor_en": "Aunt (late-40s 162cm slightly plump calculating Chinese housewife with sharp scrutinizing eyes, wearing everyday house knitwear and floral apron at a crowded family dining table under fluorescent light, or tidy dressy clothes at hotel banquets)."
+    },
+    {
+      "sub_id": "lu-family:cousin",
+      "name": "堂弟（路鸣泽）",
+      "short_anchor_en": "Cousin Lu Mingze (17yo 160cm 80kg chubby acne-faced Chinese teenage boy in oversized home T-shirt or tight black suit, wearing an unbranded silver mechanical watch and staying glued to a boxy desktop computer monitor)."
+    }
+  ],
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Cinematic slice-of-life character group illustration inside a typical 2000s Chinese middle-class apartment living room under warm fluorescent lighting. A sharp-eyed nagging middle-aged aunt speaking assertively, a proud uncle admiring a sleek black Nokia phone and lighter, and a chubby teenage cousin with acne glued to a desktop monitor. Authentic everyday realism, expressive character acting, semi-realistic anime cinema style --ar 16:9 --v 6.1",
-  "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Comedic cinematic wide shot inside a luxury hotel suite in China. A stunned middle-class aunt and chubby teenage son freeze in disbelief with dropped jaws as a tall burgundy-haired young woman and a towering eccentric silver-haired European professor present an ornate dark-green admission portfolio to a scruffy bewildered teenage boy. Warm chandelier lighting, expressive comedic timing --ar 16:9 --v 6.1",
+  "portrait_prompt": "Prestige Chinese slice-of-life realistic live-action drama still, cinematic medium-wide group shot inside an authentic 2000s Chinese middle-class apartment living room, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens. Illuminated by a single slightly stark cool-white ceiling fluorescent lamp mixing with faint warm late-afternoon window light. A late-40s calculating Chinese aunt (162cm) in everyday house knitwear and a floral apron sits assertively at a crowded wooden family dining table; beside her, late-40s slightly chubby ordinary Chinese dad Lu Gucheng (174cm) with slick side-parted hair proudly inspects an unbranded vintage black slide phone, silver wristwatch, and heavy metal flip lighter; in the background, a 17-year-old 160cm/80kg chubby acne-faced teenage cousin Lu Mingze in an oversized cotton home T-shirt sits hunched closely glued to a boxy desktop monitor wearing a silver mechanical watch. Authentic cluttered 2000s Chinese home props, natural human skin textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action comedy-drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside an opulent 2000s five-star Chinese hotel VIP dining suite bathed in warm golden chandelier light. A stunned late-40s Chinese aunt and her 160cm/80kg chubby acne-faced teenage son freeze mid-bite with wide-open jaws in comedic disbelief, while the slick-haired dad clutches his wristwatch staring across the white tablecloth at an ornate dark-green embossed admission portfolio and check presented by a striking 20yo young woman with sleek straight dark burgundy hair in a deep purple suit and a towering 190cm eccentric European professor with wild graying hair and thick round spectacles, standing beside a bewildered 18yo slender Chinese teen boy (no glasses). Rich warm film tones, natural candid comedic acting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/lu-family/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "16:9",
-        "description": "中国家庭客厅群像概念卡"
+        "description": "2000年代中国经济适用房客厅三口之家实拍群像定妆照"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "叔叔、婶婶、堂弟三口六态情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
-        "aspect_ratio": "16:9",
-        "description": "酒店面试反转喜剧分镜"
+        "aspect_ratio": "21:9",
+        "description": "丽晶酒店九楼VIP餐吧奖学金大反转宽银幕分镜"
+      }
+    ]
+  },
+  "voice_casting": {
+    "character_slug": "lu-family",
+    "name": "路明非亲属组（叔叔、婶婶 & 堂弟路鸣泽）",
+    "role_type": "ensemble_domestic",
+    "voice_profile_zh": "极具2000年代中国市井烟火气的写实三口之家配音矩阵：爱吹牛好面子却酒后重情护短的叔叔、穿云裂石机关枪般唠叨的精明婶婶，以及带鼻音爱扮中二忧郁的胖堂弟路鸣泽",
+    "emotion_modes": [
+      "domestic_banter",
+      "hotel_shock_meltdown",
+      "warm_protective_candor"
+    ],
+    "tts_guidance_en": "Three-character Chinese middle-class family ensemble: (Uncle) smooth-talking, slightly boastful middle-aged male voice with warm drunken candor; (Aunt) sharp, fast-paced, piercing domestic matriarch voice softening beneath pride; (Cousin Lu Mingze) chubby nasal teenage boy voice swinging between pretentious melancholy and petty smugness.",
+    "minimax_voice_anchor_en": "Naturalistic 2000s Chinese domestic sitcom-drama trio: boastful middle-aged dad, fast-talking sharp matriarch aunt, and chubby nasal teenage boy.",
+    "audio_fx_filter": "warm_domestic_room_eq",
+    "language_notes": "地道带轻微南方/江淮或市井普通话生活腔调，节奏鲜活接地气；叔叔喝高时略带大舌头沙哑，婶婶爆发时高音清脆穿透。",
+    "sub_voices": [
+      {
+        "sub_id": "lu-family:uncle",
+        "name": "叔叔（路谷城）",
+        "voice_profile_zh": "略带油滑腔调、爱拉长音吹牛摆派头的中年普通中国父亲男声，妻管严时怂而压低嗓门，醉后带大舌头沙哑与真挚长辈温情",
+        "emotion_modes": [
+          "boastful_casual",
+          "drunken_sincere"
+        ],
+        "tts_guidance_en": "Smooth-talking, slightly boastful late-40s Chinese dad voice with elongated proud cadence at dinner, turning hurriedly protective in crisis and warmly gravelly when tipsy.",
+        "minimax_voice_anchor_en": "Late-40s ordinary Chinese father baritone, conversational swagger shifting effortlessly into hurried protective concern and mellow drunken honesty.",
+        "audio_fx_filter": "warm_domestic_room_eq"
+      },
+      {
+        "sub_id": "lu-family:aunt",
+        "name": "婶婶",
+        "voice_profile_zh": "音色高亢、穿云裂石般穿透力极强、机关枪式连珠炮快节奏的精明家庭主妇声，崩盘破防时瞬间拔高破音甚至捂脸大哭",
+        "emotion_modes": [
+          "nagging_matriarch",
+          "panicked_meltdown"
+        ],
+        "tts_guidance_en": "Sharp, high-projection, rapid-fire nagging Chinese aunt voice dominating household chores, cracking into shrill disbelief or loud sobs when humiliated.",
+        "minimax_voice_anchor_en": "Sharp, fast-paced late-40s Chinese domestic matriarch voice with piercing comedic energy and sudden dramatic pitch breaks.",
+        "audio_fx_filter": "bright_kitchen_presence_eq"
+      },
+      {
+        "sub_id": "lu-family:cousin",
+        "name": "堂弟（路鸣泽）",
+        "voice_profile_zh": "17岁略带鼻音、喘气感与肥厚感、爱装深沉忧郁才子却极易破功尖叫的胖少年声线",
+        "emotion_modes": [
+          "pretentious_melancholy",
+          "petty_smug"
+        ],
+        "tts_guidance_en": "Chubby, slightly nasal 17-year-old Chinese teenage boy voice with breathy chest weight, swinging between dramatic fake-poet gloom and petty boasting.",
+        "minimax_voice_anchor_en": "17-year-old chubby teenage male voice with slight nasal resonance, pretentious pseudo-literary drawl, and quick panicked squeaks.",
+        "audio_fx_filter": "teen_nasal_close_mic"
       }
     ]
   }

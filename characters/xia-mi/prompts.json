@@ -6,6 +6,7 @@
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团（《龙族Ⅱ》核心女主角 / 大地与山之王）",
   "faction": "龙族阵营（大地与山之王·耶梦加得）/ 卡塞尔中国预科班（A级）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "青碧",
     "纯白",
@@ -13,30 +14,159 @@
     "玄黑"
   ],
   "symbols": [
-    "白色吊带裙与热裤",
+    "白色蕾丝波西米亚长裙与赤足",
     "31号楼15单元201空配电房",
     "言灵·风王之瞳",
     "十米死神巨镰"
   ],
   "visual_anchor": "清丽灵动黑发少女 + 狡黠傲娇微笑 + 微风青碧气流 + 隐现淡金瞳光",
+  "short_anchor_en": "18-year-old slender Chinese actress Xia Mi (166cm, 49kg, delicate melon-seed face with faint baby fat, long eyelashes, sleek waist-length dark hair with yellow butterfly ribbon, mischievous bright smile), wearing white collared shirt and sky-blue pleated skirt or flowing white lace bohemian dress.",
+  "physical_profile": {
+    "age": "伪造户籍17–18岁（实为沉睡千年的太古初代种大地与山之王）",
+    "height_cm": 166,
+    "height_with_shoes_cm": 168,
+    "build": "标准体重 49kg（98斤）、体脂率约 23% 的清丽纤细少女身形，动作如芭蕾舞者般轻盈灵动",
+    "hair": "及腰顺滑深咖啡/漆黑长发，可梳作灵动高马尾并系明黄色蝴蝶结发带，额前一绺细软碎发",
+    "eyes": "长睫毛清亮大眼（伪装期戴深色美瞳遮掩）；真身解放时燃起威严烈火般的龙王黄金瞳",
+    "distinctive_marks": "精致小巧瓜子脸带一丝自然甜美婴儿肥；断气前舌下一直含着 201 室铜钥匙"
+  },
+  "negative_anchors": [
+    "no sharp-chin plastic surgery influencer face or exaggerated voluptuous physique",
+    "no horror-ghost makeup for tombstone emcee outfit",
+    "no gratuitous nudity in Nibelungen climax (keep flowing damaged white lace bohemian dress)",
+    "not anime, not illustration, not digital painting, not 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "xia-mi@school-disguise",
+      "label_zh": "校园软妹伪装态（白衬衣天蓝裙）",
+      "arc_scope": "龙族Ⅱ全书前半程",
+      "prompt_snippet_en": "wearing a crisp white cotton shirt with embroidered collar trim tucked into a high-waisted sky-blue pleated academy skirt, flat canvas shoes, sleek waist-length dark-brown hair with fluttering yellow butterfly ribbon"
+    },
+    {
+      "state_id": "xia-mi@tombstone-host",
+      "label_zh": "番外“墓碑女主持”黑幽默装",
+      "arc_scope": "番外《非诚勿扰》",
+      "prompt_snippet_en": "wearing a playful sleek tailored black mini-blazer dress holding a retro handheld stage microphone with cheeky comedic stage poise (bright youth comedy vibe, no horror)"
+    },
+    {
+      "state_id": "xia-mi@ice-vault-stealth",
+      "label_zh": "冰窖潜行战损态",
+      "arc_scope": "龙族Ⅱ湮没之井潜入",
+      "prompt_snippet_en": "wearing a tight black infiltration tactical suit torn across shoulders and forearms by slate-gray iron dragon scales and magnetized metallic crystal armor, white-violet static sparks crackling off fingertips"
+    },
+    {
+      "state_id": "xia-mi@nibelungen-white-dress",
+      "label_zh": "000 地铁白裙赤足终战态",
+      "arc_scope": "龙族Ⅱ北京终局高潮",
+      "prompt_snippet_en": "wearing a flowing white lace bohemian maxi dress, barefoot with pale ankles stained with faint blood, hovering in raging cyan-gold Eye of the Wind King vortex while wielding a ten-meter crackling ionized magnetic metal reaper scythe"
+    },
+    {
+      "state_id": "xia-mi@jormungandr-demon",
+      "label_zh": "“青面恶鬼”黑骨翼龙王态",
+      "arc_scope": "龙族Ⅱ终战爆发",
+      "prompt_snippet_en": "molten-gold dragon eyes flaring brightly, sharp slate-gray bone spurs and scales erupting across cheeks and four-fingered claw hands, reverse-jointed combat stance with colossal black skeletal bone wings unfurled in dark tunnel"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "playful_tsundere_smirk",
+      "label_zh": "狡黠傲娇星星眼笑",
+      "prompt_snippet_en": "bright mischievous eyes, playful half-wink and cheeky Beijing-girl tsundere smirk"
+    },
+    {
+      "expression_id": "melancholy_ferris_wheel",
+      "label_zh": "摩天轮夜色孤寂垂眸",
+      "prompt_snippet_en": "guarded fake cheerfulness dropped, clear dark eyes lowered softly against city night lights with thousand-year loneliness"
+    },
+    {
+      "expression_id": "ice_vault_terrified_awe",
+      "label_zh": "冰窖三问“你是谁”震骇态",
+      "prompt_snippet_en": "slit molten-gold pupils dilated in pale shock, sweat-dampened temple strands, trembling lips staring upward at an incomprehensible foe"
+    },
+    {
+      "expression_id": "jormungandr_tragic_wrath",
+      "label_zh": "泣血怒吼“他是我哥哥啊”",
+      "prompt_snippet_en": "burning golden dragon eyes spilling hot tears down blood-flecked cheeks, agonizing heartbroken roar tearing between royal pride and sibling grief"
+    },
+    {
+      "expression_id": "dying_key_whisper",
+      "label_zh": "临终含匙微凉浅笑",
+      "prompt_snippet_en": "pale dying lips stained crimson curling into a cool proud yet tender parting smile after tossing back the copper room key"
+    }
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a dazzling, lively 18-year-old Chinese girl (Xia Mi) with bright mischievous eyes, a playful tsundere smirk, long sleek dark hair lifted gently by invisible swirling teal wind currents. A fleeting hint of ancient molten-gold luminescence glints subtly in her dark pupils. Modern gothic academy twilight rooftop background with drifting leaves, semi-realistic cinematic anime painting style --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A dazzling, slender 18-year-old Chinese actress portraying Xia Mi (166cm, 49kg, delicate melon-seed face with a trace of youthful baby fat, luminous jade-fair skin, long distinct eyelashes, waist-length sleek dark-brown hair tied with a fluttering yellow butterfly ribbon and wispy forehead strand). Turning playfully over her shoulder with a bright, mischievous tsundere half-smile, a fleeting subtle pinpoint of molten-gold reflection glinting quietly in her dark eyes. Wearing a crisp white cotton collared shirt with delicate embroidered trim tucked into a high-waisted sky-blue pleated academy skirt. Standing on a weathered stone gothic clocktower terrace at golden sunset twilight as an invisible cool breeze lifts her hair strands and skirt hem, natural autumn leaves drifting past, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Cinematic wide foreshadowing shot on a windswept gothic clocktower terrace at twilight. A charming young Chinese girl turns back with a bright playful smile, yet behind her swirling translucent cyan-gold wind currents (Eye of the Wind King) spiral violently through drifting clouds and autumn leaves, casting a faint dragon-like shadow. Poetic mysterious urban fantasy cinema --ar 16:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy film still, shot on ARRI Alexa 65 with 50mm cinema prime lens, sweeping wide shot on a windswept gothic clocktower terrace at dusk. The 18-year-old Chinese actress Xia Mi in white shirt and sky-blue skirt glances back with an effortless bright girl-next-door smile, yet behind her swirling translucent cyan-gold storm currents of Eye of the Wind King whip autumn leaves and dust into a rising vortex, casting a subtle towering dragon-winged shadow across the aged stone wall. Moody poetic urban-fantasy cinema lighting, Hollywood practical wind-and-atmosphere VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "images": {
     "directory": "characters/xia-mi/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "清风傲娇少女+隐现黄金瞳伏笔定妆立绘"
+        "description": "夕阳天台清风傲娇少女+隐现黄金瞳真人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员多角度校园伪装定妆三视图"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "软妹伪装与龙王撕裂双面情绪表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "16:9",
-        "description": "风起之时龙王伏笔概念分镜"
+        "description": "风起之时言灵伏笔实拍剧照"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》000号尼伯龙根白裙赤足死神巨镰终战宽银幕分镜"
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Heartbreaking apocalyptic wide shot inside a collapsing subterranean Nibelungen subway tunnel: a slender girl in a flowing white bohemian dress hovering amidst raging cyan-gold wind currents and glowing crimson-hot twisted steel rails, wielding a ten-meter crackling magnetic metal scythe while confronting a blood-drenched black-haired young man with a shattered katana hilt, swirling rose petals and embers in moody chiaroscuro lighting, 8k --ar 21:9 --v 6.1"
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, apocalyptic wide shot inside a collapsing subterranean 000 Nibelungen subway tunnel. A slender 18-year-old Chinese girl Xia Mi wearing a flowing tattered white lace bohemian maxi dress, barefoot with faint blood on pale ankles, hovers amidst raging translucent cyan-gold wind currents and faint dark skeletal dragon wings flaring behind her silhouette, gripping a colossal ten-meter jagged magnetic iron reaper scythe crackling with white-violet static lightning. Below her, twisted crimson-hot glowing steel subway rails rip upward through shattered concrete alongside drifting scarlet rose petals and incandescent sparks, facing a blood-drenched black-haired young man holding a shattered katana hilt. Dramatic chiaroscuro volcano-orange and storm-cyan rim lighting, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "signature_sfx": [
+    "wind_king_vacuum_vortex_howl",
+    "electromagnetic_scythe_static_crackle",
+    "eye_of_all_things_steel_groan",
+    "brass_room_key_clink"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "轻松熊黄色毛绒枕头（201室）",
+      "safe_visual_substitute": "unbranded yellow plush bear pillow with stitched serious deadpan expression (no San-X trademark)"
+    },
+    {
+      "canon_item": "Subway 赛百味快餐店汽水机",
+      "safe_visual_substitute": "retro green-and-yellow fast-food sandwich shop soda fountain behind closed steel security bars (no brand logo)"
+    },
+    {
+      "canon_item": "eBay 邮购银耳包裹",
+      "safe_visual_substitute": "plain brown international courier cardboard box without e-commerce trademark labels"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "xia-mi",
+    "name": "夏弥（耶梦加得）",
+    "role_type": "main",
+    "voice_profile_zh": "18岁清亮悦耳、尾音带京味儿傲娇俏皮感的少女音；日常狡黠灵动极有烟火气，月下与摩天轮流露轻凉孤寂，龙王真身爆发金属质感威音与泣血悲吼，临终渐弱为极柔气声",
+    "emotion_modes": [
+      "playful_beijing_tsundere",
+      "quiet_lonely_girl",
+      "majestic_dragon_queen",
+      "agonizing_sobbing_wrath",
+      "breathless_dying_whisper"
+    ],
+    "tts_guidance_en": "18-year-old bright, expressive Chinese female voice with lively Beijing-tinged tsundere charm in everyday dialogue; shifting effortlessly into chilly, majestic Dragon Queen resonance in battle, breaking into raw agonizing sobs over her twin brother, and fading to a tender breathless whisper at death.",
+    "minimax_voice_anchor_en": "Clear lively 18yo Beijing-Mandarin female voice with playful rising inflection; deepens with subtle regal sub-bass resonance as Jormungandr while keeping recognizable youthful timbre.",
+    "audio_fx_filter": "clean natural room tone in daily scenes; subtle subharmonic_dragon_resonance + vast subway cavern reverb during Nibelungen battle",
+    "language_notes": "Native Beijing-tinged Mandarin (able to hum Jingyun Dagu rhythm); fluent classical Latin pronunciation for Newton's Emerald Tablet recitation.",
+    "sub_voices": []
+  }
 }

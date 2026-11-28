@@ -6,45 +6,155 @@
   "tier": 3,
   "tier_label": "三梯队 · 日常世界对照组",
   "faction": "中国高中日常世界（仕兰中学）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "深蓝",
     "酒红",
     "聚光白"
   ],
   "symbols": [
-    "剪裁西装",
+    "修身剪裁西装",
     "巨大深红玫瑰花束",
-    "电影院聚光灯"
+    "电影院舞台聚光灯",
+    "无标金蓝腕表与淡蓝首饰盒"
   ],
   "visual_anchor": "180cm 阳光挺拔高中男神 + 利落短发 + 深蓝黑修身西装 + 巨束深红玫瑰 + 电影院舞台白光聚光灯",
+  "short_anchor_en": "Zhao Menghua (real-life 18yo handsome athletic 180cm Chinese teenage actor, neat short black hair, polished charismatic smile with subtle private smugness, tailored dark navy-black slim suit and fresh white dress shirt)",
+  "physical_profile": {
+    "age": "18岁（《龙族Ⅳ》22岁）",
+    "height_cm": 180,
+    "height_with_shoes_cm": 183,
+    "build": "高大健壮、体格挺拔，体育成绩优异",
+    "hair": "干净利落的时尚短黑发",
+    "eyes": "亮丽自信的深色双眸，台前阳光温和、私下微眯时流露居高临下的得意与精明",
+    "distinctive_marks": "端正阳光校草骨相，暴怒时脖颈青筋微突；《龙族Ⅱ》地铁受困时冷汗打湿额发",
+    "expression": "阳光体面、自信有魅力，但微笑下暗藏傲慢与精明"
+  },
+  "negative_anchors": [
+    "never depict Zhao Menghua as an ugly cartoonish caricature villain—he must look genuinely handsome, athletic, and charismatic",
+    "no baggy ill-fitting middle-aged suits",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Live-action movie production still, three-quarter to full-body photograph shot on 35mm Kodak Vision3 500T film with a 50mm prime lens. A real-life 18-year-old handsome athletic Chinese teenage actor (about 180cm, broad upright posture) portraying Zhao Menghua, standing on the dim wooden stage of an old early-2000s Chinese movie theater auditorium. Clean-cut neat short dark hair, bright confident features with natural real skin texture, polished charismatic smile hiding subtle pride and smugness. Wearing a well-tailored dark navy-black slim suit, crisp white dress shirt, dark silk tie, and polished black dress shoes, holding a large extravagant fresh bouquet of deep crimson red roses wrapped simply in dark paper. Illuminated from above by a harsh practical white theater spotlight beam cutting through dusty air, rows of worn dark red velvet cinema seats receding into dim shadow behind him. Dramatic realistic high-contrast urban cinema lighting, authentic live-action film photography, natural suit drape and real rose petal textures, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "portrait_prompt": "Prestige Chinese youth drama film still, cinematic medium three-quarter portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke prime lens. A dazzling, genuinely 18-year-old handsome Chinese high-school heartthrob lead actor portraying Zhao Menghua, fresh youthful teenage skin, natural harmonious symmetrical East Asian features, clean-cut stylish short black hair, tall athletic shoulders turned naturally at a slight three-quarter angle, bright confident eyes and a relaxed, charismatic natural smile with just a subtle hint of youthful pride. Wearing a crisp slim-tailored dark navy suit, fresh white dress shirt, and dark silk tie, naturally cradling a lush bouquet of fresh deep crimson red roses in his arms. Standing on the stage of a nostalgic cinema hall bathed in flattering soft golden-white cinema stage light and gentle rim illumination with floating dust motes and warm out-of-focus dark red velvet theater seats receding into creamy bokeh behind him, flattering youth-drama cinema lighting with zero harsh facial shadows, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Cinematic wide shot inside a crowded dimly lit Chinese movie theater during a high school graduation party. Under a bright stage spotlight, a handsome boy in a suit kneels holding a huge red rose bouquet toward a girl in white, while students cheer around them and a lonely boy holding a letter sign stands awkwardly in dark shadow at the edge. High contrast youthful drama --ar 16:9 --v 6.1",
+  "storyboard_prompt": "Live-action Chinese youth drama film still, shot on ARRI Alexa 65 with anamorphic cinema prime lens, cinematic wide shot inside a crowded dimly lit early-2000s Chinese movie theater during a high school graduation party. Under a bright vertical theater spotlight cutting through floating dust, a tall handsome 18-year-old boy in a slim dark navy suit holds a huge deep crimson rose bouquet toward a girl in a pure white dress while teenage classmates cheer in the velvet rows, and a lonely slender boy holding a printed letter sheet stands awkwardly slouched in deep cold shadow near the screen edge. High-contrast nostalgic cinema lighting, practical spotlight flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "spotlight_suit",
+      "label_zh": "影院表白聚光灯西装主定妆",
+      "arc_scope": "S1 EP02",
+      "prompt_snippet_en": "real-life 18yo tall athletic Chinese actor with neat short black hair, wearing a slim-tailored dark navy suit, white dress shirt, dark silk tie, and polished black leather shoes, cradling a lush bouquet of deep crimson roses under a theater spotlight"
+    },
+    {
+      "state_id": "pizza_luxury_smug",
+      "label_zh": "苏菲拉德名流阔少装",
+      "arc_scope": "S2",
+      "prompt_snippet_en": "real-life 19yo handsome Chinese actor in smart-casual tailored blazer and crisp shirt, flashing an unbranded gold-and-blue steel mechanical watch and holding a robin's-egg blue velvet ring box"
+    },
+    {
+      "state_id": "nibelungen_panic",
+      "label_zh": "地铁000号惊恐战损态",
+      "arc_scope": "S2",
+      "prompt_snippet_en": "real-life 19yo pale terrified Chinese actor with sweat-matted bangs and smudged rumpled suit, loosened tie, clutching an aluminum pocket compass and dark-gold coin in freezing subway darkness"
+    },
+    {
+      "state_id": "church_penitent",
+      "label_zh": "东四教堂福音礼服",
+      "arc_scope": "S2–S4",
+      "prompt_snippet_en": "real-life 20yo-22yo neat Chinese young man in clean dark formal suit and white shirt with red-rimmed earnest eyes under warm Christmas candlelight"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "charismatic_stage_smile",
+      "label_zh": "聚光灯下阳光满分致辞",
+      "prompt_snippet_en": "warm charismatic public-speaking smile, bright eyes and poised confident chin under theater spotlight"
+    },
+    {
+      "expression_id": "wink_mocking_smirk",
+      "label_zh": "暗处挤眼得意挑衅",
+      "prompt_snippet_en": "one eye squinting in a sly private wink with a smug condescending corner-lip smirk"
+    },
+    {
+      "expression_id": "vein_popping_rage",
+      "label_zh": "被当众驳面子青筋暴怒",
+      "prompt_snippet_en": "tight clenched jaw, tense neck veins, and cold humiliated glare when challenged in public"
+    },
+    {
+      "expression_id": "subway_breakdown_sobbing",
+      "label_zh": "黑暗隧道泪流满面崩溃",
+      "prompt_snippet_en": "pale sweat-soaked face streaked with panicked tears and trembling breathless terror"
+    }
+  ],
+  "signature_sfx": [
+    "theater overhead spotlight heavy electrical clunk switch-on",
+    "cellophane rustle of oversized crimson rose bouquet",
+    "crisp mechanical watch clasp snap and wallet banknote pull",
+    "echoing cold subway tunnel water drip and dead phone static"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "劳力士 Rolex 腕表",
+      "safe_visual_substitute": "无商标金蓝双色表圈精钢机械腕表（unbranded gold-and-blue bezel steel mechanical wristwatch）"
+    },
+    {
+      "canon_item": "蒂芙尼 Tiffany 蓝绒首饰盒",
+      "safe_visual_substitute": "无品牌淡知更鸟蛋蓝绒面首饰盒（unbranded robin's-egg blue velvet ring box）"
+    },
+    {
+      "canon_item": "Hello Kitty 手机挂件",
+      "safe_visual_substitute": "无商标粉白色卡通小猫手机挂件"
+    },
+    {
+      "canon_item": "《WALL-E》/ 麦当劳 / 保时捷 Panamera",
+      "safe_visual_substitute": "原创双机器人致敬动画 / 暖光美式汉堡快餐店 / 无车标暗蓝四门豪华轿跑"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一·表白局正装（主定妆）：剪裁利落的深蓝/黑色修身西装 + 挺括白衬衫 + 丝质领带 + 黑皮鞋 + 巨束深红玫瑰",
+    "龙二·同学聚会装：体面青年休闲正装，配金蓝表圈腕表与淡蓝绒面首饰盒",
+    "龙二·教堂福音礼服：整洁深色礼服与白衬衫"
+  ],
+  "voice_casting": {
+    "character_slug": "zhao-menghua",
+    "name": "赵孟华",
+    "role_type": "supporting",
+    "voice_profile_zh": "饱满阳光、极具舞台表演感的高中男神音，私下暗藏居高临下的得意",
+    "emotion_modes": [
+      "stage_charismatic",
+      "smug_casual"
+    ],
+    "tts_guidance_en": "Polished confident Chinese high school male voice, charismatic public-speaking projection on stage, subtle smug condescension in private",
+    "minimax_voice_anchor_en": "18yo polished resonant Chinese high school male voice, bright dramatic stage-host projection and warm persuasive cadence in public, slipping into effortless smug superiority in private",
+    "audio_fx_filter": "theater_stage_pa_light_reverb for spotlight speeches; dry_close_mic_breath for private smirks and tunnel panic",
+    "language_notes": "Crisp broadcast-polished Mandarin Chinese; deliberately affected American English pronunciation when quoting film titles or ordering",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/zhao-menghua/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "聚光灯下手捧深红玫瑰定妆立绘"
+        "description": "聚光灯下手捧深红玫瑰定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "修身深蓝西装三视图全身参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪特写表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "16:9",
-        "description": "电影院高调表白局对照分镜"
+        "description": "电影院高调表白局对照电影分镜"
       }
     ]
-  },
-  "physical_profile": {
-    "age": "18岁",
-    "height_cm": 180,
-    "build": "高大健壮、体格挺拔，体育成绩优异",
-    "hair": "干净利落的短黑发",
-    "expression": "阳光体面、自信有魅力，但微笑下暗藏傲慢与精明"
-  },
-  "canon_outfits": [
-    "龙一·表白局正装（主定妆）：剪裁利落的深蓝/黑色修身西装 + 挺括白衬衫 + 丝质领带 + 黑皮鞋 + 巨束深红玫瑰",
-    "龙二·同学聚会装：体面青年休闲正装，手持蒂芙尼蓝绒首饰盒"
-  ]
+  }
 }

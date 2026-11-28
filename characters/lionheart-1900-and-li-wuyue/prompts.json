@@ -6,6 +6,7 @@
   "tier": 3,
   "tier_label": "三梯队 · 《哀悼之翼》全员群像与宿敌",
   "faction": "1900 秘党三长老与初代狮心会 / 西夏古龙李雾月",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "银灰",
     "朱砂红",
@@ -13,28 +14,205 @@
     "白衣金锦"
   ],
   "symbols": [
-    "百利金钢笔与铜片档案",
+    "复古玳瑁钢笔与铜片档案",
     "燧发枪纯银弹与“贤者之石”步枪",
     "西夏开旗咒银牌与莲花黑棺",
     "慕尼黑大学七人相框"
   ],
   "visual_anchor": "1900 慕尼黑大学校门前夏日八人勾肩合照 / 西夏白衣金锦男孩展开铁青骨翼",
+  "short_anchor_en": "1900 First Lionheart Society & Ancient Dragon Li Wuyue ensemble: jade-pale Tangut youth Li Wuyue in gold-brocade narrow-sleeved tunic with iron-blue bone wings; balding German nobleman Marquis Gambett with tortoiseshell pipe; tall silver-haired green-eyed Viscount Charlotte in soaked herringbone coat with flintlock and silver bullets; and 21yo golden-eyed Native American sniper Gui in twin braids gripping a thousand-yard rifle loaded with a red Philosopher's-Stone crystal bullet.",
+  "physical_profile": {
+    "age": "三长老约65–75岁；狮心会青年约20–28岁（鬼21岁）；李雾月外观约16–17岁实寿逾千年",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "群像多体型谱系：李雾月约170cm清瘦如白玉；夏洛子爵约186cm瘦高如竹；甘贝特约176cm清癯儒雅；鬼约165cm匀称敏捷；酋长192cm魁梧如铁塔",
+    "hair": "李雾月党项髡发（头顶剃秃周围留乌发一圈）；夏洛银发乱舞；甘贝特谢顶；鬼两条乌黑长辫；林凤隆灰白短发",
+    "eyes": "李雾月苏醒绽放金色汽灯般龙瞳；夏洛深邃猫科绿瞳；鬼罕见灼亮金色瞳孔；林凤隆铁灰色眼眸",
+    "distinctive_marks": "李雾月胸口曾贯半米朱砂青钉、腕嵌小号锻钢手铐、背生折扇状铁青骨翼（800块无缝骨骼）；夏洛牙缝常叼纯银弹丸；三长老与四杰共享古银狮心会印记"
+  },
+  "negative_anchors": [
+    "no bearded Western demon horns or bulky muscular brute look for ancient dragon Li Wuyue (must stay jade-pale Tangut youth)",
+    "no modern semi-auto firearms or modern synthetic sniper gear on 1900 characters",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "lionheart-1900-and-li-wuyue@munich_summer_1900",
+      "label_zh": "1900年慕尼黑大学盛夏复古合照态",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "warm 1900 summer sepia-toned film group shot outside ivy-covered Munich University gates featuring young mixed-blood elites laughing arm-in-arm in period summer tailoring, white sunhat, cigars, and white safari hunting jacket"
+    },
+    {
+      "state_id": "lionheart-1900-and-li-wuyue@li_wuyue_tongwan_awakening",
+      "label_zh": "李雾月统万城黑棺苏醒与骨翼态",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "jade-pale 17yo Tangut youth actor with shaved crown hair ring wearing white silk Confucian ritual robes and gold-brocade narrow-sleeved tunic with iron wrist shackles, or bare-chested ancient dragon form erupting from a black lotus coffin with massive iron-blue bone wings and blazing golden eyes"
+    },
+    {
+      "state_id": "lionheart-1900-and-li-wuyue@rain_manor_sacrifice",
+      "label_zh": "1900年9月21日汉堡庄园暴雨殉道群像态",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "soaked 1900 European storm battle attire: Viscount Charlotte in wet herringbone overcoat wielding antique flintlocks under Setsuna speed blur, Marquis Gambett driving a four-horse black carriage into a dust-free vortex, and sniper Gui lying motionless in mud behind her 1900 wooden-stocked rifle"
+    },
+    {
+      "state_id": "lionheart-1900-and-li-wuyue@gui_ballroom_18",
+      "label_zh": "“鬼”十八岁汉堡成年舞会盛装态",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "21yo golden-eyed Native American woman actor in an opulent 1900 low-cut whalebone-corseted ball gown, rhinestone evening gloves, and traditional Native American feather headdress inside a candlelit Hamburg ballroom"
+    },
+    {
+      "state_id": "lionheart-1900-and-li-wuyue@lin_fenglong_beijing",
+      "label_zh": "弗里德里希百年后北京琉璃厂“林凤隆”态",
+      "arc_scope": "龙族Ⅱ·悼亡者之瞳",
+      "prompt_snippet_en": "lean gray-haired iron-grey-eyed elderly European man disguised as a Beijing hutong antique dealer wearing a relaxed Chinese bamboo-cloth shirt, rolling two iron baoding balls in his left hand at a root-wood tea table"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "li_wuyue_rain_solitude",
+      "label_zh": "李雾月雨夜千年孤寂凝视",
+      "prompt_snippet_en": "jade-pale Tangut youth with serene detached ancient sadness and faintly glowing golden pupils looking out into cold rain"
+    },
+    {
+      "expression_id": "gambett_quiet_resolve",
+      "label_zh": "甘贝特咬笔封档赴死从容",
+      "prompt_snippet_en": "elder balding German nobleman biting a broken pen cap with fiercely bright eyes and calm aristocratic sacrifice"
+    },
+    {
+      "expression_id": "charlotte_old_lion",
+      "label_zh": "夏洛子爵狂风咬弹雄狮威严",
+      "prompt_snippet_en": "wind-whipped silver-haired elder British lord clenching a silver bullet between teeth with fierce green-eyed intensity"
+    },
+    {
+      "expression_id": "gui_trembling_second",
+      "label_zh": "“鬼”泥泞停指含泪心碎瞬间",
+      "prompt_snippet_en": "pale cold-numbed Native American female sniper behind a rifle scope as silent tears spill down muddy cheeks in agonizing hesitation"
+    }
+  ],
+  "signature_sfx": [
+    "Stone black lotus coffin grinding open and long vermilion iron nails wrenching free",
+    "Single thunderous gunshot splitting into twelve simultaneous silver-bullet trajectories under 8th-order Setsuna",
+    "Four-horse black carriage hooves crashing headlong into roaring Dust-Free Land wind vortex",
+    "1900 German sniper rifle bolt clicking softly in rain-soaked silence"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "百利金钢笔（Pelikan）",
+      "safe_visual_substitute": "无商标 1900 年代玳瑁纹手工金笔尖钢笔（unbranded 1900s tortoiseshell fountain pen with gold nib）"
+    },
+    {
+      "canon_item": "爱彼怀表（Audemars Piguet）",
+      "safe_visual_substitute": "无品牌铭文古董纯金雕花双盖怀表（unbranded antique solid-gold engraved pocket watch）"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "lionheart-1900-and-li-wuyue:li-wuyue",
+      "name": "李雾月（古龙 / 嵬名雾月）",
+      "short_anchor_en": "Li Wuyue (jade-pale ~17yo Tangut youth actor with shaved crown hair ring, white silk Confucian robe and gold-brocade narrow-sleeved tunic with iron wrist shackles, bursting from Tongwan black lotus coffin with massive iron-blue bone wings and blazing golden dragon eyes)."
+    },
+    {
+      "sub_id": "lionheart-1900-and-li-wuyue:gambett",
+      "name": "卡尔·冯·甘贝特侯爵（“秘书”/“掘墓人”）",
+      "short_anchor_en": "Marquis Karl von Gambett (refined balding elder German banker nobleman in dark Victorian suit holding an unbranded tortoiseshell fountain pen and gold pocket watch, charging his four-horse black carriage straight into the roaring storm)."
+    },
+    {
+      "sub_id": "lionheart-1900-and-li-wuyue:charlotte",
+      "name": "夏洛子爵（“银翼”）",
+      "short_anchor_en": "Viscount Charlotte (tall lean silver-haired green-eyed elder European aristocrat in a soaked herringbone overcoat, biting a silver bullet and wielding antique muzzle-loading flintlocks and a 6-barrel revolver under 8th-order Setsuna speed blur)."
+    },
+    {
+      "sub_id": "lionheart-1900-and-li-wuyue:gui",
+      "name": "“鬼”（21岁印第安女战士）",
+      "short_anchor_en": "Gui (21yo wheat-skinned Native American woman warrior with twin dark braids and striking golden eyes, wearing soaked dark field attire while gripping a 1900 German thousand-yard rifle loaded with a red crystalline Philosopher's-Stone cartridge)."
+    }
+  ],
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Split-atmosphere historical dark fantasy concept art: left, warm sepia-gold 1900 summer photograph outside Munich University ivy gates showing a diverse joyful band of young mixed-blood elites—an Indian woman in sunhat, cigar-smoking veteran, Menelik pulling Lu Shanyan's braid, African and Indian youths, young Anjou and handsome white-clad Friedrich laughing arm-in-arm; right, inside a dark wine cellar a pale Tangut boy in gold-brocade robes bursts out of a black lotus coffin unfolding massive iron-blue bone wings, 8k --ar 16:9 --v 6.1",
+  "portrait_prompt": "Prestige international period dark-fantasy live-action drama still, split-atmosphere cinematic diptych shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens. Left frame: warm sun-dappled 1900 summer film photograph outside ivy-draped stone gates of Munich University featuring a diverse joyful cast of real young mixed-blood actors laughing arm-in-arm—a 21-year-old golden-eyed Native American woman in a white sunhat and twin braids, a cigar-smoking older gunner, Menelik playfully tugging Lu Shanyan's long braid, tall African and Indian young warriors, young cold-eyed Anjou, and handsome Friedrich in white safari attire. Right frame: cold candlelit subterranean wine cellar where a jade-pale Tangut teenage actor (Li Wuyue) in gold-brocade narrow-sleeved robe over white silk Confucian attire and iron wrist shackles bursts from a silver-inlaid black lotus coffin, unfolding massive ribbed iron-blue leathery bone wings with blazing golden pupils. Authentic 1900s fabrics, realistic skin textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Tragic 1900 battlefield wide shot in driving European rain: an elderly nobleman drives a four-horse carriage straight into a towering roaring dust-free tornado vortex around an assassin leader, while far across the muddy field a young Native American female sniper in soaked braids weeps silently behind her rifle scope unable to pull the trigger, heartbreaking historical dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, heartbreaking wide shot across torrential 1900 European rain-lashed plains. An elderly balding German nobleman in soaked Victorian attire drives a four-horse black carriage straight into a towering roaring dust-free air-vortex tornado tearing up mud and stone around a shadowy assassin leader, while far across the dark muddy field a 21-year-old Native American female sniper with soaked twin braids lies motionless in mud under Yanling Winter, silently weeping behind the brass scope of her 1900 rifle loaded with a glowing red Philosopher's-Stone crystal cartridge, her trembling trigger finger unable to fire. Dramatic storm lightning, practical flying mud, wind-whipped rain sheets, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/lionheart-1900-and-li-wuyue/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "16:9",
-        "description": "1900慕尼黑大学初代狮心会合照与李雾月概念卡"
+        "description": "1900慕尼黑大学初代狮心会合照与统万城古棺李雾月对照实拍剧照"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "李雾月、甘贝特、夏洛与“鬼”四核心子体定妆与情绪表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "荒野甘贝特驾马车撞风眼与“鬼”殉情分镜"
+        "description": "荒野甘贝特驾马车撞风眼与“鬼”停指殉情宽银幕分镜"
+      }
+    ]
+  },
+  "voice_casting": {
+    "character_slug": "lionheart-1900-and-li-wuyue",
+    "name": "1900 初代狮心会群像 & 古龙李雾月",
+    "role_type": "ensemble",
+    "voice_profile_zh": "跨国界、跨世代的复合群像配音矩阵：包含千年井底孤寒的古中国少年龙王李雾月、温雅刚烈的欧洲长老甘贝特与雄狮般铿锵的夏洛子爵，以及清冷克制却为爱停指心碎的21岁印第安女狙击手“鬼”",
+    "emotion_modes": [
+      "ancient_quiet_monarch",
+      "victorian_elder_resolve",
+      "icy_sniper_heartbreak"
+    ],
+    "tts_guidance_en": "Multi-voice ensemble: eerie, softly melancholic ancient Chinese boy-monarch voice echoing through rain for Li Wuyue; dignified, gruff yet warm Victorian European elder aristocrats for Gambett and Charlotte; and icy, quiet 21-year-old Native American female sniper shifting to heartbreakingly tender fragility for Gui.",
+    "minimax_voice_anchor_en": "Multi-character historical drama ensemble spanning an eerie ethereal ancient Chinese boy sovereign, dignified Victorian European elder baritones, and a quiet intense 21-year-old female sniper.",
+    "audio_fx_filter": "ensemble_contextual_room_eq",
+    "language_notes": "李雾月使用清正古雅中文；甘贝特与夏洛为标准德/英腔调贵族中文或英语；“鬼”为带轻微母语韵律的沉静英语及对路山彦学来的温柔中文短句；林凤隆切换京片子/河南腔市井大爷与冷冽老派欧洲腔。",
+    "sub_voices": [
+      {
+        "sub_id": "lionheart-1900-and-li-wuyue:li-wuyue",
+        "name": "李雾月（嵬名雾月）",
+        "voice_profile_zh": "清冷寂寞、不带世俗烟火气却令人脊背发寒的十六七岁古中国党项少年龙王嗓音，语速偏缓，仿佛隔着千年雨夜从黑棺深处飘来",
+        "emotion_modes": [
+          "ancient_quiet_monarch",
+          "rain_melancholy"
+        ],
+        "tts_guidance_en": "Eerie, softly melancholic 17-year-old ancient Chinese boy-monarch voice, calm unhurried archaic cadence echoing as if through a thousand years of cold rain.",
+        "minimax_voice_anchor_en": "Ethereal, unnervingly calm 17-year-old Chinese male voice with glassy ancient detachment and subtle desolate echo.",
+        "audio_fx_filter": "hollow_tomb_reverb"
+      },
+      {
+        "sub_id": "lionheart-1900-and-li-wuyue:gambett",
+        "name": "卡尔·冯·甘贝特侯爵",
+        "voice_profile_zh": "儒雅温和、自带牛津学者风度与老银行家沉稳底气的欧洲老贵族男中低音，口叼烟斗却在撞向风暴时透出铁石决绝",
+        "emotion_modes": [
+          "warm_banker_mentor",
+          "final_charge_resolve"
+        ],
+        "tts_guidance_en": "Warm, cultivated elder German-British aristocratic baritone with refined Oxford scholarship and quiet pipe-smoking composure turning steel-hard in his final carriage charge.",
+        "minimax_voice_anchor_en": "Cultivated 70-year-old European aristocratic baritone, warm gentlemanly cadence with subtle gravelly pipe-smoke texture.",
+        "audio_fx_filter": "vintage_pipe_baritone_eq"
+      },
+      {
+        "sub_id": "lionheart-1900-and-li-wuyue:charlotte",
+        "name": "夏洛子爵（银翼）",
+        "voice_profile_zh": "铿锵有力、像老雄狮般气场饱满又略带老顽童傲气的维多利亚英国贵族男高/中音，谈笑风生间暗藏“刹那”雷霆威仪",
+        "emotion_modes": [
+          "boisterous_old_lion",
+          "lightning_duel_command"
+        ],
+        "tts_guidance_en": "Crisp, commanding Victorian British elder aristocratic voice like a fierce old lion—witty and boisterous with old friends, razor-sharp in rapid combat.",
+        "minimax_voice_anchor_en": "Commanding, sharp-tongued 70-year-old British nobleman baritone with crisp theatrical projection and fierce lionlike authority.",
+        "audio_fx_filter": "victorian_elder_presence"
+      },
+      {
+        "sub_id": "lionheart-1900-and-li-wuyue:gui",
+        "name": "“鬼”（21岁印第安女战士）",
+        "voice_profile_zh": "清冷微哑、带着荒原风沙寂寥感的21岁少女低音，平时惜字如金、吐字极稳；唯有回忆十八岁舞会向路山彦提问时显露清脆微颤的憧憬与心碎",
+        "emotion_modes": [
+          "icy_sniper_calm",
+          "ballroom_heartbreak"
+        ],
+        "tts_guidance_en": "Quiet, smoky, stoic 21-year-old Native American woman's low voice, steady sniper calm cracking into breathless, heartbreakingly fragile youth when recalling her 18th birthday dance.",
+        "minimax_voice_anchor_en": "Low, reserved 21-year-old female voice with quiet stoic stillness softening abruptly into delicate, tearful vulnerability.",
+        "audio_fx_filter": "intimate_breath_close_mic"
       }
     ]
   }

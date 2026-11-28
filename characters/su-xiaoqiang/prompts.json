@@ -2,51 +2,158 @@
   "id": "su_xiaoqiang",
   "slug": "su-xiaoqiang",
   "name": "苏晓樯（小天女）",
-  "alias": "小天女",
+  "alias": "小天女 / 苏总",
   "tier": 3,
   "tier_label": "三梯队 · 日常世界对照组",
-  "faction": "中国高中日常世界（仕兰中学）",
+  "faction": "中国高中日常世界（仕兰中学 / 矿业集团女继承人）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "玫红",
     "香槟金",
-    "午夜蓝"
+    "午夜蓝",
+    "纯黑素白"
   ],
   "symbols": [
-    "名牌服饰",
-    "宝马奔驰座驾",
-    "必胜客啤酒杯"
+    "去标轻奢高定服饰",
+    "无标豪华轿车与敞篷跑车",
+    "餐厅冰啤酒杯",
+    "黑面红底细高跟鞋"
   ],
-  "visual_anchor": "18岁中葡混血明艳千金 + 漆黑长发 + 欧系立体轮廓与鸟翼般长睫毛 + 精致名牌穿搭 + 必胜客高举啤酒杯微醺双颊",
+  "visual_anchor": "18岁中葡混血明艳千金 + 漆黑长发 + 欧系立体轮廓与鸟翼般长睫毛 + 精致轻奢高定穿搭 + 餐厅高举啤酒杯微醺双颊",
+  "short_anchor_en": "Su Xiaoqiang (real-life 18yo stunning Chinese-Portuguese Eurasian actress blending European facial contours and East Asian delicacy, glossy jet-black long hair, expressive hazel-brown eyes with long lashes, chic unbranded luxury designer outfit)",
+  "physical_profile": {
+    "age": "18岁（《龙族Ⅳ》22岁）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "明艳修长、身材高挑匀称（原著未记精确厘米数，踩 8–10cm 红底细高跟鞋时高出相亲对象邵公子半个头）",
+    "heritage": "中葡混血儿（母亲为葡萄牙人），既有欧洲人的清晰立体五官又有东方女孩的温润",
+    "hair": "漆黑亮泽的长发",
+    "eyes": "媚眼如丝，浅褐明眸配如飞起鸟翼般浓密长睫毛",
+    "distinctive_marks": "脸蛋、手腕与小腿肌肤极尽素白光洁，微醺或激动时双颊透出明艳红霞",
+    "skin": "素白光洁（小腿与脸蛋极白皙）"
+  },
+  "negative_anchors": [
+    "no blonde hair or purely Western Caucasian features—must remain Chinese-Portuguese Eurasian with glossy jet-black hair",
+    "no tacky cheap flashy makeup or low-end clubwear",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Live-action movie production still, medium three-quarter candid photograph shot on 35mm Kodak Vision3 500T film with a 50mm prime lens. A real-life 18-year-old stunning Chinese-Portuguese Eurasian actress portraying Su Xiaoqiang, blending crisp refined European facial contours with soft East Asian delicacy, fair natural skin with subtle realistic texture and light rosy flush on her cheeks, glossy jet-black long natural hair framing her shoulders, expressive dark hazel-brown eyes with long sweeping natural eyelashes full of fierce pride and subtle vulnerability. Wearing an authentic chic high-end designer outfit (fitted wine-magenta and champagne-cream boutique fashion top and dark designer jacket, delicate gold drop earrings and fine necklace), seated and leaning slightly forward inside a warm bustling urban restaurant booth at night while boldly raising a real condensation-beaded glass of cold golden beer. Practical warm tungsten pendant lights inside contrasting with rain-streaked glass window behind her showing out-of-focus midnight-blue city neon and car taillight bokeh. Authentic live-action Chinese urban film photography, natural fabric texture, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "portrait_prompt": "Prestige Chinese youth drama film still, candid medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke prime lens. A stunning, vivacious 18-year-old Chinese-Portuguese Eurasian lead actress portraying Su Xiaoqiang, breathtaking harmonious mixed Eurasian-Chinese beauty blending refined European facial contours with soft East Asian youthfulness, luminous clear fair skin with soft natural rosy blush on her cheeks, sparkling expressive hazel-brown eyes with long sweeping natural eyelashes, playful proud spirited smile with her head tilted naturally, and glossy jet-black long silky hair cascading naturally over her shoulders. Wearing chic youthful luxury boutique fashion (stylish fitted wine-magenta and cream silk designer top with a dark jacket draped effortlessly over one shoulder, delicate gold drop earrings and fine pendant necklace), leaning slightly forward in a warm glowing urban restaurant booth at night while raising a condensation-beaded glass of cold golden beer with carefree confidence. Flattering soft warm cinema key light illuminating her face (no harsh flash), dreamy rain-streaked glass window behind her glowing with soft midnight-blue and amber city neon bokeh, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Cinematic medium shot inside a warmly lit Chinese Pizza Hut restaurant at night. A dazzling, proud Chinese high school girl in chic designer clothes stands up boldly raising a glass of beer with flushed cheeks and defiant sparkling eyes, stunning her classmates around the booth. Nostalgic youthful urban cinema lighting --ar 16:9 --v 6.1",
+  "storyboard_prompt": "Live-action Chinese youth drama film still, shot on ARRI Alexa 65 with anamorphic cinema prime lens, cinematic medium-wide shot inside a warmly lit early-2000s Chinese urban casual-dining pizza bistro at night. A dazzling, proud 18-year-old Chinese-Portuguese Eurasian girl with glossy jet-black long hair and chic unbranded designer boutique fashion stands up boldly at the booth raising a tall condensation-beaded glass of cold beer with rosy flushed cheeks and defiant sparkling hazel eyes, stunning her wide-eyed classmates around the table. Warm amber tungsten booth lamps contrasting with soft midnight-blue rain outside the glass window, nostalgic urban youth-cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "youth_luxury_booth",
+      "label_zh": "高中轻奢千金装主定妆",
+      "arc_scope": "S1 EP02",
+      "prompt_snippet_en": "real-life 18yo Chinese-Portuguese Eurasian actress with glossy jet-black long hair and long sweeping lashes, wearing chic unbranded wine-magenta and cream silk designer fashion with a dark coat draped over one shoulder, holding a cold beer glass"
+    },
+    {
+      "state_id": "cinema_sobbing",
+      "label_zh": "影院破防逃离态",
+      "arc_scope": "S1 EP02",
+      "prompt_snippet_en": "real-life 18yo Eurasian-Chinese actress in chic designer dress covering her tear-streaked flushed face and bolting into the cold dark theater aisle"
+    },
+    {
+      "state_id": "ceo_couture_armor",
+      "label_zh": "22岁“苏总”高定盔甲装",
+      "arc_scope": "S4",
+      "prompt_snippet_en": "real-life 22yo stunning Eurasian-Chinese heiress CEO with glossy jet-black hair, wearing an unbranded crimson couture dress, plaid tailored trench coat, and black patent stilettos with red soles"
+    },
+    {
+      "state_id": "rain_barefoot_monochrome",
+      "label_zh": "夜雨黑裙赤足黑白对比态",
+      "arc_scope": "S4",
+      "prompt_snippet_en": "real-life 22yo Eurasian-Chinese woman with glossy jet-black hair, wearing a sleek pure black couture skirt suit, standing barefoot on tiptoes in a rainy pergola holding her black red-soled heels in one hand—pure black and porcelain-white contrast"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "proud_toast_spirited",
+      "label_zh": "举杯傲娇挑眉立威",
+      "prompt_snippet_en": "flushed rosy cheeks, defiant sparkling hazel eyes and proud chin raised in bold challenge"
+    },
+    {
+      "expression_id": "teasing_fox_grin",
+      "label_zh": "狡黠灵动小狐狸笑",
+      "prompt_snippet_en": "clever playful fox-like grin with bright teasing eyes and lively tilted head"
+    },
+    {
+      "expression_id": "raw_heartbreak_sobbing",
+      "label_zh": "被蒙蔽后毫无掩饰痛哭",
+      "prompt_snippet_en": "unguarded raw heartbroken sobbing, glistening tears spilling down pale cheeks with clenched brows"
+    },
+    {
+      "expression_id": "exhausted_barefoot_candid",
+      "label_zh": "卸下高定盔甲微醺真挚",
+      "prompt_snippet_en": "unguarded slightly tipsy vulnerability, soft candid gaze brimming with quiet exhausted warmth under night rain"
+    }
+  ],
+  "signature_sfx": [
+    "heavy chilled glass beer mug clinking onto wooden restaurant booth",
+    "sharp rapid stiletto heel clicks on hospital tile floor",
+    "ballpoint pen scratching briskly across hospital leave-form paper",
+    "steady night rain pattering over pergola vines and wet stone"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "必胜客（Pizza Hut）门店",
+      "safe_visual_substitute": "暖光都市连锁西式比萨餐厅（warmly lit urban casual-dining pizza bistro）"
+    },
+    {
+      "canon_item": "DKNY / Valentino / Dior / Burberry / Louboutin / Tom Ford 品牌字样",
+      "safe_visual_substitute": "去商标设计感玫红轻奢装、酒红高定礼服裙、漆黑高定套裙、格纹长风衣、黑面红底细高跟鞋与黑色高定男装礼盒"
+    },
+    {
+      "canon_item": "奔驰 S500 / 宝马 750i / 宾利欧陆 GTC 车标",
+      "safe_visual_substitute": "无车标黑色旗舰豪华轿车与无车标深色双门敞篷跑车（unbadged luxury executive sedan / grand tourer convertible）"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一·高中名牌轻奢装（主定妆）：无标纽约轻奢时尚穿搭，豪华轿车接送，餐厅举啤酒杯",
+    "龙四·苏总高定装：酒红高定连衣裙 + 格纹长风衣 + 黑面红底高跟鞋",
+    "龙四·夜雨黑裙套裙：漆黑高定套裙 + 黑面红底高跟鞋（常脱鞋赤足而立）",
+    "龙四·FOX 酒吧聚会：仕兰中学女装校服"
+  ],
+  "voice_casting": {
+    "character_slug": "su-xiaoqiang",
+    "name": "苏晓樯（小天女）",
+    "role_type": "supporting",
+    "voice_profile_zh": "清脆泼辣、傲娇直爽的千金少女音，破防逃离时爆发真性情痛哭哽咽",
+    "emotion_modes": [
+      "brash_mocking",
+      "heartbroken_sobbing"
+    ],
+    "tts_guidance_en": "Crisp spirited tsundere Chinese high school girl voice, sharp loud teasing tone shifting to genuine raw sobbing when running out",
+    "minimax_voice_anchor_en": "18yo crisp bright spirited Chinese heiress voice, sharp lively teasing energy with confident chin-up emphasis, breaking rapidly into raw unfiltered sobbing or tipsy soft candor",
+    "audio_fx_filter": "bright_warm_presence_dry for crisp dialogue; subtle spatial retreat pan when running out crying",
+    "language_notes": "Crisp energetic Mandarin Chinese with sharp upfront stresses; fluent natural American English when needed",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/su-xiaoqiang/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "明艳千金名牌穿搭定妆立绘"
+        "description": "明艳千金轻奢穿搭定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "轻奢连衣裙与细高跟三视图全身参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪特写表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "16:9",
-        "description": "必胜客豪爽干杯立威名场面分镜"
+        "description": "西式餐厅豪爽干杯立威名场面电影分镜"
       }
     ]
-  },
-  "physical_profile": {
-    "age": "18岁（《龙族Ⅳ》22岁）",
-    "heritage": "中葡混血儿（母亲为葡萄牙人），既有欧洲人的清晰立体五官又有东方女孩的温润",
-    "hair": "漆黑亮泽的长发",
-    "eyes": "媚眼如丝，睫毛好像飞起的鸟翼",
-    "skin": "素白光洁（小腿与脸蛋极白皙）"
-  },
-  "canon_outfits": [
-    "龙一·高中名牌轻奢装（主定妆）：DKNY 等名牌时尚穿搭，奔驰 S500 接送，必胜客举啤酒杯",
-    "龙四·苏总高定装：Valentino 限量连衣裙 + Burberry 限量风衣 + Louboutin 红底高跟鞋",
-    "龙四·夜雨 Dior 套裙：漆黑 Dior 套裙 + 黑面红底高跟鞋（常脱鞋赤足而立）",
-    "龙四·FOX 酒吧聚会：仕兰中学女装校服"
-  ]
+  }
 }

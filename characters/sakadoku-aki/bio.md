@@ -151,3 +151,52 @@
   2. **水下作业与惊魂态**：转为紧绷清晰的无线电通话音，听到异动时短促倒吸冷气却迅速压稳呼吸节奏。
   3. **青铜密室告白与托举赴死态**：摘下面罩时伴随着缺氧的剧烈呛咳和颤抖哭腔，柔弱碎裂得令人心疼；而在江面托举黄铜罐的最后一吼，声音必须骤然迸发出用尽肺部最后一丝空气的嘶哑爆发力，刚烈震人心魄。
 * **TTS / 选角参考**：`Gentle, warm 22-year-old Japanese young woman voice with soft sisterly cadence and polite restraint. Calm focused underwater comms shifting into heartbreaking tearful breathless confession inside the helmet, culminating in a raw, desperate, fiercely determined final shout above the stormy waves.`
+
+---
+
+## 九、漫剧制片与导演执行卡
+
+### 1. 视觉状态锁、身高比例与红线禁忌
+* **身高比例尺与同框基准**：**163 cm**（穿制服低跟鞋约 **165 cm**），纤细温柔的邻家日本少女身形；与孪生姐姐[酒德麻衣](../sakadoku-mai/README.md)（175 cm+）对比鲜明娇小，与搭档[叶胜](../ye-sheng/README.md)（180 cm）同框约差一头（**17 cm**），水下恰能双臂环抱他的腰背充当物理锚点；与等高级别的青铜黄铜骨殖瓶同框时显得尤显脆弱却惊人刚烈。
+* **造型与战损状态 ID 锁（Outfit & State IDs）**：
+  * `sakadoku-aki@kassel-interviewer`（《龙族Ⅰ》中国区面试官与学院日常）：修身卡塞尔墨绿制服西装套裙 + 白衬衫 + 细腻玫瑰红蕾丝领巾；额前柔软顺直齐肩刘海，清秀温润。
+  * `sakadoku-aki@tactical-diver`（《龙族Ⅰ》夔门深潜标准装）：紧身深色纳米防压战术潜水服、带微光照明的透明高压头盔、腰佩纳米刃战术折刀、可弹出金属钢爪的战术脚蹼、手持防水微距摄像机与强光氙气手电。
+  * `sakadoku-aki@spirit-vision-wounded`（《龙族Ⅰ》青铜城幻觉重伤与江面托罐态）：面罩内壁布满急促水雾、嘴角溢出鲜血、长发在暴雨江波中湿透如海藻般散开，纤手死死扣住绳索托举沉重古老的黄铜骨殖瓶（龙卵）。
+  * `sakadoku-aki@valhalla-portrait`（《龙族Ⅰ》英灵殿遗像）：昏黄阳光下的黑色大学学士服毕业照，与叶胜并肩微笑；遗像前常有一朵或无声祭奠的白玫瑰意象（注：正版修订本为姐姐静立长叹，初版及既有设定含白玫瑰）。
+* **核心表情表清单（Expression Sheet）**：
+  1. `gentle_bow_smile`（温婉鞠躬笑：掩嘴轻笑教路明非日语，双眸温润闪烁母性暖意）
+  2. `diver_focused_calm`（水下锚定专注态：刘海贴汗紧贴额角，面罩后眼神清亮沉稳如铁）
+  3. `spirit_vision_trance`（龙文灵视迷离态：缺氧眩晕、瞳孔略微失焦，喃喃错认出“第二个叶胜”）
+  4. `visor_tearful_confession`（密室举灯告白态：泪流满面却强忍哽咽，打开头盔微光灯死死望着对方眼睛）
+  5. `storm_urn_defiance`（江面托罐撕裂嘶吼态：浑身湿透唇角带血，爆发出超越柔弱外表的绝死决绝）
+* **视觉红线 / 负面锚点（DON'T）**：
+  * **严禁艳丽妖娆或御姐浓妆**：必须与双胞胎姐姐酒德麻衣形成绝对气质区隔，保持素净邻家“丑小鸭”式的柔和清秀。
+  * **严禁夸张机械外骨骼**：锚定钢爪仅从战术脚蹼前端弹出，不可画成厚重机甲战士。
+  * **严禁忽视水下面部可见度**：高压面罩玻璃必须保持足够透光率，并配备内侧暖白微光灯，确保泪水与微表情在电影级暗水打光中清晰动人。
+
+### 2. 表演肢体词典、运镜布光与 I2V 特效语法
+* **2.5D 招牌微动作与静态姿态**：
+  * **日常礼貌**：微微欠身行日式标准鞠躬礼，把最后一块鲑鱼卷叉进朋友盘中时指尖轻柔内敛；
+  * **水下守护**：金属脚蹼钢爪深深扣进江底岩石，双臂从背后紧箍住失温发抖的叶胜腰腹，下巴轻抵他肩胛传递体温。
+* **20% 高光 I2V 动态母题 & 言灵 VFX 语法**：
+  * **江面托举铜罐赴死（I2V Prompt Focus）**：`Violent stormy night on Yangtze River surface, torrential rain whipping black hair like wet seaweed, slender diver in dark tactical wetsuit with blood at lip corner desperately pushing a massive corroded bronze urn onto an inflatable rescue boat, gripping slick rope as murky dark water surges beneath her.`
+  * **密室头灯照脸告白（I2V Prompt Focus）**：`Extreme intimate close-up inside flooded dark bronze chamber, female diver switches on faint warm interior helmet micro-LED illuminating teardrops rolling down pale cheeks behind curved glass visor, lips trembling silently as fine air bubbles drift past.`
+* **专属机位与布光规范**：
+  * **岸上回忆/英灵殿**：85mm f/1.4 柔光人像镜头，略带胶片暖金夕阳轮廓光，凸显纯洁温柔的母性光辉；
+  * **水底与暴雨江面**：Anamorphic 2.39:1 低机位仰拍托罐时的巨大视觉压迫感；面罩内 3000K 暖色点光源与外部 6500K 冰冷深水/闪电强反差碰撞，强化脆弱人类肉身对抗太古神明遗迹的悲壮比例。
+
+### 3. 听觉识别系统（SFX / 配乐母题 / TTS 规格）
+* **标志性音效（Signature SFX）**：脚蹼弹出钢爪扣入岩石的清脆“咔哒”金属啮合声（`fin_claw_lock`）、防水相机水下快门声（`underwater_camera_shutter`）、缺氧摘面罩剧烈呛咳声、纳米折刀深刺入青铜齿轮的刺耳金属摩擦声、江浪扑打救生艇与龙侍水下破浪巨响。
+* **角色配乐母题（Leitmotif）**：八音盒或清澈单音钢琴配以极轻缓的女声哼鸣（日常温柔与回忆），水下灵视触发时加入不协和的玻璃琴高频震颤，最终江面托举铜罐转为全编制铜管与悲怆弦乐骤停后的孤寂雨声。
+* **机读配音与后期滤镜**：
+  * `casting_slug`: `"sakadoku-aki"`
+  * `emotion_modes`: `["gentle_polite_sister", "focused_tactical_comms", "tearful_breathless_confession", "desperate_storm_shout"]`
+  * **多语种与后期滤镜**：普通话（带轻微细腻日系敬语停顿与礼貌尾音）+ 原声日语台词（“おはよう”及临终用日语催促曼斯）；水下通话叠加 `underwater_comms_bandpass`；江面暴雨呐喊叠加大雨环境声侧链压低与室外狂风混响。
+
+### 4. 台词指纹、分集定位与版权脱敏
+* **语言指纹与防 OOC 红线**：平时轻声细语、习惯用敬称与礼貌停顿，对任何人（包括废柴路明非和傲娇诺诺）都不卑不亢地释放体贴；唯独在生命最后三秒卸下全部含蓄，嘶哑迸发出“那是叶胜……抢回来的……”的偏执刚烈。**防 OOC 红线**：不可演成柔弱无用的哭包花瓶，她的所有眼泪都在爱人面前流尽，面对任务与曼斯时比钢铁更硬。
+* **分集出场与情绪职能（S1–S4 / OVA）**：
+  * **S1 前期（中国面试）**：代表卡塞尔学院温情光明的一面，用“おはよう”和鲑鱼卷与路明非、诺诺建立情感连接；
+  * **S1 中段（夔门三峡）**：误触灵视引发灾难的自责推动者、用脊背硬抗青铜墙护住叶胜的守护者、最终托起龙卵殉职的悲情第一落幕者；
+  * **S1 尾声 & 番外（英灵殿/《非诚勿扰》）**：与叶胜遗像并挂英灵殿，成为妹妹死后酒德麻衣内心最隐秘柔软的刺痛；番外 8 号女嘉宾彩蛋。
+* **版权脱敏与去品牌替代方案**：防水相机、战术潜水服与折刀均去除现实户外/军工商标，仅留卡塞尔银色世界树压印与工业编号。

@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 龙族Ⅲ终极幕后黑手",
   "faction": "黑天鹅港 / 蛇岐八家（前大家长）/ 猛鬼众（王将）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "纯白",
     "公卿黑金",
@@ -14,27 +15,136 @@
   "symbols": [
     "能剧公卿面具",
     "印第安催眠木梆子",
-    "白麻衣与KGB伪装",
+    "白麻和服与复古军装伪装",
     "白王圣骸与天丛云"
   ],
-  "visual_anchor": "白发苍瞳白麻衣长者 / 手持公卿能剧面具与木梆子 / 蜕变苍白圣翼新白王",
+  "visual_anchor": "银发沧桑眼窝与俊美骨相交叠 + 白麻和服/公卿能剧面具与木梆子 + 苍白圣翼新白王",
+  "short_anchor_en": "Ageless silver-haired European-Japanese villain actor (178cm lean aristocratic build, paradoxical mix of deeply weathered elderly eye sockets and sharply chiseled youthful facial contours, neatly slicked-back pure silver hair, pure black eyes), wearing traditional white linen Japanese kimono under a black haori while holding a pale smiling Noh court-noble mask and an antique wooden clapper.",
+  "physical_profile": {
+    "age": "实际生于二战前逾八九十岁（外表呈现出“八十岁沧桑眼窝与二十岁青年英俊轮廓”的诡异叠加，新白王蜕变后肌肤重获婴儿般光滑生机）",
+    "height_cm": 178,
+    "height_with_shoes_cm": 181,
+    "build": "修长挺拔的瘦削学者与贵族体态（注：原著未明示具体厘米数值，178 cm 为实拍选角基准）",
+    "hair": "纯银色长发一丝不苟往后梳拢",
+    "eyes": "橘政宗态为纯正黑瞳；王将与本尊态眼窝深邃幽暗；新白王态瞳孔燃烧融金熔岩光华",
+    "distinctive_marks": "左胸留有 1991 年邦达列夫枪击陈旧伤疤（因心脏先天偏右而侥幸生还）；新白王蜕变后覆苍白骨瓷鳞甲与巨大纯白膜翼"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁画成慈眉善目的发福老头或蓄浓密圣诞老人白胡子",
+    "王将能剧公卿面具必须嘴角含蓄微笑、苍白森然，不可改成血腥恶鬼面具",
+    "严格限定于《龙族Ⅰ–Ⅳ》原著设定，严禁偏离原著魔改或现代化科幻外骨骼铠甲改造"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "herzog-tachibana@tachibana_white_kimono",
+      "label_zh": "橘政宗白麻和服大家长日常态",
+      "arc_scope": "龙族Ⅲ·上/中",
+      "prompt_snippet_en": "wearing crisp traditional white linen Japanese kimono under a black silk haori jacket, slicked-back pure silver hair, pure black eyes, serene paternal tea-master demeanor"
+    },
+    {
+      "state_id": "herzog-tachibana@osho_noh_mask",
+      "label_zh": "王将白西装公卿面具态",
+      "arc_scope": "龙族Ⅲ·中/下",
+      "prompt_snippet_en": "wearing a tailored white linen suit or bright purple silk shirt with formal black tailcoat, face concealed behind a pale subtly smiling Noh court-noble mask, gripping an antique Central American wooden hypnotic clapper"
+    },
+    {
+      "state_id": "herzog-tachibana@black_swan_uniform",
+      "label_zh": "黑天鹅港德苏军服博士态",
+      "arc_scope": "龙族Ⅲ·上（1991北极回忆）",
+      "prompt_snippet_en": "wearing a sharply tailored vintage dark wool military coat with straight pressed trousers and a purple silk ascot tucked into the collar, holding a crystal vodka glass in freezing polar haze"
+    },
+    {
+      "state_id": "herzog-tachibana@new_white_king",
+      "label_zh": "红井蜕变新白王苍白圣翼态",
+      "arc_scope": "龙族Ⅲ·下（终战形态）",
+      "prompt_snippet_en": "emerged from white silk cocoons with smooth porcelain-pale dragon-scaled skin, glowing molten-gold eyes, colossal white membrane dragon wings unfurling behind his shoulders, wielding the ancient pale bone-and-bronze sword Ame-no-Murakumo"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "tachibana_benevolent_smile",
+      "label_zh": "橘政宗慈父长老笑意",
+      "prompt_snippet_en": "warm, gentle paternal tea-room smile, soft crinkles around pure black eyes, utterly trustworthy elder patriarch poise"
+    },
+    {
+      "expression_id": "osho_hypnotic_chill",
+      "label_zh": "王将暗渊催眠冷视",
+      "prompt_snippet_en": "abyssal expressionless cold stare peering beside the pale Noh court-noble mask while tapping a wooden clapper"
+    },
+    {
+      "expression_id": "herzog_maniacal_reveal",
+      "label_zh": "赫尔佐格揭面学术狂笑",
+      "prompt_snippet_en": "sadistic, theatrical aristocratic smirk beneath Kabukiza spotlights, manic intellectual pride gleaming in hollow eyes"
+    },
+    {
+      "expression_id": "white_king_panicked_terror",
+      "label_zh": "新白王高空破防惊恐尖啸",
+      "prompt_snippet_en": "terrified, wide-eyed panicked scream of a cornered narcissist facing Damocles orbital annihilation in freezing stratosphere"
+    }
+  ],
+  "signature_sfx": [
+    "Hollow rhythmic wooden clapper 'clack-clack' triggering split-brain hypnotic switch",
+    "Wet viscous pulse of quartz blood-exchange tubes tearing open white silk cocoons",
+    "Stratospheric crackling plasma thunder roaring from Ame-no-Murakumo"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "克格勃军装 / 悍马越野车 / 自卫队F-2战机 / 可口可乐",
+      "safe_visual_substitute": "无徽标复古苏式棕色呢子旧军装、无商标哑光黑重型装甲越野车、无涂装现代三角翼双发战机及无标红罐复古玻璃瓶碳酸汽水"
+    }
+  ],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a cunning, ageless silver-haired villain (Dr. Herzog / Tachibana Masamune / Osho) combining weathered nobility with sinister youthful sharpness, wearing traditional white linen robes inside a shadowy Japanese forge, holding a pale Noh courtier mask in one hand and a wooden clapper in the other while spectral electric-white skeletal dragon shadows loom behind, chilling dark fantasy aesthetic, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international live-action dark-fantasy thriller drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An eerie, ageless silver-haired male villain actor (178cm lean aristocratic build) combining deeply weathered elderly eye sockets with sharply sculpted youthful facial contours, neatly slicked-back pure silver hair and cold pure-black eyes. Wearing an authentic crisp white linen Japanese kimono under a dark charcoal-black silk haori jacket inside a shadowy cedarwood tatami study. Holding a pale, subtly smiling antique Noh court-noble mask in his left hand and a carved wooden hypnotic clapper in his right hand. Faint cold electric-blue moonlight filtering through shoji paper screens behind him contrasts with warm flickering candle key light on his face, authentic linen weave and skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "casual_portrait_prompt": "Prestige international live-action sci-fi thriller drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The same ageless silver-haired European actor (weathered hollow eyes over chiseled cheekbones) wearing a tailored vintage dark wool military coat with a deep purple silk ascot tucked into the collar, holding a crystal vodka glass as pale frost crystals cling to frosted steel bulkhead behind him, chillingly calm and narcissistic scientific gaze, cold Nordic arctic window light and subtle metallic rim reflections, realistic wool texture and skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Epic dark fantasy wide shot inside a cavernous subterranean volcanic shaft wrapped in glowing white silk cocoons: Dr. Herzog ascends as the newly reborn White King with colossal pale-gold crystalline wings wielding the ancient sword Ame-no-Murakumo, surrounded by crackling lightning and blood-transfusion tubes, terrifying divine apocalypse, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a cavernous subterranean volcanic shaft wrapped in monumental translucent white silk cocoons and wet black basalt rock. Dr. Herzog ascends mid-air above a cracked quartz blood-transfusion apparatus as the newly reborn White King, his porcelain-pale dragon-scaled body framed by colossal backlit pale bone-white membrane wings spanning across the cavern like a terrifying cross, gripping the ancient bronze-and-bone katana Ame-no-Murakumo crackling with practical pale-blue electrical arcs. Swirling volcanic mist, tangled clear transfusion tubes, and stark volumetric overhead shafts of cold white light, authentic practical wirework and wet stone textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/herzog-tachibana/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "白麻衣手提能剧面具与木梆子双面人设立绘"
+        "description": "白麻和服手提能剧公卿面具与木梆子定妆剧照"
+      },
+      {
+        "filename": "portrait-ascension.png",
+        "aspect_ratio": "2:3",
+        "description": "黑天鹅港紫色丝巾复古军服差分剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "橘政宗白麻和服与王将白西装三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态双面情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "红井底蜕变新白王升空分镜"
+        "description": "红井底蜕变新白王手持天丛云升空宽银幕分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "herzog-tachibana",
+    "name": "赫尔佐格（橘政宗 / 王将）",
+    "role_type": "main_antagonist",
+    "voice_profile_zh": "老年学者型精炼男声，带极轻微的德俄式上腭顿音底色但日中语极尽流利优雅；橘政宗态如温厚醇茶，王将态如隔瓷寒冰，揭面后转为冷冽高智恶魔音，临终遇天谴时彻底失控尖啸破音",
+    "emotion_modes": [
+      "tachibana_paternal_warmth",
+      "osho_clinical_menace",
+      "white_king_god_complex",
+      "stratosphere_panicked_scream"
+    ],
+    "tts_guidance_en": "Refined elderly European-accented villain voice; warm paternal patriarch tone as Tachibana Masamune shifting violently to a chilling, articulate, sadistic mad-scientist cadence as Osho/Herzog and frantic panicked screaming when facing ultimate defeat.",
+    "minimax_voice_anchor_en": "Refined elderly cultured European-accented male baritone, warm grandfatherly Japanese patriarch poise flipping into surgical ice-cold villainy and unhinged terrified shrieks at climax",
+    "audio_fx_filter": "clean_warm_presence_or_noh_mask_hollow_eq_and_stratosphere_wind_reverb",
+    "language_notes": "流利优雅的中文/日语交错极轻微德俄学术辅音质感，新白王阶段带高空风啸金属混响。",
+    "sub_voices": []
   }
 }

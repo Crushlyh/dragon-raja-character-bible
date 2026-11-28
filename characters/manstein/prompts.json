@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "卡塞尔学院（风纪委员会主席 / 教授铁三角）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "铁灰",
     "暗金",
@@ -14,26 +15,139 @@
   "symbols": [
     "锃亮光头",
     "圆框眼镜",
-    "烟斗",
-    "风纪委员会罚单"
+    "木质烟斗",
+    "风纪罚单与账簿",
+    "母亲遗物金十字架"
   ],
-  "visual_anchor": "光头 + 圆框眼镜 + 烟斗 + 深灰严肃西装扑克脸",
+  "visual_anchor": "锃亮光头 + 复古圆框眼镜 + 木质烟斗 + 铁灰三件套羊毛西装扑克脸",
+  "short_anchor_en": "Professor Manstein (real-life stern 39-year-old German actor appearing seasoned near late 40s with a gleaming bald head, vintage round wire-rimmed spectacles, deadpan tight-lipped poker face, classic wooden smoking pipe, and razor-neat charcoal wool three-piece suit)",
+  "physical_profile": {
+    "age": "39岁（因长期操劳谢顶且气质沉稳严肃，外貌似45–50岁，德国血统）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "欧陆男性中等偏高身形（原著未记精确厘米数），站姿与坐姿永远一丝不苟、板正严苛",
+    "hair": "已谢顶并彻底剃光的锃亮光头",
+    "eyes": "金属圆框眼镜后冰冷理智的蓝灰色眼眸；撒谎时目光会微不可察地向右下角游移",
+    "distinctive_marks": "嘴角抿成直线、手执老式木质烟斗、衬衫领口内贴身戴着母亲留下的磨旧金十字架吊坠"
+  },
+  "negative_anchors": [
+    "thick head of hair or flamboyant messy curls",
+    "jolly overweight banker or casual streetwear",
+    "removing round wire spectacles in default disciplinary scenes",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character portrait of a stern 50-year-old bald German professor (Professor Manstein) wearing vintage round wire-rimmed glasses, keeping an immaculate poker face while holding a classic wooden smoking pipe. Dressed in a razor-neat charcoal grey three-piece suit inside a grand gothic university office with ledgers and stained glass behind him. Subtle shrewd warmth hidden behind strict eyes, moody chiaroscuro painting style --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige dark-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A real-life stern 39-year-old German character actor appearing seasoned near his late 40s portraying Professor Manstein, featuring a gleaming clean-shaved bald head, sharp Aryan blue-grey eyes with subtle shrewd warmth hidden behind vintage round wire-rimmed spectacles, and an immaculate tight-lipped poker face. Holding a classic carved wooden smoking pipe exhaling a faint wisp of smoke in one hand, dressed in a razor-neat charcoal grey wool three-piece suit, waistcoat, crisp white collar, and dark tie inside a wood-paneled gothic university Discipline and Finance office lined with heavy ledgers, stamp pads, and stained-glass windows. Moody chiaroscuro directional key light sculpting the crown of his bald head and spectacle rims, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic three-character noir still inside a grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep blue shadows. On the left, stepping out of shadow, a gaunt menacing 50-year-old German man in a black suit wearing a black breathing mask over dark scarred skin, pulling a small wheeled oxygen tank cart, razor-cold steel-grey eyes (Professor Schneider). Center, a bald stern professor with round glasses smoking a pipe, trying to keep a poker face (Professor Manstein). On the right, a burly 190cm silver-haired eccentric professor scratching his messy hair nervously (Professor Guderian). Hitchcockian suspense atmosphere, rich wood and leather textures --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a real grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep slate-blue shadows. On the left, stepping out of shadow, a gaunt menacing 37-year-old German actor appearing near 50 in a tailored black suit wearing a full lower-face black respirator gas mask tethered to a small wheeled steel oxygen tank cart, razor-cold steel-blue eyes (Professor Schneider). Center, a stern bald German professor actor with round wire spectacles smoking a wooden pipe, straining to keep an immaculate poker face (Professor Manstein). On the right, a burly 190cm late-50s German actor with wild salt-and-pepper hair and thick round spectacles nervously scratching his messy hair while clutching antique leather books (Professor Guderian). Hitchcockian film-noir suspense lighting, rich authentic oak wood, tweed, wool, and brass textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside Cassell College's cavernous dark control room beneath a towering five-meter glowing sapphire-blue 3D holographic globe. On the right, a stern bald German professor in a charcoal three-piece suit, spectacles resting beside a wooden pipe on the console, calmly slides an unbranded matte-black metallic privilege card across the desk with weary quiet dignity. Beside him in harsh cool console light sits his scarred German colleague in a black suit with lower respirator mask unclipped, revealing dark frostbitten necrotic facial scars and cold steel-blue eyes. Deep blue holographic glow clashing with warm amber terminal light, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "manstein@charcoal_three_piece",
+      "label_zh": "铁灰三件套风纪官装（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅲ",
+      "prompt_snippet_en": "stern bald 39yo German professor appearing near late 40s with vintage round wire spectacles, tight poker face, wooden smoking pipe, razor-neat charcoal wool three-piece suit and worn gold cross pendant hidden under crisp shirt collar"
+    },
+    {
+      "state_id": "manstein@moniah_captain",
+      "label_zh": "摩尼亚赫号代理船长作战装",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "same bald German professor wearing a dark navy waterproof ship-bridge field jacket over collared shirt, tactical headset and chronometer watch, pale and drenched in cold sweat from over-clocking neural sonar"
+    },
+    {
+      "state_id": "manstein@young_induction_tux",
+      "label_zh": "回忆·迎新酒会礼服态",
+      "arc_scope": "回忆",
+      "prompt_snippet_en": "younger sharp-featured German man in a formal black tuxedo holding an empty wine glass in furious indignation at an academy reception"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "immaculate_poker_face",
+      "label_zh": "咬烟斗严苛扑克脸",
+      "prompt_snippet_en": "tight flat-lipped deadpan poker face behind round wire spectacles, clenching wooden pipe stem firmly"
+    },
+    {
+      "expression_id": "down_right_lie_glance",
+      "label_zh": "一本正经扯谎眼角下飘",
+      "prompt_snippet_en": "utterly deadpan scholarly expression while pupils dart slightly down-right during an improvised cover story"
+    },
+    {
+      "expression_id": "budget_fume_sigh",
+      "label_zh": "批阅七万账单摘镜捂眉",
+      "prompt_snippet_en": "removing round spectacles with two fingers to pinch his nose bridge in silent exasperated fury over receipts"
+    },
+    {
+      "expression_id": "weary_sin_eater_resolve",
+      "label_zh": "深夜中控交卡噬罪决绝态",
+      "prompt_snippet_en": "bare tired eyes stripped of bureaucratic armor, quiet somber moral resolve in dim blue control-room light"
+    }
+  ],
+  "signature_sfx": [
+    "wooden_pipe_stem_click_and_ember_crackling",
+    "heavy_disciplinary_stamp_on_ledger_paper",
+    "spectacles_metal_hinge_fold_and_weary_sigh",
+    "neural_sonar_snake_high_frequency_pulse"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "加图索家族特权黑卡品牌文字",
+      "safe_visual_substitute": "unbranded matte-black obsidian-finish metallic privilege card with subtle gold geometric emblem"
+    },
+    {
+      "canon_item": "反斗城包装与《斯凯瑞的金色童年》画册",
+      "safe_visual_substitute": "plain brown cardboard toy box and generic vintage illustrated animal storybook without trademark logos"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一至三·风纪财务主任装（主定妆）：笔挺铁灰三件套羊毛西装 + 校徽 + 领口内藏母亲金十字架 + 金属圆框眼镜 + 木烟斗",
+    "龙一·摩尼亚赫号代理船长：舰桥深色作战夹克 + 通讯耳麦与校准腕表",
+    "回忆·迎新酒会：黑色正式晚礼服"
+  ],
+  "voice_casting": {
+    "character_slug": "manstein",
+    "name": "曼施坦因教授",
+    "role_type": "supporting",
+    "voice_profile_zh": "39岁沉稳干练、略带鼻音与冷肃金属质感的欧美派男中音，吐字清晰刻板、充满教务官威严",
+    "emotion_modes": [
+      "deadpan_bureaucrat",
+      "budget_furious",
+      "weary_confession"
+    ],
+    "tts_guidance_en": "Dry, deadpan, authoritative late-30s German academic baritone; razor-crisp bureaucratic cadence for discipline and budgets, delivering outrageous cover-up lies with an utterly straight face, shifting into quiet weary vulnerability during late-night confessions.",
+    "minimax_voice_anchor_en": "Controlled late-30s German baritone with crisp nasal authority and dry deadpan composure, snapping sharply during budget tirades and softening into quiet weathered honesty late at night",
+    "audio_fx_filter": "tight_clean_wood_office_presence_dry",
+    "language_notes": "Precise disciplined Mandarin Chinese with formal academic phrasing, or crisp German-inflected English",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/manstein/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "光头圆眼镜叼烟斗风纪官定妆立绘"
+        "description": "光头圆眼镜叼烟斗铁灰西装定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与三件套西装服化道定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪特写表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "图书馆深夜教授铁三角对峙群像分镜"
+        "description": "图书馆深夜教授铁三角对峙群像宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅲ》中控室交出黑卡“噬罪者”誓约宽银幕分镜"
       }
     ]
   }

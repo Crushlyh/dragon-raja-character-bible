@@ -6,35 +6,142 @@
   "tier": 2,
   "tier_label": "二梯队 · 核心父辈传说",
   "faction": "孤狼混血种守望者（《龙族Ⅱ》仅称“那个男人”，《龙族Ⅳ》明示姓名“楚天骄”）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "鸦黑",
     "暴雨银",
     "赤金"
   ],
   "symbols": [
-    "900万迈巴赫62",
+    "900万防爆加长豪车",
     "长黑伞（御神刀·村雨）",
-    "红线命运墙",
+    "红线命运墙（Nidhogg）",
     "卤大肠与古巴雪茄"
   ],
-  "visual_anchor": "暴雨迈巴赫旁西装司机 + 抽出黑伞化出长刀“村雨” + 淡然点烟的侧脸",
+  "visual_anchor": "暴雨防爆加长豪车旁西装司机 + 抽出黑伞化出长刀“村雨” + 紧身T恤猎豹肌肉与油头",
+  "short_anchor_en": "Ruggedly handsome 40-year-old Chinese actor Chu Tianjiao (182cm, oiled slick-back dark hair, lean cheetah-muscular build, fearless rogue smirk), in a rain-damp black chauffeur suit or tight charcoal T-shirt drawing the katana Murasame from a black umbrella sheath.",
+  "physical_profile": {
+    "age": "约40岁上下（2004年雨夜失踪时）",
+    "height_cm": 182,
+    "height_with_shoes_cm": 184,
+    "build": "高挑精悍如猎豹般的近战肌肉体魄，穿司机西装略显隐匿随性，换上紧身 T 恤则胸背肌肉轮廓贲张",
+    "hair": "讲究的复古油光大背头，台风暴雨打湿后散落几缕湿润黑发",
+    "eyes": "日常市井嬉皮笑脸眯眼，拔刀开启言灵·时间零后烧亮如血金般的威严双瞳",
+    "distinctive_marks": "总带一丝街面硬汉的沧桑胡茬与浑不吝痞笑；持藏于黑伞鞘内的白木柄御神刀·村雨"
+  },
+  "negative_anchors": [
+    "no overweight middle-aged belly or sloppy bloated physique",
+    "no flashy comic-book trench coat or sunglasses in opening chauffeur disguise",
+    "no dry clean lighting in the 2004 typhoon highway sequence",
+    "not anime, not illustration, not digital painting, not 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "chu-tianjiao@chauffeur-rain",
+      "label_zh": "市井司机黑西装与长黑伞常态",
+      "arc_scope": "龙族Ⅱ序幕（雨夜接儿子）",
+      "prompt_snippet_en": "wearing a slightly damp tailored black chauffeur suit with loosened white shirt collar, oiled slick-back dark hair, holding a sleek long black umbrella concealing the katana Murasame beside a matte-black armored luxury chauffeur limousine"
+    },
+    {
+      "state_id": "chu-tianjiao@underground-playboy",
+      "label_zh": "地下三层“猫王浪子”紧身T恤私服态",
+      "arc_scope": "龙族Ⅳ地下暗室回忆与复原",
+      "prompt_snippet_en": "retro oiled slick-back hair, wearing a tight-fitting charcoal cotton T-shirt showcasing lean cheetah-muscular chest and shoulders, holding a lit Cuban cigar and amber island whisky glass inside a red-lit darkroom crisscrossed with red threads leading to wall calligraphy reading 'Nidhogg'"
+    },
+    {
+      "state_id": "chu-tianjiao@time-zero-stand",
+      "label_zh": "2004 台风高架路“时间零”血战态",
+      "arc_scope": "龙族Ⅱ序幕高潮",
+      "prompt_snippet_en": "drenched black chauffeur suit clinging to muscular frame in torrential typhoon rain, wet hair falling over fierce golden-crimson eyes, crimson high-heat mist steaming off shoulders, gripping gleaming white-wood-hilted katana Murasame surrounded by frozen midair raindrops"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "streetwise_rogue_grin",
+      "label_zh": "市井吹牛嬉皮笑脸态",
+      "prompt_snippet_en": "relaxed carefree rogue grin leaning beside car door with cigarette, eyes crinkled with playful bragging swagger"
+    },
+    {
+      "expression_id": "darkroom_tender_melancholy",
+      "label_zh": "暗房凝望妻儿相片温柔思念态",
+      "prompt_snippet_en": "gentle bittersweet gaze under warm red darkroom lamp, faint wistful smile while holding wet photograph of ex-wife and son"
+    },
+    {
+      "expression_id": "time_zero_killer_glare",
+      "label_zh": "暴雨拔刀铁血孤狼态",
+      "prompt_snippet_en": "razor-sharp blazing golden eyes locked onto the god ahead, jaw set with cold lethal smirk through pouring rain"
+    },
+    {
+      "expression_id": "bleeding_father_roar",
+      "label_zh": "重创断后护子咆哮态",
+      "prompt_snippet_en": "blood streaming down chin yet forcing a wild fearless grin while roaring at his son to drive away and survive"
+    }
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a ruggedly handsome 40-year-old Chinese man in a rain-damp black chauffeur suit standing beside a sleek black Maybach 62 luxury sedan at night, drawing a gleaming Japanese katana Murasame out of a black umbrella sheath with a fearless rogue smirk, storm rain dripping from his hair, golden eyes glowing faintly, dark urban gothic fantasy painting style, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese urban-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A ruggedly handsome 40-year-old Chinese male actor portraying Chu Tianjiao (182cm, oiled slick-back dark hair dampened with rain-wet strands across forehead, light masculine stubble, lean cheetah-like muscular physique beneath a rain-soaked tailored black chauffeur suit and open-collar dark shirt). Standing beside the glossy wet fender and glowing headlights of an ultra-long black armored luxury chauffeur sedan at night, drawing a gleaming white-wood-hilted Japanese katana Murasame halfway out of a sleek black long-umbrella sheath with a fearless, streetwise rogue half-smirk, subtle warm gold glint igniting in his fierce eyes. Torrential rain streaks backlit by cold white headlights and wet asphalt neon reflections, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Epic tragic cinematic wide shot on an endless rain-swept elevated highway in a raging typhoon at night: blinding headlights of a black Maybach 62 illuminate towering white storm mist where a terrifying armored god Odin atop an eight-legged golden-scaled stallion Sleipnir raises a glowing spear, while a lone Chinese father in a drenched black suit stands defiantly in front of the car gripping a katana to buy time for his son's escape, IMAX dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, epic tragic wide shot on an endless rain-swept elevated highway during a raging typhoon at night. Blinding white headlights of a matte-black armored luxury Maybach-style limousine pierce swirling storm mist where an intimidating armored silhouette of Odin atop an eight-legged golden-scaled stallion raises the glowing spear Gungnir. Standing defiantly alone in front of the car, Chu Tianjiao in a drenched black chauffeur suit grips his silver katana Murasame amidst thousands of Time-Zero suspended raindrops frozen midair and faint crimson heat-mist steaming from his shoulders, shielding his teenage son's escape. High-contrast storm backlight, wet asphalt reflections, Hollywood practical rain-and-bullet-time VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "images": {
     "directory": "characters/chu-tianjiao/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "暴雨迈巴赫旁拔出长伞村雨定妆立绘"
+        "description": "暴雨加长豪车旁黑伞拔刀村雨真人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "司机黑西装与地下室紧身T恤猎豹身形对比三视图"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "痞气吹牛、暗房柔情与暴雨死战情绪表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "2004年雨夜高架桥独自迎战奥丁分镜"
+        "description": "2004年台风高架桥时间零独自迎战奥丁宽银幕剧照"
       }
     ]
+  },
+  "signature_sfx": [
+    "armored_v12_voice_activated_engine_growl",
+    "umbrella_sheath_katana_murasame_draw",
+    "time_zero_rain_freeze_sub_bass_drop",
+    "typhoon_highway_thunder_and_steel_clash"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "900万迈巴赫 62 车标与徽记",
+      "safe_visual_substitute": "ultra-long matte-black armored executive chauffeur limousine without trademark hood emblem or Maybach lettering"
+    },
+    {
+      "canon_item": "徕卡与哈苏胶片相机商标",
+      "safe_visual_substitute": "vintage silver-and-black German/Swedish mechanical rangefinder & medium-format film cameras without brand logos"
+    },
+    {
+      "canon_item": "猫王《伤心旅馆》黑胶唱片封面",
+      "safe_visual_substitute": "1950s vintage rock-and-roll blues vinyl sleeve with generic retro typography"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "chu-tianjiao",
+    "name": "楚天骄",
+    "role_type": "supporting",
+    "voice_profile_zh": "带磁哑烟嗓质感、语调松弛接地气的40岁中国中年男性声线；平时讲话混不吝吹牛带笑，踏出车门拔刀后陡然沉降为冷冽铁血，重创断后时夹杂血气强扯潇洒笑意咆哮让儿子逃生",
+    "emotion_modes": [
+      "streetwise_boastful_dad",
+      "warm_cigar_melancholy",
+      "time_zero_cold_warrior",
+      "desperate_bleeding_roar"
+    ],
+    "tts_guidance_en": "Warmly raspy, relaxed 40-year-old Chinese male voice with playful, streetwise chauffeur swagger in everyday scenes; dropping into razor-sharp, ice-cold warrior resolve in the rainstorm and roaring with fiercely protective, heartbreaking fatherly defiance at his final stand.",
+    "minimax_voice_anchor_en": "Warm gravelly 40yo Chinese baritone with effortless streetwise humor, instantly tightening into clipped lethal steel and raw blood-soaked fatherly roar.",
+    "audio_fx_filter": "time_dilation_rain_muffle (background typhoon rain suddenly low-pass attenuated during Time Zero, crisp close-mic voice); warm vinyl tube warmth in basement scenes",
+    "language_notes": "Earthy colloquial Mandarin Chinese with relaxed northern/urban swagger; natural fluent familiarity with Western wines, cigars, and jazz names.",
+    "sub_voices": []
   }
 }

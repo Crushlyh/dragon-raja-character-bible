@@ -6,34 +6,142 @@
   "tier": 3,
   "tier_label": "三梯队 · 学院功能配角",
   "faction": "卡塞尔学院（特殊血统成员）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "奶白",
     "淡金",
     "幽蓝"
   ],
   "symbols": [
-    "奶牛连身婴儿服",
-    "奶嘴",
+    "黑白奶牛连身婴儿服",
+    "硅胶奶嘴",
     "淡金黄金瞳",
-    "青铜城门扉"
+    "缠白绷带小手指",
+    "青铜城门扉与人字钢闸"
   ],
-  "visual_anchor": "奶牛连身婴儿服 + 奶嘴 + 淡金黄金瞳 + 潜水钟/船舱",
+  "visual_anchor": "1岁左右奶牛毛绒连身服婴儿 + 硅胶奶嘴 + 淡金黄金瞳神父肃穆态 + 潜水腹囊/船舱声呐屏",
+  "short_anchor_en": "Gates (real-life ~1-year-old baby toddler with wispy soft black baby hair and chubby cheeks, wearing a plush black-and-white cow-print infant onesie and silicone pacifier, dark eyes flaring luminous pale-gold dragon pupils with uncanny priest-like solemnity)",
+  "physical_profile": {
+    "age": "生理外貌永远停留在几个月大至约1岁左右的婴儿/幼童态（实际年龄不详）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "娇小肉感的真实婴儿体型（约68–75cm），头顶稀疏柔软胎毛，四肢与手指胖嘟嘟",
+    "hair": "稀稀疏疏、贴着头皮的柔软黑色胎毛",
+    "eyes": "平时为无辜清澈的深黑婴儿大眼；启动言灵时瞬间染成庄严冷漠、神父般的淡金色黄金瞳",
+    "distinctive_marks": "黑白奶牛毛绒连身服、奶嘴，放血启门后胖小手指上缠着一圈干净白色止血绷带"
+  },
+  "negative_anchors": [
+    "older preschool child aged 3 to 6 or stylized cartoon chibi baby",
+    "talking toddler speaking adult dialogue",
+    "placing a real human infant in actual underwater, bleeding, or dangerous storm stunt rigs (must use 1:1 silicone stand-in doll + compositing)",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
+  "production_safety_note": "REAL CHILD ACTOR SAFETY COMPLIANCE: Real ~1yo infant actor is filmed ONLY in warm, dry, guardian-supervised cabin care close-ups. All underwater 120m diving pouch, finger blood-letting, storm deck, and bronze vault door shots MUST use a 1:1 animatronic silicone infant stand-in doll and clean-plate/green-screen compositing.",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Surreal cinematic character concept of a tiny baby boy (Gates) with wispy baby hair wearing a cute black-and-white cow-print onesie and holding a pacifier, sitting inside a dimly lit metallic tactical diving pod. His eyes glow with ancient pale-gold dragon pupils, wearing an impossibly solemn priest-like gaze as faint golden alchemical runes shimmer in the air around a locked bronze hatch. Moody dark sci-fi fantasy painting --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige dark-fantasy live-action drama still, cinematic medium close-up portrait, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A real-life ~1-year-old East Asian baby toddler portraying Gates, with wispy soft black baby hair and chubby rosy cheeks, sitting upright with impossibly solemn priest-like poise inside a dimly lit metallic research vessel cabin. Dressed in a soft plush black-and-white cow-print cotton infant onesie with a white silicone pacifier resting on the steel chart table beside his tiny feet. His dark infant eyes flare with luminous pale-gold dragon pupils (subtle practical optical eye-light VFX) gazing calmly toward an ancient wet bronze vault hatch rimmed with faint warm amber reflection. Authentic plush cotton fleece texture, realistic baby skin translucency, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Cinematic wide shot inside the dimly lit green-glowing sonar cabin of a stormy research vessel. A tiny infant in a cow-print onesie sits calmly on a steel chart table, pale-gold dragon eyes reflecting complex glowing ancient bronze labyrinth pathways while amazed tactical agents watch in hushed awe. Rain pounding portholes, dramatic sci-fi fantasy thriller lighting --ar 16:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with 50mm Cooke cinema prime lens inside the cramped rain-lashed sonar bridge of the research vessel Moniah at night. Seated calmly on a brushed-steel chart table in front of a glowing green submarine sonar monitor, a real-life ~1-year-old baby boy in a plush black-and-white cow-print onesie extends one chubby finger onto the glass screen, pale-gold dragon pupils reflecting complex glowing red-and-green ancient bronze labyrinth lines across the sonar display. Around him in dark wet tactical rain gear, rugged European and Chinese divers watch in hushed breathless awe as heavy storm rain hammers the porthole glass. Authentic glowing CRT/LCD console spill, wet waterproof fabrics, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens 120 meters beneath the dark muddy Yangtze River inside a clear shimmering spherical air pocket pushed back against swirling murky water walls (practical water-wall refraction and safe 1:1 silicone infant stand-in compositing VFX). Standing upright with eerie priest-like stillness upon the rugged gloved palm of an adult diver in a wet heavy tactical diving suit, the tiny ~1-year-old toddler in a plush cow-print onesie (or miniature open-collar slate dive pouch) lifts one chubby finger stained with a single bead of crimson blood to touch the brow of a towering corroded green-bronze carved human face set into a colossal submerged vault door. Pale-gold dragon eyes glow eerily against cold underwater dive-lamp beams and ancient bronze patina reflections. Hollywood practical lighting and optical refraction, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "gates@cow_print_onesie",
+      "label_zh": "黑白奶牛毛绒连身婴儿服态（主定妆）",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "real-life ~1yo baby toddler with wispy soft black baby hair, wearing a soft plush black-and-white cow-print cotton onesie, white silicone pacifier, and tiny white bandage on one chubby finger post-ritual"
+    },
+    {
+      "state_id": "gates@diving_pouch_suit",
+      "label_zh": "水下百二米袋鼠腹囊超小号潜水态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "1:1 realistic silicone infant stand-in dressed in a custom miniature matte-slate pressurized diving suit nested inside a rigid transparent acrylic kangaroo chest pouch on an adult diver's wetsuit"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "innocent_pacifier_curiosity",
+      "label_zh": "叼奶嘴无辜呆萌四顾",
+      "prompt_snippet_en": "wide innocent dark baby eyes sucking peacefully on a white silicone pacifier with chubby rosy cheeks"
+    },
+    {
+      "expression_id": "priest_pale_gold_awakening",
+      "label_zh": "落奶嘴淡金瞳神父肃穆态",
+      "prompt_snippet_en": "pacifier dropped, impossibly solemn upright priest-like stillness as dark eyes flare luminous pale-gold dragon pupils"
+    },
+    {
+      "expression_id": "thunderous_aggrieved_wail",
+      "label_zh": "盯白绷带小指委屈大哭",
+      "prompt_snippet_en": "squinting tightly and wailing with wide-open mouth in thunderous aggrieved baby distress while staring at a tiny bandaged finger"
+    },
+    {
+      "expression_id": "sonar_terror_urgency",
+      "label_zh": "声呐屏前惊恐催促哭嚎",
+      "prompt_snippet_en": "tear-streaked urgent terrified infant cry reaching toward a glowing green sonar map"
+    }
+  ],
+  "signature_sfx": [
+    "silicone_pacifier_soft_drop_onto_steel_table",
+    "thunderous_authentic_infant_wail_and_cooing",
+    "ancient_bronze_bell_sub_bass_resonance_in_silence",
+    "two_thousand_ton_steel_lock_gate_hydraulic_slam"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "婴儿服与奶嘴商业商标 / 军用声呐 UI",
+      "safe_visual_substitute": "generic unbranded plush black-and-white cow-print infant onesie, blank white silicone pacifier, and original green polar-coordinate tactical sonar vector display"
+    },
+    {
+      "canon_item": "实拍婴幼儿水下与流血危险镜头合规替代",
+      "safe_visual_substitute": "1:1 animatronic silicone infant stand-in doll with non-toxic practical blood prop and green-screen compositing (zero real infant endangerment)"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一·日常主定妆：黑白奶牛毛绒连身婴儿服 + 硅胶奶嘴 + 稀疏胎毛（放血后小手指缠白绷带）",
+    "龙一·水下120米潜水态：超小号定制封闭潜水服 + 曼斯胸前硬质透明“袋鼠腹囊”"
+  ],
+  "voice_casting": {
+    "character_slug": "gates",
+    "name": "Gates（“钥匙”）",
+    "role_type": "supporting",
+    "voice_profile_zh": "极度纯真响亮、中气十足的真实婴儿啼哭与奶声咿呀（无台词），发动言灵瞬间切入绝对静默与青铜巨钟低频共鸣",
+    "emotion_modes": [
+      "cooing_and_wailing",
+      "priest_silent_resonance",
+      "sonar_terror_cry"
+    ],
+    "tts_guidance_en": "Authentic infant vocalizations (no spoken words): ranging from playful cooing and thunderous, aggrieved baby wails in cabin care scenes, to sudden uncanny silence backed by deep bronze-bell sub-bass resonance when golden eyes ignite, and urgent terror-stricken crying during submarine emergencies.",
+    "minimax_voice_anchor_en": "Real-life 1-year-old infant non-verbal audio stem: soft cooing and pacifier sucking, full-lung distressed crying, juxtaposed against abrupt silence and deep metallic bronze sub-bass hum",
+    "audio_fx_filter": "warm_cabin_close_mic_for_infant_cries_sub_bass_bronze_resonance_for_awakening",
+    "language_notes": "Non-verbal infant vocalizations only; zero spoken dialogue",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/gates/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "奶牛婴儿服+神父般淡金黄金瞳概念立绘"
+        "description": "奶牛毛绒连身衣+神父般淡金黄金瞳定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "奶牛婴儿服与透明潜水囊服化道三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪与哭泣/黄金瞳特写表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "16:9",
-        "description": "船舱声呐屏前启门洞悉青铜城路径分镜"
+        "description": "摩尼亚赫号声呐屏前指路逃生分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "长江水下120米空气球点眉开青铜门宽银幕分镜"
       }
     ]
   }

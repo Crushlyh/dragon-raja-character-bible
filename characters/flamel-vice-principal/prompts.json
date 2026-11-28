@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 学院隐藏巅峰战力",
   "faction": "卡塞尔学院（副校长 / 秘党首席炼金大师）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "绯红花格",
     "暗金",
@@ -15,25 +16,139 @@
     "大红夏威夷花衬衫",
     "啤酒肚与塑料墨镜",
     "钟楼阁楼DVD堆",
-    "30年 Talisker 威士忌"
+    "30年陈单麦威士忌",
+    "龙之束缚者青铜锁链"
   ],
-  "visual_anchor": "大红夏威夷花衬衫 + 塑料墨镜 + 啤酒肚 + 钟楼海报与威士忌酒瓶",
+  "visual_anchor": "大红夏威夷花衬衫 + 廉价塑料墨镜 + 啤酒肚 + 破洞牛仔裤牛仔靴 + 钟楼杂物堆与威士忌酒瓶",
+  "short_anchor_en": "Vice Principal Flamel / Night Watch (real-life scruffy late-50s European actor with beer belly, wild messy salt-and-pepper hair and stubble, cheap plastic-frame sunglasses, loud bright red Hawaiian floral shirt unbuttoned over jeans and worn leather cowboy boots, carrying an unbranded aged single-malt whisky bottle)",
+  "physical_profile": {
+    "age": "实际130岁以上（外貌呈现55–65岁邋遢欧美老牛仔态）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "中等健硕欧陆男性体格，年轻时拥有八块腹肌，如今已融成明显凸出的啤酒肚，习惯翘脚抖腿",
+    "hair": "棕色斑白、仿佛从不打理的乱翘半长卷发，下巴留着厚唇粗犷胡茬",
+    "eyes": "常年藏在廉价塑料框墨镜后显得睡意朦胧，摘下或微压墨镜时眸光如古铜寒刃般犀利清明",
+    "distinctive_marks": "总穿刺眼大红夏威夷花衬衫、破洞牛仔裤配牛仔靴，随身不离威士忌小银壶或玻璃酒瓶"
+  },
+  "negative_anchors": [
+    "clean-cut handsome young executive or fit muscular superhero build",
+    "traditional long wizard robes or fantasy pointed hat",
+    "removing the Hawaiian floral shirt and beer belly in default scenes",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of an eccentric, scruffy older European alchemy master (Night Watch / Flamel) with a beer belly, wearing a loud red Hawaiian floral shirt and plastic sunglasses inside a cluttered gothic bell-tower attic packed with vintage western movie posters, glowing computer monitors, alchemy brass instruments and whisky bottles, sly roguish grin, moody amber-and-blue lighting, semi-realistic cinematic painting, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige dark-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A real-life scruffy, roguish late-50s European character actor portraying Vice Principal Flamel (Night Watch), with wild uncombed grey-streaked brown hair, unshaven stubble, a noticeable beer belly, and cheap black plastic-frame sunglasses perched crookedly on his nose, flashing a shameless sly grin. Wearing a loud bright red tropical Hawaiian floral shirt slightly unbuttoned at the stomach, worn faded ripped blue jeans, and scuffed leather cowboy boots, lazily holding an unbranded dark-glass bottle of aged amber single-malt whisky with a weathered blank cream label in one hand. Standing inside a cluttered authentic stone gothic bell-tower attic packed with vintage unbranded western movie posters, glowing retro computer monitors, brass alchemical scales, and stacks of old VHS/DVD cases. Moody warm amber desk-lamp light contrasting with cool dusk blue window light, realistic skin pores and fabric weave, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Dramatic cinematic wide shot inside a frost-rimmed subterranean ice vault: the Hawaiian-shirted Vice Principal sits composedly on an ancient stone stair as glowing bronze Sumerian alchemy chains (Dragon Binders) coil tightly around his chest and arms, raising a half-empty whisky bottle in an unbothered toast toward stunned academy elders, icy cyan lighting, dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a cavernous frost-rimmed subterranean limestone ice vault. Seated composedly on ancient frozen stone steps in his loud red Hawaiian floral shirt, ripped jeans, and cowboy boots, the scruffy older European alchemist Flamel is tightly coiled from chest to forearms in heavy ancient bronze Sumerian chains etched with faintly glowing amber-orange alchemical script (practical metal and subtle practical ember-light VFX), faint cold mist curling off his skin and the warm metal links. He calmly raises a half-empty unbranded bottle of 30-year amber single-malt whisky in an unbothered stoic toast toward the shadowed silhouette of stunned young board members in the doorway, plastic sunglasses dangling from his shirt collar as his clear piercing eyes shine with serene century-old gravitas. Icy cyan overhead shaft light clashing with the warm amber whisky bottle and faint bronze chain glow, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "flamel-vice-principal@hawaiian_cowboy",
+      "label_zh": "钟楼夏威夷花衬衫老牛仔态（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅳ",
+      "prompt_snippet_en": "scruffy late-50s European actor with beer belly, wild messy grey-brown hair and stubble, cheap plastic sunglasses, unbuttoned loud bright red Hawaiian floral shirt, ripped faded blue jeans, worn leather cowboy boots, holding an unbranded aged whisky bottle"
+    },
+    {
+      "state_id": "flamel-vice-principal@hearing_suit",
+      "label_zh": "听证会条纹西装讼棍态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "same scruffy late-50s European actor wearing a slightly rumpled pinstripe suit with loosened tie and cheap plastic sunglasses, leaning back shamelessly at a gothic council table with an iced clear liquor glass"
+    },
+    {
+      "state_id": "flamel-vice-principal@tokyo_rain_umbrella",
+      "label_zh": "东京暴雨天台巨伞酒客态",
+      "arc_scope": "龙族Ⅲ·下",
+      "prompt_snippet_en": "same older European actor in bright red Hawaiian shirt and wet coat seated on a rain-lashed Tokyo meteorological rooftop beneath a giant patio umbrella, swigging tequila from an unbranded bottle while gazing across the stormy skyline"
+    },
+    {
+      "state_id": "flamel-vice-principal@ice_cellar_chains",
+      "label_zh": "冰窖龙之束缚者自囚态",
+      "arc_scope": "龙族Ⅳ终局",
+      "prompt_snippet_en": "same older European actor in Hawaiian shirt and ripped jeans seated calmly on frosted limestone steps wrapped from chest to forearms in glowing bronze Sumerian alchemical chains, raising a half-empty unbranded 30-year whisky bottle"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "roguish_cowboy_grin",
+      "label_zh": "咬冰块咧嘴坏笑耍赖",
+      "prompt_snippet_en": "shameless sly roguish grin behind cheap plastic sunglasses while chewing ice and swirling a whisky glass"
+    },
+    {
+      "expression_id": "slouching_troll_wink",
+      "label_zh": "听证会挤眉弄眼戏谑态",
+      "prompt_snippet_en": "theatrical mocking wink and raised eyebrow mid-joke, radiating outrageous irreverent confidence"
+    },
+    {
+      "expression_id": "icy_alchemist_clarity",
+      "label_zh": "压低墨镜宗师寒芒态",
+      "prompt_snippet_en": "nudging plastic sunglasses slightly down the nose bridge to reveal piercing, bone-chilling century-old alchemist eyes"
+    },
+    {
+      "expression_id": "chained_stoic_toast",
+      "label_zh": "铁链缠身从容举杯态",
+      "prompt_snippet_en": "serene unbothered half-smile in freezing shadows wrapped in bronze chains, raising a calm whisky toast"
+    }
+  ],
+  "signature_sfx": [
+    "whisky_glass_ice_cubes_clinking",
+    "cowboy_boot_heels_thudding_onto_wooden_attic_desk",
+    "sumerian_bronze_chains_heavy_metallic_coiling",
+    "underground_commandment_matrix_low_pressure_hum"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "30年 Talisker / Port Ellen 威士忌与红星二锅头商标",
+      "safe_visual_substitute": "unbranded dark amber glass whisky bottle or clear glass spirits bottle with weathered blank cream parchment label"
+    },
+    {
+      "canon_item": "钟楼性感女郎与西部电影商业海报 / 漫威漫画书 / 反斗城包装",
+      "safe_visual_substitute": "original unbranded 1960s retro western movie posters, generic comic booklets without trademark logos, and plain brown cardboard toy boxes"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一至四·钟楼常态（主定妆）：刺眼大红夏威夷花衬衫 + 破洞牛仔裤 + 皮革牛仔靴 + 廉价塑料墨镜 + 啤酒肚",
+    "龙二·听证会与泳池态：条纹西装或泳裤墨镜端冰二锅头",
+    "龙三·东京暴雨气象局天台：巨型太阳伞下花衬衫配湿风衣灌龙舌兰",
+    "龙四·终局冰窖自囚：花衬衫外缠绕发光古苏美尔青铜炼金锁链“龙之束缚者”"
+  ],
+  "voice_casting": {
+    "character_slug": "flamel-vice-principal",
+    "name": "尼古拉斯·弗拉梅尔（副校长）",
+    "role_type": "supporting",
+    "voice_profile_zh": "约50–60岁表象、懒散沙哑且浸满威士忌暖意的西部老牛仔烟嗓男中低音，日常浮夸戏谑，镇场时刻瞬间沉稳苍凉",
+    "emotion_modes": [
+      "roguish_troll",
+      "whisky_philosopher",
+      "ancient_alchemist_gravitas"
+    ],
+    "tts_guidance_en": "Raspy, laid-back, whisky-warmed eccentric western-cowboy baritone; playfully theatrical and shamelessly roguish when trolling elders or chatting online, dropping instantaneously into bone-chilling century-old alchemist gravitas when confronting dragon-king threats or sealing himself in chains.",
+    "minimax_voice_anchor_en": "Late-50s smoky gravel baritone with warm whisky rasp, effortless irreverent comedic timing and relaxed drawl, pivoting cleanly into slow resonant ancient-master authority",
+    "audio_fx_filter": "warm_attic_wood_reverb_for_bell_tower_cold_icy_cavern_echo_for_ice_cellar",
+    "language_notes": "Humorous Mandarin Chinese with occasional Chinese folk-song humming and colloquial banter, or laid-back American-cowboy / French-tinged English",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/flamel-vice-principal/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "夏威夷花衬衫钟楼酒鬼定妆立绘"
+        "description": "夏威夷花衬衫钟楼老牛仔定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与花衬衫牛仔靴服化道定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪特写表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "冰窖自锁龙之束缚者从容举杯分镜"
+        "description": "冰窖自锁龙之束缚者从容举杯宽银幕分镜"
       }
     ]
   }

@@ -6,32 +6,160 @@
   "tier": 3,
   "tier_label": "三梯队 · 学院功能配角",
   "faction": "卡塞尔学院（狮心会副会长 / 三年级 A级）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "玄黑",
     "暖棕",
     "绯红"
   ],
   "symbols": [
-    "战术狙击步枪",
-    "格子厨房围裙与披萨"
+    "重型狙击步枪",
+    "格子厨房围裙与热披萨",
+    "婴儿蓝温泉水汽",
+    "“爆血”残卷牛皮纸信封"
   ],
-  "visual_anchor": "高挑黑发中国女生 + 黑色战术服狙击枪 / 日常格子围裙暖笑",
+  "visual_anchor": "21岁高挑黑发中国女生 + 哑光黑战术作战服重型狙击枪 / 格子厨房围裙端热披萨暖笑",
+  "short_anchor_en": "Su Xi (real-life poised 21-year-old 171cm Chinese female actor, sleek glossy jet-black hair, calm reserved dark eyes, wearing matte-black Lionheart tactical combat gear with heavy sniper rifle or cozy plaid kitchen apron baking pizza)",
+  "physical_profile": {
+    "age": "21岁（《龙族Ⅰ》三年级，较楚子航高一级）",
+    "height_cm": 171,
+    "height_with_shoes_cm": 175,
+    "build": "高挑修长、肩线利落而体能爆发力极佳的东方少女身形",
+    "hair": "乌黑顺滑的长发（战场利落高束，宿舍居家披肩）",
+    "eyes": "沉静果决的深色眼眸，不显攻击性却自有狙击手的冷定与通透",
+    "distinctive_marks": "战场面冷贴地持重狙与厨房系格子围裙烤披萨的极强日常反差"
+  },
+  "negative_anchors": [
+    "overly sexualized revealing tactical catsuit",
+    "weak tearful melodramatic soap-opera posture",
+    "blonde hair or non-Chinese facial structure",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a tall, poised 21-year-old Chinese female elite student (Su Xi), sleek black hair tied neatly back, calm decisive dark eyes with a subtle warm resilience. Wearing sleek matte-black tactical combat gear holding a precision sniper rifle on a rain-damp gothic academy balcony at dusk, dark urban fantasy semi-realistic anime painting style, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese/international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A poised, attractive 21-year-old Chinese female actress portraying Su Xi (Lionheart Vice President), natural harmonious East Asian features, sleek glossy jet-black hair tied neatly back in a clean ponytail with a few windblown damp strands, and calm reserved dark eyes radiating quiet resilience. Wearing a fitted matte-black tactical combat suit with subtle stitched utility harness and fingerless shooting gloves, holding an unbranded matte-black heavy .50-caliber anti-materiel sniper rifle with fluted barrel and precision optical scope along her side. Standing on a rain-damp carved limestone gothic academy balcony at twilight beneath cool slate-blue dusk skies and warm amber stone-sconce glow behind her. Authentic tactical fabric weave, rain droplets on gunmetal, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "casual_portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, candid medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. Same poised 21-year-old Chinese actress portraying Su Xi off-duty, glossy straight jet-black hair resting softly over her shoulders, natural glowing youthful skin, warm gentle open smile. Wearing a cozy cream knit sweater beneath a classic brown-and-crimson plaid cotton kitchen apron dusted lightly with flour, holding a wooden peel with a freshly baked bubbling homemade pizza emitting soft steam inside a sunlit vintage wooden dormitory kitchen. Golden late-afternoon window light, rich authentic knitwear and cotton textures, creamy bokeh, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Split-screen cinematic character study of a sleek black-haired Chinese female college student: left half shows her as a sharp focused sniper in black tactical gear aiming through a scope in blue moonlit gothic rain; right half shows her with a warm gentle smile wearing a cozy plaid kitchen apron holding a fresh homemade pizza in golden sunlit dorm light. Semi-realistic cinematic anime painting --ar 16:9 --v 6.1",
+  "storyboard_prompt": "Live-action youth-fantasy split-screen diptych film still, shot on ARRI Alexa 65 with 50mm Cooke cinema prime lens. Left half: in cold slate-blue moonlit gothic rain on a stone rooftop, the poised 21-year-old Chinese actress Su Xi in matte-black tactical combat gear lies prone behind an unbranded matte-black heavy sniper rifle, raindrops beading on the scope as her calm dark eyes lock on target. Right half: in warm golden afternoon sunlight inside a cozy wooden dorm kitchen, the exact same black-haired actress wears a classic plaid cotton apron over casual knitwear, holding a steaming freshly baked pizza with a gentle reassuring smile. Authentic rain splashes, warm oven steam, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit stone gothic dormitory corridor at night. Framed in an atmospheric doorway, the tall 21-year-old black-haired Chinese actress Su Xi in a dark tailored coat holds out a thick unbranded manila envelope filled with photocopied ancient parchment pages toward a tall blonde European male student standing in warm golden room light. Her reserved dark eyes are fiercely steady, calm, and unyielding despite faint exhaustion, cold slate-blue hallway shadow contrasting against warm amber interior spill. Rich wool, paper, and stone textures, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "su-xi@lionheart_combat",
+      "label_zh": "狮心会哑光黑战术狙击装（主定妆）",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "poised 21yo Chinese actress with sleek jet-black hair tied back, calm reserved dark eyes, wearing fitted matte-black tactical combat gear and holding an unbranded matte-black heavy sniper rifle"
+    },
+    {
+      "state_id": "su-xi@dorm_plaid_apron",
+      "label_zh": "诺顿馆格子围裙厨娘态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "same 21yo black-haired Chinese actress with hair down, wearing a cozy cream knit sweater under a warm plaid cotton kitchen apron holding a fresh steaming homemade pizza"
+    },
+    {
+      "state_id": "su-xi@baby_blue_hot_spring",
+      "label_zh": "婴儿蓝温泉闺蜜谈心态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "same 21yo Chinese actress with damp black hair pinned loosely up in a simple baby-blue one-piece swimsuit sitting in warm steamy hot spring water beside an unbranded chilled glass soda bottle"
+    },
+    {
+      "state_id": "su-xi@hearing_corridor",
+      "label_zh": "听证会暗廊交易大衣态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "same 21yo Chinese actress wearing a tailored dark wool coat over academy uniform holding a thick manila envelope of copied ancient parchment"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "sniper_calm_focus",
+      "label_zh": "瞄准镜后沉静冷定态",
+      "prompt_snippet_en": "calm unblinking sniper focus behind an optical scope, steady reserved dark eyes"
+    },
+    {
+      "expression_id": "warm_dorm_smile",
+      "label_zh": "围裙烤披萨温柔学姐笑",
+      "prompt_snippet_en": "warm gentle open smile holding a fresh pizza in a sunlit dormitory kitchen"
+    },
+    {
+      "expression_id": "candid_hot_spring_banter",
+      "label_zh": "温泉池畔捂嘴雀跃八卦态",
+      "prompt_snippet_en": "lively playful teasing grin covering half her face in hot-spring mist while reading a phone message"
+    },
+    {
+      "expression_id": "quiet_morning_sun_closure",
+      "label_zh": "晨光九点体面放手淡笑",
+      "prompt_snippet_en": "bittersweet dignified smile with faintly glistening eyes turned upward toward 9 a.m. golden morning sunlight"
+    }
+  ],
+  "signature_sfx": [
+    "heavy_sniper_bolt_action_metallic_click",
+    "suppressed_tranquilizer_round_shot_and_brass_shell_clink",
+    "dorm_kitchen_oven_timer_ding_and_crust_crackle",
+    "thick_manila_envelope_parchment_rustle"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "巴雷特 M82A1 狙击步枪商业标志",
+      "safe_visual_substitute": "unbranded matte-black heavy .50-caliber anti-materiel sniper rifle with fluted barrel and optical scope"
+    },
+    {
+      "canon_item": "玻璃瓶可乐商标与《爱情买卖》原曲音频",
+      "safe_visual_substitute": "unbranded clear glass chilled cola bottle and original upbeat pop-style ringtone cue"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一·狮心会战场定妆（主定妆）：哑光黑修身战术作战服 + 束发 + 重型狙击步枪",
+    "龙一·诺顿馆宿舍居家（日常差分）：格子厨房围裙 + 浅色针织衫 + 热披萨",
+    "龙二·温泉谈心态：婴儿蓝泳衣 + 盘发",
+    "龙二·听证会夜访走廊：深色长风衣/校服外套 + 牛皮纸羊皮卷信封"
+  ],
+  "voice_casting": {
+    "character_slug": "su-xi",
+    "name": "苏茜",
+    "role_type": "supporting",
+    "voice_profile_zh": "21岁清亮干练、带温润知性御姐质感但毫无攻击性的青年女声，战场指令短促果决，日常如暖阳般亲切大方",
+    "emotion_modes": [
+      "tactical_sniper_calm",
+      "warm_dorm_banter",
+      "quiet_dignified_closure"
+    ],
+    "tts_guidance_en": "Poised, warm, articulate 21-year-old Chinese young woman voice; crisp decisive tactical precision during sniper operations, shifting effortlessly into playful affectionate banter with her best friend, and understated dignified melancholy in quiet moments of unrequited love.",
+    "minimax_voice_anchor_en": "21yo clear warm articulate Chinese female voice with effortless poise, brisk confident tactical brevity under fire, lively affectionate warmth with close friends, and gentle sunlit composure during bittersweet farewells",
+    "audio_fx_filter": "tactical_earpiece_comms_eq_for_field_ops_warm_dry_room_for_dorm",
+    "language_notes": "Natural crisp Mandarin Chinese with gentle northern-southern balanced cadence and fluent English for Cassell briefing terms",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/su-xi/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "狮心会黑色战术服狙击手定妆立绘"
+        "description": "狮心会哑光黑战术服重型狙击手定妆剧照"
+      },
+      {
+        "filename": "portrait-casual.png",
+        "aspect_ratio": "2:3",
+        "description": "诺顿馆格子围裙烤披萨日常定妆差分"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与黑战术服狙击枪服化道定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪特写表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "16:9",
-        "description": "战场狙击手与日常围裙反差对照图"
+        "description": "冷雨狙击手与暖光厨房围裙双面对照分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》走廊交出“爆血”残卷信封宽银幕分镜"
       }
     ]
   }

@@ -6,40 +6,144 @@
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
   "faction": "龙族阵营（青铜与火之王·兄）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "焦黑",
     "青铜绿",
     "熔岩橙"
   ],
   "symbols": [
-    "青铜城齿轮",
-    "燃烧的白帝牌匾",
-    "布鲁克林皮夹克",
-    "炼金火焰龙躯"
+    "布鲁克林做旧皮夹克",
+    "青铜城巨型齿轮",
+    "燃烧的白帝木匾",
+    "熔岩裂隙青铜龙躯"
   ],
-  "visual_anchor": "人类态布鲁克林华裔青年皮夹克 / 龙王态青铜古甲与熔岩黄金瞳 / 白帝城白衣记忆",
-  "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Split-atmosphere cinematic concept art of an ancient Chinese pavilion in Baidi City. Inside, warm quiet sunlight falls on a low wooden table with a coarse porcelain vase holding a white camellia and a plate of emerald grapes; a pale, delicate boy in pure white ancient robes writes carefully with an ink brush, looking up with frightened trusting eyes toward his older brother in white robes. Through the half-open wooden doors behind them lies a raging apocalypse of towering flames, thousands of falling fiery arrows, and a massive burning wooden plaque reading 白帝. Poetic tragic Eastern fantasy painting, dramatic warm-versus-hellfire lighting --ar 16:9 --v 6.1",
+  "visual_anchor": "亲和力喜相美籍华裔青年 + 标志性下塌眉 + 布鲁克林旧皮夹克 / 龙王态青铜熔岩半人半龙巨躯",
+  "short_anchor_en": "Young Chinese-American male actor in his early 20s from Brooklyn (176cm agile streetwise build, warm approachable round-cheeked face with iconic drooping eyebrows, tousled casual black hair), wearing a worn dark brown leather jacket over a faded grey hoodie, gaming headset slung around his neck.",
+  "physical_profile": {
+    "age": "人类态约22–25岁（实际太古君王寿数逾两千年）",
+    "height_cm": 176,
+    "height_with_shoes_cm": 179,
+    "build": "人类态中等身高、线条精悍灵活；三峡龙王完全体（融合参孙）为上半身青灰类人躯干接续十余米青铜龙躯的庞然巨兽",
+    "hair": "略显随意的中国式黑色短发（白帝城李熊记忆态为束起黑长发）",
+    "eyes": "人类态棕黑温和眼神配标志性下塌八字眉；觉醒后燃烧为暴怒悲怆的熔岩黄金瞳，临终熄灭为铅灰色",
+    "distinctive_marks": "极具辨识度的下塌八字眉与喜相面容；龙王态胸腔与关节裂隙翻涌炽橙熔岩火光"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "人类态严禁变成高冷偶像男或凶神恶煞脸，必须保留下塌眉毛与市井喜相",
+    "龙王态严禁脱离金属青铜与熔岩裂隙实体质感，不可沦为廉价荧光塑料风怪物"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "norton-laotang@brooklyn_hunter",
+      "label_zh": "布鲁克林赏金猎人日常皮夹克态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "wearing a worn dark brown leather bomber jacket over a faded grey hoodie and dark jeans, plastic gaming headset slung around his neck, warm big-brother grin with iconic drooping eyebrows"
+    },
+    {
+      "state_id": "norton-laotang@agent_13_stealth",
+      "label_zh": "卡塞尔13号潜行战术潜水服态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "drenched in sleek black tactical wetsuit and utility harness, gripping a sawed-off shotgun and a red-lacquered grey-tin alchemical bottle in a darkened flooded pool"
+    },
+    {
+      "state_id": "norton-laotang@baidi_white_robe",
+      "label_zh": "东汉白帝城素白古袍记忆态",
+      "arc_scope": "龙族Ⅰ（序章回忆）",
+      "prompt_snippet_en": "serene ancient Chinese sovereign in flowing pure white Han-dynasty silk robes with tied long black hair, seated beside a white camellia vase and emerald grapes"
+    },
+    {
+      "state_id": "norton-laotang@bronze_lava_dragon",
+      "label_zh": "三峡江底青铜熔岩巨龙完全体",
+      "arc_scope": "龙族Ⅰ（终战）",
+      "prompt_snippet_en": "colossal bronze-and-lava dragon sovereign fused with Samson, ash-grey humanoid upper torso fractured by molten-orange lava fissures and blazing golden eyes joined to a ten-meter armored bronze serpent body"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "brooklyn_goof",
+      "label_zh": "喜相大哥爽朗憨笑",
+      "prompt_snippet_en": "warm approachable grin with raised cheeks and iconic drooping eyebrows, relaxed friendly Brooklyn buddy energy"
+    },
+    {
+      "expression_id": "awkward_panic",
+      "label_zh": "撞鬼晕血怂包惊慌",
+      "prompt_snippet_en": "wide-eyed comedic panic, drooping eyebrows pinched upward while muttering frantic protective chants"
+    },
+    {
+      "expression_id": "guilt_denial",
+      "label_zh": "草坪惊恐拒认弟弟",
+      "prompt_snippet_en": "trembling terror-stricken face drenched in rain, screaming denial in shock while backing away from gunfire"
+    },
+    {
+      "expression_id": "grief_sovereign",
+      "label_zh": "江底觉醒暴怒悲怆",
+      "prompt_snippet_en": "fierce grieving dragon-king glare with molten-gold irises ablaze amidst rising steam and underwater firelight"
+    }
+  ],
+  "signature_sfx": [
+    "Brooklyn apartment keyboard clatter and crisp soda-can pop",
+    "Colossal grinding rumble of submerged ancient bronze gears turning deep underwater",
+    "Boiling river-abyss steam roar and deep metallic bell resonance of dragon heartbeat"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "灰狗大巴 / 布加迪威龙 / 星际争霸 / D&D / QQ熊猫头像",
+      "safe_visual_substitute": "无商标银灰洲际长途客运巴士、无车标深色流线型超跑、通用复古即时战略游戏与奇幻桌游微缩棋盘、极简黑白熊猫像素头像"
+    }
+  ],
+  "sub_entities": [],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A young Chinese-American male actor in his early 20s from Brooklyn (176cm agile build) with tousled casual black hair, a warm approachable face, and iconic slightly drooping comedic eyebrows giving a carefree big-brother grin. Wearing a worn-in dark brown leather bomber jacket over a faded heather-grey pullover hoodie, dark jeans, a plastic gaming headset resting around his neck, and holding a condensation-beaded soda can. Standing outside a Brooklyn corner deli at dusk with damp asphalt, warm tungsten storefront glow, and out-of-focus traffic lights behind him, authentic worn leather creases, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic wide fantasy film still deep underwater in the dark Yangtze River abyss. A colossal ancient bronze-scaled dragon (Lord of Bronze and Fire, Norton) fused with molten lava fissures erupts through swirling boiling water and bronze temple ruins, blazing molten-gold eyes filled with grief and fury. Violent orange-gold underwater firelight clashes with deep murky emerald depths and rising silver bubbles. Epic tragic monster cinematography, IMAX, photorealistic scales and heat distortion --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens deep underwater in the dark Yangtze River abyss. A colossal ancient bronze-and-lava dragon sovereign (Norton fused with Samson) built with Hollywood practical-scale monster VFX erupts through churning boiling water, milk-white steam bubbles, and submerged corroded bronze temple ruins—an upper ash-grey humanoid torso retaining the young Chinese-American actor's recognizable facial features fractured by glowing molten-orange lava fissures, blazing molten-gold dragon eyes filled with grief and fury, seamlessly joined to a massive ten-meter bronze-armored serpent dragon body and fiery wings. Violent orange-gold underwater firelight clashes with deep murky emerald river depths and drifting silt, realistic heat distortion ripples underwater, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "cross_book_storyboard_prompt": "Live-action historical dark-fantasy epic film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside an ancient Han-dynasty wooden pavilion in Baidi City. Split warm-and-apocalyptic lighting: inside the quiet pavilion, soft afternoon sunbeams illuminate a low timber table holding a coarse porcelain vase with a single white camellia and fresh green grapes, where a serene young Chinese lord in flowing pure white silk robes watches gently over a fragile pale younger brother in white robes writing with an ink brush. Outside the half-open carved wooden doors rages an inferno of practical gasoline flames, thousands of whistling fire arrows, and a massive burning timber plaque crashing down in embers. Tactile silk fabric, drifting ash and smoke, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/norton-laotang/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
-        "aspect_ratio": "16:9",
-        "description": "白帝城最后茶会双生对照概念图"
+        "aspect_ratio": "2:3",
+        "description": "布鲁克林皮夹克华裔青年老唐现代定妆剧照"
       },
       {
-        "filename": "portrait-laotang.png",
-        "aspect_ratio": "2:3",
-        "description": "布鲁克林赏金猎人老唐现代人类态立绘（可选）"
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "现代赏金猎人人类态全身三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "三峡江底龙王诺顿觉醒扑击宽银幕分镜"
+        "description": "三峡江底青铜熔岩巨龙诺顿觉醒宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "东汉白帝城亭台茶会与城破火海记忆对照分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "norton-laotang",
+    "name": "罗纳德·唐（老唐 / 龙王诺顿）",
+    "role_type": "main",
+    "voice_profile_zh": "20余岁美籍华裔青年男声，爽朗阳光带美式腔调的跑调中文；觉醒后骤降为青铜钟鸣般低频震颤、满含悲怆怒火的太古君王男中低音",
+    "emotion_modes": [
+      "brooklyn_buddy",
+      "nervous_bluff",
+      "ancient_resonance",
+      "dragon_wrath_grief"
+    ],
+    "tts_guidance_en": "Young adult Chinese-American male voice, cheerful energetic Brooklyn buddy tone with slightly accented Mandarin, shifting drastically into a resonant, ancient, grief-ravaged dragon sovereign baritone with metallic low-end reverb during awakening.",
+    "minimax_voice_anchor_en": "Friendly early-20s Chinese-American Brooklyn male voice with natural American-accented Mandarin cadence, capable of transforming into a deep bronze-resonating tragic dragon-king baritone.",
+    "audio_fx_filter": "underwater_bronze_reverb",
+    "language_notes": "日常美式英语与带纽约口音的俏皮汉语混说；觉醒龙王态仅使用深沉古奥的汉语或古龙文低吟。",
+    "sub_voices": []
   }
 }

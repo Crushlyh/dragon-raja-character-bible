@@ -6,33 +6,186 @@
   "tier": 3,
   "tier_label": "三梯队 · 蛇岐八家执行局搭档",
   "faction": "蛇岐八家执行局（源稚生直属部下）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "浮世绘黑",
     "鳄鱼皮棕",
     "火药灰"
   ],
   "symbols": [
+    "浮世绘丝绸内衬黑西装",
     "45码鳄鱼皮鞋与双管猎枪（夜叉）",
-    "细框眼镜与绑胶带双弹匣冲锋枪（乌鸦）",
-    "防晒油笑话"
+    "细框眼镜与黑胶带双弹匣冲锋枪（乌鸦）",
+    "玻璃瓶防晒油与双刀刀袋"
   ],
-  "visual_anchor": "一壮一瘦黑西装浮世绘内衬搭档 + 双管猎枪与加长弹匣冲锋枪",
+  "visual_anchor": "192cm魁梧短寸45码鳄鱼皮鞋双管猎枪夜叉 + 177cm精瘦细框镜黑胶带双弹匣冲锋枪乌鸦",
+  "short_anchor_en": "Contrasting Japanese Yakuza enforcer duo in tailored black suits and trench coats lined with vibrant Ukiyo-e silk: massive 192cm short-cropped brute Yasha in glossy size-45 brown crocodile leather loafers cradling a double-barreled shotgun with a rugged grin, beside lean pale 177cm sharp-eyed tactician Karasu in thin-rimmed glasses holding a submachine gun with dual magazines taped back-to-back in black electrical tape.",
+  "physical_profile": {
+    "age": "皆为二十余岁青年（《龙族Ⅲ·下》源氏重工夜叉殉职，乌鸦存续并升任执行局代理局长）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "双子异质体格组合——夜叉约 192 cm（穿鞋约 195 cm）宽肩厚背超魁梧壮汉体格（单手可拎起成年男子）；乌鸦约 177 cm（穿鞋约 180 cm）瘦削阴冷精明体格（注：原著未明示具体厘米数值，按一壮一瘦强烈反差基准定标）",
+    "hair": "夜叉为极短平头/寸头黑发；乌鸦为利落贴服深色短发",
+    "eyes": "夜叉粗犷悍勇、爱大笑瞪眼；乌鸦苍白面容配斯文细框平光/近视眼镜、眼神锐利狡黠",
+    "distinctive_marks": "两人黑西装皆藏有浮世绘丝绸内衬；夜叉常着 45 码棕色定制老鳄鱼皮鞋且面部粗犷；乌鸦随身佩细框眼镜与黑胶带缠绕双弹匣冲锋枪"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁把夜叉和乌鸦画成外形接近的普通双胞胎或瘦削对称男团",
+    "夜叉必须体现 192cm 宽肩巨汉、短寸头、45 码棕色鳄鱼皮鞋与双管猎枪；乌鸦冲锋枪必须展现黑电工胶带正反缠绕双长弹匣细节",
+    "严格限定于《龙族Ⅰ–Ⅳ》原著设定，严禁偏离原著魔改"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "yasha-and-karasu@ukiyoe_yakuza_suits",
+      "label_zh": "浮世绘内衬黑西装与长风衣搭档主定妆",
+      "arc_scope": "龙族Ⅲ·上/中/下",
+      "prompt_snippet_en": "paired in black yakuza tailored suits and trench coats lined with vibrant Ukiyo-e silk: massive short-cropped Yasha in size-45 brown crocodile leather dress loafers carrying a double-barreled shotgun and cigar, beside pale lean Karasu in thin-rimmed glasses holding a black-taped dual-magazine submachine gun and katana cloth"
+    },
+    {
+      "state_id": "yasha-and-karasu@shrine_ceremony_kimono",
+      "label_zh": "蛇岐八家神社宗家集会传统和服态",
+      "arc_scope": "龙族Ⅲ·上",
+      "prompt_snippet_en": "dressed in formal dark traditional Japanese kimono robes carefully holding sleeve hems steady while rushing through cedar shrine corridors"
+    },
+    {
+      "state_id": "yasha-and-karasu@heavy_assault_gear",
+      "label_zh": "须弥座/极乐馆/机房重火并突击战损态",
+      "arc_scope": "龙族Ⅲ·上/中/下",
+      "prompt_snippet_en": "strapped with tactical ammo pouches in pouring rain or server-room smoke: bruised cigar-clenching Yasha rigging C4 charges beside blinking blue server racks with his shotgun, and Karasu wielding a heavy mercury-round pistol or shoulder-fired launcher"
+    },
+    {
+      "state_id": "yasha-and-karasu@karasu_acting_chief",
+      "label_zh": "战后乌鸦代理局长停机坪交接态",
+      "arc_scope": "龙族Ⅲ·下（终章停机坪）",
+      "prompt_snippet_en": "sole survivor Karasu standing alone on a windswept helipad in a sober black Acting Bureau Chief suit and trench coat, holding a wooden box of glass sunscreen bottles and a long silk katana bag containing Onikiri and Dojikiri"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "manzai_banter",
+      "label_zh": "街霸电玩间隙极道漫才损友逗笑",
+      "prompt_snippet_en": "Yasha grinning wildly with loud bravado beside Karasu's sly deadpan Kansai half-smirk during whispered banter"
+    },
+    {
+      "expression_id": "yakuza_interrogation",
+      "label_zh": "52.5号水泥沙滩刑讯冷酷混蛋笑",
+      "prompt_snippet_en": "Yasha glaring down protecting his crocodile shoes from blood while Karasu hums slyly inspecting hot mortar"
+    },
+    {
+      "expression_id": "combat_brotherhood",
+      "label_zh": "绝境护主及机房自爆痛快血吼",
+      "prompt_snippet_en": "Yasha roaring with defiant cigar-clenched laughter before detonating C4, Karasu bloodshot-eyed firing in rainstorm"
+    },
+    {
+      "expression_id": "karasu_aftermath_grief",
+      "label_zh": "失去同伴后乌鸦沧桑克制悲恸",
+      "prompt_snippet_en": "Karasu stripped of all playful mockery, hollow exhausted eyes lowered in solemn quiet grief over sunscreen bottles"
+    }
+  ],
+  "signature_sfx": [
+    "Double-barreled shotgun breech snapping shut and thunderous dual-blast recoil",
+    "Black electrical tape ripping around twin SMG magazines followed by rapid suppressed bursts",
+    "Blue Kaguyahime server fans cut abruptly by deafening C4 blast; glass sunscreen bottles clinking gently in wooden box"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "Ferragamo（菲拉格慕）45码鳄鱼皮鞋 / 黑色悍马越野车 / 《街头霸王 IV》 / 萨姆16导弹",
+      "safe_visual_substitute": "无商标定制 45 码意式老棕色鳄鱼皮乐福鞋、无商标哑光黑重型战术越野车、通用 90 年代复古街机格斗摇杆机台及无标识军绿单兵肩扛防空发射筒"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "yasha-and-karasu:yasha",
+      "name": "夜叉",
+      "short_anchor_en": "Massive 192cm broad-shouldered muscular Japanese yakuza brute actor with a very short cropped buzzcut, scarred rugged face, and boisterous grin, wearing an open black yakuza suit with Ukiyo-e silk lining, size-45 glossy brown crocodile leather dress shoes, smoking a cigar and gripping a double-barreled shotgun."
+    },
+    {
+      "sub_id": "yasha-and-karasu:karasu",
+      "name": "乌鸦",
+      "short_anchor_en": "Lean, pale 177cm sharp-eyed Japanese yakuza tactician actor wearing thin-rimmed clear glasses and a sly Kansai half-smirk, dressed in a sleek black suit and trench coat with subtle Ukiyo-e silk lining, holding a submachine gun with two long magazines taped back-to-back in black electrical tape and a katana maintenance kit."
+    }
+  ],
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Dual character concept art on a rain-slicked Shinjuku alley at night: left, a massive rugged Yakuza enforcer (Yasha) in black suit with alligator loafers and a double-barreled shotgun grinning wildly; right, a pale lean sharp-eyed tactician (Karasu) in thin glasses holding a dual-taped submachine gun and katana cleaning kit, both wearing coats lined with subtle Ukiyo-e silk, darkly comedic Yakuza thriller painting style, 8k --ar 16:9 --v 6.1",
+  "portrait_prompt": "Prestige Japanese live-action yakuza crime-thriller drama still, cinematic dual portrait from shins up showing footwear, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens on a rain-slicked Shinjuku neon alley beside an unbranded matte-black armored SUV at night. Left: Yasha (192cm massive broad-shouldered muscular Japanese brute actor with a very short cropped buzzcut, scarred rugged face, and wild boisterous grin), wearing an open black yakuza suit and trench coat revealing vibrant Ukiyo-e demon silk lining, size-45 glossy brown crocodile leather dress shoes, resting a classic double-barreled shotgun over his shoulder with a cigar tucked at his lip. Right: Karasu (177cm lanky pale sharp-eyed Japanese actor wearing thin-rimmed clear glasses and a sly Kansai smirk), dressed in a matching tailored black suit lined with Ukiyo-e silk, gripping a submachine gun with two long magazines taped back-to-back in black electrical tape and a folded katana cleaning cloth. Wet asphalt neon reflections, authentic wool tailoring and wet leather texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heroic explosive wide shot inside the glowing blue Kaguyahime server vault buried under Genji Heavy Industries: bruised and laughing defiantly with a cigar between his teeth, giant Yasha detonates C4 charges across towering server racks to engulf swarming monsters in blinding orange-blue fire, sacrificing himself to protect the family secrets, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the claustrophobic blue-lit Kaguyahime supercomputer server vault buried under Genji Heavy Industries, its heavy steel doors sealed outside by poured wet concrete. Bruised, blood-streaked giant Yasha leans against towering server racks with a lit cigar clenched between his teeth, laughing defiantly as he triggers strapped C4 explosive charges; blinding orange-white practical explosion fireballs erupt across blinking blue server cabinets, engulfing lunging reptilian monsters and armed intruders in shockwave debris and smoke. Visceral heroic sacrifice lighting clashing icy server blue against molten blast orange, authentic practical pyro effects, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy drama epilogue still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a windswept overcast Tokyo rooftop helipad beneath spinning helicopter rotor wash. Standing alone in a sober tailored black Acting Bureau Chief suit with wind whipping his dark coat, pale thin-glassed Karasu holds a wooden tray of clear glass sunscreen bottles in one arm and a long silk katana bag containing Onikiri and Dojikiri in the other, looking toward parting allies with quiet, dignified sorrow devoid of his former jokes. Cool muted slate daylight, authentic mist and fabric flutter, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/yasha-and-karasu/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "16:9",
-        "description": "新宿街头执行局双雄并肩定妆照"
+        "description": "新宿街头夜叉（45 码鳄鱼皮鞋+双管猎枪）与乌鸦（细框镜+胶带双弹匣冲锋枪）双人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "双人身高比例差、浮世绘西装内衬与武器三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态搭档情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "夜叉死守辉夜姬机房自爆分镜"
+        "description": "夜叉死守辉夜姬机房叼雪茄自爆宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "乌鸦停机坪转交防晒油与双刀宽银幕分镜"
+      }
+    ]
+  },
+  "voice_casting": {
+    "character_slug": "yasha-and-karasu",
+    "name": "夜叉 & 乌鸦",
+    "role_type": "composite_duo",
+    "voice_profile_zh": "双人强反差搭档声线：夜叉为粗犷洪亮、狂笑震耳的男中低音，乌鸦为偏细冷清脆、带关西腔调与痞气的男中音；绝境并肩血战时暴烈默契，战后唯余乌鸦一人退为低沉沙哑克制",
+    "emotion_modes": [
+      "manzai_banter",
+      "street_interrogation",
+      "desperate_firefight",
+      "aftermath_commander_grief"
+    ],
+    "tts_guidance_en": "Complementary Yakuza enforcer duo: Yasha with a booming, rugged, boisterous baritone prone to loud laughs and Engrish exclamations; Karasu with a leaner, crisp, slightly sly Kansai-inflected tenor-baritone that drops into somber, gravel-edged restraint after losing his comrades.",
+    "minimax_voice_anchor_en": "Contrasting Japanese yakuza duo: booming rugged male baritone for Yasha paired with a lean sly Kansai-accented tenor-baritone for Karasu",
+    "audio_fx_filter": "clean_dialogue_pair_or_server_room_reverb_and_helipad_wind",
+    "language_notes": "双人日常对白采用快节奏捧哏逗哏，夜叉可夹杂大嗓门日式英语（如 My God），乌鸦带关西腔调侃，战后独白全数收沉。",
+    "sub_voices": [
+      {
+        "character_slug": "yasha-and-karasu:yasha",
+        "name": "夜叉",
+        "role_type": "duo_member",
+        "voice_profile_zh": "20余岁粗犷浑厚、底气十足的大嗓门男中低音，爱放声狂笑与飙大嗓门日式英语口头禅，自爆牺牲前带着坦荡痛快的大笑",
+        "emotion_modes": [
+          "boisterous_bragging",
+          "ferocious_brawler",
+          "heroic_sacrifice_laugh"
+        ],
+        "tts_guidance_en": "Booming, rugged, boisterous 20s Japanese yakuza brute baritone prone to hearty chest laughs and loud Engrish exclamations, shifting into fearless roaring defiance during his final explosive stand.",
+        "minimax_voice_anchor_en": "20s booming rugged Japanese male baritone, loud chesty laughter and streetwise bravado flipping into fearless roaring sacrifice",
+        "audio_fx_filter": "warm_heavy_chest_eq_or_server_vault_blast_reverb",
+        "language_notes": "大嗓门豪放语气，可偶带夸张日式英语短语，临终绝无半点哭腔。"
+      },
+      {
+        "character_slug": "yasha-and-karasu:karasu",
+        "name": "乌鸦",
+        "role_type": "duo_member",
+        "voice_profile_zh": "20余岁偏细冷清脆、语速灵活、自带关西腔调与斯文败类痞气的男中音；战后升任代理局长后褪去所有油滑腔，转为低沉沙哑且隐忍克制的沧桑嗓音",
+        "emotion_modes": [
+          "kansai_sly_banter",
+          "tactical_gunfighter",
+          "acting_chief_restraint"
+        ],
+        "tts_guidance_en": "Lean, crisp, slightly sly Kansai-inflected 20s Japanese tenor-baritone with rapid witty delivery and dark-humored calm during firefights, dropping into somber, gravel-edged restraint as the sole surviving Acting Bureau Chief.",
+        "minimax_voice_anchor_en": "20s lean crisp Kansai-inflected Japanese tenor-baritone, sly dark humor and sharp tactical cadence shifting into somber gravel-edged grief",
+        "audio_fx_filter": "crisp_close_mic_eq_or_helipad_rotor_wind_filter",
+        "language_notes": "日常语速快带关西调侃韵味，战后独白与停机坪交接保持极克制的停顿与低哑气声。"
       }
     ]
   }

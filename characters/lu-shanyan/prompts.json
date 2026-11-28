@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 《哀悼之翼》核心英雄",
   "faction": "初代狮心会（中国革命党人 / 外交随员 / 已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "鸦黑",
     "青铁",
@@ -18,23 +19,114 @@
     "红青血管龙鳞"
   ],
   "visual_anchor": "鹿皮长风衣与高礼帽 + 40发特制克虏伯银色双左轮 + 铁青爆血龙鳞",
+  "short_anchor_en": "Lu Shanyan (real-life 25yo 178cm resolute square-jawed 1900s Qing Chinese gentleman warrior actor wearing a tailored period Western black suit under a dark suede trench coat and tall black top hat concealing his coiled red-cord long braid, optional black silk blindfold, dual-wielding bespoke 40-shot silver Krupp revolvers with wrist-mounted magazines amidst subtle Kamaitachi wind-blade optical air distortion).",
+  "physical_profile": {
+    "age": "25岁（1900年汉堡惨案时）",
+    "height_cm": 178,
+    "height_with_shoes_cm": 180,
+    "build": "挺拔稳健，兼具清末士人修养与二十年太极修习出的沉实下盘力量",
+    "hair": "脑后留一条顶部束红绳的乌黑长辫，日常紧盘塞入西洋高顶绅士礼帽内，战斗甩帽时散开飞扬",
+    "eyes": "平时漆黑沉静如古井深水，情绪激荡泛淡金光；对决李雾月前以黑丝绸布条蒙眼，终局拔短刀自毁双目",
+    "distinctive_marks": "开启“爆血”后体表刺出五马克银币大小的铁青色盾形龙鳞与红青交错毛细血管，十指生出乌黑角质利爪；终局眉眼横贯自毁血痕"
+  },
+  "negative_anchors": [
+    "no visible exposed pigtail in daily top-hat diplomatic attire before hat is thrown off",
+    "no colorful fantasy energy slashes or glowing neon air streaks for Kamaitachi / Vampire Sickle (use optical air-refraction distortion only)",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "lu-shanyan@diplomat_tophat_1900",
+      "label_zh": "1900年西装风衣与隐辫高礼帽定妆",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "real-life 25yo 178cm Qing Chinese gentleman warrior actor wearing a tailored 1900s Western black wool suit under a dark suede long trench coat, tall black silk top hat concealing his coiled long braid, calm dark eyes faintly sparking gold, holding dual bespoke 40-shot silver Krupp revolvers with wrist-mounted magazines"
+    },
+    {
+      "state_id": "lu-shanyan@blindfold_wind_duel",
+      "label_zh": "甩帽散辫黑绸蒙眼枪斗态",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "real-life 25yo Chinese gentleman warrior actor without hat, long black braid tied with a red cord flying in storm wind, black silk blindfold tightly tied over his eyes, poised in Tai Chi stance firing dual silver 40-shot Krupp revolvers inside optical wind-blade air distortion"
+    },
+    {
+      "state_id": "lu-shanyan@blood_burst_blinded",
+      "label_zh": "爆血铁青龙鳞与自毁双目终局态",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "real-life 25yo Chinese warrior actor covered in coin-sized iron-blue dragon scales and crimson-cyan veins, torn black silk blindfold revealing a fresh horizontal crimson blade slash across his self-blinded eyes, blood-soaked open suede trench coat gripping dragon wings"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "scholarly_restraint",
+      "label_zh": "京师士人温雅克制",
+      "prompt_snippet_en": "calm poised square-jawed scholar expression, polite gentle composure and subtle quiet solitude in dark eyes"
+    },
+    {
+      "expression_id": "tender_kinship",
+      "label_zh": "异族同胞温柔兄长笑意",
+      "prompt_snippet_en": "warm compassionate subtle smile and softening dark eyes filled with protective brotherly tenderness"
+    },
+    {
+      "expression_id": "revolutionary_roar",
+      "label_zh": "不设防革命怒吼",
+      "prompt_snippet_en": "fierce unyielding roar with taut jaw, flashing golden-lit eyes and blazing revolutionary conviction in pouring rain"
+    },
+    {
+      "expression_id": "blinded_farewell",
+      "label_zh": "自毁双目洒脱微笑告别",
+      "prompt_snippet_en": "blood-streaked face with a fresh slash across closed blinded eyes yet holding a peaceful, teasingly triumphant smile"
+    }
+  ],
+  "signature_sfx": [
+    "Ivory-inlaid gold pocket watch crisp lid snap before battle",
+    "Thunderous rapid gallop of dual 40-shot Krupp silver revolvers and brass shells clinking on wet stone",
+    "Low Kamaitachi wind humming escalating into razor-sharp Vampire Sickle air-shredding shriek"
+  ],
+  "copyright_substitutions": [],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a poised, resolute 25-year-old 1900s Chinese gentleman diplomat (Lu Shanyan) in a dark suede long trench coat and tall top hat over a neat Chinese tunic on misty Hamburg docks, calm deep dark eyes faintly sparking gold, dual-wielding two heavy bespoke silver Krupp large-caliber revolvers with wrist-mounted 40-round magazines, subtle swirling wind blades around his sleeves, heroic historical dark fantasy, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international period dark-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A poised, square-jawed, resolute 25-year-old 1900s Qing Chinese gentleman warrior actor (178cm) portraying Lu Shanyan on misty gas-lit Hamburg docks at night, wearing a tailored period Western black wool suit beneath a long dark suede trench coat and a tall black silk top hat concealing his coiled long black braid, calm deep dark eyes sparking with subtle golden warmth, dual-wielding two heavy bespoke 40-shot silver Krupp large-caliber revolvers with mechanical wrist-mounted magazines. Subtle optical air-refraction distortion of Kamaitachi wind blades slicing ambient drizzle droplets around his sleeves, cool North Sea mist against warm amber dock lamp bounce, creamy shallow depth of field, authentic suede and wool texture, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heartbreaking heroic wide shot in mercury-mist covered manor lawns 1900: covered in iron-blue Blood Burst dragon scales and glowing crimson veins, blinded Lu Shanyan throws open his trench coat and locks his arms tightly around the spiked iron-scaled wings of the ancient dragon Li Wuyue, standing unbowed amidst raging hurricane blades of Blood-Sucking Sickle to create a one-second shot window, tragic historical dark fantasy, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, tragic hero wide shot on mercury-mist-shrouded Hamburg manor lawns in torrential 1900 night rain. Under Blood Burst, coin-sized iron-blue dragon scales and vivid crimson-cyan veins erupt across Lu Shanyan's resolute face and hands; his torn black silk blindfold flutters away, revealing a fresh horizontal crimson blade slash across his self-blinded eyes as he throws open his drenched suede trench coat and locks both arms fiercely around the spiked iron-blue bone wings of the ancient dragon Li Wuyue. Violent Vampire Sickle wind-blade optical air-refraction waves shred incoming raindrops into fine white spray around them while toxic silver-mercury fog glows starkly in cold lightning and flickering manor firelight, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/lu-shanyan/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "1900鹿皮风衣持克虏伯双左轮定妆立绘"
+        "description": "1900年西装风衣高礼帽持克虏伯双左轮实拍定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "隐辫礼帽西装与腕载双左轮三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "自毁双目抱住龙翼争取一秒分镜"
+        "description": "蒙眼布裂自毁双目抱住古龙双翼宽银幕分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "lu-shanyan",
+    "name": "路山彦",
+    "role_type": "supporting_legend",
+    "voice_profile_zh": "温雅清润、带有清末新派读书人分寸感与金石底气的25岁东方青年男声；日常如兄长般温厚克制，拔枪宣言时如惊雷炸响，弥留之际化作释然轻笑耳语",
+    "emotion_modes": [
+      "scholarly_restraint",
+      "warm_kinship",
+      "revolutionary_roar",
+      "blinded_farewell"
+    ],
+    "tts_guidance_en": "Poised, refined 25-year-old Chinese gentleman scholar voice with steady inner composure; calm, gentle warmth when comforting his apprentice or recalling his homeland, erupting into thunderous revolutionary conviction in battle, and fading into a serene, smiling whisper at death's door.",
+    "minimax_voice_anchor_en": "Composed 25-year-old cultured Chinese male baritone with steady breath control, gentle scholarly poise shifting cleanly into thunderous revolutionary defiance and hushed smiling serenity.",
+    "audio_fx_filter": "poised_scholar_baritone_eq",
+    "language_notes": "字正腔圆且略带民国/清末士人雅正韵律的普通话，可流畅切换标准德语、英语外交辞令及古雅道教西夏咒文释读。",
+    "sub_voices": []
   }
 }

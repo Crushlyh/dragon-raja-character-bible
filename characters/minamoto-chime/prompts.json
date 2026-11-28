@@ -6,6 +6,7 @@
   "tier": 1,
   "tier_label": "一梯队 · 龙族Ⅲ核心双生反派与悲剧灵魂",
   "faction": "猛鬼众（龙王 / 胚胎 ω）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "雪白",
     "曼珠沙华绯红",
@@ -14,28 +15,145 @@
   "symbols": [
     "白面歌舞伎浓妆",
     "血红彼岸花广袖和服",
-    "春桃花发簪",
+    "未绽春桃花枝发簪",
     "樱红色刀鞘长刀",
-    "白纸扇"
+    "白纸扇与乌木烟袋"
   ],
-  "visual_anchor": "敷白粉俊美花魁 + 血红曼珠沙华和服 + 春桃花发簪 + 樱红长刀",
+  "visual_anchor": "敷白粉俊美花魁 + 血红曼珠沙华和服 + 未绽春桃花发簪 + 樱红长刀（素颜脆弱少年双生切换）",
+  "short_anchor_en": "Minamoto Chime / Kazama Ruri (real-life 26yo 176cm fragile slender Japanese actor playing dual roles: either alluring porcelain white-powdered male Kabuki Onnagata Kazama Ruri with crimson lips, flowing jet-black hair pinned with an unopened spring peach-blossom branch, blood-red spider-lily silk kimono, white folding fan, and cherry-red scabbard katana; or barefaced pale vulnerable 17yo-looking boy Minamoto Chime holding a slender silver-inlaid ebony smoking pipe)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a breathtakingly alluring yet lethal male Kabuki Onnagata (Kazama Ruri / Minamoto Chime) under cold moonlight in a traditional Japanese tatami chamber, porcelain white-powdered face, flowing jet-black hair pinned with an unopened spring peach-blossom branch, wearing an opulent silk kimono embroidered with vivid blood-red spider lilies (Higanbana), holding a white folding fan beside a cherry-red scabbard katana, eerie tragic gothic elegance, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese gothic-drama live-action film still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a moonlit traditional Japanese tatami chamber with white shoji paper screens. A breathtakingly delicate, slender 26-year-old 176cm Japanese male actor portraying the lethal Kabuki Onnagata Kazama Ruri (Minamoto Chime): porcelain white-powdered Kabuki makeup, vivid crimson lips, faint red-tinted eye corners, flowing jet-black hair pinned with an unopened spring peach-blossom branch. Wearing an opulent heavy silk furisode kimono richly embroidered with vivid blood-red spider lilies (Higanbana), holding a crisp white paper folding fan partially veiling a hauntingly enigmatic smile beside a cherry-red scabbard katana. Cool silver moonlight slicing across tatami mats contrasting against rich crimson silk, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "boy_portrait_prompt": "Prestige Japanese youth-drama live-action film still, cinematic medium portrait, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens beside a rain-streaked apartment window at dusk. Same fragile, slender 26-year-old Japanese male actor completely barefaced as the innocent boyish Minamoto Chime: no stage makeup, soft messy black bangs shading pale vulnerable 17-year-old-looking features, dark weary haunted eyes. Wrapped loosely in a soft knit blanket hugging his knees, thin pale fingers holding a slender silver-inlaid ebony traditional smoking pipe with a wisp of smoke curling into cool twilight gloom, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heart-wrenching cinematic wide shot inside an endless collapsing Japanese wooden corridor dreamscape (Baku illusion): crimson kimono sleeves torn and stained with blood, Kazama Ruri breaks down weeping as the innocent boy Minamoto Chime, cradling his dying brother Minamoto Chisei while shattered shoji doors and ghostly red spider-lily petals swirl into darkness, devastating tragic dark fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy tragedy film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a collapsing surreal rain-swept Japanese wooden corridor dreamscape (Yanling Baku illusion). Torn, blood-soaked crimson spider-lily kimono sleeves billowing around his slender frame, Minamoto Chime—makeup streaked away by rain and tears into his barefaced fragile boyish self—kneels in dark blood-stained water cradling his dying twin brother Minamoto Chisei whose cracked pale bone armor weeps crimson blood tears. Shattered wooden shoji doors, drifting white paper lanterns, and swirling blood-red spider-lily petals collapse into mist and darkness. Devastating operatic backlighting through torrential rain, Hollywood practical set destruction VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/minamoto-chime/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "曼珠沙华和服执白扇樱红长刀定妆立绘"
+        "description": "风间琉璃白面彼岸花和服执白扇樱红长刀定妆剧照"
+      },
+      {
+        "filename": "portrait-boy.png",
+        "aspect_ratio": "2:3",
+        "description": "素颜源稚女抱膝持乌木烟袋安全屋少年态剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "曼珠沙华和服全身三视图定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "双人格四联情绪与崩溃痛哭表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "梦貘崩塌后抱着源稚生痛哭的红井分镜"
+        "description": "梦貘迷宫崩塌后抱兄痛哭红井死别宽银幕分镜"
       }
     ]
+  },
+  "physical_profile": {
+    "age": "26–27岁（褪妆素颜宛如16–17岁脆弱少年，日本籍，胚胎 ω）",
+    "height_cm": 176,
+    "height_with_shoes_cm": 180,
+    "build": "腰如束素、肩膀伶仃消瘦的脆弱体型（衣襟被风吹开时可见肋骨分明的清瘦胸膛）",
+    "hair": "乌黑及腰长发（风间琉璃高绾插未绽春桃花枝；源稚女素颜时纯黑碎发垂落额前）",
+    "eyes": "与源稚生同源的修长清澈双眸；施展言灵·梦貘时瞳孔转动金色曼陀罗万花筒纹路",
+    "distinctive_marks": "风间琉璃态为瓷白歌舞伎粉妆、朱红唇与眉心樱花印记；木梆子声响起时呈现深度创伤痉挛反应"
+  },
+  "negative_anchors": [
+    "broad muscular warrior physique",
+    "vulgar comical crossdressing parody",
+    "fully bloomed bright pink cherry blossoms in hair (must be unopened peach-blossom branch)",
+    "plastic doll sheen",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "minamoto-chime@kazama_ruri_higanbana",
+      "label_zh": "风间琉璃白面彼岸花广袖和服态（主定妆）",
+      "arc_scope": "龙族Ⅲ上 / 龙族Ⅲ下",
+      "prompt_snippet_en": "wearing porcelain white-powdered Kabuki Onnagata makeup, vivid crimson lips, flowing jet-black hair pinned with an unopened spring peach-blossom branch, opulent blood-red spider-lily silk kimono, white paper folding fan, and cherry-red scabbard katana"
+    },
+    {
+      "state_id": "minamoto-chime@boy_minamoto_chime",
+      "label_zh": "素颜源稚女安全屋病弱少年态",
+      "arc_scope": "龙族Ⅲ下安全屋 / 回忆",
+      "prompt_snippet_en": "completely barefaced with soft messy black bangs, wrapped in a soft blanket hugging his knees by a rainy window, pale fingers holding a slender silver-inlaid ebony smoking pipe"
+    },
+    {
+      "state_id": "minamoto-chime@kabuki_sunrise_moonrise",
+      "label_zh": "歌舞伎座日升月落白袍与撕裂血衣态",
+      "arc_scope": "龙族Ⅲ下歌舞伎座",
+      "prompt_snippet_en": "wearing a wide-sleeved white ceremonial robe covered in black calligraphy representing sunrise and moonrise over a vividly painted crimson-and-gold inner theatrical garment"
+    },
+    {
+      "state_id": "minamoto-chime@kumonozemaki_red_well",
+      "label_zh": "红井云中绝间姬华服梦貘死战态",
+      "arc_scope": "龙族Ⅲ下红井终局",
+      "prompt_snippet_en": "rain-drenched ornate Kumonozemaki Kabuki ghost kimono torn and stained with blood, rotating golden mandala patterns in eyes during Yanling Baku"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "alluring_kabuki_mask",
+      "label_zh": "白面折扇诡艳戏台笑态",
+      "prompt_snippet_en": "Kazama Ruri in white Kabuki makeup smiling enigmatically behind a white folding fan with cool eerie aristocratic grace"
+    },
+    {
+      "expression_id": "fragile_boy_trembling",
+      "label_zh": "素颜少年抱膝畏惧颤抖态",
+      "prompt_snippet_en": "barefaced Minamoto Chime with messy black bangs, wide haunted vulnerable dark eyes trembling softly at sudden noise"
+    },
+    {
+      "expression_id": "manic_higanbana_slaughter",
+      "label_zh": "狂笑撕裂圣骸恶鬼杀伐态",
+      "prompt_snippet_en": "wild blood-splattered manic laughter in pouring rain, golden mandala eyes blazing as he crushes his foe"
+    },
+    {
+      "expression_id": "baku_collapse_weeping",
+      "label_zh": "梦貘破局弑兄痛哭吐血态",
+      "prompt_snippet_en": "streaked makeup washed away by rain and tears, sobbing desperately with bloodstained lips clutching his dying brother"
+    }
+  ],
+  "signature_sfx": [
+    "white_paper_folding_fan_snap",
+    "supersonic_delayed_katana_sonic_boom",
+    "wooden_clapper_tock_triggering_seizure",
+    "yanling_baku_mandala_dream_corridor_creak_and_collapse"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "《东京巴比伦》台词典故",
+      "safe_visual_substitute": "abstract moody cinematic shot of Tokyo Tower steel interior lattice without visible manga print"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙三上·杨贵妃主造型：白面敷粉、发簪未绽春桃花枝 + 血红彼岸花广袖和服 + 白纸扇 + 樱红长刀",
+    "龙三下·安全屋素颜态：卸妆黑碎发脆弱少年 + 裹毯子 + 乌木嵌银细长烟袋",
+    "龙三下·歌舞伎座：日升月落墨书白大袖袍与血色裂衣",
+    "龙三下·高天原与红井：云中绝间姬华服与水窖湿衣手持双管短霰弹枪"
+  ],
+  "voice_casting": {
+    "character_slug": "minamoto-chime",
+    "name": "源稚女（风间琉璃）",
+    "role_type": "main_antagonist_tragic",
+    "voice_profile_zh": "高难度双人格切换男声：常态“风间琉璃”妖冶清润、带戏剧花旦拖腔与鬼魅冷笑；切换“源稚女”瞬间退回怯弱微颤带哭腔的十七岁少年声；红井痛哭撕心裂肺",
+    "emotion_modes": [
+      "kabuki_onnagata",
+      "traumatized_boy",
+      "demon_king_madness",
+      "final_breakdown"
+    ],
+    "tts_guidance_en": "Dual-persona Chinese young male voice: shifting seamlessly from an alluring, aristocratic, theatrical Kabuki-courtesan tenor with eerie playful elegance (Kazama Ruri) into a soft, fragile, trembling 17-year-old boyish voice (Minamoto Chime), escalating to manic blood-soaked laughter in battle and shattering into raw devastating sobs while cradling his dying brother.",
+    "minimax_voice_anchor_en": "Versatile theatrical young Chinese tenor capable of smooth silky Kabuki-courtesan cadence and instant snap into fragile breathless frightened 17-year-old boyish vulnerability",
+    "audio_fx_filter": "theatrical_kabuki_hall_reverb_for_ruri_dry_close_mic_for_chime",
+    "language_notes": "Refined poetic Mandarin Chinese with lyrical theatrical inflections as Kazama Ruri; soft hesitant pauses as Minamoto Chime",
+    "sub_voices": []
   }
 }

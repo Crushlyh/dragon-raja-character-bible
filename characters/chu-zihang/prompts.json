@@ -2,10 +2,11 @@
   "id": "chu_zihang",
   "slug": "chu-zihang",
   "name": "楚子航",
-  "alias": "狮心会会长 / 村雨",
+  "alias": "狮心会会长 / 村雨 / 杀胚 / 右京·橘",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
   "faction": "卡塞尔学院（前狮心会会长 / 超A级）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "墨黑",
     "熔金",
@@ -16,25 +17,160 @@
     "日本名刀“村雨”",
     "君焰火风暴"
   ],
-  "visual_anchor": "黑发低眉 + 永不熄灭的熔金黄金瞳 + 墨绿校服 + 名刀“村雨”",
+  "visual_anchor": "183cm 清瘦剑客身形 + 黑发低眉微遮冷峻面庞 + 永不熄灭的熔金黄金瞳 + 墨绿校服 + 名刀“村雨”",
+  "short_anchor_en": "Chu Zihang (real-life 20yo 183cm stoic lean Chinese actor, slightly long messy black hair partially shading his sharp cold face, intensely glowing eternal molten-gold eyes, tailored dark emerald-green Cassell academy uniform, holding Japanese katana Murasame at his side)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character illustration of a stoic 20-year-old Chinese young man, slightly long dark black hair partially shading his sharp cold face, emotionless composed expression, intensely glowing eternal molten-gold eyes (dragon pupils). Wearing a crisp dark green gothic academy uniform. Holding a sleek traditional Japanese katana Murasame vertically at his side, faint embers and heat shimmer rising subtly around him. Rain-streaked gothic cathedral archway background, cold blue-grey tone contrasting sharply with golden eyes, dark urban fantasy semi-realistic anime style --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A stoic, lean 20-year-old 183cm Chinese lead male actor portraying Chu Zihang, slightly long wispy jet-black hair partially shading his sharp sculpted cold face, emotionless composed expression, intensely glowing eternal molten-gold dragon pupils catching the light. Wearing a tailored dark emerald-green wool Cassell academy blazer with crisp white shirt and dark tie, holding a sleek traditional Japanese katana Murasame vertically at his side with pale slender strong fingers, faint realistic embers and subtle heat-shimmer ripples rising near the blade. Standing beneath a real rain-streaked European gothic stone cathedral archway at dusk, cold steel-blue and slate-grey ambient shadows contrasting sharply with his warm golden eyes, authentic tailored wool and forged steel textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Epic cinematic wide shot inside a historic gothic chapel at night. A solitary dark-haired young man stands calmly in the center aisle holding a katana, black hair whipping upward, blazing golden eyes piercing the dark. Suddenly an apocalyptic blinding welding-arc white-gold flame shockwave erupts outward, shattering stained-glass windows into flying shards and turning oak pews into ash. Intense contrast of blinding white-orange core fire and deep charcoal shadows, slow-motion debris, high-budget dark fantasy cinema --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a historic European stone gothic chapel at night. A solitary lean 20-year-old Chinese actor portraying Chu Zihang stands calmly in the center aisle wearing a dark green academy uniform and gripping katana Murasame, wet black hair whipping upward, blazing molten-gold dragon pupils piercing the gloom. Suddenly an apocalyptic, blinding welding-arc white-gold flame shockwave (Word Spirit Junyan) erupts radially around him, shattering towering stained-glass windows into flying crystal shards and charring oak pews into swirling ash. Extreme dynamic contrast between blinding white-orange core firelight and deep charcoal shadows, slow-motion practical pyrotechnic debris and flying embers, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens under shimmering emerald-green northern aurora lights on a surreal mirror-flat frozen island coast in the Greenland Sea (Avalon). A solitary stoic 20-year-old Chinese actor in a dark polar tactical combat suit, long black hair whipped by freezing wind, tears off his dark contact lenses to reveal blazing eternal crimson-gold eyes, dual-wielding two forged Japanese katanas (Onikiri and Doujikiri) as he leaps across the shallow dark mirror water toward an approaching wooden boat lit by an eerie lantern carrying a towering white-shrouded one-eyed Death figure on an eight-legged shadow steed. Freezing mist, flying water droplets, and faint glowing embers swirling in the aurora reflections, Hollywood practical optical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/chu-zihang/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "卡塞尔校服持刀“村雨”+黄金瞳定妆立绘"
+        "description": "卡塞尔校服持刀“村雨”+黄金瞳定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与剑客体态定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪与瞳色变化表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "哥特小教堂释放言灵·君焰电影分镜"
+        "description": "哥特小教堂释放言灵·君焰电影宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅳ》北冰洋阿瓦隆摘美瞳双刀迎战奥丁分镜"
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Epic cinematic wide shot under glowing green northern aurora lights on a frozen surreal island coast in the Greenland Sea. A solitary stoic Chinese young man with long black hair, tearing off his contact lenses to reveal blazing eternal crimson-gold eyes, dual-wields two legendary Japanese katanas (Onikiri and Doujikiri) and leaps fearlessly across dark water toward an approaching lantern-lit boat carrying a white-shrouded Death god figure, freezing mist and embers swirling, IMAX dark fantasy cinema, 8k --ar 21:9 --v 6.1"
+  "physical_profile": {
+    "age": "20岁（初登场三年级，中国籍）",
+    "height_cm": 183,
+    "height_with_shoes_cm": 186,
+    "build": "修长挺拔、肩背如剑鞘般笔直凝练，掌骨修长有力、皮肤冷白",
+    "hair": "略长的乌黑碎发，常微遮额角与眉眼，发梢带淡淡檀香",
+    "eyes": "原瞳为较浅柔弱的淡栗色，因永燃血统常年化作无法主动关闭的炽烈黄金瞳（日常以“蝴蝶黑”美瞳或墨镜遮掩）",
+    "distinctive_marks": "肩胛骨处奥丁长枪擦出的“半朽的世界之树”伤痕、永不熄灭的黄金瞳、右臂持刀指节常紧绷发白"
+  },
+  "negative_anchors": [
+    "boisterous cocky grin or talkative flamboyance",
+    "bulky bodybuilder physique",
+    "short spiky colored hair",
+    "over-the-top glowing laser eyes",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "chu-zihang@cassell_uniform_default",
+      "label_zh": "卡塞尔墨绿校服持村雨态（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "wearing a tailored dark emerald-green Cassell academy blazer with white shirt and dark tie, holding Japanese katana Murasame vertically at his side, glowing molten-gold pupils"
+    },
+    {
+      "state_id": "chu-zihang@lionheart_crimson",
+      "label_zh": "狮心会深红礼服听证会态",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "wearing a formal deep crimson Lionheart society dress coat with crisp white silk scarf and dark sunglasses concealing his golden eyes"
+    },
+    {
+      "state_id": "chu-zihang@blood_ignition_iii",
+      "label_zh": "三度爆血龙化战损态",
+      "arc_scope": "龙族Ⅱ–Ⅲ",
+      "prompt_snippet_en": "shredded blood-soaked uniform revealing dense slate-grey iron dragon scales across neck and arms, jagged bone spurs, scorching crimson-gold eyes amidst blinding white-orange Junyan heat haze"
+    },
+    {
+      "state_id": "chu-zihang@tokyo_ukyo",
+      "label_zh": "东京浮世绘黑风衣/高天原右京态",
+      "arc_scope": "龙族Ⅲ",
+      "prompt_snippet_en": "wearing a sleek black trench coat lined with subtle ukiyo-e silk or tailored black velvet samurai-inspired host suit, icy stoic gaze"
+    },
+    {
+      "state_id": "chu-zihang@avalon_polar",
+      "label_zh": "北冰洋阿瓦隆极地双刀死战态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "wearing a dark tactical polar storm suit under emerald northern lights, contact lenses removed revealing blazing crimson-gold eyes, dual-wielding twin katanas Onikiri and Doujikiri"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "stoic_iceberg",
+      "label_zh": "低眉冰雕面瘫态",
+      "prompt_snippet_en": "emotionless composed cold face, slightly lowered chin, black bangs shading intensely glowing golden pupils"
+    },
+    {
+      "expression_id": "kind_family_softness",
+      "label_zh": "克制柔暖守望态",
+      "prompt_snippet_en": "subtle faint softening around the eyes and mouth while remaining deeply composed and quiet"
+    },
+    {
+      "expression_id": "blood_ignition_golden",
+      "label_zh": "爆血君焰炽目杀意态",
+      "prompt_snippet_en": "head raised sharply amidst swirling embers, molten-gold pupils blazing like a welding arc, jaw taut with relentless resolve"
+    },
+    {
+      "expression_id": "silent_mourning",
+      "label_zh": "空屋夕阳无声悼亡态",
+      "prompt_snippet_en": "exhausted pale face lit by warm late-afternoon sun, fading light-chestnut eyes heavy with silent grief"
+    }
+  ],
+  "signature_sfx": [
+    "murasame_katana_unsheathe_and_water_drip",
+    "junyan_oxygen_vacuum_and_welding_arc_blast",
+    "rain_pounding_sedan_roof",
+    "contact_lens_case_snap"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "迈巴赫 62 豪车",
+      "safe_visual_substitute": "unbranded elongated obsidian-black German luxury chauffeur limousine without hood ornament"
+    },
+    {
+      "canon_item": "强生“蝴蝶黑”美瞳盒",
+      "safe_visual_substitute": "unmarked minimalist matte-white medical contact lens blister pack"
+    },
+    {
+      "canon_item": "三元低脂牛奶",
+      "safe_visual_substitute": "unbranded clean white carton or glass bottle of low-fat milk"
+    },
+    {
+      "canon_item": "轻松熊印花枕头",
+      "safe_visual_substitute": "unbranded white cotton pillow printed with a simple generic cute brown bear"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "少年日常：水洗蓝修身牛仔裤 + 简单白T恤 + 黑色网球包",
+    "龙一至二·卡塞尔校服（主定妆）：墨绿色修身校服西装 + 白衬衣 + 深色领带 + 墨镜/蝴蝶黑美瞳 + 名刀“村雨”",
+    "龙一至二·听证会：深红色狮心会礼服配白色饰巾",
+    "龙二至三·爆血态：三度爆血破衣铁鳞骨翼态",
+    "龙三·东京潜行/高天原：内衬浮世绘黑风衣 / 修身天鹅绒西装 / 纯黑纹付羽织",
+    "龙四·阿瓦隆极地死战：深色极地作战服 + 双持“蜘蛛切”“童子切”"
+  ],
+  "voice_casting": {
+    "character_slug": "chu-zihang",
+    "name": "楚子航",
+    "role_type": "main",
+    "voice_profile_zh": "20岁清冷低沉、略带金属质感与少年孤寂感的青年中低音；日常极度平稳克制，面对家人师弟微暖沉着，爆血死战时压迫出冷铁碎裂般的沙哑，绝不歇斯底里狂吼",
+    "emotion_modes": [
+      "stoic_flat_steel",
+      "quiet_family_warmth",
+      "hoarse_blood_ignition"
+    ],
+    "tts_guidance_en": "Cool, stoic, deeply restrained 20-year-old Chinese young man baritone-tenor, flat emotionless cadence like cold steel; subtle quiet warmth when speaking to his family or junior brother, shifting to hoarse breathless intensity during bloodline ignition and final confrontation without theatrical yelling.",
+    "minimax_voice_anchor_en": "20-year-old cool restrained Chinese baritone-tenor, clipped clean endings, calm deadpan delivery for everyday and comic lines, tight gravelly restraint during combat without screaming",
+    "audio_fx_filter": "clean_dry_close_mic_with_restrained_chest_compression_in_combat",
+    "language_notes": "Crisp Mandarin Chinese with minimal filler particles; formal deadpan English or short practiced Japanese phrases for Tokyo arc",
+    "sub_voices": []
+  }
 }

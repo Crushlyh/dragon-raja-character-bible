@@ -6,6 +6,7 @@
   "tier": 3,
   "tier_label": "三梯队 · 校董会与加图索家族",
   "faction": "秘党校董会 / 加图索家族家主",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "纯白",
     "金棕",
@@ -16,23 +17,143 @@
     "加图索凤凰徽章",
     "南太平洋游艇"
   ],
-  "visual_anchor": "南太平洋阳光游艇 + 金棕色皮肤 + 白衬衫/泳裤 + 全息投影红酒杯",
+  "visual_anchor": "185cm 俊朗地中海金棕色皮肤意大利贵族浪子 + 微卷金发 + 白麻衬衫/白泳裤与墨镜 + 全息投影红酒杯 / 意式定制西装",
+  "short_anchor_en": "Pompeii Gattuso (real-life handsome middle-aged 185cm tanned Italian aristocratic male actor, sculpted athletic torso, tousled golden-streaked hair, roguish sunlit playboy grin behind tortoiseshell sunglasses, wearing either unbuttoned white linen resort wear with white swim trunks on a South Pacific yacht or a bespoke Italian formal suit)",
+  "physical_profile": {
+    "age": "中年（40余岁，俊朗保养得宜如意大利经典影星）",
+    "height_cm": 185,
+    "height_with_shoes_cm": 188,
+    "build": "肩宽胸厚、体脂极低的健硕运动型贵族体魄，胸腹肌块垒分明",
+    "hair": "微带岁月风韵的金色偏长微卷发，常随意拨弄显慵懒贵气",
+    "eyes": "深邃锐利的欧洲贵族眼眸，日常多以墨镜遮掩笑意，认真时露出学者般冷冽精光",
+    "distinctive_marks": "地中海阳光晒出的健康金棕色皮肤、加图索凤凰徽章黄金密钥、指间雪茄与沙滩椅果汁杯"
+  },
+  "negative_anchors": [
+    "bloated greasy middle-aged mobster or sleazy caricature villain",
+    "pale frail indoorsman physique",
+    "personal flashy melee superpowers or glowing fantasy armor",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a flamboyant, charmingly reckless middle-aged Italian aristocrat (Pompeii Gattuso) reclining on a sunlit Mediterranean luxury yacht deck, unbuttoned white linen shirt, designer sunglasses, tousled golden-streaked hair and tanned features, raising a glass of red wine toward a glowing holographic conference emitter with a roguish grin, semi-realistic cinematic painting, 8k --ar 2:3 --v 6.1",
-  "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Cinematic wide shot on a yacht bridge overlooking sapphire South Pacific waters: Pompeii Gattuso inserts an ornate gold Gattuso Phoenix key into a military satellite uplink console displaying orbital tungsten weapon trajectories over Tokyo, sunlit luxury contrasting with deadly global power, 8k --ar 16:9 --v 6.1",
+  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A handsome, charismatic middle-aged 185cm Italian aristocratic male actor portraying Pompeii Gattuso, featuring sun-tanned Mediterranean skin, sculpted athletic chest and abs, tousled golden-streaked hair, and a roguish sunlit playboy half-smile. Reclining effortlessly on a sunlit teak beach lounger aboard a South Pacific luxury yacht, wearing an unbuttoned crisp white linen resort shirt over tailored white swim trunks and unbranded tortoiseshell-and-gold aviator sunglasses, holding a frosted cocktail glass near a sleek glowing holographic emitter. Sparkling sapphire ocean bokeh and warm golden sunlight behind him, flattering directional cinema key light, authentic linen and sun-warmed skin textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the glass-walled bridge of a luxury yacht overlooking dazzling sapphire South Pacific waters. The handsome tanned middle-aged Italian aristocrat Pompeii Gattuso in an unbuttoned white linen shirt drops his playful grin into a chillingly calm gaze, inserting an ornate gold Gattuso Phoenix key into a rugged military satellite uplink console. Crisp cyan holographic telemetry displays orbital tungsten rod trajectories descending toward Tokyo on a glass tactical screen, contrasting sunlit tropical ocean luxury with cold orbital lethality. Hollywood practical glass-console lighting and anamorphic lens flares, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside an opulent dimly lit private club lounge in Rome with velvet booths and amber sconces. Pompeii Gattuso wears an immaculate dark bespoke Italian wool suit with an ivory silk pocket square, leaning back casually while tapping an unbranded cigar against his polished leather shoe with a charming, calculating smirk. Warm practical chandelier bokeh, swirling real cigar smoke in directional light, rich 35mm cinema shadow contrast, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "pompeii-gattuso@yacht_playboy_default",
+      "label_zh": "南太平洋游艇白麻衬衫与泳裤态（主定妆）",
+      "arc_scope": "龙族Ⅲ–Ⅳ",
+      "prompt_snippet_en": "tanned sculpted middle-aged 185cm Italian aristocrat wearing an unbuttoned crisp white linen resort shirt, white swim trunks, and unbranded tortoiseshell aviator sunglasses while holding a cocktail glass on a sunlit yacht deck"
+    },
+    {
+      "state_id": "pompeii-gattuso@tokyo_parachute_linen",
+      "label_zh": "东京跳伞尼泊尔麻布休闲西装态",
+      "arc_scope": "龙族Ⅲ·中",
+      "prompt_snippet_en": "wearing a rumpled handwoven Nepalese linen casual suit with discarded parachute harness straps over his shoulders, carrying a precision geological chip case"
+    },
+    {
+      "state_id": "pompeii-gattuso@rome_bespoke_suit",
+      "label_zh": "罗马私人俱乐部定制西装态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "wearing an immaculate bespoke dark Italian tailored suit with an ivory silk pocket square and an unbranded cigar in hand inside a dimly lit Roman club"
+    },
+    {
+      "state_id": "pompeii-gattuso@valhalla_hologram_trunks",
+      "label_zh": "英灵殿全息白泳裤投影态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "shirtless tanned athletic middle-aged physique in crisp white swim trunks sipping tropical juice through a straw inside a sapphire holographic projection beam"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "roguish_playboy_grin",
+      "label_zh": "摘推墨镜阳光痞笑",
+      "prompt_snippet_en": "relaxed roguish playboy smirk peering playfully over lowered tortoiseshell sunglasses with charming Italian warmth"
+    },
+    {
+      "expression_id": "geophysicist_serious",
+      "label_zh": "地球物理博士锐利推演",
+      "prompt_snippet_en": "sunglasses removed, sharp piercing scholarly gaze focused intently on geological plate telemetry"
+    },
+    {
+      "expression_id": "orbital_strike_cold",
+      "label_zh": "授权“天谴”冷血威慑",
+      "prompt_snippet_en": "playful smile completely vanished into icy apex-predator stillness when issuing the Damocles orbital strike decree"
+    },
+    {
+      "expression_id": "silent_grief_withdrawal",
+      "label_zh": "目睹弟弟殉职沉默退场",
+      "prompt_snippet_en": "tight-lipped stoic silence with shadowed eyes staring at the holographic feed as he accepts expulsion without protest"
+    }
+  ],
+  "signature_sfx": [
+    "yacht_waves_and_ice_clink_in_glass",
+    "cigar_tapped_cleanly_on_leather_shoe",
+    "skylight_glass_shatter_parachute_landing",
+    "gold_phoenix_key_satellite_console_lock_click"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "奢侈品牌墨镜与游艇高定服饰",
+      "safe_visual_substitute": "unbranded Italian tortoiseshell-and-gold aviator sunglasses, bespoke unbranded linen resort shirt, and custom luxury yacht without builder logos"
+    },
+    {
+      "canon_item": "武夷山正山小种铁罐",
+      "safe_visual_substitute": "unlabeled matte vintage tin tea canister"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙三·东京跳伞装：尼泊尔手工粗麻布休闲西装 + 降落伞背带 + 日本地质模型芯片盒",
+    "龙三·南太平洋游艇定妆：敞开纯白麻布度假衬衫 + 白色泳裤 + 墨镜 + 鸡尾酒杯",
+    "龙四·罗马招亲正装：意式定制深色西装 + 真丝方巾 + 雪茄",
+    "龙四·英灵殿投影：仅穿纯白泳裤赤裸上身叼吸管果汁"
+  ],
+  "voice_casting": {
+    "character_slug": "pompeii-gattuso",
+    "name": "庞贝·加图索",
+    "role_type": "supporting",
+    "voice_profile_zh": "风流倜傥、略带意式浪漫鼻音与磁性懒散尾音的中年男声；日常说话像含着半口笑意与鸡尾酒，下达“天谴”判词时瞬间冷冽如先知",
+    "emotion_modes": [
+      "playful_roguish_tease",
+      "scholarly_warning",
+      "cold_patriarch_strike",
+      "silent_withdrawal"
+    ],
+    "tts_guidance_en": "Flamboyant, charming middle-aged Italian aristocratic male voice, roguish sunlit playboy cadence with playful warmth and teasing drawl, shifting effortlessly into crisp authoritative calm and cold protective menace when delivering orbital strike codes.",
+    "minimax_voice_anchor_en": "Charismatic 45yo Italian aristocrat baritone, sunlit playful warmth and relaxed roguish drawl shifting into crisp icy patriarchal command",
+    "audio_fx_filter": "clean_warm_outdoor_breeze or satcom_hologram_bandpass for remote video feeds",
+    "language_notes": "Smooth Mandarin Chinese or Italian-inflected English with playful rhetorical banter",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/pompeii-gattuso/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "地中海游艇花花公子家主定妆立绘"
+        "description": "南太平洋游艇白亚麻衬衫与泳裤定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与度假服化道参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情参考表"
       },
       {
         "filename": "storyboard-01.png",
-        "aspect_ratio": "16:9",
-        "description": "插入凤凰密钥授权“天谴”概念分镜"
+        "aspect_ratio": "21:9",
+        "description": "游艇驾驶舱插入凤凰密钥授权“天谴”宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "罗马俱乐部定制西装试探亲家宽银幕分镜"
       }
     ]
   }

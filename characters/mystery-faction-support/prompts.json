@@ -6,29 +6,163 @@
   "tier": 3,
   "tier_label": "三梯队 · 神秘阵营",
   "faction": "神秘雇主三人组（与酒德麻衣同队）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "漆黑",
     "炽白",
-    "香槟金"
+    "香槟金",
+    "暗夜赤焰"
   ],
   "symbols": [
-    "蒙面战术服与君焰",
-    "泡泡浴缸",
-    "膨化薯片袋",
-    "加密耳机"
+    "全覆黑衣蒙面战术服与序列号89君焰",
+    "奢华泡泡浴缸",
+    "无商标膨化薯片袋",
+    "加密指挥耳机"
   ],
-  "visual_anchor": "蒙面黑衣三无少女+炽白君焰 / 奢华泡泡浴缸+薯片袋+战术耳机",
+  "visual_anchor": "160cm蒙面黑衣三无少女+炽白君焰 / 奢华泡泡浴缸+纯色薯片袋+加密战术耳机",
+  "short_anchor_en": "Book I Mystery Faction pair: Masked Sanwu Girl (real-life ~160cm petite East Asian female tactical assassin in full matte-black face-mask and sleek tactical gear, rigid composed posture unleashing blinding white-gold Sequence 89 Junyan flame shockwaves inside a gothic chapel) paired with Potato Chip Girl (real-life pretty late-20s Chinese woman relaxing in a candlelit marble bubble-bath suite with towel-wrapped hair, tactical comms headset, and plain potato chip bag, or barefoot in pink silk bathrobe)",
+  "physical_profile": {
+    "age": "三无少女（十余岁至二十岁上下娇小少女体貌）；薯片女（二十余岁年轻女性）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "双人对照：三无少女约160cm娇小玲珑却端正笔挺；薯片女约168cm高挑修长、露出光滑长腿",
+    "hair": "三无少女：全覆黑色战术头套遮盖；薯片女：湿发以白毛巾盘起或栗色长发半遮面庞",
+    "eyes": "三无少女：面罩外仅露毫无情绪起伏的清冷双眸；薯片女：慵懒戏谑却遇险极锐的深眸",
+    "distinctive_marks": "三无少女全程佩戴黑色全覆面战术面罩（《龙族Ⅰ》绝不摘面罩）；薯片女手握无商标纯色充气薯片袋与单耳战术麦"
+  },
+  "negative_anchors": [
+    "NO unmasking Sanwu Girl or labeling her as Zero / Mirror Pupils during Book I",
+    "NO revealing clothing or towering tall supermodel height for Sanwu Girl",
+    "NO stylized low-budget orange fireball effects for Sequence 89 Junyan (must be arc-weld blinding white-gold shockwave)",
+    "NO recognizable commercial potato chip brand logos or laptop brand emblems",
+    "NO anime, illustration, digital painting, concept art, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "sanwu-girl@black_mask_chapel",
+      "label_zh": "三无少女·全覆面黑衣战术夜行服",
+      "arc_scope": "龙族Ⅰ 第七、八幕 夜袭卡塞尔与小教堂双君焰对决",
+      "prompt_snippet_en": "petite ~160cm female tactical assassin completely clad in a matte-black full-face tactical mask, sleek black tactical bodysuit and combat boots, rigid straight honor-student posture, unleashing blinding white-gold Sequence 89 Junyan flame shockwaves"
+    },
+    {
+      "state_id": "potato-chip-girl@bubble_bath_comms",
+      "label_zh": "薯片女·奢华大理石泡泡浴指挥态",
+      "arc_scope": "龙族Ⅰ 幕后遥控破解戒律",
+      "prompt_snippet_en": "late-20s Chinese woman reclining in a lavish candlelit marble bubble-bath tub with wet hair wrapped in a white towel, wearing a compact single-ear tactical comms headset and holding a plain unbranded foil potato chip bag"
+    },
+    {
+      "state_id": "potato-chip-girl@pink_robe_hallway",
+      "label_zh": "薯片女·芝加哥粉红丝绸浴袍赤腿破门态",
+      "arc_scope": "龙族Ⅰ 第八幕 康斯坦丁失控急借网线",
+      "prompt_snippet_en": "barefoot late-20s Chinese woman with towel-wrapped wet hair wearing only a thin pale-pink silk bathrobe, clutching an open unbranded silver laptop and throwing a thick stack of dollar bills in a hotel doorway"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "sanwu_masked_stillness",
+      "label_zh": "三无少女·面罩外绝对静止冷眸",
+      "prompt_snippet_en": "Sanwu Girl staring calmly over black tactical mask fabric with zero emotional fluctuation, poised robotic stillness"
+    },
+    {
+      "expression_id": "sanwu_junyan_release",
+      "label_zh": "三无少女·君焰白金爆闪无喘息态",
+      "prompt_snippet_en": "Sanwu Girl eyes lit by arc-weld white-gold Sequence 89 Junyan flash while maintaining unhurried steady breathing"
+    },
+    {
+      "expression_id": "potato_chip_bath_tease",
+      "label_zh": "薯片女·泡泡浴吃薯片慵懒戏谑笑",
+      "prompt_snippet_en": "Potato Chip Girl smiling playfully with raised brow while crunching a potato chip in warm candlelit steam"
+    },
+    {
+      "expression_id": "potato_chip_dragon_panic",
+      "label_zh": "薯片女·康斯坦丁暴走薯片脱手惊急态",
+      "prompt_snippet_en": "Potato Chip Girl suddenly wide-eyed and razor-alert dropping her potato chip bag as an unexpected dragon crisis breaks out"
+    }
+  ],
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Split-screen cinematic dark fantasy concept art: left half shows a glamorous enigmatic woman relaxing in a lavish candlelit bubble bath eating potato chips while speaking calmly into a sleek tactical comms headset; right half shows a masked petite emotionless female warrior in black tactical gear unleashing a blinding white-gold fire shockwave inside a burning gothic chapel. Dramatic juxtaposition of luxury and apocalypse, semi-realistic anime painting --ar 16:9 --v 6.1",
+  "portrait_prompt": "Live-action dark-fantasy thriller split-screen cinema frame, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens. Left half: inside a lavish candlelit marble hotel bathroom suite, an enigmatic late-20s Chinese woman relaxes in a steaming white bubble bath with wet hair wrapped in a white towel, wearing a sleek single-ear tactical comms headset and holding a plain unbranded foil potato chip bag with a languid knowing half-smile under warm golden candlelight. Right half: inside a dark historic gothic chapel aisle at night, a petite ~160cm masked female assassin completely clad in a matte-black full-face tactical mask and sleek black tactical bodysuit stands in stiff poised stillness while unleashing a blinding white-gold Sequence 89 Junyan flame shockwave with flying sparks and shattered stained glass. Stark cinematic contrast between luxury calm and fiery combat, Hollywood practical lighting and pyrotechnics, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Epic cinematic wide shot inside a historic gothic cathedral aisle at night. Two opposing blinding white-gold spherical flame shockwaves (Junyan) collide violently in midair between a masked petite female assassin in black tactical gear and a stoic dark-haired young man holding a katana. Shattering stained glass, flying wooden splinters, intense blinding core flash against pitch-black charcoal shadows, blockbuster action cinema --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy action blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens down the central aisle of a historic stone gothic chapel at night. Two opposing blinding white-gold spherical Sequence 89 Junyan flame shockwaves collide violently in midair between the ~160cm petite masked female assassin in matte-black full-face tactical gear on one side and a stoic dark-haired young man gripping a Japanese katana on the other. Massive practical pyrotechnic arc-weld core flash illuminating flying stained-glass shards, splintered wooden pews, and billowing dust against pitch-black cathedral shadows. Intense real-scale fire refraction and shockwave air ripples, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "signature_sfx": [
+    "bubble_bath_water_lap_and_chip_crunch",
+    "encrypted_comms_earpiece_beep",
+    "hotel_door_kick_and_cash_stack_slap",
+    "quiet_measured_boot_steps_in_chapel",
+    "sequence_89_junyan_arc_weld_detonation_and_stained_glass_shatter"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "膨化薯片品牌包装 / 笔记本电脑品牌标",
+      "safe_visual_substitute": "plain unbranded matte foil potato chip bag and unbranded sleek brushed-silver laptop"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "mystery-faction-support:sanwu-girl",
+      "name": "蒙面三无少女（Sanwu Girl）",
+      "short_anchor_en": "Masked Sanwu Girl (real-life ~160cm petite East Asian female tactical assassin completely clad in matte-black full-face mask, sleek tactical bodysuit and combat boots, rigid composed honor-student posture, unleashing blinding white-gold Sequence 89 Junyan flame shockwaves inside Cassell chapel)"
+    },
+    {
+      "sub_id": "mystery-faction-support:potato-chip-girl",
+      "name": "薯片女（Potato Chip Girl）",
+      "short_anchor_en": "Potato Chip Girl (real-life pretty late-20s Chinese woman relaxing in a lavish candlelit marble bubble-bath suite with towel-wrapped hair, single-ear tactical comms headset and plain potato chip bag, or barefoot in pale-pink silk bathrobe carrying laptop and stack of cash)"
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "mystery-faction-support",
+    "name": "神秘阵营成员（三无少女 & 薯片女）",
+    "role_type": "supporting_composite_book1",
+    "voice_profile_zh": "《龙族Ⅰ》双人声线：(1) 蒙面三无少女为极度冷清平直、毫无情绪起伏与喘息的少女单调声线，吟诵君焰龙文依旧冰封冷静；(2) 薯片女为20余岁清亮慵懒、伴随咀嚼薯片脆响的戏谑御姐音，危机骤起瞬间秒切冷硬铁血总控频率",
+    "emotion_modes": [
+      "sanwu_monotone_deadpan",
+      "potato_chip_languid_tease",
+      "potato_chip_high_alert_command"
+    ],
+    "tts_guidance_en": "Dual voice casting: (1) Masked Mukuchi Girl — ultra-flat, robotic-calm yet youthful female monotone, zero breathlessness even while chanting destructive fire spells; (2) Potato Chip Queen — playful, languid, teasing young woman voice with crisp snack-crunching cadence, snapping instantly into razor-sharp high-alert command during dragon crises.",
+    "minimax_voice_anchor_en": "Dual Book I mystery voices: emotionless zero-inflection flat young female monotone paired with playful languid 20s woman snapping into sharp tactical command",
+    "audio_fx_filter": "sanwu_subtle_fabric_mask_muffle_and_chapel_reverb; potato_chip_encrypted_comms_phone_bandpass_with_subtle_bath_room_ambience",
+    "language_notes": "Mandarin dialogue; Sanwu Girl recites Sequence 89 Dragonic Junyan chant in crisp cold ancient syllable cadence; Potato Chip Girl mixes casual banter with rapid English financial/database cues",
+    "sub_voices": [
+      {
+        "sub_id": "mystery-faction-support:sanwu-girl",
+        "name": "蒙面三无少女（Sanwu Girl）",
+        "voice_profile_zh": "音色极度冷清平直、近乎机械却不失少女质感的单调嗓音，语速偏慢却字字清晰，即便与楚子航三度以“言灵·君焰”正面硬撼亦保持零喘息冷静",
+        "emotion_modes": [
+          "flat_monotone_dialogue",
+          "calm_junyan_dragonic_chant"
+        ],
+        "tts_guidance_en": "Ultra-flat, emotionless yet youthful East Asian female monotone; slow crisp articulation, zero breathlessness or vocal tremor even while chanting Sequence 89 Junyan fire spells in combat."
+      },
+      {
+        "sub_id": "mystery-faction-support:potato-chip-girl",
+        "name": "薯片女（Potato Chip Girl）",
+        "voice_profile_zh": "20余岁清亮慵懒、略带娇媚戏谑感的御姐音，日常夹杂咔嚓嚼薯片声与拖长尾音调侃；闻及失控龙王或三峡险情时薯片脆响戛然而止，秒切冷硬铁血指令腔",
+        "emotion_modes": [
+          "bubble_bath_snacking_tease",
+          "urgent_crisis_command",
+          "cold_three_gorges_directive"
+        ],
+        "tts_guidance_en": "Playful, languid, teasing late-20s Chinese female voice with relaxed snack-crunching cadence in the bubble bath, snapping instantaneously into razor-sharp, urgent high-alert command when unexpected dragon crises erupt."
+      }
+    ]
+  },
   "images": {
     "directory": "characters/mystery-faction-support/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "16:9",
-        "description": "泡泡浴薯片女 × 蒙面三无少女双人反差概念卡"
+        "description": "泡泡浴薯片女×蒙面三无少女双人交叉剪辑实拍剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "神秘阵营双人造型对照与四态核心微表情连戏参考表"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "双人核心微表情高清特写对照参考表"
       },
       {
         "filename": "storyboard-01.png",

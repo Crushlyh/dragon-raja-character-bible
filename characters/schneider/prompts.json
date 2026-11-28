@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "卡塞尔学院（执行部部长 / 教授铁三角）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "煤黑",
     "铁灰",
@@ -13,27 +14,140 @@
   ],
   "symbols": [
     "黑色防毒呼吸面罩",
-    "输氧钢瓶小车",
+    "滚轮输氧钢瓶小车",
     "破风箱般的呼吸声",
-    "旧伤疤痕"
+    "格陵兰冻伤旧疤",
+    "十一年老手卷烟丝"
   ],
-  "visual_anchor": "黑色呼吸面罩 + 暗色旧伤疤痕 + 输氧钢瓶小车 + 钢灰冷瞳 + 漆黑西装",
+  "visual_anchor": "黑色下半脸呼吸面罩 + 呼吸软管连接滚轮输氧钢瓶小车 + 暗色旧伤疤痕 + 钢蓝冷瞳 + 漆黑三件套西装",
+  "short_anchor_en": "Professor von Schneider (real-life gaunt scarred 37-year-old German actor appearing seasoned near 50, razor-cold steel-blue-grey eyes framed by dark frostbite scar tissue, wearing a full lower-face black tactical respirator gas mask tethered by a breathing tube to a small wheeled steel oxygen tank cart, tailored pitch-black suit)",
+  "physical_profile": {
+    "age": "实际37岁（因十一年前格陵兰海冻伤毁容且常年剧痛，外貌显苍老如50岁左右）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "高挑削瘦、极具压迫感的德国贵族男性体格（原著未记精确厘米数）",
+    "hair": "深灰微霜、利落贴合头皮的短发",
+    "eyes": "隔着几厘米如刀尖凝视般冰冷的钢蓝色/钢灰色瞳孔，眼眶周缘可见暗色冻伤旧疤",
+    "distinctive_marks": "双眼以下因零下200度古龙血冻伤而彻底干枯坏死、呈暗褐色枯皮紧贴骨骼；常年佩戴黑色防毒呼吸面罩连接输氧钢瓶小车，胸口血管旁埋有微型自毁炸弹"
+  },
+  "negative_anchors": [
+    "unscarred handsome intact face when mask is removed",
+    "removing the black respirator mask or wheeled oxygen tank cart in default scenes",
+    "sci-fi fantasy space helmet or glowing neon armor",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character portrait of a gaunt, deeply menacing 50-year-old German commander and professor (Professor von Schneider). Wearing a sharp pitch-black suit and a sleek black tactical breathing mask over dark scarred skin, pulling a small wheeled steel oxygen tank cart beside him. Razor-cold steel-grey eyes piercing out of deep blue gothic corridor shadows, faint mist from respirator, noir dark fantasy thriller painting --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige dark-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A real-life gaunt, intensely menacing 37-year-old German actor appearing weathered near 50 portraying Executive Director von Schneider. Wearing a razor-sharp pitch-black tailored three-piece wool suit and a full lower-face black tactical respirator gas mask with corrugated breathing hose tethered to a small wheeled brushed-steel oxygen tank cart gripped in one black-gloved or pale scarred hand. Razor-cold steel-blue eyes piercing out from dark frostbitten scar tissue around the upper cheeks, faint condensation mist puffing from the respirator valve. Standing inside a shadowy stone gothic academy corridor lit by cold steel-blue window light and dim slate shadows, authentic wool and matte-rubber textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic three-character noir still inside a grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep blue shadows. On the left, stepping out of shadow, a gaunt menacing 50-year-old German man in a black suit wearing a black breathing mask over dark scarred skin, pulling a small wheeled oxygen tank cart, razor-cold steel-grey eyes (Professor Schneider). Center, a bald stern professor with round glasses smoking a pipe, trying to keep a poker face (Professor Manstein). On the right, a burly 190cm silver-haired eccentric professor scratching his messy hair nervously (Professor Guderian). Hitchcockian suspense atmosphere, rich wood and leather textures --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a real grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep slate-blue shadows. On the left, stepping out of shadow, a gaunt menacing 37-year-old German actor appearing near 50 in a tailored black suit wearing a full lower-face black respirator gas mask tethered to a small wheeled steel oxygen tank cart, razor-cold steel-blue eyes (Professor Schneider). Center, a stern bald German professor actor with round wire spectacles smoking a wooden pipe, straining to keep an immaculate poker face (Professor Manstein). On the right, a burly 190cm late-50s German actor with wild salt-and-pepper hair and thick round spectacles nervously scratching his messy hair while clutching antique leather books (Professor Guderian). Hitchcockian film-noir suspense lighting, rich authentic oak wood, tweed, wool, and steel textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit high-tech gothic control room bathed in cold sapphire console glow and a harsh stark overhead lamp. Stepping directly into the bright light with his black respirator mask unclipped and dangling beside his wheeled oxygen tank cart, the gaunt scarred 37-year-old German director Schneider reveals his dark Greenland frostbite necrotic lower-face scars and withered jaw, steel-blue eyes burning with grim self-sacrificing resolve as he calmly grips a silver table knife embedded into his chest over his black suit shirt stained dark crimson (practical prosthetic scar makeup and practical blood VFX). Across the console, his bald bespectacled colleague Manstein stares in horrified shock. Stark chiaroscuro cinema lighting, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "schneider@black_respirator_suit",
+      "label_zh": "黑面罩氧气推车执行部长装（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅳ",
+      "prompt_snippet_en": "gaunt scarred 37yo German director appearing near 50, razor-cold steel-blue eyes, tailored pitch-black three-piece suit, full lower-face black tactical respirator gas mask tethered by breathing hose to a wheeled steel oxygen tank cart"
+    },
+    {
+      "state_id": "schneider@chicago_trenchcoat",
+      "label_zh": "芝加哥暴雨铁道桥风衣态",
+      "arc_scope": "回忆",
+      "prompt_snippet_en": "gaunt German commander in a long dark wool trench coat soaked in midnight Chicago rain under traffic-light reflections, black tactical respirator mask misting in cold rain, concealing an unbranded black pistol beneath his coat"
+    },
+    {
+      "state_id": "schneider@mask_off_scarred",
+      "label_zh": "中控室摘面罩旧疤自白态",
+      "arc_scope": "龙族Ⅲ·上",
+      "prompt_snippet_en": "same gaunt German director with black respirator mask unclipped at his collar, revealing dark Greenland frostbite necrotic lower-face scar tissue and withered jaw, lighting an old hand-rolled cigarette or holding a silver table knife"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "steel_eyed_interrogation",
+      "label_zh": "面罩上方钢蓝冷眸审视",
+      "prompt_snippet_en": "unblinking razor-cold steel-blue eyes staring menacingly out from dark scar shadows above the black respirator mask"
+    },
+    {
+      "expression_id": "bellows_wheeze_command",
+      "label_zh": "指挥屏前微眯下令渗雾",
+      "prompt_snippet_en": "narrowed tactical focus above the respirator mask as faint cold white condensation puffs from the exhaust valve"
+    },
+    {
+      "expression_id": "mask_off_grim_confession",
+      "label_zh": "强光摘罩格陵兰旧疤自白",
+      "prompt_snippet_en": "lower respirator unclipped in stark light exposing dark necrotic frostbite jaw scars, eyes filled with haunted eleven-year resolve"
+    },
+    {
+      "expression_id": "cavity_relief_softness",
+      "label_zh": "听闻爱徒蛀牙瞬息柔色",
+      "prompt_snippet_en": "fleeting, almost imperceptible softening at the corners of his cold steel-blue eyes above the mask in quiet relief"
+    }
+  ],
+  "signature_sfx": [
+    "heavy_bellows_respirator_inhale_and_metallic_valve_hiss",
+    "wheeled_oxygen_tank_cart_rolling_on_gothic_stone",
+    "painful_suppressed_dry_cough_through_plastic_trachea",
+    "silver_dinner_knife_piercing_flesh_dull_thud"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "伯莱塔手枪与俄制 APS 水下步枪品牌标识",
+      "safe_visual_substitute": "unbranded matte-black tactical service pistol and generic underwater flechette assault rifle without manufacturer markings"
+    },
+    {
+      "canon_item": "达斯·维达台词关联形象",
+      "safe_visual_substitute": "strictly authentic medical-tactical lower-face respirator gas mask and wheeled oxygen tank (zero sci-fi dark helmet resemblance)"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一至四·执行部长常态（主定妆）：漆黑剪裁三件套西装 + 黑色防毒呼吸面罩（连接滚轮输氧钢瓶小车）+ 钢蓝/钢灰冷瞳",
+    "回忆·芝加哥暴雨铁道桥：深色长风衣内藏无标手枪",
+    "龙三·中控室私密/自白态：短暂摘下呼吸面罩露出下半脸深褐色干枯冻伤旧疤，手夹老手卷烟或银质餐刀"
+  ],
+  "voice_casting": {
+    "character_slug": "schneider",
+    "name": "冯·施耐德教授",
+    "role_type": "supporting",
+    "voice_profile_zh": "低沉冰冷、经黑色防毒面罩轻微滤音且伴有破风箱般粗粝嘶哑气声的德国男中低音，实际37岁却沧桑如50岁铁血老兵",
+    "emotion_modes": [
+      "ice_cold_command",
+      "masked_fatherly_whisper",
+      "greenland_sin_eater"
+    ],
+    "tts_guidance_en": "Chilling, raspy, gravelly baritone filtered through a tactical respirator mask, accompanied by heavy bellows-like breathing and dry coughs. Ice-cold military brevity on commands, shifting into grim, haunting, self-sacrificing resolve during private confessions.",
+    "minimax_voice_anchor_en": "Cold gravelly 37yo-sounding-like-50 German baritone with damaged-trachea rasp, metallic mask resonance and heavy rhythmic bellows inhalations between curt lethal commands",
+    "audio_fx_filter": "tactical_respirator_bandpass_eq_with_metallic_valve_hiss_for_masked_scenes_dry_raspy_closeup_for_mask_off",
+    "language_notes": "Terse disciplined Mandarin Chinese or clipped German-accented English tactical orders",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/schneider/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "黑面罩+氧气小车冷血执行部长定妆立绘"
+        "description": "黑面罩+滚轮氧气小车冷血执行部长定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与呼吸管氧气推车服化道定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪与摘面罩旧疤特写表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "图书馆深夜教授铁三角对峙群像分镜"
+        "description": "图书馆深夜教授铁三角对峙群像宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅲ》中控室摘面罩餐刀刺心“噬罪者”宽银幕分镜"
       }
     ]
   }

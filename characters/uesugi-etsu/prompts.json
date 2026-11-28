@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 旧时代传奇影皇",
   "faction": "前代蛇岐八家影皇（已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "炽金",
     "煤黑",
@@ -13,28 +14,142 @@
   ],
   "symbols": [
     "白发围裙拉面摊大叔",
-    "整袋日本名刀（三日月宗近等）",
+    "整袋传世日本名刀（三日月宗近等）",
     "言灵·黑日",
-    "12亿美元教会地皮"
+    "巨龙与日出背脊纹身"
   ],
-  "visual_anchor": "围裙白发老拉面师 / 背负一布袋名刀 / 日全食黑炎“黑日”光环站化",
+  "visual_anchor": "花白分头围裙老拉面师 / 黑风衣背负一布袋名刀 / 日全食黑炎“黑日”光环古铜枯骨站化",
+  "short_anchor_en": "Uesugi Etsu (real-life weathered charismatic 85-90yo Sino-Japanese-French elderly male actor, neatly parted graying-white hair, shifting from flour-dusted ramen stall apron with black head-towel into towering black-trench-coat Shadow Emperor carrying a bulging canvas bundle of antique Japanese katana hilts, molten-gold royal eyes, giant dragon-and-sunrise back tattoo, and black-flame solar eclipse Black Sun)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a weathered, charismatic elderly half-Japanese ramen stall master (Uesugi Etsu) untying his flour-dusted apron in rain, carrying a long cloth bundle brimming with legendary antique Japanese katana hilts over one shoulder, molten-gold eyes blazing as a terrifying black-flame solar eclipse halo (Black Sun) begins forming behind him, heroic tragic dark fantasy art style, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese urban-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens at the rain-slicked border between a warm steaming late-night Tokyo ramen stall and dark midnight shadows. A weathered, charismatic elderly Sino-Japanese-French lead actor (looking nearly 90 yet surging with sudden youthful vigor) portraying Uesugi Etsu: neatly parted graying-white hair, black sweat-towel tied around his brow, untying a flour-dusted white cotton apron over a dark long trench coat, shouldering a heavy bulging canvas duffle bag bristling with the ornate hilts of a dozen antique Japanese katanas. His molten-gold royal eyes burn with towering sovereign resolve as a terrifying pitch-black solar eclipse ring with an incandescent crimson-gold corona (Word Spirit Black Sun) begins distorting the rain steam behind him. Warm tungsten stall bulb contrasting against cold rain and eclipse shadow, authentic weathered skin and worn fabric textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Apocalyptic heroic wide shot on the wave-battered Umihotaru artificial island highway in Tokyo Bay: a colossal swirling sphere of pitch-black solar eclipse fire (Black Sun) draws in and vaporizes a surging tsunami of monstrous sea-dragons while at its blinding fiery core, Uesugi Etsu stands immortalized as a proud bronze skeleton gripping dual legendary katanas, IMAX epic tragedy, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action apocalyptic dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on the wave-battered Umihotaru artificial island highway in Tokyo Bay during a nocturnal tsunami storm. A colossal, terrifying pitch-black solar eclipse sphere ringed by a blinding crimson-gold fiery corona (Word Spirit Black Sun) unleashes an immense centripetal gravity storm, violently sucking surging tsunamis of black seawater and swarms of silver-blue monstrous sea-dragons upward into white ash. Standing upright at the blinding molten core in waist-deep churning water, Uesugi Etsu—reduced to a proud gleaming bronze-colored human skeleton beneath tattered black coat shreds—grips the hilts of twin legendary antique Japanese katanas driven deep into the cracked asphalt. Monumental catastrophic scale, practical ocean spray and swirling ember ash, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/uesugi-etsu/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "拉面围裙与整袋传世名刀“黑日”定妆立绘"
+        "description": "拉面围裙卸衣背负整袋传世名刀与黑日初现定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员全身三视图与名刀袋定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "市井老顽童到黑日影皇四联情绪表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "海萤岛黑日焚尽龙蝰银河站化分镜"
+        "description": "海萤岛黑日焚尽龙蝰银河与古铜枯骨站化宽银幕分镜"
       }
     ]
+  },
+  "physical_profile": {
+    "age": "近90岁（实际内脏早已衰朽三十年，全凭皇血硬撑；中日法混血）",
+    "height_cm": 176,
+    "height_with_shoes_cm": 179,
+    "build": "平素略显瘦削佝偻；皇血沸腾临战时肌肉如时光倒流般骤然充盈赤红，爆发力雄浑如山岳",
+    "hair": "花白却梳得整整齐齐的分头",
+    "eyes": "平时懒散混不吝；动怒或临战时高远如立远山之巅，燃起属于“皇”的狂怒金辉黄金瞳",
+    "distinctive_marks": "古铜色脊背刺有巨龙与日出宏阔纹身；领口贴身佩戴冰凉银十字架；终战化作古铜色骷髅"
+  },
+  "negative_anchors": [
+    "smooth youthful pretty-boy face",
+    "aristocratic neatness during street ramen stall scenes",
+    "generic bright orange fireball instead of black solar eclipse",
+    "plastic fantasy armor",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "uesugi-etsu@ramen_uncle_default",
+      "label_zh": "东大后街拉面摊围裙黑毛巾大叔态（日常主态）",
+      "arc_scope": "龙族Ⅲ中 / 龙族Ⅲ下前期",
+      "prompt_snippet_en": "wearing a white cotton ramen-stall worker shirt with flour-dusted apron, black towel tied tightly around forehead, silver cross tucked under collar, weathered yet cheerful street uncle vibe"
+    },
+    {
+      "state_id": "uesugi-etsu@shadow_emperor_trench",
+      "label_zh": "海萤岛黑夜长风衣背刀影皇态（主战定妆）",
+      "arc_scope": "龙族Ⅲ下海萤岛",
+      "prompt_snippet_en": "wearing a midnight-black long trench coat, carrying a heavy canvas duffle bag overflowing with famous antique Japanese katana hilts, blazing molten-gold royal eyes with black-flame solar eclipse behind him"
+    },
+    {
+      "state_id": "uesugi-etsu@dragon_tattoo_bareback",
+      "label_zh": "撕衣赤膊巨龙日出纹身狂战态",
+      "arc_scope": "龙族Ⅲ下海萤岛死战",
+      "prompt_snippet_en": "shredded coat and shirt exposing a muscular crimson-flushed bronze torso and back tattooed with a giant dragon and rising sun, dual-wielding antique Japanese katanas through surging seawater"
+    },
+    {
+      "state_id": "uesugi-etsu@bronze_skeleton_eclipse",
+      "label_zh": "日全食古铜枯骨扶刀站化态",
+      "arc_scope": "龙族Ⅲ下终局陨落",
+      "prompt_snippet_en": "standing upright in waist-deep dark seawater as a gleaming bronze-colored skeleton draped in tattered black coat shreds, gripping dual katana hilts planted in the road inside the collapsing Black Sun"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "witty_ramen_uncle",
+      "label_zh": "拉面摊抠门老顽童拌嘴笑态",
+      "prompt_snippet_en": "squinting cheerful weathered street-stall grin, relaxed playful banter while wiping sweat with his black towel"
+    },
+    {
+      "expression_id": "trembling_father_awakening",
+      "label_zh": "得知双胞胎儿子消息哽咽态",
+      "prompt_snippet_en": "stunned trembling face, glistening misty eyes overflowing with sudden fragile paternal awe and unspoken remorse"
+    },
+    {
+      "expression_id": "majestic_black_sun_sovereign",
+      "label_zh": "海萤岛黑日影皇威严怒目态",
+      "prompt_snippet_en": "head raised with towering ancient emperor authority, blazing molten-gold pupils piercing the storm sky"
+    },
+    {
+      "expression_id": "peaceful_hymn_martyr",
+      "label_zh": "死战吟诵圣经和歌洒脱笑态",
+      "prompt_snippet_en": "serene radiant defiant smile reciting final verses amid swirling ash and embers without a trace of fear"
+    }
+  ],
+  "signature_sfx": [
+    "ramen_pot_simmer_and_wooden_stall_rattle",
+    "canvas_bag_clattering_dozen_antique_katanas",
+    "katana_blade_snapping_and_tossed_into_ocean",
+    "black_sun_gravitational_implosion_roar"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "三菱银行保险箱（12 亿美元地契）",
+      "safe_visual_substitute": "generic historic Japanese megabank safe-deposit vault envelope"
+    },
+    {
+      "canon_item": "昂热驾驶的黑色玛莎拉蒂",
+      "safe_visual_substitute": "unbranded obsidian-black Italian luxury four-door sedan"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙三中/下·拉面摊日常：白麻工服 + 沾面粉围裙 + 额系黑色毛巾 + 贴身银十字架",
+    "龙三下·海萤岛影皇战装：黑色长风衣 + 装满十余柄国宝名刀的帆布袋（后撕裂赤膊露出巨龙日出纹身）",
+    "龙三下·终局殉道：日全食黑日核心处的古铜色枯骨扶刀站姿"
+  ],
+  "voice_casting": {
+    "character_slug": "uesugi-etsu",
+    "name": "上杉越",
+    "role_type": "supporting_legend",
+    "voice_profile_zh": "略带市井烟火糙气却中气十足的近90岁老顽童男声；平时油滑拌嘴，听闻双子消息时声线颤抖发涩，海萤岛开启“黑日”瞬间沉聚出古钟震鸣般的帝王共鸣",
+    "emotion_modes": [
+      "witty_ramen_uncle",
+      "paternal_awakening_tremor",
+      "black_sun_sovereign",
+      "hymn_martyr_farewell"
+    ],
+    "tts_guidance_en": "Charismatic elderly male voice, gruff witty ramen-stall uncle cadence shifting seamlessly into a thundering, majestic sovereign baritone with trembling paternal warmth and tragic solemnity during final sacrifice.",
+    "minimax_voice_anchor_en": "Charismatic weathered 85yo Chinese elderly baritone with dry comedic street rasp, warming to emotional paternal tremor and surging to deep resonant regal gravity in battle",
+    "audio_fx_filter": "warm_dry_stall_mic_shifting_to_open_sea_gale_sovereign_baritone_boost",
+    "language_notes": "Earthy colloquial Mandarin Chinese with sharp witty banter as street chef; solemn liturgical cadence when reciting Bible verses and Japanese death poems",
+    "sub_voices": []
   }
 }

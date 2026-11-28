@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 《哀悼之翼》传奇灵魂",
   "faction": "秘党（新任领袖）/ 初代狮心会领袖（已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "暗金",
     "铁青",
@@ -18,23 +19,114 @@
     "长风衣与焦土庄园"
   ],
   "visual_anchor": "茶色眼镜金色眼瞳 + 1900年黑皮手套长风衣 + 亚特坎长刀与铁青龙翼",
+  "short_anchor_en": "Menelik Cassell (real-life 25yo 180cm slender dashing German aristocratic male actor in 1900s period tailoring, dark charcoal Edwardian overcoat over a dark wool suit, amber-tinted round spectacles partially hiding glowing golden eyes, antique silver Lionheart ring on his right index finger, holding an Ottoman Damascus-steel curved Yataghan saber).",
+  "physical_profile": {
+    "age": "约25–27岁（1900年汉堡惨案时）",
+    "height_cm": 180,
+    "height_with_shoes_cm": 183,
+    "build": "修长消瘦如青年骑兵军官，线条利落充满爆发力",
+    "hair": "利落微卷的深棕/亚麻深色德意志贵族青年短发，雨夜常微湿贴额",
+    "eyes": "灼亮黄金瞳，日常以茶色遮光圆框眼镜遮掩锋芒",
+    "distinctive_marks": "右手食指佩戴初代狮心会古银戒指；终局惨战右臂重伤垂落，开启“爆血”后背后撕裂生出铁青色膜翼"
+  },
+  "negative_anchors": [
+    "no modern trench coat zippers, plastic buckles, or modern tactical gear on 1900s attire",
+    "no omission of amber-tinted round spectacles, antique silver Lionheart ring, or curved Damascus-steel Yataghan saber in main portrait",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "meineke-cassell@hamburg_docks_1900",
+      "label_zh": "1900年汉堡码头与庄园日常主定妆",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "real-life 25yo 180cm German aristocratic male actor wearing a 1900s tailored dark charcoal Edwardian long wool trench coat over a black three-piece period suit, amber-tinted round spectacles hiding golden eyes, black leather gloves removed on right hand showing antique silver Lionheart ring, holding a curved Damascus-steel Yataghan saber"
+    },
+    {
+      "state_id": "meineke-cassell@one_armed_blood_battle",
+      "label_zh": "断臂浴血“神清气爽”夜战态",
+      "arc_scope": "前传·哀悼之翼",
+      "prompt_snippet_en": "real-life 25yo German aristocratic actor in a rain-soaked torn blood-stained dark wool trench coat, right arm hanging limp and wounded, gripping the bloodied curved Yataghan saber left-handed while smiling tenderly through rain and blood"
+    },
+    {
+      "state_id": "meineke-cassell@blood_burst_rhine",
+      "label_zh": "爆血铁青膜翼终局引爆态",
+      "arc_scope": "前传·哀悼之翼 & 龙族Ⅲ追忆",
+      "prompt_snippet_en": "real-life 25yo German aristocratic actor without spectacles, blazing pure golden dragon eyes, iron-blue leathery membrane wings tearing through his tattered dark coat, gripping his Yataghan blade left-handed amidst incandescent blinding explosion light"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "eight_tenths_smirk",
+      "label_zh": "八分力从容笑意",
+      "prompt_snippet_en": "relaxed confident aristocratic half-smile behind amber-tinted round spectacles, playful warmth masking heavy pressure"
+    },
+    {
+      "expression_id": "rain_farewell_tenderness",
+      "label_zh": "雨夜泣别血泪温柔",
+      "prompt_snippet_en": "bittersweet gentle smile while blood-mixed tears run down rain-soaked cheeks, tender brotherly grief"
+    },
+    {
+      "expression_id": "iron_blade_resolve",
+      "label_zh": "断臂逆袈裟冷厉决绝",
+      "prompt_snippet_en": "hardened jaw, cold golden eyes squinting behind rain-splashed amber lenses with lethal combat focus"
+    },
+    {
+      "expression_id": "apocalyptic_defiance",
+      "label_zh": "爆血迎战古龙神性傲骨",
+      "prompt_snippet_en": "unflinching serene defiance, wide blazing golden eyes without glasses facing an ancient dragon without kneeling"
+    }
+  ],
+  "signature_sfx": [
+    "Antique silver signet ring sharp clap shattering raindrops in cold night air",
+    "Damascus-steel Yataghan saber crisp metallic draw and final broken blade clatter on stone steps",
+    "Leathery iron-blue wing snap followed by blinding vacuum silence before incandescent Rhine combustion roar"
+  ],
+  "copyright_substitutions": [],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a slender, dashing 1900s German aristocratic youth (Menelik Cassell) standing on rain-slicked stone steps of a gothic Hamburg manor, wearing a vintage long dark trench coat, black leather gloves with an antique silver ring, and amber-tinted spectacles partially hiding glowing golden eyes, resting one hand on an Ottoman Yatagan sword forged of Damascus steel, heroic melancholic dark fantasy painting, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international period dark-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A slender, dashing 25-year-old German aristocratic young male actor (180cm) portraying Menelik Cassell standing on rain-slicked granite steps outside a 1900 gothic Hamburg manor, wearing a vintage tailored dark charcoal Edwardian long wool trench coat with upturned collar over a crisp black three-piece period suit and stiff white collar, amber-tinted round spectacles partially hiding faintly luminous golden eyes, one black leather glove removed to reveal an antique silver Lionheart signet ring on his right index finger, resting his hand naturally on the silver-inlaid hilt of a curved Damascus-steel Ottoman Yataghan saber. Cool misty North Sea evening drizzle mixed with warm amber gas-lantern bounce, creamy shallow depth of field, authentic wet wool fabric texture, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Apocalyptic tragic wide shot at the burning ruins of Cassell Manor in 1900: one-armed Menelik Cassell, dark iron-blue draconic wings tearing from his back under Blood Burst, charges midair gripping his Yatagan blade in his left hand against the winged ancient Tangut dragon Li Wuyue as a blinding miniature-sun explosion (Rhine / Zhulong) begins erupting across the manor grounds, IMAX historical dark fantasy, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, apocalyptic low-angle wide shot in the burning, rain-drenched ruins of 1900 Cassell Manor in Hamburg. One-armed Menelik Cassell in a tattered blood-stained dark wool trench coat, broken amber spectacles gone to reveal blazing pure golden eyes, leaps midair as dark iron-blue leathery draconic membrane wings tear from his back under Blood Burst, gripping his patterned Damascus-steel Yataghan saber fiercely in his left hand against the airborne pale Tangut ancient dragon Li Wuyue. A blinding incandescent white shockwave combustion begins erupting across the manor courtyard like an airborne detonation, heavy practical rain, flying ash, fiery orange sparks clashing with stark overexposed white light, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/meineke-cassell/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "1900年茶色眼镜亚特坎长刀初代领袖立绘"
+        "description": "1900年茶色眼镜亚特坎长刀初代领袖实拍定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "1900年代贵族礼服与亚特坎佩刀三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "断臂爆血决战李雾月庄园焦土分镜"
+        "description": "断臂爆血迎战李雾月·汉堡庄园焦土引爆宽银幕分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "meineke-cassell",
+    "name": "梅涅克·卡塞尔",
+    "role_type": "supporting_legend",
+    "voice_profile_zh": "清朗潇洒、略带欧洲贵族青年军官的骄傲与幽默感、气息沉稳充沛的25岁青年男声；调侃时轻松顽皮，血战时冷厉如雷霆，临终强撑温和笑意掩饰剧痛",
+    "emotion_modes": [
+      "playful_aristocrat",
+      "iron_blood_command",
+      "gentle_farewell",
+      "apocalyptic_defiance"
+    ],
+    "tts_guidance_en": "Dashing, clear-toned 25-year-old European aristocratic young male voice, effortlessly charismatic and playfully ironic in everyday banter, turning razor-sharp and fiercely commanding in combat; in the final farewell, masking mortal exhaustion behind a gentle smiling cadence before resonating with calm, world-shattering defiance.",
+    "minimax_voice_anchor_en": "Charismatic 25-year-old German aristocratic male baritone, warm effortless wit and playful cadence shifting smoothly into thunderous battlefield authority and gentle bittersweet resolve.",
+    "audio_fx_filter": "warm_vintage_baritone_eq",
+    "language_notes": "德式贵族青年感标准普通话与地道英语，偶带诙谐蹩脚中文俗语（如“棺材棺材，升官发财”“神清气爽”）及德语谚语。",
+    "sub_voices": []
   }
 }

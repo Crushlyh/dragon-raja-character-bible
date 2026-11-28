@@ -2,37 +2,135 @@
   "id": "elizabeth_laurent",
   "slug": "elizabeth-laurent",
   "name": "伊丽莎白·洛朗",
-  "alias": "洛朗女爵 / 年轻校董（附主席秘书伊莎贝拉）",
+  "alias": "洛朗女爵 / 丽莎 / 秘党二号校董",
   "tier": 3,
   "tier_label": "三梯队 · 校董会与《龙族Ⅳ》配角",
-  "faction": "卡塞尔学院校董会 / 洛朗家族",
+  "faction": "卡塞尔学院校董会（第二大金主） / 洛朗家族",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "冷银",
     "黑曜石",
-    "玫金"
+    "天鹅绒黑"
   ],
   "symbols": [
-    "黑纱礼服与洛朗家徽",
-    "元老会全息席位",
-    "尼伯龙根计划绝密卷宗"
+    "黑蕾丝天鹅绒哀悼礼服与面纱",
+    "银质洛朗家族徽章",
+    "校董会黄铜小铃",
+    "坟堆上的娇嫩鲜花"
   ],
-  "visual_anchor": "冷傲欧洲年轻女爵 + 黑金高级礼服 + 坐于垂暮白发元老群中的鲜花",
+  "visual_anchor": "22岁法兰西贵族女爵 + 黑蕾丝与天鹅绒哀悼晚礼服 + 银质洛朗家徽胸针 + 端坐百岁白发元老坟堆中的冷艳鲜花",
+  "short_anchor_en": "Elizabeth Laurent (real-life 22yo 168cm poised French noblewoman actress with classical Greek-sculpture facial features, porcelain skin, and older-than-her-years aloof intelligent eyes, wearing a bespoke sheer black lace and velvet mourning-gala gown pinned with a silver Laurent family crest brooch and optional sheer black mourning veil)",
+  "physical_profile": {
+    "age": "22岁（《龙族Ⅳ》约24岁）",
+    "height_cm": 168,
+    "height_with_shoes_cm": 175,
+    "build": "修长纤细、小腿惊艳的欧洲上流贵族名媛体态",
+    "hair": "高贵盘起的深色典雅古典发髻（配黑色薄纱面纱）",
+    "eyes": "清冷疏离、极具洞察力的欧洲名门眼眸（二十岁外貌却有三十余岁清醒眼神）",
+    "distinctive_marks": "黑色蕾丝与天鹅绒哀悼礼服、洛朗家族银质纹章胸针、白色或金色细高跟、会议室黄铜摇铃"
+  },
+  "negative_anchors": [
+    "no student academy blazer, casual college uniform, or lively co-ed dance attire",
+    "no trashy revealing clubwear or generic modern office business suit",
+    "no combat weapons or glowing dragon eyes",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a poised, coldly aristocratic 23-year-old European noblewoman (Elizabeth Laurent) seated inside the shadowy gothic Valhalla council chamber among faint blurred silhouettes of ancient elderly board members, wearing a sleek black-and-gold couture mourning dress, porcelain complexion, aloof intelligent gaze, dark luxury fantasy painting, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international dark-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A poised, breathtakingly refined 22-year-old 168cm French noblewoman actress portraying Baroness Elizabeth Laurent, possessing classical Greek-sculpture facial proportions, flawless porcelain skin, dark swept-up chignon hair, and aloof intelligent eyes carrying a sorrowful maturity beyond her years. Seated gracefully inside the shadowy gothic Valhalla elder council chamber amidst out-of-focus silhouettes of ancient white-haired board elders like a delicate living flower blooming atop a graveyard. Wearing a bespoke couture sheer black lace and deep black velvet mourning-gala gown adorned with an ornate sculpted silver Laurent family crest brooch, a delicate sheer black mourning veil resting softly over her hair, and a small antique brass council bell on the dark oak table before her. Cool blue cathedral window light contrasting with warm distant candelabra bokeh, authentic velvet and lace fabric textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic wide shot inside the gothic Valhalla hall at night: young noblewoman Elizabeth Laurent, scarred ancient Beowulf and young acting patriarch Caesar Gattuso sit around an antique oak council table as glowing cyan holographic projections of EVA replay assassin surveillance footage above the table, intense political thriller tension, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy political thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the towering gothic Valhalla council hall at night. Seated along a curved antique black oak table amidst weathered ancient white-haired elders and young acting patriarch Caesar Gattuso, 22-year-old French Baroness Elizabeth Laurent in her sheer black lace and velvet mourning-gala gown with a silver Laurent crest shines like a delicate dark flower in the gloom. Hovering above the center of the table, translucent cyan optical holographic projections from EVA replay blurred assassination footage and classified Nibelungen Project schematics, casting icy blue light across her calm sorrowful face as she speaks softly. High-contrast gothic stone architecture, practical holographic optical VFX lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "elizabeth-laurent@valhalla_mourning_gala",
+      "label_zh": "英灵殿黑蕾丝天鹅绒哀悼晚礼服态（主定妆）",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "22-to-24-year-old poised French noblewoman wearing a couture sheer black lace and velvet mourning-gala gown pinned with a sculpted silver Laurent family crest brooch and delicate black lace veil"
+    },
+    {
+      "state_id": "elizabeth-laurent@splendid_boardroom_fur",
+      "label_zh": "Splendid酒店校董会黑纱裘皮套裙态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "wearing a tailored black couture skirt suit draped with a luxurious black fur stole, sheer black mourning veil, gold stilettos, and resting a hand near a brass boardroom bell"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "aloof_salon_poise",
+      "label_zh": "冷艳疏离法兰西沙龙威仪",
+      "prompt_snippet_en": "coolly detached aristocratic poise, chin level, porcelain face calm and unreadable like classical marble"
+    },
+    {
+      "expression_id": "filial_warmth_anjou",
+      "label_zh": "面对昂热罕见柔和依恋",
+      "prompt_snippet_en": "rare unguarded filial warmth softening her eyes and lips as she greets her lifelong elder protector"
+    },
+    {
+      "expression_id": "stern_bell_interruption",
+      "label_zh": "冷眉摇铃强势截断弹劾",
+      "prompt_snippet_en": "sharply narrowed cool eyes with quiet authoritative firmness as she rings the brass council bell"
+    },
+    {
+      "expression_id": "sorrowful_secret_reveal",
+      "label_zh": "哀悼悲凉揭破尼伯龙根",
+      "prompt_snippet_en": "subtle glistening sorrow at the edge of her eyes, composed voice softly exposing the classified Nibelungen Project"
+    }
+  ],
+  "signature_sfx": [
+    "stiletto_marble_footsteps",
+    "brass_council_bell_ring",
+    "limousine_door_soft_heavy_close",
+    "holographic_archive_projection_hum"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "欧洲高定礼服与私家豪华轿车",
+      "safe_visual_substitute": "unbranded couture black lace and velvet mourning-gala gown with original silver iris-and-thorn Laurent crest brooch, and unbranded black luxury limousine"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙二·Splendid酒店欧洲名媛黑纱礼服：黑色面纱 + 掐腰黑色套裙 + 奢华裘皮坎肩 + 金色细高跟鞋",
+    "龙四·英灵殿哀悼黑蕾丝礼服（主定妆）：透视黑蕾丝与黑天鹅绒晚礼服 + 银质洛朗家族徽章胸针"
+  ],
+  "voice_casting": {
+    "character_slug": "elizabeth-laurent",
+    "name": "伊丽莎白·洛朗",
+    "role_type": "supporting",
+    "voice_profile_zh": "清雅冷傲、极具欧洲贵族沙龙疏离感与超越年龄老成感的22岁年轻女声；面对昂热罕见温和依恋，揭破绝密时冷冽清晰",
+    "emotion_modes": [
+      "cold_baroness_poise",
+      "filial_warmth_anjou",
+      "council_bell_authority",
+      "hushed_tragic_disclosure"
+    ],
+    "tts_guidance_en": "Poised, coolly aristocratic 22-to-24-year-old European noblewoman voice, crisp salon poise with an older-than-her-years stillness, dropping into tender filial warmth only for Anjou and quiet, piercing clarity when exposing secrets.",
+    "minimax_voice_anchor_en": "Poised 22yo French noblewoman alto-soprano, cool aristocratic salon restraint warming tenderly only for Anjou and sharpening to crystalline clarity in council hearings",
+    "audio_fx_filter": "clean_salon_presence or cathedral_council_reverb in Valhalla scenes",
+    "language_notes": "Crisp refined Mandarin Chinese or French-inflected aristocratic English",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/elizabeth-laurent/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "英灵殿冷傲年轻女校董黑金礼服立绘"
+        "description": "英灵殿黑蕾丝天鹅绒哀悼礼服与银家徽定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与哀悼礼服服化道参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "龙四元老会全息复盘对峙分镜"
+        "description": "《龙族Ⅳ》英灵殿长桌全息揭破尼伯龙根计划宽银幕分镜"
       }
     ]
   }

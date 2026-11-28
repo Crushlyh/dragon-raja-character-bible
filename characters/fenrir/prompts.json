@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 龙族Ⅱ核心君主",
   "faction": "龙族阵营（大地与山之王·兄）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "青黑",
     "熔金",
@@ -13,28 +14,141 @@
   ],
   "symbols": [
     "石化岩壁巨龙躯",
-    "薯片与《赌圣》电视",
-    "北冰洋汽水瓶盖",
+    "薯片与18吋老电视",
+    "橘子汽水瓶盖与指南针",
     "湿婆业舞"
   ],
-  "visual_anchor": "30米青黑石化半身巨龙 + 熔金猫瞳 + 身旁堆放老式电视与薯片袋",
+  "visual_anchor": "30-40米青黑石化半身巨龙 + 熔金猫瞳 + 身旁堆放18吋老式电视、薯片袋与橘子汽水瓶盖",
+  "short_anchor_en": "35-meter slate-black iron-scaled ancient dragon Fenrir (half-petrified lower torso fused into subterranean Beijing subway cave rock, vertical molten-gold slit cat-pupils), resting beside a glowing 18-inch vintage CRT TV, blue chip bag, compass, and scattered retro orange-soda bottle caps.",
+  "physical_profile": {
+    "age": "太古纯血初代种龙王（心智停留在约4–5岁人类幼童期）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "太古巨龙全长约30–40米",
+    "build": "体格庞大如座头鲸的太古双翼巨龙，前半身颈修长如蟒蛇、颌骨可张开近180度、口内藏七八米覆细鳞黑舌；后半身自脊柱起彻底石化融入岩壁",
+    "hair": "无毛发，头颅生满森严角质骨突与皇冠状龙角",
+    "eyes": "明亮的熔金色竖瞳（遇刺激如受惊猫瞳般急剧收缩成细缝）",
+    "distinctive_marks": "全身披覆开合时发出清脆金属撞击声的青黑色铁鳞；后半身石化与 000 号尼伯龙根石壁连为一体"
+  },
+  "negative_anchors": [
+    "no generic Western red fire-breathing lizard dragon silhouette",
+    "no human-sized humanoid form",
+    "no shiny golden treasure hoard (replace strictly with CRT TV, blue chip bag, compass, and soda caps)",
+    "not anime, not illustration, not digital painting, not 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "fenrir@petrified-cavern-child",
+      "label_zh": "000 铁库半石化困龙日常态",
+      "arc_scope": "龙族Ⅱ北京地铁初登场",
+      "prompt_snippet_en": "35-meter slate-black iron-scaled ancient dragon with lower torso petrified seamlessly into damp cavern stone, resting massive horned chin beside a tiny glowing 18-inch CRT television, plain blue chip bag, spinning compass, and scattered embossed orange-soda bottle caps"
+    },
+    {
+      "state_id": "fenrir@blinded-cover-head",
+      "label_zh": "护宝捂头与失明重创态",
+      "arc_scope": "龙族Ⅱ地铁遭遇战",
+      "prompt_snippet_en": "massive slate-black dragon shielding scattered soda caps and shattered TV behind huge obsidian wings, curling wings tightly over his head like a frightened child, eye sockets charred empty dark cavities weeping blood"
+    },
+    {
+      "state_id": "fenrir@hela-shiva-dance",
+      "label_zh": "死神海拉·腾空湿婆业舞态",
+      "arc_scope": "龙族Ⅱ终局灭世高潮",
+      "prompt_snippet_en": "colossal winged slate-black dragon torn free from petrified stone walls, dancing suspended midair inside collapsing subway vault amidst blinding molten-gold firestorms, incandescent twisted steel tracks, and dissolving white bone-birds of Shiva's Dance"
+    },
+    {
+      "state_id": "fenrir@dying-cradle-bones",
+      "label_zh": "舔血叼尸与古铜枯骨态",
+      "arc_scope": "龙族Ⅱ终局陨落",
+      "prompt_snippet_en": "blinded dying dragon slumped across shattered concrete rails, gently licking blood off the unharmed pale girl in white lace dress with his black tongue before collapsing into ancient bronze-tinted dragon bones"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "innocent_chip_curiosity",
+      "label_zh": "吃薯片盯电视天真呆萌态",
+      "prompt_snippet_en": "wide bright vertical molten-gold cat-slit pupils glowing gently in flickering CRT screen light, calm curious pet-like expression"
+    },
+    {
+      "expression_id": "protective_toy_panic",
+      "label_zh": "护住瓶盖与电视惊惶态",
+      "prompt_snippet_en": "golden slit pupils narrowed to razor-thin needles in startled alarm, massive wings sweeping hurriedly backward to shield scattered small toys"
+    },
+    {
+      "expression_id": "blinded_grief_roar",
+      "label_zh": "目睹妹妹陨落失明狂啸态",
+      "prompt_snippet_en": "blinded blood-streaked empty sockets raised skyward, 180-degree python jaws gaping wide unleashing an apocalyptic grief roar"
+    },
+    {
+      "expression_id": "dying_blind_whimper",
+      "label_zh": "临终舔血呼唤“醒来啦”悲泣态",
+      "prompt_snippet_en": "broken dying dragon head lowered gently to the rubble, frail trembling jaws softly nudging the white-dressed girl in blind childlike sorrow"
+    }
+  ],
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Epic dark fantasy concept art inside a colossal cavernous subterranean abandoned military subway depot. A 35-meter slate-black dragon (Fenrir) whose lower body is petrified into ancient rock walls rests his horned head gently near an old glowing CRT television set, scattered potato chip bags and bottle caps, golden slit pupils filled with childlike innocence and profound loneliness, moody cyan-and-amber volumetric light, semi-realistic anime cinematic painting style, 8k --ar 16:9 --v 6.1",
+  "portrait_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with 50mm cinema prime lens, photorealistic Hollywood creature-VFX inside a colossal damp subterranean concrete military subway cavern. A 35-meter slate-black iron-scaled ancient dragon (Fenrir) with serpentine horned neck and lower body half-petrified and fused seamlessly into ancient cave rock walls gently rests his massive chin near a tiny flickering 18-inch vintage CRT television on the platform floor, surrounded by a plain blue potato-chip bag, a brass spinning compass, and scattered embossed orange-soda bottle caps. His bright vertical molten-gold slit pupils glow with childlike innocence and profound subterranean loneliness. Moody damp cyan cavern mist contrasted with warm snowy CRT screen glow illuminating dark metallic scales, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Apocalyptic cinematic wide shot inside a collapsing subterranean Nibelungen cathedral. A colossal winged black-gold dragon fused into Death Goddess Hela dances midair releasing Shiva's Dance—blinding molten-gold firestorms and twisting steel subway tracks ripping apart reality—while a lone glowing-eyed teenage boy dragging a massive bronze greatsword leaps upward through the inferno, IMAX dark fantasy blockbuster, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, apocalyptic wide shot inside a collapsing subterranean Nibelungen vault. A colossal 35-meter winged slate-black iron-scaled dragon fused into Death Goddess Hela tears free from stone and dances suspended midair like an ancient temple deity, unleashing Shiva's Dance—blinding molten-gold firestorms, glowing crimson-hot twisted subway steel rails, and thousands of white bone-birds dissolving into golden ash—while a tiny glowing-eyed teenage boy dragging an enormous bronze greatsword leaps upward through the inferno. Massive IMAX-scale depth, practical fire-and-debris VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "images": {
     "directory": "characters/fenrir/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "16:9",
-        "description": "尼伯龙根尽头守着电视与薯片的巨龙概念图"
+        "description": "尼伯龙根尽头半石化巨龙守着18吋老电视与瓶盖实拍剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "35米巨龙结构比例尺与人类同框对比参考图"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "巨龙竖瞳呆萌、受惊与失明悲恸情绪切片参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "死神海拉腾空释放湿婆业舞宽银幕分镜"
+        "description": "死神海拉腾空释放湿婆业舞宽银幕剧照"
       }
     ]
+  },
+  "signature_sfx": [
+    "iron_dragon_scale_metallic_grind",
+    "crt_tv_static_snow_hum",
+    "petrified_cavern_stone_shatter",
+    "shivas_dance_seismic_inferno_roar"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "北冰洋橘子汽水铁皮瓶盖",
+      "safe_visual_substitute": "vintage embossed tin orange-soda bottle caps featuring an unbranded retro white snow-mountain emblem (no brand text)"
+    },
+    {
+      "canon_item": "18 吋老电视播放周星驰《赌圣》",
+      "safe_visual_substitute": "flickering 18-inch CRT color TV showing snowy scanline silhouettes of a retro 1990s Hong Kong comedy film (no recognizable copyrighted actor close-up)"
+    },
+    {
+      "canon_item": "蓝色包装薯片袋",
+      "safe_visual_substitute": "unbranded matte sky-blue foil potato-chip snack bag"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "fenrir",
+    "name": "芬里厄（Fenrisulfr）",
+    "role_type": "supporting",
+    "voice_profile_zh": "胸腔极度共鸣、如闷雷滚过岩洞般的宏大太古男低音，但语调断句却保持四五岁幼童般慢半拍、天真笨拙的稚气与委屈感；海拉暴走态转为金属地震般狂啸，临终破碎呼唤“醒来啦”令人泪目",
+    "emotion_modes": [
+      "naive_giant_child",
+      "confused_hurt_whine",
+      "hela_apocalyptic_roar",
+      "dying_blind_whimper"
+    ],
+    "tts_guidance_en": "Massive, chest-rattling ancient dragon bass voice spoken with the naive, hesitant, sweet cadence of a four-year-old boy; exploding into apocalyptic seismic roars as Death Goddess Hela, then crumbling into fragile, blinded whimpering pleas while cradling his sister.",
+    "minimax_voice_anchor_en": "Deep sub-bass resonant dragon chest voice paired with innocent slow four-year-old Mandarin cadence and vulnerable childlike phrasing.",
+    "audio_fx_filter": "cavern_subbass_dragon_layer (low-shelf +6dB sub-bass boost + vast underground subway cavern reverb tail)",
+    "language_notes": "Simple childlike Mandarin Chinese; innocent repetitive calls ('醒来啦……陪我玩……') without complex literary vocabulary.",
+    "sub_voices": []
   }
 }

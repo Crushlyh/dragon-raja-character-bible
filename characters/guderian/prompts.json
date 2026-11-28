@@ -5,7 +5,8 @@
   "alias": "路明非导师 / 教授铁三角之一",
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
-  "faction": "卡塞尔学院（终身教授 / 教授铁三角）",
+  "faction": "卡塞尔学院（终身教授候选 / 助理教授 / 教授铁三角）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "铁灰",
     "暗金",
@@ -18,35 +19,128 @@
     "龙族谱系典籍"
   ],
   "visual_anchor": "190cm 魁梧德国老教授 + 蓬松未梳的花白乱发与短胡须 + 深度金属圆框眼镜 + 邋遢微皱粗花呢西装肥大西裤",
+  "short_anchor_en": "Professor Guderian (real-life late-50s burly 190cm German actor, wild uncombed salt-and-pepper white-grey hair and short greying beard, thick-lens round metal-framed spectacles, rumpled brown herringbone tweed suit)",
   "portrait_aspect_ratio": "2:3",
   "portrait_prompt": "Live-action movie production still, three-quarter portrait photograph shot on 35mm Kodak Vision3 500T film with a 50mm prime lens. A real-life late-50s burly 190cm tall German character actor portraying Professor Guderian, standing inside a real historic European gothic university library. Weathered warm expressive face with natural wrinkles, short untrimmed salt-and-pepper greying beard and mustache, thick-lens round metal-framed eyeglasses sitting slightly crooked on his nose, warm enthusiastic kindly eyes, and wild uncombed puffy salt-and-pepper white-grey hair that he nervously scratches with his right hand. Wearing a slightly rumpled, travel-worn brown herringbone tweed academic jacket, unbuttoned waistcoat, slightly askew dark tie over a crinkled off-white shirt, and loose baggy wool trousers, cradling two thick battered antique leather-bound reference volumes under his left arm. Towering real dark wooden library bookshelves receding into warm amber sconce light and cool shadow behind him. Authentic live-action cinema photography, rich realistic tweed wool, paper and skin textures, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic three-character noir still inside a grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep blue shadows. On the left, stepping out of shadow, a gaunt menacing 50-year-old German man in a black suit wearing a black breathing mask over dark scarred skin, pulling a small wheeled oxygen tank cart, razor-cold steel-grey eyes (Professor Schneider). Center, a bald stern professor with round glasses smoking a pipe, trying to keep a poker face (Professor Manstein). On the right, a burly 190cm silver-haired eccentric professor scratching his messy hair nervously (Professor Guderian). Hitchcockian suspense atmosphere, rich wood and leather textures --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a real grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep slate-blue shadows. On the left, stepping out of shadow, a gaunt menacing 50-year-old German actor in a tailored black suit wearing a black medical breathing mask over dark scarred skin, pulling a small wheeled oxygen cylinder cart, razor-cold steel-grey eyes (Professor Schneider). Center, a bald stern professor actor with round glasses smoking a wooden pipe, straining to keep a poker face (Professor Manstein). On the right, a burly 190cm late-50s German actor with wild salt-and-pepper hair and thick round spectacles scratching his messy hair nervously while clutching antique books (Professor Guderian). Hitchcockian film-noir suspense lighting, rich authentic oak wood, tweed, and leather textures, Hollywood practical cinema photography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a cluttered wood-paneled gothic faculty office at night. A burly 190cm German professor wearing a bright red cotton sleeping nightcap over his wild salt-and-pepper hair and thick round spectacles anxiously stuffs a heavy smoldering dictionary into a smoking metal wastebasket while whistling awkwardly toward the door, warm amber desk lamp and drifting grey smoke catching the anamorphic lens flare, alongside a bald professor and a masked scar-faced colleague burning secret film negatives. Authentic period fabric and paper textures, rich chiaroscuro cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/guderian/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "复古粗花呢西装抓头憨厚定妆立绘"
+        "description": "复古粗花呢西装抓头憨厚定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与粗花呢服化道定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
         "description": "图书馆深夜教授铁三角对峙群像分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》红睡帽焚毁秘档共犯之夜分镜"
       }
     ]
   },
   "physical_profile": {
     "age": "50多至60岁（德国血统）",
     "height_cm": 190,
-    "build": "高大魁梧，充满生命力的德国老学者",
-    "hair_beard": "须发花白——一头不知多久未梳的蓬松花白乱发 + 花白短胡须",
-    "glasses": "鼻梁上架着厚镜片深度圆框眼镜（常略微歪斜）",
+    "height_with_shoes_cm": 193,
+    "build": "高大魁梧、肩背厚实却常缩肩抱书的德国老学者",
+    "hair": "一头极其蓬松、仿佛不知多久未梳的花白乱发，配未修整的花白短胡须",
+    "eyes": "藏在略歪的厚镜片深度金属圆框眼镜后，温暖热忱且带孩子气",
+    "distinctive_marks": "总略微歪斜的深度圆框眼镜、兴奋或撒谎时用力抓挠乱发、捏空荡荡的小指",
     "mannerism": "满脸热情脱线表情，紧张、撒谎或兴奋时用力抓头"
   },
+  "negative_anchors": [
+    "young handsome middle-aged man",
+    "slicked-back neat hair",
+    "without thick round spectacles",
+    "cold ruthless villain expression",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "guderian@tweed_default",
+      "label_zh": "风尘仆仆粗花呢教授装（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "wearing a rumpled brown herringbone tweed academic jacket, unbuttoned waistcoat, slightly askew dark tie over a crinkled off-white shirt, loose baggy wool trousers, cradling heavy antique leather-bound Latin volumes"
+    },
+    {
+      "state_id": "guderian@santa_nightcap",
+      "label_zh": "红睡帽值班圣诞老人态",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "wearing a bright red cotton pointed sleeping nightcap over his wild salt-and-pepper hair, disheveled pajamas and wool robe, groggy half-awake expression"
+    },
+    {
+      "state_id": "guderian@lab_coat",
+      "label_zh": "白大褂斯文学者态",
+      "arc_scope": "番外·非诚勿扰",
+      "prompt_snippet_en": "wearing a crisp pressed white lab coat over black tailored trousers, freshly polished thick round spectacles, upright dignified European professor posture"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "eager_hair_scratch",
+      "label_zh": "紧张抓头赔笑态",
+      "prompt_snippet_en": "nervous sheepish grin while vigorously scratching his messy salt-and-pepper hair with one hand, slightly crooked round glasses"
+    },
+    {
+      "expression_id": "starry_eyed_scholar",
+      "label_zh": "学术狂热眼放星光态",
+      "prompt_snippet_en": "eyes sparkling with boyish scholarly awe behind thick round lenses, leaning forward excitedly mid-explanation"
+    },
+    {
+      "expression_id": "overjoyed_phone_tears",
+      "label_zh": "电话招新喜出望外态",
+      "prompt_snippet_en": "overwhelmed with joyous relief and breathless excitement, eyes glistening behind glasses while clutching a phone"
+    },
+    {
+      "expression_id": "somber_protective",
+      "label_zh": "深夜护犊沉郁恳切态",
+      "prompt_snippet_en": "pale earnest face stripped of all comedy, pleading gently with quiet sorrow and fierce protective resolve"
+    }
+  ],
+  "signature_sfx": [
+    "heavy_leather_tome_thud",
+    "scratching_messy_hair_rustle",
+    "paper_course_form_flutter",
+    "transatlantic_phone_crackle"
+  ],
+  "copyright_substitutions": [],
+  "sub_entities": [],
   "canon_outfits": [
     "龙一至二·常态教授装（主定妆）：风尘仆仆、一身邋遢微皱的棕色粗花呢西装 + 肥大西裤 + 略歪领带，怀抱古旧龙族典籍",
-    "龙一·宿舍居家：红睡帽（酷似圣诞老人）"
-  ]
+    "龙一至二·宿舍值班：红睡帽（酷似圣诞老人）",
+    "番外·非诚勿扰：白大褂配黑西裤，眼镜擦得雪亮"
+  ],
+  "voice_casting": {
+    "character_slug": "guderian",
+    "name": "古德里安教授",
+    "role_type": "supporting",
+    "voice_profile_zh": "热情浑厚、语速急切甚至略显滑稽的欧式老教授音，喜出望外且极度紧张",
+    "emotion_modes": [
+      "eager_eccentric",
+      "overjoyed_urgent",
+      "protective_somber"
+    ],
+    "tts_guidance_en": "Warm resonant eccentric older European professor voice, hurried enthusiastic cadence overflowing with nervous relief and joy over the phone",
+    "minimax_voice_anchor_en": "Late-50s warm booming European baritone professor voice, animated rapid delivery, audible nervous chuckles and affectionate warmth, dropping into hushed trembling sincerity during protective scenes",
+    "audio_fx_filter": "clean_warm_library_room_or_mild_phone_handset_eq",
+    "language_notes": "Mandarin Chinese with slight warm European academic inflection (news-broadcast-learned clarity) or German-accented English for dragon genealogy terms",
+    "sub_voices": []
+  }
 }

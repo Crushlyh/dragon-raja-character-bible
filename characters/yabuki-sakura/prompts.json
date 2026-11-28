@@ -2,10 +2,11 @@
   "id": "yabuki_sakura",
   "slug": "yabuki-sakura",
   "name": "矢吹樱",
-  "alias": "樱 / 源稚生贴身女助理",
+  "alias": "樱 / 源稚生贴身女助理 / 绪方圆（卧底化名）",
   "tier": 2,
   "tier_label": "二梯队 · 蛇岐八家忠烈",
   "faction": "蛇岐八家（执行局直属小姓 / 风魔忍者出身）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "玄黑",
     "樱粉",
@@ -13,28 +14,137 @@
   ],
   "symbols": [
     "高马尾黑西装平光镜",
-    "金属丝连身忍者内甲",
-    "30克涂毒银蝶飞刃",
-    "东京塔250米避雷针"
+    "特细纤维金属丝连身忍者内甲",
+    "30克涂毒银蝶飞刃（言灵·阴流）",
+    "东京塔250米避雷针与最后的鞠躬"
   ],
-  "visual_anchor": "高挑黑西装马尾冷艳秘书 + 平光眼镜 + 环绕周身盘旋的银蝶飞刃",
+  "visual_anchor": "172cm素白高挑高马尾冷艳秘书 + 黑西装与金属丝内甲 + 20米微风悬浮30g银蝶飞刃",
+  "short_anchor_en": "Tall, slender, snow-pale Japanese actress (172cm under 50kg lithe ninja build, high crisp black ponytail, thin-rimmed clear non-prescription glasses, faint cool-blue tint in dark eyes, zero jewelry), wearing a sharp tailored black pantsuit and open long black trench coat over a sleek dark metallic-weave ninja stealth undersuit, with <=30g poisoned silver butterfly throwing blades floating in subtle 20-meter wind currents.",
+  "physical_profile": {
+    "age": "20余岁（卧底“绪方圆”时扮作 18 岁高中少女，牺牲于《龙族Ⅲ·下》东京塔决战）",
+    "height_cm": 172,
+    "height_with_shoes_cm": 176,
+    "build": "在日本女性中罕见的高挑修长纤瘦身形，严守风魔流女忍者体重不超过 50 kg 铁律（注：172 cm 为依据“高挑颀长且严格 ≤ 50 kg”原著描述定标之实拍选角基准）",
+    "hair": "漆黑长发日常束成利落高马尾，卧底“绪方圆”时散作披肩长发别小猫发饰，极乐馆焦发后终战散落狂舞",
+    "eyes": "眼瞳微微发蓝的幽暗冷眸，日常佩黑色细框无度数平光眼镜，绝不佩戴任何首饰",
+    "distinctive_marks": "肤色素白如雪、几乎毫无血色，散发微寒梅花体香；但修长十指掌心因常年握刀擦拭兵器而粗糙如砂岩"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁出现超重、厚实肌肉或性感露肤风格，必须保持 <=50kg 纤瘦内敛干练体态",
+    "日常西装绝不可佩戴耳环项链等首饰，不可省略细框平光眼镜",
+    "阴流飞刃单枚重<=30克、薄如蝉翼，不可放大成奇幻大剑；严格限定于《龙族Ⅰ–Ⅳ》原著设定，严禁偏离原著魔改"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "yabuki-sakura@secretary_pantsuit",
+      "label_zh": "高马尾黑西装风衣执勤主定妆",
+      "arc_scope": "龙族Ⅲ·上/中/下",
+      "prompt_snippet_en": "wearing a sharp tailored black pantsuit, crisp white shirt, and long black trench coat over a dark metallic-weave ninja stealth undersuit, high crisp black ponytail, thin-rimmed clear non-prescription glasses, zero jewelry, surrounded by <=30g silver butterfly throwing blades suspended on wind currents"
+    },
+    {
+      "state_id": "yabuki-sakura@stealth_undersuit",
+      "label_zh": "特细纤维金属丝紧身忍者内甲实战态",
+      "arc_scope": "龙族Ⅲ·上/中（车厢换装实战）",
+      "prompt_snippet_en": "dressed solely in a sleek second-skin metallic-weave ninja stealth undersuit reinforced with concealed protective steel plates and dozens of thin concealed blades"
+    },
+    {
+      "state_id": "yabuki-sakura@ogata_madoka_undercover",
+      "label_zh": "卧底高中生“绪方圆”校服抱陶罐态",
+      "arc_scope": "龙族Ⅲ·上（北海道列车篇）",
+      "prompt_snippet_en": "disguised as 18-year-old shy schoolgirl Ogata Madoka with loose shoulder-length black hair and tiny cat hairpin, navy school skirt and white leg warmers concealing stealth layer underneath, hugging a handmade ceramic cat ash urn"
+    },
+    {
+      "state_id": "yabuki-sakura@tokyo_tower_farewell",
+      "label_zh": "东京塔250米避雷针浴血鞠躬殉道态",
+      "arc_scope": "龙族Ⅲ·下（终幕）",
+      "prompt_snippet_en": "loose storm-whipped black hair and drenched black trench coat stained crimson with Minamoto Chisei's royal blood, gripping an unbranded silver heavy revolver atop Tokyo Tower's 250m lightning-rod spire, bowing with a serene farewell smile"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "stoic_secretary",
+      "label_zh": "平光镜后零波动冷静秘书态",
+      "prompt_snippet_en": "poised stoic secretarial calm behind thin-rimmed glasses, lowered cool dark-blue-tinted eyes with zero wasted emotion"
+    },
+    {
+      "expression_id": "ogata_madoka_disguise",
+      "label_zh": "绪方圆微怯含泪高中少女态",
+      "prompt_snippet_en": "fragile, slightly timid teenage disguise with glistening tear-filled eyes forcing a gentle smile over her cat urn"
+    },
+    {
+      "expression_id": "tender_ember_blush",
+      "label_zh": "极乐馆披衣敷药耳根泛红羞怯",
+      "prompt_snippet_en": "rare subtle pale-cheek and ear blush betraying silent maidenly devotion beneath her composed ninja mask"
+    },
+    {
+      "expression_id": "farewell_bow_smile",
+      "label_zh": "东京塔暴风雨中含笑鞠躬道谢",
+      "prompt_snippet_en": "radiant, heartbreakingly peaceful farewell smile in pouring storm rain as she bows gratefully toward the distant sniper rooftop"
+    }
+  ],
+  "signature_sfx": [
+    "Cicada-wing whisper of dozens of <=30g silver butterfly blades riding 20m Yinryu wind currents",
+    "Steel grapple cable zipping across Tokyo Tower spire struts followed by empty revolver cylinder click",
+    "Torrential storm howling abruptly dropping to dead silence on her final whispered 'Arigato gozaimasu'"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "法拉利 599GTO / 599GTB / FF 跑车与西部守望左轮",
+      "safe_visual_substitute": "无跃马商标的定制绯红色意式 V12 双门旗舰跑车，及无厂商刻字的银色单动大口径左轮手枪"
+    }
+  ],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a tall, slender, pale Japanese female ninja assistant (Yabuki Sakura) wearing a sharp tailored black pantsuit over a sleek metallic-weave stealth undersuit, high black ponytail, thin-rimmed glasses, dozens of razor-sharp tiny silver throwing blades hovering magically in gentle wind currents around her fingertips, cold plum-blossom moonlight atmosphere, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese live-action neo-noir action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A tall, slender, snow-pale young Japanese actress in her early 20s (Yabuki Sakura, 172cm under 50kg lithe frame) with a sleek high black ponytail, thin-rimmed clear non-prescription glasses, faint cool-blue tint in calm dark eyes, and zero jewelry. Wearing a sharp tailored black pantsuit and open long black trench coat layered cleanly over a dark metallic-weave stealth ninja undersuit visible at the collarbone. Dozens of razor-thin, featherweight (under 30g) poisoned silver butterfly throwing blades hover realistically in swirling practical wind currents around her fingertips, catching cold plum-blossom moonlight and wet Tokyo alley neon reflections, authentic wool tailoring and fine metal-mesh texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "casual_portrait_prompt": "Prestige Japanese live-action suspense drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The same snow-pale Japanese actress disguised as an 18-year-old shy high-school girl (Ogata Madoka), loose shoulder-length black hair with a tiny cat hairpin, wearing a modest navy Japanese school uniform pleated skirt and white leg warmers over hidden dark stealth layer, delicately cradling a handmade matte ceramic cat-shaped ash urn in both hands on a misty rural Japanese train platform at dawn. Fragile, quiet expression with tear-bright eyes, subtle Iwai-style cool nostalgic film palette, authentic fabric and unglazed ceramic texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heartbreaking cinematic wide shot at the stormy 250-meter spire of Tokyo Tower at night: a wounded black-suited Japanese female assassin bleeding from her sleeve stands on the narrow steel antenna beam surrounded by leaping monsters, bowing gracefully with a serene farewell smile before falling backward into glowing neon Tokyo clouds below, IMAX tragic action cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens high atop the storm-lashed 250-meter steel spire and lightning-rod truss of Tokyo Tower at night. Wounded and soaked in torrential rain and crimson blood, black-suited Yabuki Sakura stands balanced on the narrow wet steel girder with her long black hair and trench coat whipping violently in the gale, an unbranded silver heavy revolver in one hand. Surrounded by lunging monstrous reptilian silhouettes, she bends forward in a graceful, dignified Japanese farewell bow toward a distant skyscraper rooftop, wearing a serene liberated smile as she whispers thank you before falling backward into the vast glowing neon Tokyo sea of clouds far below. Practical wind and torrential rain spray, cold steel storm lighting clashing with distant warm orange city bokeh, authentic stunt harness framing, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/yabuki-sakura/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "高马尾黑西装操控银刃悬浮立绘"
+        "description": "高马尾黑西装内衬金属丝内甲操控 ≤30g 银蝶飞刃定妆剧照"
+      },
+      {
+        "filename": "portrait-ogata-madoka.png",
+        "aspect_ratio": "2:3",
+        "description": "列车卧底“绪方圆”校服抱陶猫骨灰罐差分剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "黑西装忍者内甲与“绪方圆”校服三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "东京塔 250 米塔尖含笑鞠躬坠落分镜"
+        "description": "东京塔 250 米塔尖暴雨含笑鞠躬殉道宽银幕分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "yabuki-sakura",
+    "name": "矢吹樱",
+    "role_type": "main_supporting",
+    "voice_profile_zh": "清冷素净、吐字精准如机械表却在最后道别时刻温柔至极的 20 余岁日式御姐声线；卧底“绪方圆”时音调略抬半度带怯生生轻气声，东京塔临终暴雨中仅剩温柔清澈的唇语轻叹",
+    "emotion_modes": [
+      "stoic_secretary",
+      "ogata_madoka_disguise",
+      "tender_ember_blush",
+      "stormy_farewell_whisper"
+    ],
+    "tts_guidance_en": "Cool, poised young Japanese woman voice in her early 20s, crisp measured secretarial tone with delicate plum-blossom chill, capable of shifting seamlessly into a shy fragile teenage disguise or a serene, heartbreakingly gentle whispered farewell amid howling storm winds.",
+    "minimax_voice_anchor_en": "Early 20s cool poised Japanese female alto-soprano, crisp secretarial restraint flipping cleanly into timid teenage disguise and a heartbreakingly gentle breathy storm-wind farewell",
+    "audio_fx_filter": "clean_crisp_presence_or_intimate_storm_breath_eq",
+    "language_notes": "地道日语或克制平稳的中文配音；尾声台词 `ありがとうございます` 保持原声日语极轻柔气声念白。",
+    "sub_voices": []
   }
 }

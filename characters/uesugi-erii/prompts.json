@@ -6,6 +6,7 @@
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团（《龙族Ⅲ》绝对女主角）",
   "faction": "蛇岐八家（上杉家家主 / 编号胚胎 ξ）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "绯红",
     "纯白",
@@ -15,33 +16,173 @@
   "symbols": [
     "手写小本子",
     "红白巫女服 / 白塔夫绸裙",
-    "橡皮小黄鸭",
+    "无品牌橡皮小黄鸭",
     "樱红色长刀",
-    "东京天空树明信片"
+    "东京夜景明信片"
   ],
-  "visual_anchor": "暗红/淡褐长发 + 深红镜面瞳 + 红白巫女服或白塔夫绸裙 + 小黄鸭与手写本",
+  "visual_anchor": "暗红/淡褐长发 + 深红镜面瞳 + 红白巫女服或白塔夫绸裙 + 无品牌小黄鸭与手写本",
+  "short_anchor_en": "Uesugi Erii (real-life 19yo 168cm ethereal porcelain-skinned Japanese actress, sleek straight ankle-length dark crimson hair or layered light-brown bangs, deep ruby-red glasslike eyes, wearing traditional crimson-and-white Miko robes or white off-shoulder taffeta dress, holding a small handwritten notebook and an unbranded yellow rubber duck)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a breathtakingly delicate yet haunting 19-year-old Japanese maiden (Uesugi Erii) standing on an ancient wooden Shinto shrine veranda in rain, ankle-length dark crimson hair, deep ruby-red glasslike eyes with faint innocent sorrow, wearing ornate crimson-and-white traditional Miko priestess robes, holding a small handwritten notebook and a tiny yellow rubber duck while a cherry-red katana leans beside her, soft lantern light, semi-realistic anime cinematic painting style, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly delicate, porcelain-skinned 19-year-old 168cm Japanese lead actress portraying Uesugi Erii standing beneath a rain-slicked ancient wooden Shinto shrine veranda at night, sleek straight ankle-length dark crimson hair, deep ruby-red glasslike eyes with an innocent haunting stillness, wearing authentic ornate crimson-and-white silk Miko priestess robes (hakama and kosode), gently hugging a small open handwritten notebook and a tiny unbranded bright-yellow rubber duck while a cherry-red scabbard katana leans against the pillar beside her. Warm paper-lantern key light contrasting with cool midnight rain shadows, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "date_portrait_prompt": "Prestige Japanese youth-fantasy live-action drama still, cinematic medium portrait from knees up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens on a rain-glistened Tokyo twilight street. Same delicate 19-year-old porcelain-skinned Japanese actress portraying Uesugi Erii with newly styled layered light-brown shoulder-length hair and angled bangs, wearing a white ribbon headband and an off-shoulder high-waisted white taffeta dress with white leather ankle boots, beaming with shy genuine deer-like delight as she holds up a small handwritten notebook. Warm golden sunset rim light blending with soft bokeh city reflections, luminous natural skin, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heartbreaking poetic cinematic wide shot overlooking glowing neon Tokyo and the pink-lit Tokyo Skytree at twilight after rain: Uesugi Erii in a white off-shoulder taffeta dress and white ribbon headband smiles softly while holding up a small notebook toward Lu Mingfei, glowing pink clouds and distant cherry blossom petals drifting in warm sunset rim light, Makoto Shinkai meets dark urban fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action poetic youth-fantasy drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a wet open-air Tokyo observation deck at twilight just after rain. The delicate 19-year-old Japanese actress portraying Uesugi Erii, with layered light-brown angled bangs, white ribbon headband, and white off-shoulder taffeta dress, turns back softly smiling toward camera holding up her handwritten notebook and tiny unbranded yellow rubber duck. Behind her rises the iconic illuminated observation tower glowing in soft sakura-pink and amber against vast rain-washed purple-gold sunset clouds and shimmering city lights, faint cherry-blossom petals drifting in the wind. Nostalgic 35mm theatrical cinema look with warm halation and shallow focus, Hollywood practical production design, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/uesugi-erii/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "红白巫女服手写本与小黄鸭定妆立绘"
+        "description": "神社红白巫女服手写本与小黄鸭定妆剧照"
       },
       {
         "filename": "portrait-date.png",
         "aspect_ratio": "2:3",
-        "description": "淡褐短刘海+白色露肩塔夫绸裙东京约会装（可选）"
+        "description": "淡褐斜刘海+白色露肩塔夫绸裙东京约会装剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "巫女服演员全身三视图定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联情绪与红瞳/黄金瞳变化表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "东京天空树下“世界上最暖和的地方”电影分镜"
+        "description": "东京高塔暮色“世界上最暖和的地方”电影宽银幕分镜"
       }
     ]
+  },
+  "physical_profile": {
+    "age": "19岁（日本籍，胚胎 ξ）",
+    "height_cm": 168,
+    "height_with_shoes_cm": 173,
+    "build": "曼妙修长、纤细高挑的少女身形，瓷白肌肤，脖颈修长如天鹅且蝴蝶骨分明",
+    "hair": "初登场为未经修剪的及踝顺直罕见暗红色长发；后经银座沙龙修剪成层次感斜刘海并染成淡褐色（阳光下泛淡金微光）",
+    "eyes": "深沉如深玫瑰红色琉璃镜面的瞳孔；情绪激荡或破戒发动言灵·审判时燃作冰冷刺目的灼亮黄金瞳",
+    "distinctive_marks": "停用血清暴走后背部、双腿与腕部浮现可怖黑色静脉与脚踝细密白鳞；日常从不离身携带手写小本子与无品牌小黄鸭"
+  },
+  "negative_anchors": [
+    "overly exaggerated childlike chibi proportions",
+    "branded commercial logos on toys or clothes",
+    "aggressive villainous smirk in daily scenes",
+    "short spiky hair",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "uesugi-erii@miko_shrine_default",
+      "label_zh": "神社红白巫女服与樱红长刀态（主定妆）",
+      "arc_scope": "龙族Ⅲ上 / 龙族Ⅲ中",
+      "prompt_snippet_en": "wearing ornate crimson-and-white traditional silk Miko priestess robes with red ribbon hair tie and hidden skirt pockets holding an unbranded yellow rubber duck, cherry-red scabbard katana at side, hugging handwritten notebook"
+    },
+    {
+      "state_id": "uesugi-erii@ginza_white_taffeta",
+      "label_zh": "银座淡褐斜刘海白塔夫绸裙约会态",
+      "arc_scope": "龙族Ⅲ下",
+      "prompt_snippet_en": "layered light-brown shoulder-length hair with angled bangs and white ribbon headband, wearing an off-shoulder high-waisted white taffeta dress with rear waist bow and white sheepskin heeled ankle boots"
+    },
+    {
+      "state_id": "uesugi-erii@umetsuji_violet_conceal",
+      "label_zh": "梅津寺町深紫荷叶边高领黑丝遮掩态",
+      "arc_scope": "龙族Ⅲ下",
+      "prompt_snippet_en": "wearing a high-necked dark purple tiered ruffle knee-length dress trimmed with black lace, black sheer stockings, black lace gloves, and black heeled Roman sandals concealing dark veins and pale scales"
+    },
+    {
+      "state_id": "uesugi-erii@red_well_raincoat",
+      "label_zh": "离别毛衫透明雨衣与红井素白终局态",
+      "arc_scope": "龙族Ⅲ下尾声",
+      "prompt_snippet_en": "wearing a warm knit sweater and translucent rain poncho over her white taffeta dress, or draped in simple floor-length white silk resting silently in pale cocoon mist"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "blank_doll_mirror",
+      "label_zh": "无悲无喜琉璃人偶态",
+      "prompt_snippet_en": "emotionless blank porcelain-doll face, deep ruby glasslike eyes silently reflecting surrounding light without blinking"
+    },
+    {
+      "expression_id": "deer_like_delight",
+      "label_zh": "试衣镜与游玩小鹿欣喜态",
+      "prompt_snippet_en": "eyes sparkling like an innocent deer, soft shy radiant smile while holding up her handwritten notebook"
+    },
+    {
+      "expression_id": "monster_whisper_sorrow",
+      "label_zh": "浴室耳语小怪兽脆弱悲伤态",
+      "prompt_snippet_en": "head bowed slightly, luminous tear-rimmed ruby eyes filled with quiet vulnerable dread and tender trust"
+    },
+    {
+      "expression_id": "judgment_golden_oracle",
+      "label_zh": "破戒审判炽目女皇态",
+      "prompt_snippet_en": "crimson hair whipping in freezing wind, eyes igniting into merciless blazing molten-gold pupils as her lips part to speak Death"
+    }
+  ],
+  "signature_sfx": [
+    "pencil_scratch_on_handwritten_notebook",
+    "unbranded_rubber_duck_soft_squeak",
+    "judgment_frozen_sea_ice_crystal_shatter",
+    "wooden_clapper_tock_echo_triggering_panic"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "奥特曼与小怪兽塑胶玩具",
+      "safe_visual_substitute": "unbranded retro silver-and-red tokusatsu hero figurine and chunky vinyl monster toy"
+    },
+    {
+      "canon_item": "Hello Kitty 玩偶",
+      "safe_visual_substitute": "unbranded minimalist white plush kitten doll wearing a simple red bow"
+    },
+    {
+      "canon_item": "轻松熊（Rilakkuma）与小黄鸡",
+      "safe_visual_substitute": "unbranded cozy caramel-brown plush teddy bear and tiny round yellow plush chick"
+    },
+    {
+      "canon_item": "芭比娃娃与尤达大师",
+      "safe_visual_substitute": "unbranded vintage fashion doll and whimsical green pointy-eared sage plush toy"
+    },
+    {
+      "canon_item": "Keroro 军曹",
+      "safe_visual_substitute": "unbranded cute green wide-eyed frog plush wearing a plain yellow forage cap"
+    },
+    {
+      "canon_item": "东京迪士尼乐园与明信片",
+      "safe_visual_substitute": "unbranded illuminated fairytale castle theme park with carousel and twilight fireworks"
+    },
+    {
+      "canon_item": "《Fate/Zero》每周新番动画",
+      "safe_visual_substitute": "generic dark-fantasy sword-sorcery television show playing on laptop screen"
+    },
+    {
+      "canon_item": "兰博基尼 Aventador",
+      "safe_visual_substitute": "unbranded sleek matte-dark wedge-shaped open-top supercar"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙三上/中·神社巫女服（主定妆）：红白传统巫女礼服 + 红色发带 + 暗缝藏小黄鸭口袋 + 樱红长刀",
+    "龙三下·银座约会装：淡褐斜刘海披肩发 + 白色发带 + 白色露肩高腰塔夫绸裙 + 白色高跟羊皮短靴",
+    "龙三下·梅津寺町遮掩装：高领黑蕾丝边深紫荷叶边齐膝裙 + 黑丝袜 + 黑色高跟罗马鞋 + 黑纱手套",
+    "龙三下·尾声离别装：白塔夫绸裙外罩毛衫与透明雨衣；红井终局素白长裙"
+  ],
+  "voice_casting": {
+    "character_slug": "uesugi-erii",
+    "name": "上杉绘梨衣",
+    "role_type": "main",
+    "voice_profile_zh": "19岁极轻极软、晶莹脆弱的清澈少女声线（如风吹排箫）；全剧九成靠铅笔写字与极轻呼吸推进，耳语时气声近乎透明颤抖，唯有吐出“审判”龙文时化作冰冷空灵的神谕回响",
+    "emotion_modes": [
+      "silent_doll_breath",
+      "intimate_monster_whisper",
+      "judgment_oracle_cold",
+      "red_well_sobbing"
+    ],
+    "tts_guidance_en": "19-year-old ultra-soft, fragile, crystal-clear delicate Japanese-drama Chinese female voice; largely silent for most scenes relying on whispered breath and delicate pencil scratches, shifting to heartbreakingly tender breathy intimacy when whispering 'we are all little monsters', exploding into chilling, resonant, divine-oracle coldness during Word Spirit 'Judgment' ('Death'), and fading into faint trembling sobs calling 'Sakura' at death.",
+    "minimax_voice_anchor_en": "19-year-old ultra-delicate airy innocent Chinese female voice, shy halting softness when speaking aloud, zero theatrical loudness except icy reverberant authority during Judgment",
+    "audio_fx_filter": "close_mic_intimate_breath_with_divine_oracle_cold_reverb_on_judgment",
+    "language_notes": "Soft Mandarin Chinese with faint timid Japanese-style pauses; most dialogue delivered visually via handwritten notebook cards",
+    "sub_voices": []
   }
 }

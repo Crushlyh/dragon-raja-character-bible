@@ -2,10 +2,11 @@
   "id": "lu_mingze_devil",
   "slug": "lu-mingze-devil",
   "name": "路鸣泽（小魔鬼）",
-  "alias": "契约魔鬼",
+  "alias": "契约魔鬼 / 老板 / 零号",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
   "faction": "神秘阵营（“老板” / 前黑天鹅港“零号”）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "漆黑",
     "鎏金",
@@ -16,27 +17,142 @@
     "白丝绸领巾",
     "白方口皮鞋",
     "黑海白帆",
-    "血色残阳"
+    "血色残阳",
+    "北极罂粟"
   ],
-  "visual_anchor": "黑小西装 + 白丝绸领巾 + 白方口皮鞋 + 瓷白皮肤 + 熔金火焰瞳",
+  "visual_anchor": "13–14岁精致苍白华裔少年 + 纯黑小西装 + 白丝绸领巾 + 白方口皮鞋 + 淡金色瞳孔",
+  "short_anchor_en": "13-to-14-year-old pale delicate Chinese boy actor (158cm slender aristocratic frame, luminous porcelain skin, jet-black neatly parted hair, pale-gold irises), wearing an immaculate tailored jet-black miniature evening suit, crisp white silk cravat, white socks, and vintage white square-toe leather shoes.",
+  "physical_profile": {
+    "age": "外观约10–14岁（实拍选角锁定13–14岁精致少年演员，真身跨越千年岁月）",
+    "height_cm": 158,
+    "height_with_shoes_cm": 160,
+    "build": "纤瘦单薄却挺拔优雅、如贵族少年般轻盈",
+    "hair": "一丝不苟梳理贴服的漆黑短发",
+    "eyes": "清澈纯良的淡金色虹膜（动怒或威严时转为流淌熔融黄金的黄金瞳，偶现曼陀罗纹路）",
+    "distinctive_marks": "1991年黑天鹅港时期手腕布满针眼与勒痕；100%融合态背生骨白脊刺与漆黑龙翼、体表浮现青铜暗金细鳞"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁出现肥胖体型（绝非路明非现实中的胖堂弟路鸣泽）",
+    "日常契约造型不可遗漏白色丝绸领巾与白色方口小皮鞋",
+    "严禁演成低龄傻笑儿童或油腻成年反派，保持清冷贵族少年质感"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "lu-mingze-devil@contract_tuxedo",
+      "label_zh": "经典纯黑契约小礼服态",
+      "arc_scope": "龙族Ⅰ–Ⅳ",
+      "prompt_snippet_en": "wearing an immaculate tailored jet-black miniature evening suit, crisp white stand-collar shirt, crisp white silk cravat, white lace-trim pocket square, white socks and vintage white square-toe leather shoes"
+    },
+    {
+      "state_id": "lu-mingze-devil@black_umbrella_rain",
+      "label_zh": "北京雨夜无伞陪行 / 红井黑伞态",
+      "arc_scope": "龙族Ⅱ / Ⅲ·下 / Ⅳ",
+      "prompt_snippet_en": "wearing the rain-dampened jet-black miniature evening suit and white silk cravat, pale face streaked with cold rain droplets without an umbrella, or holding an oversized black umbrella overhead"
+    },
+    {
+      "state_id": "lu-mingze-devil@zero_prisoner_1991",
+      "label_zh": "1991黑天鹅港“零号”囚徒态",
+      "arc_scope": "龙族Ⅲ·上",
+      "prompt_snippet_en": "gaunt fragile boy in oversized coarse grey restraint garments and thin wire face mask, scarred wrists with needle marks inside a frostbitten Soviet Arctic lab"
+    },
+    {
+      "state_id": "lu-mingze-devil@ice_sea_winter",
+      "label_zh": "黑海白月冰钓冬装态",
+      "arc_scope": "龙族Ⅲ·上",
+      "prompt_snippet_en": "wearing a heavy tailored charcoal wool winter overcoat, suede boots and fur-lined ear-flap cap over frozen black ice holding a brass hand warmer"
+    },
+    {
+      "state_id": "lu-mingze-devil@fusion_winged_sovereign",
+      "label_zh": "100%融合骨白黑翼高空战态",
+      "arc_scope": "龙族Ⅲ·下 / 龙族Ⅳ",
+      "prompt_snippet_en": "bone-white dorsal spines and colossal tattered jet-black dragon wings erupting from torn black formalwear, subtle dark-gold scale patterns across cheekbones and blazing pale-gold irises"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "mischievous_bargain",
+      "label_zh": "纯良戏谑奸商微笑",
+      "prompt_snippet_en": "boyish innocent head tilt with a velvet mischievous smirk and pale-gold eyes glinting playfully"
+    },
+    {
+      "expression_id": "tears_at_sunset",
+      "label_zh": "血色夕阳无声落泪",
+      "prompt_snippet_en": "expressionless porcelain face backlit by crimson sunset as two quiet shimmering tears trace down pale cheeks"
+    },
+    {
+      "expression_id": "golden_tyrant",
+      "label_zh": "太古君王暴怒敕令",
+      "prompt_snippet_en": "chin raised with chilling ancient sovereign wrath, molten pale-gold irises blazing with overwhelming majesty"
+    },
+    {
+      "expression_id": "fading_farewell",
+      "label_zh": "挡枪消散温柔诀别",
+      "prompt_snippet_en": "exhausted tender half-smile streaked with blood on white silk cravat, soft vulnerable eyes bidding quiet farewell"
+    }
+  ],
+  "signature_sfx": [
+    "Crisp footsteps of white square-toe leather shoes on wet gothic stone or subway platform",
+    "Lonely ocean swell lapping softly against wooden white-sailed boat hull in pitch darkness",
+    "Deep bronze cathedral resonance and sub-bass shockwave during 100% fusion awakening"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "30年麦卡伦威士忌 / 星际争霸作弊码 / 迈巴赫 / 漫画招式具现",
+      "safe_visual_substitute": "无商标复古木塞单麦威士忌玻璃瓶、通用极简复古命令行字符视觉、无立标黑色定制加长礼宾轿车、几何金色炼金多层折射光盾"
+    }
+  ],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character design of an ethereal, breathtakingly handsome 10-year-old East Asian boy with porcelain skin and an ancient sorrowful yet mischievous smile. Wearing an aristocratic tailored jet-black miniature evening suit, white silk cravat, pristine white socks and vintage white square-toe leather shoes. Eyes glowing like pools of liquid molten gold. Sitting gracefully on an ivy-covered gothic stone ledge, golden sunset light casting a long shadow, eerie surreal dark fairy-tale aesthetic, ultra-detailed painting --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A 13-to-14-year-old pale delicate Chinese boy actor with luminous porcelain skin, neatly combed jet-black hair, pale-gold irises catching warm light, and an enigmatic expression blending boyish innocence with ancient sorrowful mischief. Wearing an immaculate tailored jet-black miniature evening suit, crisp white stand-collar shirt, crisp white silk cravat, white handkerchief in the breast pocket, pristine white socks and vintage white square-toe leather shoes. Sitting gracefully on an ivy-covered gothic stone ledge bathed in warm late-afternoon golden sunlight casting soft long shadows, realistic wool tailoring and silk sheen, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Surreal cinematic wide shot at the summit of a needle-like gothic clocktower against an impossibly colossal blood-red setting sun. A small aristocratic boy in a black suit and white silk cravat stands on the edge, backlit by blazing crimson light, gently waving goodbye with an expressionless beautiful face while two faint tears trace his cheeks. Below him is an endless abyss of jagged dark spires and swirling clouds. Dreamlike scale, haunting beauty, Guillermo del Toro meets Makoto Shinkai dark fantasy cinematography --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens. Surreal wide shot at the summit of a towering gothic stone clocktower backlit by an impossibly large blood-red setting sun hanging low on the horizon. The 13-to-14-year-old pale Chinese boy actor in his tailored jet-black miniature suit and white silk cravat stands poised on the weathered stone ledge, dark coat hem fluttering in high-altitude wind, waving goodbye calmly while two faint glistening tear tracks catch the crimson rim light on his cheeks. Far below stretches an endless abyss of jagged gothic rooftops and drifting storm mist. Anamorphic crimson lens flare, tactile weathered stone and wet windblown hair, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy sci-fi blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in the pitch-black upper stratosphere 30,000 meters above the curved horizon and glowing city grid of night Tokyo far below. The pale Chinese teenage boy in a 100-percent dragon fusion state—bone-white dorsal spines and translucent tattered jet-black dragon wings erupting from torn black formalwear, subtle dark-gold scale patterns across cheeks and pale-gold eyes blazing—locks in high-speed midair combat against a colossal pale-gold winged serpent dragon rendered with hyper-realistic practical-scale textures. Six blinding white-hot orbital kinetic tungsten rods streak downward from space like incandescent judgment spears lighting up ice clouds. High-altitude atmospheric scattering, IMAX practical explosion embers, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/lu-mingze-devil/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "纯黑礼服+白方口皮鞋哥特石台立绘"
+        "description": "纯黑小礼服+白丝绸领巾+白方口皮鞋哥特石台定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "角色全身三视图定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "血色残阳与尖塔含泪挥别梦境分镜"
+        "description": "血色残阳与尖塔含泪挥别梦境宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "三万米平流层骨白与黑翼融合斩白王跨卷分镜"
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Apocalyptic cinematic wide shot in the near-space black stratosphere 30,000 meters above glowing night Tokyo and the sea. A regal boy covered in radiant bronze-and-gold dragon scales with tattered glowing wings locks in midair combat against a monstrous pale-gold winged White King dragon, while six blinding orbital kinetic tungsten rods (Sky Punishment) streak downward from space like judgment spears, epic tragic sci-fi fantasy, 8k --ar 21:9 --v 6.1"
+  "voice_casting": {
+    "character_slug": "lu-mingze-devil",
+    "name": "路鸣泽（小魔鬼）",
+    "role_type": "main",
+    "voice_profile_zh": "10–14岁清亮纯良却隐含千年沧桑的贵族少年音，自带古典舞台剧的华丽咏叹调质感，吐字优雅从容；绝不演成吵闹熊孩子",
+    "emotion_modes": [
+      "playful_seductive",
+      "melancholic_ancient",
+      "tyrannical_dragon",
+      "soft_vulnerable"
+    ],
+    "tts_guidance_en": "10-to-14-year-old aristocratic East Asian boy voice, crystal clear yet carrying ancient theatrical melancholy, soft velvety cadence when delivering cruel bargains, shifting into chilling majestic resonance during fusion commands, and dropping to an exhausted tender whisper at farewell.",
+    "minimax_voice_anchor_en": "Refined young East Asian boy soprano-tenor, poised stage-actor clarity with soft velvety cadence, effortless switch between teasing innocence and ancient icy sovereign gravity.",
+    "audio_fx_filter": "ethereal_dream_reverb",
+    "language_notes": "标准京腔/普通话夹带极优雅的戏剧咏叹顿挫，极少数英文契约词（Something for nothing / Noglues）发音地道从容。",
+    "sub_voices": []
+  }
 }

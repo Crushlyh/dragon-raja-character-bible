@@ -6,34 +6,138 @@
   "tier": 3,
   "tier_label": "三梯队 · 校董会与加图索家族",
   "faction": "加图索家族（家族秘书兼王牌执行者）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "冰蓝",
     "暗金",
-    "银白"
+    "哑黑"
   ],
   "symbols": [
-    "遮眼长刘海",
+    "遮眼淡金长刘海",
     "左冰蓝右暗金异色瞳",
     "黑色猎刀“奥古斯都”",
     "燧发枪与贤者之石弹"
   ],
-  "visual_anchor": "柔和清秀银灰/浅发青年 + 拨开长刘海的冰蓝/暗金异色瞳 + 黑猎刀“奥古斯都”",
+  "visual_anchor": "178cm 柔和清秀淡金长刘海青年 + 拨开刘海露左冰蓝右暗金异色瞳 + 高定黑西装/白衬衣战术刀鞘 + 黑猎刀“奥古斯都”",
+  "short_anchor_en": "Pacy Gattuso (real-life slender 20-something 178cm refined Italian male actor, soft gentle features, silky long pale-blond bangs partially covering his heterochromatic eyes—left eye ice-blue, right eye molten dark-gold—wearing a slim bespoke dark Italian suit or white dress shirt with black tactical blade harness, wielding matte-black hunting blade Augustus)",
+  "physical_profile": {
+    "age": "20余岁（血脉早衰、命不久长的年轻贵族死士）",
+    "height_cm": 178,
+    "height_with_shoes_cm": 180,
+    "build": "修长清瘦单薄、礼仪无可挑剔的贵族青年体型",
+    "hair": "丝绸般垂落遮眼的淡金色偏长刘海（绝非黑发或银白发）",
+    "eyes": "左眼冰蓝、右眼熔融暗金的妖异“恶鬼”异色双瞳",
+    "distinctive_marks": "双生黑色炼金猎刀“奥古斯都”、老式黄铜燧发手枪与贤者之石弹头、黑框/细框平光眼镜（深夜入侵诺玛时）"
+  },
+  "negative_anchors": [
+    "black hair or pure silver-white hair instead of silky pale-blond long bangs",
+    "matching eye colors or reversed heterochromia (must be left ice-blue, right dark-gold)",
+    "sleazy treacherous sycophant or wild maniac expression",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a gentle, refined young Italian aristocratic secretary (Pacy Gattuso) in a sharp black formal suit, brushing aside long bangs to reveal striking heterochromatic eyes—one ice-blue, one glowing molten dark-gold—holding a matte-black twin hunting knife Augustus and an antique flintlock pistol loaded with glowing Philosopher's Stone ammunition, dark Baroque luxury gothic painting style, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international dark-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A slender, refined 20-something 178cm Italian aristocratic male actor portraying Pacy Gattuso, with delicate catlike gentle facial features, pale complexion tinged with faint weary fragility, and silky long pale-blond bangs cascading over his forehead. His fingers gracefully brush aside the blond bangs to reveal striking heterochromatic eyes—left eye luminous ice-blue, right eye glowing molten dark-gold. Wearing a razor-sharp slim bespoke black Italian suit over a crisp white dress shirt, holding the matte-black twin alchemical hunting blade Augustus in one hand and an antique brass-trimmed flintlock pistol in the other. Inside a shadowed baroque marble corridor lit by cool steel-blue skylight and warm amber wall sconces, authentic tailored wool and blued-steel textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic wide action still inside a dark marble hall under storming razor monsters: Pacy Gattuso stands calmly back-to-back with golden-haired Caesar, expanding a shimmering spherical invisible barrier (Dust-Free Land) while firing an antique flintlock pistol whose glowing Philosopher's Stone bullet tears a blinding blue-gold streak through darkness, dark urban fantasy cinema, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a collapsing Beijing marble wedding banquet hall at night amidst flying stone debris and shadowy winged monsters. A slender 20-something pale-blond Italian male actor portraying Pacy Gattuso—jacket discarded, wearing a crisp white dress shirt strapped tightly with matte-black leather tactical shoulder holsters and scabbards, bangs parted to expose his left ice-blue and right dark-gold eyes—stands calmly back-to-back with golden-haired Caesar Gattuso. Expanding around them is a shimmering spherical atmospheric lensing barrier (Dustless Field) fused with razor-sharp high-pressure silver wind shockwaves (Vampire Sickle Sequence 71) slicing marble columns, while their twin matte-black blades Augustus and Dictator clash to erupt a crackling deep-violet high-voltage electric arc dome. Hollywood practical stunt debris, atmospheric refraction, and electrical VFX lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "pacy-gattuso@secretary_suit_default",
+      "label_zh": "高定黑西装王牌秘书态（主定妆）",
+      "arc_scope": "龙族Ⅱ–Ⅳ",
+      "prompt_snippet_en": "slender 20-something 178cm refined Italian steward with silky pale-blond long bangs parted to reveal left ice-blue and right dark-gold eyes, wearing a sharp bespoke black suit and crisp white shirt, gripping black blade Augustus"
+    },
+    {
+      "state_id": "pacy-gattuso@well_infiltration_grey",
+      "label_zh": "湮没之井浅灰礼服潜行态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "wearing a tailored light-grey formal suit with white dress shirt, silver-grey ascot, and mud-splattered polished leather shoes while holding an antique flintlock pistol"
+    },
+    {
+      "state_id": "pacy-gattuso@wedding_hall_harness",
+      "label_zh": "北京婚庆大厦白衬衣黑刀鞘战术态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "suit jacket discarded, wearing a crisp white dress shirt tightly strapped with a matte-black leather chest harness and rib scabbard for hunting blade Augustus"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "polite_bangs_curtain",
+      "label_zh": "温顺鞠躬淡金刘海遮眸",
+      "prompt_snippet_en": "gentle catlike downcast expression with silky pale-blond bangs veiling his eyes in impeccably polite deference"
+    },
+    {
+      "expression_id": "heterochromia_reveal",
+      "label_zh": "撩发显露异色恶鬼双瞳",
+      "prompt_snippet_en": "delicate fingers brushing aside blond bangs to expose haunting heterochromatic eyes—left ice-blue, right molten dark-gold"
+    },
+    {
+      "expression_id": "stoic_assassin_calm",
+      "label_zh": "死战临敌静水无波态",
+      "prompt_snippet_en": "unruffled lethal stillness amidst swirling debris, calm clear gaze locked onto incoming threats"
+    },
+    {
+      "expression_id": "quiet_devotion_whisper",
+      "label_zh": "目送主君低语破碎温柔",
+      "prompt_snippet_en": "soft wistful sorrow and aching loyalty whispering an unheard vow as he watches his young master walk away"
+    }
+  ],
+  "signature_sfx": [
+    "augustus_black_blade_unsheath_chime",
+    "antique_flintlock_cock_and_philosopher_stone_shot",
+    "dustless_field_spherical_vacuum_hum",
+    "twin_blade_violet_arc_domain_crackle"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "意大利定制正装与佛罗伦萨衬衫皮鞋",
+      "safe_visual_substitute": "unbranded bespoke Italian tailored dark suit, crisp Florentine white shirt, and mud-splattered handmade black leather dress shoes"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙二至四·秘书黑正装（主定妆）：修身黑色高定正装 + 洁白衬衣 + 淡金色长刘海 + 黑色猎刀“奥古斯都”（夜袭诺玛时戴平光眼镜）",
+    "龙二·湮没之井潜行礼服：浅灰正装 + 佛罗伦萨白衬衣 + 银灰领巾 + 沾泥皮鞋 + 燧发枪",
+    "龙二·北京婚庆大厦战斗服：脱去外衣的白衬衣 + 紧勒黑色战术背带与刀鞘"
+  ],
+  "voice_casting": {
+    "character_slug": "pacy-gattuso",
+    "name": "帕西·加图索",
+    "role_type": "supporting",
+    "voice_profile_zh": "温润谦恭、咬字清雅柔和、略带宿命倦怠感与隐约病弱气息的青年男声；战时锐利果断，无人听见私语时温柔碎裂",
+    "emotion_modes": [
+      "polite_butler_calm",
+      "icy_infiltration_steel",
+      "battlefield_protector",
+      "fatalistic_devotion_whisper"
+    ],
+    "tts_guidance_en": "Gentle, impeccably polite young Italian aristocratic male voice, soft refined butler cadence tinged with faint weary fragility and fatalistic calm, sharpening cleanly during high-stakes combat and softening into an intimate, heart-aching whisper in private devotion.",
+    "minimax_voice_anchor_en": "Gentle 23yo Italian aristocratic tenor-baritone, soft impeccable butler politeness with fragile weariness, shifting to crisp combat brevity and aching private whispers",
+    "audio_fx_filter": "clean_close_presence with close_mic_intimate_whisper for his unspoken vow",
+    "language_notes": "Polite honorific Mandarin Chinese or refined European-accented English",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/pacy-gattuso/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "拨刘海露异色瞳手持奥古斯都立绘"
+        "description": "拨淡金刘海露左冰蓝右暗金异色瞳手持奥古斯都定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与高定黑西装服化道参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "无尘之地护住恺撒开火分镜"
+        "description": "北京婚庆大厦无尘之地融合吸血镰与双刀紫电领域宽银幕分镜"
       }
     ]
   }

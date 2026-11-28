@@ -2,10 +2,11 @@
   "id": "zero",
   "slug": "zero",
   "name": "零",
-  "alias": "Zero",
+  "alias": "Zero / 雷娜塔·叶夫根尼·契切林",
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "卡塞尔学院（A级 / 神秘老板同盟“盾”）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "霜白",
     "冰青",
@@ -18,25 +19,159 @@
     "布袋小熊“佐罗”与北极罂粟",
     "心神原型机"
   ],
-  "visual_anchor": "近白淡金发髻 + 霜白肤色 + 儿童号墨绿校服 + Vertu 手机",
+  "visual_anchor": "近白淡金发髻 + 霜白肤色 + 儿童号墨绿校服 + 去品牌黑金奢华手机",
+  "short_anchor_en": "Zero / Renata (real-life petite 150cm Russian-descent actress looking 14yo, pale ice-white platinum hair braided into a tight classical bun or waist-length in combat, translucent porcelain skin, emotionless icy pale eyes igniting molten crimson-gold Mirrored Pupils when analyzing, wearing a bespoke child-size dark emerald Cassell wool blazer and pleated skirt with knee-high white socks)",
+  "physical_profile": {
+    "age": "登记18岁（外观如14岁）",
+    "height_cm": 150,
+    "height_with_shoes_cm": 153,
+    "build": "极度娇小纤细如瓷娃娃，骨骼轻巧修长",
+    "hair": "淡得近乎纯白的冰白金色长发（垂散及腰膝，日常编成细辫盘成紧致古典发髻）",
+    "eyes": "绝对沉静冰冷的浅冰蓝/霜灰瞳孔；发动言灵·镜瞳时燃起赤金色机械解析流光",
+    "distinctive_marks": "1991年苏-27扫射后留下的极浅鼻梁旧痕（龙血蜕皮后几乎不可见），红井守卫战左膝碎骨染血白袜"
+  },
+  "negative_anchors": [
+    "NO tall mature adult supermodel frame or warm tanned skin",
+    "NO oversized adult-cut school uniform blazer",
+    "NO cheerful exaggerated smile or melodramatic blush in daily scenes",
+    "NO mixing with Book I masked assassin Sequence 89 Junyan fire magic",
+    "NO anime, illustration, digital painting, concept art, 3D CGI render, Makoto Shinkai style"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "zero@cassell_uniform",
+      "label_zh": "卡塞尔儿童尺码墨绿校服",
+      "arc_scope": "龙族Ⅰ–Ⅲ 学院日常 / 红井守卫战",
+      "prompt_snippet_en": "wearing a bespoke miniature child-size dark emerald green Cassell academy wool blazer with silver piping, white shirt, pleated skirt, knee-high white socks, black flat leather shoes, holding an unbranded black titanium-and-leather luxury smartphone"
+    },
+    {
+      "state_id": "zero@amber_hall_gown",
+      "label_zh": "安珀馆首席舞会礼服与银色高跟鞋",
+      "arc_scope": "龙族Ⅰ 第六幕舞会",
+      "prompt_snippet_en": "wearing a fitted ivory-silver evening concertmaster gown, crystal-studded silver stiletto heels, and a deep crimson wool trench coat draped over her shoulders"
+    },
+    {
+      "state_id": "zero@three_gorges_diving",
+      "label_zh": "紧身黑色战术潜水服（战损态）",
+      "arc_scope": "龙族Ⅰ 摩尼亚赫号三峡夜战",
+      "prompt_snippet_en": "wearing a form-fitting matte-black neoprene tactical diving suit with torn abdomen stained dark crimson by a glass shard wound, black tactical gloves gripping a steel rescue cable"
+    },
+    {
+      "state_id": "zero@shinshin_pilot",
+      "label_zh": "一万五千米“心神”战机驾驶与护熊态",
+      "arc_scope": "龙族Ⅲ·下 终章空战",
+      "prompt_snippet_en": "waist-length flying ice-white platinum hair, parachute harness straps over dark jacket and skirt, blazing crimson-gold Mirrored Pupils reflecting jet mechanical schematics, clutching stitched cloth teddy bear Zorro and Arctic poppy tin box"
+    },
+    {
+      "state_id": "zero@black_swan_renata_1991",
+      "label_zh": "1991黑天鹅港“38号雷娜塔”逃亡大衣",
+      "arc_scope": "龙族Ⅲ·上 冰海王座前史",
+      "prompt_snippet_en": "wearing a worn camel wool coat with shearling collar and muted plaid scarf over a lace-trimmed white blouse, faint nasal bridge scar, clutching stitched cloth teddy bear Zorro and yellow Arctic poppy tin box in falling snow"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "zero_deadpan_doll",
+      "label_zh": "日常绝对零度木偶脸",
+      "prompt_snippet_en": "completely motionless porcelain face, relaxed neutral lips, freezing calm icy eyes staring straight ahead without a flicker of emotion"
+    },
+    {
+      "expression_id": "zero_mirror_pupils_analysis",
+      "label_zh": "言灵·镜瞳机械解析态",
+      "prompt_snippet_en": "close-up macro intensity with irises igniting in molten crimson-gold light reflecting delicate translucent mechanical schematic wireframes"
+    },
+    {
+      "expression_id": "zero_silent_sign_language",
+      "label_zh": "腹伤流血沉静手语态",
+      "prompt_snippet_en": "stoic quiet endurance despite severe bleeding pain, composed eyes holding steady eye contact while one bloodied hand forms graceful sign language"
+    },
+    {
+      "expression_id": "zero_tipsy_peach_flush",
+      "label_zh": "罕见微醺桃红颊态",
+      "prompt_snippet_en": "rare soft warm peach-pink blush blooming across her frost-pale cheeks after alcohol, slightly softened gaze while keeping quiet poise"
+    },
+    {
+      "expression_id": "zero_moscow_weeping",
+      "label_zh": "1991莫斯科风雪落泪态",
+      "prompt_snippet_en": "silent heartbreaking tears sliding down frozen pale cheeks in snowy twilight, trembling pale lips whispering in fragile betrayal grief"
+    }
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept art of a petite, ethereal 18-year-old Russian girl looking like a porcelain Tsarina princess. Almost pure white-blonde hair braided and pinned into a neat bun, exposing a slender pale neck, translucent frost-white skin, completely emotionless icy pale eyes. Wearing a bespoke miniature-sized dark emerald green gothic academy uniform blazer and skirt. Holding a sleek luxury Vertu phone effortlessly. Standing completely still against a softly blurred gothic classroom background, cold silver-blue ambient lighting, semi-realistic anime cinematic painting style, crisp delicate textures --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese/international youth-fantasy live-action drama still, cinematic medium portrait from waist/mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A petite 150cm Russian-descent actress looking 14 years old with delicate porcelain Tsarina bone structure, translucent frost-pale skin, and almost pure ice-white platinum hair tightly braided into a neat classical bun exposing her slender pale neck, completely emotionless icy pale eyes. She wears a bespoke child-size tailored dark emerald green Cassell academy wool blazer with subtle silver piping, crisp white collar, and pleated skirt, effortlessly holding an unbranded black titanium-and-leather luxury bar phone. Softly blurred European gothic stone corridor behind her, cold silver-blue directional daylight, authentic wool fabric weave, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic wide movie still on the tilting, fire-lit deck of a sinking ship at night. A tiny pale white-blonde girl in a torn black tactical diving suit sits against a scorched metal bulkhead, dark blood staining her abdomen from a glass shard wound, yet her face remains freezing calm. One hand grips a taut black rescue cable with desperate stubbornness, while her other hand gracefully forms sign language toward a wounded blonde young man sitting beside her. Sparks, orange flames, and cold rain swirling around them, quiet heartbreaking beauty, IMAX dark fantasy film --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a tilting, fire-lit steel ship deck in pouring night rain. The petite pale ice-white-blonde Russian actress in a form-fitting torn black neoprene tactical diving suit leans against a scorched bulkhead, dark red blood soaking her abdomen from a real glass shard wound while her expression remains freezing calm. One gloved hand grips a taut wet black steel rescue cable with quiet stubbornness, while her other blood-stained hand gracefully forms sign language toward a wounded blonde aristocratic young man bleeding from his ear beside her. Real flames, practical amber sparks, cold rain droplets on the lens, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens 15,000 meters above burning sunset clouds. Inside the shattered canopy cockpit of an unbranded matte-black experimental twin-tail stealth prototype fighter jet spinning out of control, the petite pale Russian actress with waist-length flying platinum-white hair and glowing crimson-gold Mirrored Pupils reflecting faint jet schematics clutches a stitched cloth teddy bear and a tin box of Arctic poppy. Beside her, a slender young East Asian boy wrapped in luminous white-gold fiery winglight crashes through the fractured cockpit glass to fiercely pull her into his embrace and fasten her parachute harness. Intense high-altitude wind blast, practical pyrotechnic glow and golden sunset cloudscape, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "signature_sfx": [
+    "crisp_snow_footsteps_and_railway_wind",
+    "digital_stopwatch_35min_countdown_beeps",
+    "umbrella_hilt_stiletto_blade_click",
+    "solo_violin_high_harmonic_bowing",
+    "fighter_cockpit_depressurization_wind_roar"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "Vertu 手机",
+      "safe_visual_substitute": "unbranded bespoke black titanium-and-leather luxury bar smartphone"
+    },
+    {
+      "canon_item": "日本“心神”（ATD-X）隐身原型战机",
+      "safe_visual_substitute": "unbranded matte-black experimental twin-tail stealth prototype fighter jet"
+    },
+    {
+      "canon_item": "德什卡 1938 式重机枪",
+      "safe_visual_substitute": "unmarked vintage Soviet-style 12.7mm wheeled heavy machine gun"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "zero",
+    "name": "零（雷娜塔）",
+    "role_type": "supporting_core",
+    "voice_profile_zh": "14岁娇小外表下的极度清冷俄罗斯少女音，声质如透明冰晶敲击，平直无波、吐字清晰克制，毫无撒娇与情绪起伏；仅黑天鹅港闪回流露极轻微弱气声",
+    "emotion_modes": [
+      "deadpan_crystal",
+      "combat_steady_breathing",
+      "black_swan_fragile_whisper"
+    ],
+    "tts_guidance_en": "Petite 14-year-old-sounding Russian girl voice, crystal-clear, emotionless absolute-zero deadpan cadence with crisp articulation; shifts subtly into whispery fragile vulnerability only in childhood Black Swan Port flashbacks.",
+    "minimax_voice_anchor_en": "Cool crystalline teenage female voice, flat zero-inflection deadpan delivery, crisp clean consonants, calm steady breath even under intense pain",
+    "audio_fx_filter": "clean_dry_studio_daily; subtle_cockpit_comms_highpass_during_shinshin_arc",
+    "language_notes": "Mandarin primary with authentic Russian accent edge for Black Swan 1991 names/rhymes and precise Japanese student-ID pronunciation",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/zero/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "儿童号卡塞尔墨绿校服冰山定妆立绘"
+        "description": "儿童号卡塞尔墨绿校服实拍定妆剧照"
+      },
+      {
+        "filename": "portrait-renata-1991.png",
+        "aspect_ratio": "2:3",
+        "description": "1991黑天鹅港“38号雷娜塔”大衣小熊剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人演员三视图与四态核心微表情连戏参考表"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心微表情高清特写对照参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "燃烧甲板死攥缆绳流血比手语分镜"
+        "description": "摩尼亚赫号燃烧甲板死攥缆绳流血比手语电影分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "一万五千米“心神”隐身原型战机碎舱拥抱电影分镜"
       }
     ]
-  },
-  "cross_book_storyboard_prompt": "Breathtaking tragic-poetic wide shot 15,000 meters high above burning twilight clouds: inside the shattered cockpit of an experimental stealth fighter jet spinning out of control, a petite pale Russian girl with waist-length white-blonde hair and glowing golden-red Mirror Pupils clutches a worn cloth teddy bear, as an aristocratic young boy with glowing dragon wings crashes through the canopy to wrap her fiercely in his arms before deploying her parachute, Makoto Shinkai meets dark fantasy cinema, 8k --ar 21:9 --v 6.1"
+  }
 }

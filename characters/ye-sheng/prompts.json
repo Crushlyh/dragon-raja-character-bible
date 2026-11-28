@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "卡塞尔学院执行部（已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "幽蓝",
     "青铜绿",
@@ -18,23 +19,128 @@
     "最后一瓶氧气"
   ],
   "visual_anchor": "英挺中国青年 + 高科技深色战术潜水服 + 淡金瞳 + 幽蓝生物电流蛇影",
-  "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Dual character cinematic illustration 50 meters underwater in deep eerie teal river water. A lean, handsome Chinese male agent with sharp eyebrows in a high-tech dark tactical diving suit extends his hand into the abyss, pale face glowing faintly with pale-gold dragon eyes as faint electric-blue bio-current serpents ripple outward into the water. Directly behind him, a gentle, determined Japanese female agent in a matching diving suit anchors her metallic fin-claws into riverbed rock, wrapping her arms tightly around his waist from behind to steady him like a guardian. Beams of xenon dive lights cutting through silt, poignant intimate sci-fi thriller mood --ar 16:9 --v 6.1",
+  "short_anchor_en": "24-year-old athletic Chinese male actor Ye Sheng (180cm, sharp flying eyebrows, roguish reassuring half-smile, no glasses), wearing a sleek dark high-tech tactical diving wetsuit with clear visor helmet and glowing pale-gold pupils.",
+  "physical_profile": {
+    "age": "24岁（牺牲于2009年10月）",
+    "height_cm": 180,
+    "height_with_shoes_cm": 182,
+    "build": "宽肩长臂的游泳与帆船队健将体格，脱衣显精悍小麦色肌肉，水下极强闭气耐压能力",
+    "hair": "利落微湿的深黑短发，额前自然碎发",
+    "eyes": "黑眉飞扬下的俊朗深眸；释放言灵·蛇时浮现微弱淡金色龙瞳微光",
+    "distinctive_marks": "嘴角微撇带一点让人安心的坏笑；胸部佩戴编号 08203118 执行部金属铭牌"
+  },
+  "negative_anchors": [
+    "no glasses or spectacles in any scene",
+    "no bulky vintage brass diving bell helmet",
+    "no overly rugged or aged facial wrinkles",
+    "no neon laser beams for Yanling Serpent bio-current",
+    "not anime, not illustration, not digital painting, not 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "ye-sheng@kassel-interviewer",
+      "label_zh": "卡塞尔学院中国区面试官正装",
+      "arc_scope": "龙族Ⅰ前期（中国面试）",
+      "prompt_snippet_en": "wearing a sharp tailored Kassel dark emerald-green wool blazer with silver lapel piping, crisp white dress shirt, deep rose-red silk cravat tie, and brass ID pin 08203118, relaxed sunny roguish half-smile, no glasses"
+    },
+    {
+      "state_id": "ye-sheng@tactical-diver",
+      "label_zh": "夔门深潜战术专员装",
+      "arc_scope": "龙族Ⅰ中后期（三峡水下作业）",
+      "prompt_snippet_en": "wearing a sleek matte-black high-tech tactical diving wetsuit, clear streamlined pressurized dive helmet with warm interior cheek light, dual oxygen tanks on back, metallic fin-claws, and compact black underwater dart pistol holstered at thigh"
+    },
+    {
+      "state_id": "ye-sheng@serpent-channeling",
+      "label_zh": "言灵·蛇释放与低体温虚弱态",
+      "arc_scope": "龙族Ⅰ三峡水下探测",
+      "prompt_snippet_en": "in dark tactical diving wetsuit underwater, face drained to cold ash-pale pallor inside the helmet visor, faint pale-gold luminescence in pupils, trembling lips releasing tiny air bubbles, delicate electric-blue bio-current filaments branching from fingertips into murky teal water"
+    },
+    {
+      "state_id": "ye-sheng@seven-sins-sacrifice",
+      "label_zh": "青铜门前负匣牺牲态",
+      "arc_scope": "龙族Ⅰ三峡终局",
+      "prompt_snippet_en": "wearing depleted dark tactical diving suit outside an ancient submerged bronze gate, oxygen tank absent and replaced by a heavy corroded iron Seven Deadly Sins sword-box strapped tightly across his back, motionless silhouette in dark swirling river silt"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "roguish_half_smirk",
+      "label_zh": "阳光坏笑（嘴角略欠却令人安心）",
+      "prompt_snippet_en": "sharp black eyebrows arched lightly, corners of lips tilted into a confident roguish half-smirk showing white teeth, warm playful glint in dark eyes"
+    },
+    {
+      "expression_id": "interview_courtesy",
+      "label_zh": "职业考官礼貌无奈笑",
+      "prompt_snippet_en": "courteous upright posture, gentle restrained professional smile with subtle wry amusement in the eyes"
+    },
+    {
+      "expression_id": "serpent_ash_exhaustion",
+      "label_zh": "蛇灵失温死灰态",
+      "prompt_snippet_en": "skin turned cold deathly ash-pale inside wet helmet glass, faint pale-gold dragon pupils glowing weakly, jaws clenched fighting extreme hypothermia"
+    },
+    {
+      "expression_id": "commanding_urgent",
+      "label_zh": "组长临危决断态",
+      "prompt_snippet_en": "furrowed fierce eyebrows, iron-hard focus in eyes behind wet visor, shouting terse extraction command into radio mic"
+    },
+    {
+      "expression_id": "tender_farewell_grin",
+      "label_zh": "青铜密室诀别哄骗笑",
+      "prompt_snippet_en": "tear-bright eyes concealing mortal resolve while forcing his signature reassuring roguish smirk, silently mouthing 'I love you too' through cold water"
+    }
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A handsome, athletic 24-year-old Chinese male actor portraying Ye Sheng (180cm, broad swimmer shoulders, natural healthy wheat-toned skin, sharp expressive black eyebrows, no glasses), turning three-quarters toward camera with a relaxed, endearing roguish half-smile and white teeth hinting at quiet steel beneath. Wearing a sleek matte-black high-tech tactical neoprene-and-carbon diving wetsuit with metallic chest seals, subtle silver World Tree emblem on shoulder, and holding a streamlined translucent pressurized dive helmet under one arm. Rain droplets glistening on damp short black hair and collarbone inside a steel river research vessel airlock at night, cool cyan-teal ambient deck lighting contrasted with warm tungsten cabin lamp, faint realistic hint of pale-gold reflection in pupils and subtle delicate bio-electric spark at his fingertips, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heart-wrenching cinematic close-up underwater inside a collapsing ancient bronze city. Towering corroded bronze walls and serpent-headed statues topple in turbulent dark water behind them. A Japanese female diver holds her dive flashlight up to illuminate her own tear-streaked face inside her helmet glass, silently mouthing a final confession. Facing her, her Chinese partner tilts his mouth into a familiar roguish, reassuring smile, silently mouthing I love you too before pulling her into a fierce embrace. Floating bronze dust, fractured shafts of cold light, tragic romantic masterpiece --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, 50 meters underwater inside a collapsing ancient bronze subterranean palace. Towering corroded bronze walls and serpent-headed bas-relief pillars crack and crumble behind swirling river silt. Facing each other in sleek dark tactical wetsuits and clear pressurized helmets, a gentle tear-streaked Japanese female diver holds her xenon dive light up to illuminate her own wet face inside the visor, silently mouthing a final confession. Opposite her, her handsome Chinese partner Ye Sheng tilts his lips into a fierce, roguish, deeply reassuring half-smile, silently mouthing 'I love you too' before pulling her tight against his chest as fine silver air bubbles stream past. High-contrast volumetric dive-light beams, warm interior helmet face-glow against abyssal teal water, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "images": {
     "directory": "characters/ye-sheng/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "三峡气密舱战术潜水服真人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
         "aspect_ratio": "16:9",
-        "description": "水下释言灵·蛇双人默契对照立绘"
+        "description": "演员多角度定妆与背负氧气瓶三视图"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心情绪表情表与言灵失温状态参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "青铜地宫坍塌前最后的无声唇语告别分镜"
+        "description": "青铜地宫坍塌前最后的无声唇语告别宽银幕剧照"
       }
     ]
+  },
+  "signature_sfx": [
+    "underwater_bio_electric_serpent_hum",
+    "scuba_regulator_heavy_breathing",
+    "oxygen_low_warning_beep",
+    "bronze_city_submerged_rumble"
+  ],
+  "copyright_substitutions": [],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "ye-sheng",
+    "name": "叶胜",
+    "role_type": "supporting",
+    "voice_profile_zh": "24岁清朗磁性、带阳光痞气与松弛感的青年男声；日常爱开玩笑逗搭档，水底释放“蛇”时极虚弱喘息，青铜密室诀别先深情坚定回“我也爱你”，随即强撑熟悉坏笑哄劝",
+    "emotion_modes": [
+      "teasing_charming",
+      "breathless_serpent_weakness",
+      "commanding_leader",
+      "tender_roguish_farewell"
+    ],
+    "tts_guidance_en": "Warm, athletic 24-year-old Chinese male voice with a slightly teasing roguish charm and steady confidence. Lighthearted banter normally; dropping to faint breathless intensity while channeling bio-electric current underwater, and fiercely reassuring tender grit during his final underwater goodbye.",
+    "minimax_voice_anchor_en": "Warm resonant 24yo Chinese young male voice, crisp youthful articulation with relaxed playful smirk cadence; lowers to shivering hypothermic whisper under tactical dive comms.",
+    "audio_fx_filter": "underwater_comms_bandpass (300Hz-3kHz radio filter + subtle regulator exhale) underwater; raw intimate close-mic breath inside flooded bronze chamber",
+    "language_notes": "Standard Mandarin Chinese with natural university-grad cadence; occasional English Kassel Academy terms and playful teasing of Aki's Japanese accent.",
+    "sub_voices": []
   }
 }

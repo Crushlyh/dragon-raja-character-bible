@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "卡塞尔学院（魔动机械教授 / 摩尼亚赫号前船长 / 已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "深海蓝",
     "烟褐",
@@ -15,26 +16,129 @@
     "点燃的昂贵雪茄",
     "L115A3 狙击步枪",
     "红漆灰锡瓶",
-    "摩尼亚赫号"
+    "摩尼亚赫号",
+    "言灵·无尘之地空气激波盾"
   ],
-  "visual_anchor": "剃刀般锋利细眉 + 叼雪茄硬汉大叔 + 深蓝旧船长大衣 + L115A3 狙击枪与灰锡瓶",
+  "visual_anchor": "45–50岁德国胡茬硬汉船长 + 剃刀细眉 + 叼雪茄 + 深蓝旧船长大衣 + L115A3步枪与灰锡瓶",
+  "short_anchor_en": "Rugged 45-to-50-year-old bearded German sea-captain professor actor (182cm broad-shouldered veteran build, razor-thin sharp eyebrows, weathered jawline with close-cropped salt-and-pepper beard), wearing a rain-lashed dark navy captain's greatcoat over tactical gear on the Moeniauk deck, clenching a lit cigar, slinging an L115A3 sniper rifle.",
+  "physical_profile": {
+    "age": "约45岁（实拍选角锁定45–50岁德国硬汉男演员）",
+    "height_cm": 182,
+    "height_with_shoes_cm": 186,
+    "build": "肩宽背厚、体魄精悍强壮的老兵身形，具备十二倍水压下摘面罩的惊人抗压素质",
+    "hair": "粗硬浓密的灰褐短发（紧张时常被五指狠狠往后捋乱）与精悍花白短胡须",
+    "eyes": "剃刀般锋利的细眉下深邃冷毅的蓝灰眼眸，临战时血丝爆射",
+    "distinctive_marks": "嘴角常驻点燃雪茄，剃刀细眉配坚毅下颌，腕戴机械潜水表"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁画成发福滑稽肥佬或无胡须奶油书生",
+    "释放言灵·无尘之地时严禁出现蓝色荧光网游能量盾，须表现为真实透明空气折射激波"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "mans-rundstedt@moeniauk_captain",
+      "label_zh": "摩尼亚赫号暴雨甲板船长主定妆",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "wearing a rain-lashed dark navy weathered captain's greatcoat over wet tactical harness, clenching a lit cigar, olive-drab L115A3 heavy sniper rifle slung over shoulder and antique red-lacquered grey-tin bottle in hand"
+    },
+    {
+      "state_id": "mans-rundstedt@professor_lecture",
+      "label_zh": "卡塞尔学院魔动机械教授态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "wearing a neat German academic wool tweed three-piece suit and tie inside a lecture hall, holding a student attendance roster and mechanical blueprints"
+    },
+    {
+      "state_id": "mans-rundstedt@kangaroo_diver",
+      "label_zh": "三峡水下120米袋鼠老爹深潜态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "clad in heavy pressurized deep-sea diving armor with a rigid transparent chest capsule holding infant Gates in cow-print onesie, helmet face-shield removed inside an underwater air pocket"
+    },
+    {
+      "state_id": "mans-rundstedt@capsized_martyr",
+      "label_zh": "倾覆船腹垂死叼雪茄红玫瑰态",
+      "arc_scope": "龙族Ⅰ（终局）",
+      "prompt_snippet_en": "soaked oil-stained captain's coat leaning against the capsized steel hull, dragon-tooth wound at waist, smiling peacefully with a newly lit damp cigar and a fresh crimson rose resting on his chest"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "cigar_banter",
+      "label_zh": "叼雪茄幽默护短老爹笑",
+      "prompt_snippet_en": "warm teasing half-smile around a lit cigar, razor-thin eyebrows softened with paternal affection"
+    },
+    {
+      "expression_id": "cha_cha_delight",
+      "label_zh": "前舱闻讯狂喜忘形",
+      "prompt_snippet_en": "uninhibited boyish grin bursting into joyful laughter before glancing down at his dive watch"
+    },
+    {
+      "expression_id": "storm_command_roar",
+      "label_zh": "暴雨甲板血丝爆射怒吼",
+      "prompt_snippet_en": "bloodshot intense eyes under sharp furrowed brows, roaring dragon incantations over howling storm wind"
+    },
+    {
+      "expression_id": "dying_cigar_calm",
+      "label_zh": "倾覆船腹从容微笑辞世",
+      "prompt_snippet_en": "pale exhausted yet serene smiling face leaning back in rain, peacefully exhaling final cigar smoke"
+    }
+  ],
+  "signature_sfx": [
+    "Crackling lit cigar ember and metallic windproof lighter flick in storm wind",
+    "Green CRT sonar ping-echo inside Moeniauk wheelhouse over roaring Three Gorges rapids",
+    "Deep bolt-action L115A3 rifle report and kinetic air-refraction shockwave deflecting dragon fire"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "欧米茄潜水机械表 / Michael Jackson《Beat It》",
+      "safe_visual_substitute": "无品牌logo复古精钢表圈机械潜水腕表、无版权80年代复古放克电吉他律动节奏变奏"
+    }
+  ],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character portrait of a rugged, commanding 45-year-old German sea captain and professor. Razor-thin sharp eyebrows, weathered resolute jaw, clenching a lit expensive cigar between his teeth. Wearing a dark navy weathered captain's greatcoat over tactical gear, resting a heavy British L115A3 sniper rifle over his shoulder, holding an antique red-painted grey-tin alchemical bottle in his other hand. Rain-lashed wheelhouse window glowing with green sonar screens behind him, gritty realistic thriller painterly style --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international action-thriller live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A rugged, commanding 45-to-50-year-old German sea-captain professor actor (182cm broad veteran build) with razor-thin sharp eyebrows, weathered resolute jawline, and close-cropped salt-and-pepper beard, clenching a lit cigar between his teeth as thin smoke curls upward. Wearing a dark navy weathered captain's wool greatcoat over wet-weather tactical harness and a brushed-steel mechanical dive watch, resting an olive-drab L115A3 heavy sniper rifle over his shoulder and holding an antique red-lacquered grey-tin alchemical bottle in his gloved hand. Standing on the rain-lashed Moeniauk wheelhouse deck with glowing green sonar instruments behind rain-streaked glass, moody tungsten-and-emerald storm lighting, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Apocalyptic cinematic wide shot in a raging thunderstorm at the Three Gorges Dam. A heavily armed tugboat launches airborne over a twenty-meter roaring waterfall as massive 2000-ton steel lock gates begin slamming shut behind it. Standing fearlessly on the stern deck, a bearded German captain roars an ancient incantation, generating a shimmering spherical invisible force-field that deflects a blinding blowtorch jet of orange explosion fire erupting from the jaws of a 15-meter black-scaled serpentine dragon lunging out of the foaming rapids. Lightning forks across pitch-black clouds, epic blockbuster disaster cinematography --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy disaster blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a torrential lightning thunderstorm at the Three Gorges Dam. The heavily armed steel tugboat Moeniauk launches airborne over a churning twenty-meter roaring waterfall as colossal 2,000-ton rusted steel lock gates slam shut with showering sparks behind it. Standing fearlessly on the drenched stern deck lashed by heavy rope to a bronze urn, the bearded German captain in his navy greatcoat roars an ancient incantation, projecting a Dustless Field kinetic air-pressure barrier—rendered as an invisible spherical shockwave of shimmering optical air-refraction distortion—that deflects a blinding practical blowtorch jet of orange explosion fire erupting from the jaws of a 15-meter black-scaled serpentine dragon lunging out of the foaming rapids. Forked lightning across pitch-black storm clouds, torrential practical water spray and anamorphic flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/mans-rundstedt/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "驾驶室声呐屏前叼雪茄扛狙击枪定妆立绘"
+        "description": "摩尼亚赫号驾驶室叼雪茄扛 L115A3 狙击枪定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "角色全身三视图定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "三峡暴雨船闸释放言灵·无尘之地硬撼龙侍分镜"
+        "description": "三峡暴雨船闸释放言灵·无尘之地硬撼龙侍宽银幕分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "mans-rundstedt",
+    "name": "曼斯·龙德施泰特",
+    "role_type": "supporting",
+    "voice_profile_zh": "约45岁成熟雄浑、带轻微雪茄烟嗓质感的德语系男中低音；日常稳重幽默带老顽童笑意，作战时如钢铁炮轰，临终仍带从容笑声气音",
+    "emotion_modes": [
+      "paternal_teasing",
+      "cha_cha_delight",
+      "storm_command_roar",
+      "dying_cigar_calm"
+    ],
+    "tts_guidance_en": "Commanding 45-year-old German captain baritone with rich cigar-smoke rasp. Warm, teasing paternal lightness during quiet moments and baby care; turning into thunderous iron-willed tactical roars over storm waves, and soft, smiling, breathy serenity in his final words.",
+    "minimax_voice_anchor_en": "Weathered 45-to-50-year-old European captain baritone with natural cigar-smoke gravel, warm reassuring paternal humor flipping cleanly into booming military command.",
+    "audio_fx_filter": "cigar_rasp_warm_low",
+    "language_notes": "沉稳低沉的德式咬字中文与简短英语舰桥指令，战斗时以极浑厚威严的古龙文吟诵。",
+    "sub_voices": []
   }
 }

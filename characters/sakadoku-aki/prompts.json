@@ -6,6 +6,7 @@
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "卡塞尔学院执行部（已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "幽蓝",
     "青铜绿",
@@ -18,23 +19,127 @@
     "遗像前的白玫瑰"
   ],
   "visual_anchor": "温婉坚毅日本女专员 + 纳米潜水服 + 锚定钢爪 + 潜水灯暖光",
+  "short_anchor_en": "22-year-old gentle Japanese actress Sakadoku Aki (163cm, soft forehead bangs, warm modest East Asian features, tear-bright resolute eyes), wearing a sleek dark high-tech tactical diving wetsuit with clear visor helmet and metallic fin-claws.",
+  "physical_profile": {
+    "age": "22岁（牺牲于2009年10月）",
+    "height_cm": 163,
+    "height_with_shoes_cm": 165,
+    "build": "纤细柔韧的东亚少女身形，远不如孪生姐姐酒德麻衣丰满高挑，但兼具深潜耐压核心力量",
+    "hair": "柔软黑棕色长发，额前覆盖温顺齐眉直刘海，下水时湿润贴合脸颊",
+    "eyes": "温润柔和的深褐色眼眸，流露邻家姐姐般的母性暖意，遇险时陡然转作钢铁般清亮决绝",
+    "distinctive_marks": "无特殊龙化纹身，唯有执行部标准纳米折刀与可弹出锚定钢爪脚蹼"
+  },
+  "negative_anchors": [
+    "no glamorous heavy makeup or seductive femme-fatale styling",
+    "no bulky sci-fi exoskeleton armor",
+    "no opaque mirrored visor hiding her eyes and facial expressions",
+    "not anime, not illustration, not digital painting, not 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "sakadoku-aki@kassel-interviewer",
+      "label_zh": "卡塞尔学院面试官套裙制服",
+      "arc_scope": "龙族Ⅰ前期（中国面试）",
+      "prompt_snippet_en": "wearing a tailored Kassel dark emerald-green wool blazer and knee-length skirt uniform, crisp white blouse, delicate deep rose-red lace cravat tie at collar, soft straight bangs and gentle modest Japanese posture"
+    },
+    {
+      "state_id": "sakadoku-aki@tactical-diver",
+      "label_zh": "夔门深江战术潜行服",
+      "arc_scope": "龙族Ⅰ中后期（三峡深潜）",
+      "prompt_snippet_en": "wearing a sleek form-fitting dark high-tech tactical diving wetsuit, clear pressurized dive helmet with warm interior LED light, nano-blade folding knife at waist, retractable steel anchor claws on diving fins, holding waterproof macro camera"
+    },
+    {
+      "state_id": "sakadoku-aki@spirit-vision-wounded",
+      "label_zh": "幻觉重伤与江面托举黄铜罐态",
+      "arc_scope": "龙族Ⅰ三峡终局",
+      "prompt_snippet_en": "in battered dark tactical wetsuit in torrential rainstorm on dark Yangtze River, helmet visor cracked/misted, faint blood at lip corner, wet black hair billowing like seaweed while desperately pushing a tall corroded bronze bone-urn onto a rescue raft"
+    },
+    {
+      "state_id": "sakadoku-aki@valhalla-portrait",
+      "label_zh": "英灵殿学士服遗像",
+      "arc_scope": "龙族Ⅰ尾声（英灵殿纪念）",
+      "prompt_snippet_en": "warm golden afternoon graduation portrait wearing black academic gown and mortarboard, soft tender neighborly smile, framed beside a single fresh white rose"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "gentle_bow_smile",
+      "label_zh": "温婉掩嘴笑（邻家姐姐亲和力）",
+      "prompt_snippet_en": "warm modest Japanese smile, eyes crinkling softly with gentle sisterly kindness, polite slight head tilt"
+    },
+    {
+      "expression_id": "diver_focused_calm",
+      "label_zh": "深水作业冷静专注态",
+      "prompt_snippet_en": "wet bangs clinging to forehead inside clear visor, steady resolute eyes locked forward in deep concentration"
+    },
+    {
+      "expression_id": "spirit_vision_trance",
+      "label_zh": "龙文灵视致幻惊惶态",
+      "prompt_snippet_en": "pale oxygen-deprived face, pupils slightly dilated in eerie hallucination trance looking toward shadows"
+    },
+    {
+      "expression_id": "visor_tearful_confession",
+      "label_zh": "密室举灯含泪告白态",
+      "prompt_snippet_en": "tears streaming down pale cheeks under warm interior helmet micro-light, trembling lips mouthing a silent confession with heartbreaking courage"
+    },
+    {
+      "expression_id": "storm_urn_defiance",
+      "label_zh": "江面托罐绝死嘶喊态",
+      "prompt_snippet_en": "blood-stained lips wide open in an agonizing desperate shout amidst pouring rain, eyes blazing with fierce unyielding devotion"
+    }
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a gentle yet fiercely determined Japanese female tactical diver (Sakadoku Aki), 50 meters underwater in deep eerie teal Yangtze River currents. Wearing a sleek dark high-tech nano diving suit with helmet visor glowing softly over her tear-bright resolute eyes, metallic anchor claws on her dive fins, clutching an ancient corroded bronze urn tightly to her chest. Beams of xenon dive light piercing swirling silt and rising silver bubbles, poignant tragic sci-fi fantasy painting --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A 22-year-old gentle, refined Japanese female actress portraying Sakadoku Aki (163cm, slender modest frame, natural soft skin, delicate forehead bangs dampened by river mist, quiet maternal warmth turning fiercely resolute in her tear-bright dark eyes). Wearing a form-fitting matte-black high-tech tactical diving wetsuit with streamlined silver neck ring, translucent pressurized helmet visor raised slightly with soft warm interior LED glow framing her face, tactical folding knife strapped at waist, clutching a heavy corroded ancient bronze urn tightly against her chest. Moody deep-teal storm river night lighting on a steel rescue launch deck, drifting rain spray and mist, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heart-wrenching cinematic close-up underwater inside a collapsing ancient bronze city. Towering corroded bronze walls and serpent-headed statues topple in turbulent dark water behind them. A Japanese female diver holds her dive flashlight up to illuminate her own tear-streaked face inside her helmet glass, silently mouthing a final confession. Facing her, her Chinese partner tilts his mouth into a familiar roguish, reassuring smile, silently mouthing I love you too before pulling her into a fierce embrace. Floating bronze dust, fractured shafts of cold light, tragic romantic masterpiece --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, 50 meters underwater inside a collapsing ancient bronze subterranean city. Towering corroded bronze walls and serpent-headed reliefs fracture and crumble in turbulent silt-filled dark teal water behind them. A gentle Japanese female diver in a sleek dark tactical wetsuit holds her xenon dive flashlight upward to illuminate her tear-streaked face and damp bangs inside her clear helmet visor, silently mouthing a final five-year confession. Facing her, her handsome Chinese partner tilts his mouth into his familiar roguish, fiercely reassuring half-smile, silently mouthing 'I love you too' as he pulls her tightly into his arms amid rising silver air bubbles. Dramatic shafts of cold xenon light cutting through bronze dust, warm close helmet glow, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "images": {
     "directory": "characters/sakadoku-aki/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "水下怀抱黄铜罐坚毅定妆立绘"
+        "description": "深潜战术潜水服怀抱黄铜骨殖瓶真人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员多角度定妆与脚蹼锚定钢爪三视图"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心情绪表情表与面罩内微光哭泣参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "青铜地宫最后的无声唇语告别分镜（与叶胜共享）"
+        "description": "青铜地宫最后的无声唇语告别宽银幕剧照（与叶胜共镜）"
       }
     ]
+  },
+  "signature_sfx": [
+    "fin_steel_claw_rock_lock",
+    "underwater_macro_camera_shutter",
+    "oxygen_choking_gasp",
+    "storm_river_splash_and_bronze_urn_thud"
+  ],
+  "copyright_substitutions": [],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "sakadoku-aki",
+    "name": "酒德亚纪",
+    "role_type": "supporting",
+    "voice_profile_zh": "22岁清丽温润、带日式礼貌气声与姐姐般亲和力的治愈系女声；日常语速舒缓柔美，密室摘面罩告白含泪呛咳令人心碎，江面托举铜罐临终一吼迸发刚烈爆发力",
+    "emotion_modes": [
+      "gentle_polite_sister",
+      "focused_tactical_comms",
+      "tearful_breathless_confession",
+      "desperate_storm_shout"
+    ],
+    "tts_guidance_en": "Gentle, warm 22-year-old Japanese young woman voice with soft sisterly cadence and polite restraint. Calm focused underwater comms shifting into heartbreaking tearful breathless confession inside the helmet, culminating in a raw, desperate, fiercely determined final shout above the stormy waves.",
+    "minimax_voice_anchor_en": "Soft warm 22yo Japanese-accented Mandarin female voice, delicate polite breathiness in normal speech, shattering into trembling tearful coughs and raw heroic screaming over heavy storm surf.",
+    "audio_fx_filter": "underwater_comms_bandpass underwater; heavy rain & howling wind stereo ambience during final Yangtze surface push",
+    "language_notes": "Gentle Mandarin with subtle Japanese polite cadence; native Japanese for 'おはよう' and final frantic surface cry to Mans.",
+    "sub_voices": []
   }
 }

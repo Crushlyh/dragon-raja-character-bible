@@ -10,10 +10,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MASTER_CHARS_PATH = ROOT / "prompts" / "characters-prompts.json"
 STYLE_PRESET = (
-    "live-action prestige film still, photorealistic 35mm Kodak Vision3 cinema photography, "
-    "shot on ARRI Alexa and 50mm prime lens, real human actors with natural skin texture and fabric weave, "
-    "practical volumetric cinema lighting, subtle natural film grain, shallow depth of field, "
-    "dark urban fantasy blockbuster aesthetic, not anime, not illustration, not digital painting, not 3D CGI render"
+    "prestige Chinese youth-fantasy live-action drama still, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, "
+    "photogenic youthful lead actors with natural harmonious human facial proportions and relaxed candid expressions, "
+    "flattering soft directional cinema lighting, luminous natural skin, authentic tailored fabrics, creamy shallow depth of field, "
+    "subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render"
 )
 
 # Concise live-action visual identity anchors per character slug for multi-character scene consistency
@@ -80,7 +80,9 @@ def main() -> None:
         char_anchors = []
         missing_refs = []
         for slug in shot.get("character_ids", []):
-            if slug in SHORT_CHARACTER_ANCHORS:
+            if slug in char_by_slug and char_by_slug[slug].get("short_anchor_en"):
+                char_anchors.append(char_by_slug[slug]["short_anchor_en"])
+            elif slug in SHORT_CHARACTER_ANCHORS:
                 char_anchors.append(SHORT_CHARACTER_ANCHORS[slug])
             elif slug in char_by_slug:
                 char_anchors.append(char_by_slug[slug]["name"])

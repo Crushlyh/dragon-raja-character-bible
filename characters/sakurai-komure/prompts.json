@@ -6,35 +6,145 @@
   "tier": 3,
   "tier_label": "三梯队 · 猛鬼众悲情人物",
   "faction": "猛鬼众（“龙马” / 大阪极乐馆主持人 / 已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "妃红",
     "金绣",
     "深紫"
   ],
   "symbols": [
-    "层层华贵十二单和服",
-    "白色高跟鞋",
-    "极乐馆火海",
-    "《杨贵妃》清歌与彩虹针剂"
+    "十二重妃红金绣十二单和服",
+    "现代白色细高跟鞋",
+    "大阪极乐馆火海与水晶吊灯",
+    "《杨贵妃》清歌与深紫进化药瓶"
   ],
-  "visual_anchor": "十二单华贵紫红金绣和服 + 白色高跟鞋 + 燃烧极乐馆纸灯笼",
+  "visual_anchor": "倾城素白美人 + 十二单紫红金绣礼服配现代白高跟鞋 + 极乐馆水晶吊灯火海 + 深紫药剂瓶",
+  "short_anchor_en": "Tragically alluring 24-year-old porcelain-pale Japanese actress (168cm tall slender hourglass figure, glossy jet-black hair pinned up with a mountain peach blossom hairpin, seductive sorrowful dark eyes), wearing an opulent twelve-layered crimson-purple-and-gold embroidered Junihitoe royal kimono unexpectedly paired with sleek modern white stiletto high heels, holding a glowing deep-purple glass serum vial.",
+  "physical_profile": {
+    "age": "24岁（牺牲于《龙族Ⅲ·中》极乐馆决战）",
+    "height_cm": 168,
+    "height_with_shoes_cm": 178,
+    "build": "高挑曼妙、纤秾合度的倾城东亚青年女性身形（注：原著未明示具体厘米数值，168 cm 为实拍选角基准，穿细高跟约 178 cm）",
+    "hair": "乌黑长发（终战时绾起发髻斜插一支山桃花）",
+    "eyes": "倾城妩媚的深黑眼眸，饮下深紫色进化药龙化时化作狰狞金色鬼眼",
+    "distinctive_marks": "五岁起即被家族打上“红色色标”危险血统烙印；龙化暴走时素白脖颈与脸颊爬满紫黑色蛇形血管，死后龙化褪尽还原素白容光"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "绝不可将白色现代细高跟鞋替换为木屐或草履（“十二单+白高跟”为原著核心错位意象）",
+    "十二单和服须呈现沉重层叠宫廷刺绣质感，严禁变成廉价暴露款改良浴衣",
+    "严格限定于《龙族Ⅰ–Ⅳ》原著设定，严禁偏离原著魔改"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "sakurai-komure@junihitoe_inferno",
+      "label_zh": "十二单配白色高跟鞋火海赴死主定妆",
+      "arc_scope": "龙族Ⅲ·中（极乐馆终战）",
+      "prompt_snippet_en": "wearing an opulent twelve-layered crimson, purple, and gold-embroidered Junihitoe court kimono with low back collar, jet-black updo adorned with a mountain peach blossom hairpin, paired with sleek modern white stiletto high heels, holding a deep-purple glass serum vial and white-sheathed katana"
+    },
+    {
+      "state_id": "sakurai-komure@gokurakukan_manager",
+      "label_zh": "大阪极乐馆黑西装套裙经理态",
+      "arc_scope": "龙族Ⅲ·上（赌场日常）",
+      "prompt_snippet_en": "wearing a severely conservative yet figure-hugging tailored jet-black business skirt suit, high elegant black hair bun and heels, holding a dark rosewood box of iridescent serum vials"
+    },
+    {
+      "state_id": "sakurai-komure@tatami_barefoot_servant",
+      "label_zh": "顶层和室赤足侍奉龙王态",
+      "arc_scope": "龙族Ⅲ·上（和室侍奉）",
+      "prompt_snippet_en": "barefoot on tatami mats in modest dark traditional kimono kneeling submissively beside low lacquered wooden tea table"
+    },
+    {
+      "state_id": "sakurai-komure@purple_serum_dragonized",
+      "label_zh": "饮药狂化紫黑血管裂衣态",
+      "arc_scope": "龙族Ⅲ·中（龙化激战）",
+      "prompt_snippet_en": "blazing golden monstrous eyes, dark purple serpentine veins creeping across porcelain neck and cheek, heavy Junihitoe silk layers tearing from sudden dragonized muscular surge amidst roaring flames"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "velvet_hostess_smile",
+      "label_zh": "赌场老板娘微冰甜酒媚笑",
+      "prompt_snippet_en": "velvety, languidly seductive casino hostess smile masking cold detachment in warm corridor shadows"
+    },
+    {
+      "expression_id": "submissive_devotion",
+      "label_zh": "龙王面前卑微柔顺仰望",
+      "prompt_snippet_en": "softly lowered tear-tinted eyes and fragile, self-effacing devotion kneeling silently on tatami"
+    },
+    {
+      "expression_id": "mirror_dragon_tears",
+      "label_zh": "对镜龙化鬼相滑落泪光",
+      "prompt_snippet_en": "heartbroken tears spilling down pale cheeks as purple dragonized veins twist across her reflection in firelight"
+    },
+    {
+      "expression_id": "catlike_final_smile",
+      "label_zh": "蜘蛛切贯心后狐猫般快活闭目",
+      "prompt_snippet_en": "peaceful, unexpectedly joyful catlike smile with closed eyes resting against her foe's knee as flames collapse"
+    }
+  ],
+  "signature_sfx": [
+    "Crisp stiletto heel clicks echoing down wooden Gokurakukan corridor before silencing barefoot on tatami",
+    "Fragile glass stopper popping off deep-purple Molotov Cocktail serum vial",
+    "Crystal chandelier chains snapping overhead amidst roaring gasoline inferno and fluttering burning banknotes"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "三菱重工高管 / 柏青哥赌机 / 日元防伪纸钞",
+      "safe_visual_substitute": "无商标深色西装财阀宾客、通用复古霓虹弹珠赌机及艺术化半烧毁纸币灰烬"
+    }
+  ],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a tragically alluring 24-year-old Japanese woman (Sakurai Komure) wearing an opulent twelve-layered crimson, purple and gold-embroidered Junihitoe royal kimono paired unexpectedly with sleek white high heels inside a burning luxurious wooden Japanese mansion, holding a small dark rosewood box of iridescent vials, bitter ecstatic smile in blazing firelight, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese live-action dark-fantasy drama still, cinematic medium-full portrait from mid-shin up showing her shoes, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A tragically alluring 24-year-old porcelain-pale Japanese actress (Sakurai Komure, 168cm slender graceful build) with glossy jet-black hair pinned in an updo with a delicate mountain peach blossom hairpin, wearing an opulent, museum-grade twelve-layered crimson, deep-purple, and gold-embroidered silk Junihitoe court kimono unexpectedly paired with sleek modern white stiletto high heels visible beneath the heavy layered hems. Holding a glowing deep-purple glass serum vial in one delicate hand and a white-sheathed katana in the other. Standing inside the burning Osaka Gokurakukan banquet hall beneath a dazzling ornate crystal chandelier and blazing crimson cedar rafters, fluttering embers and burning banknotes drifting through the warm amber firelight, bittersweet ecstatic farewell smile, authentic heavy silk brocade weave and luminous pale skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "casual_portrait_prompt": "Prestige Japanese live-action neo-noir crime thriller still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The same 24-year-old porcelain-pale Japanese actress with sleek high black updo and poised alluring gaze, wearing a severely conservative yet figure-hugging tailored jet-black business skirt suit and crisp ivory blouse, holding a dark rosewood box containing iridescent glass serum vials in a dimly lit luxury Osaka underground casino corridor lined with warm amber paper lanterns and dark lacquered wood, silky mysterious hostess smile, authentic wool suiting and natural skin texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Tragic dramatic wide shot inside the roaring inferno of Gokurakukan palace: swirling multi-layered silk sleeves of a Junihitoe kimono flare like phoenix wings as Sakurai Komure dances through falling burning beams toward Minamoto Chisei holding the blue-gleaming katana Onikiri, bittersweet peaceful smile amidst apocalyptic embers, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the roaring inferno of the collapsing Osaka Gokurakukan palace hall. An ornate crystal chandelier blazes overhead amidst falling burning cedar beams while thousands of ignited banknotes swirl through the hot air like fiery moths. Sakurai Komure stands illuminated by towering orange practical flames, her twelve-layered crimson, purple, and gold Junihitoe kimono sleeves flaring dramatically like phoenix wings above sleek white stiletto heels as she raises her katana with a bittersweet, liberated smile opposite dark-coated Minamoto Chisei holding the gleaming blade Onikiri. Epic theatrical contrast between raging amber firelight and cool blue steel reflections, authentic stunt fire choreography and floating ash, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/sakurai-komure/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "十二单和服配白高跟鞋极乐馆立绘"
+        "description": "十二单礼服配白高跟鞋与深紫药剂瓶极乐馆定妆剧照"
+      },
+      {
+        "filename": "portrait-manager.png",
+        "aspect_ratio": "2:3",
+        "description": "极乐馆黑西装套裙老板娘捧檀木盒差分剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "十二单配白高跟鞋与黑套裙三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "极乐馆火海盛装赴死分镜"
+        "description": "大阪极乐馆水晶吊灯火海盛装赴死宽银幕分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "sakurai-komure",
+    "name": "樱井小暮",
+    "role_type": "supporting",
+    "voice_profile_zh": "妩媚慵懒、如微冰甜酒般带有一丝京腔戏曲吟唱韵味的清丽御姐女声，吐字柔缓却暗藏微冷的疏离感；临死火海褪去媚态，化为清冷嘲讽与小猫般单纯欢喜的轻叹",
+    "emotion_modes": [
+      "velvet_hostess",
+      "submissive_servant",
+      "tragic_inferno_defiance",
+      "final_catlike_sigh"
+    ],
+    "tts_guidance_en": "Seductive, languid, bittersweet Japanese young woman voice; velvety Kyoto-esque courtesan charm shifting from silky casino hostess poise to softly devoted vulnerability and defiant, tragic euphoria amidst roaring flames.",
+    "minimax_voice_anchor_en": "24-year-old silky languid Japanese female alto-mezzo, velvety Kyoto courtesan warmth flipping into submissive whispered devotion and defiant bittersweet laughter amid fire",
+    "audio_fx_filter": "warm_silk_intimate_eq_or_fire_cavern_reverb",
+    "language_notes": "地道日语或带轻微京韵雅致的温婉女声中文，唱段可融入《杨贵妃》古典清吟气口。",
+    "sub_voices": []
   }
 }

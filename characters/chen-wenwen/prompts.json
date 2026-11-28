@@ -6,6 +6,7 @@
   "tier": 3,
   "tier_label": "三梯队 · 日常世界对照组",
   "faction": "中国高中日常世界（仕兰中学文学社）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "纯白",
     "淡青",
@@ -13,42 +14,148 @@
   ],
   "symbols": [
     "纯白棉布裙",
-    "HelloKitty 发卡",
+    "粉白简约蝴蝶结发卡",
     "蕾丝白短袜",
-    "风铃草",
-    "杜拉斯《情人》"
+    "淡蓝风铃草",
+    "泛黄文艺平装小说"
   ],
-  "visual_anchor": "165cm 纤弱素白少女 + 细软黑长直发（不戴棒球帽）+ 粉白发卡 + 纯白棉布裙与白蕾丝短袜 + 杜拉斯《情人》+ 午后走廊柔光",
+  "visual_anchor": "165cm 纤弱素白少女 + 细软黑长直发（不戴棒球帽）+ 粉白发卡 + 纯白棉布裙与白蕾丝短袜 + 泛黄文艺平装小说 + 午后走廊柔光",
+  "short_anchor_en": "Chen Wenwen (real-life 18yo 165cm delicate pale Chinese actress, silky fine straight jet-black long hair with small cute pink-white hairpin, no baseball cap, gentle clear dark eyes, pure white cotton dress and lace ankle socks)",
+  "physical_profile": {
+    "age": "18岁（《龙族Ⅳ》22岁）",
+    "height_cm": 165,
+    "height_with_shoes_cm": 167,
+    "build": "纤弱瘦白，带有曾患红斑狼疮大病初愈般的素白肤色；长跑耐力佳",
+    "hair": "细软笔直的漆黑长发，现实生活中从不戴棒球帽遮掩",
+    "eyes": "温婉清澈如水面反射阳光，害羞紧张时极易从脸颊红到脖颈甚至小腿",
+    "distinctive_marks": "耳侧常别小巧粉白卡通发卡或白色蝴蝶发卡，偶有轻拭眼角推说“眼睛干得很”的小动作"
+  },
+  "negative_anchors": [
+    "never wear a baseball cap on Chen Wenwen in live-action scenes—she explicitly never covers her straight black hair",
+    "no heavy wavy curls, bold sultry makeup, or aggressive dominatrix posture",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Live-action movie production still, three-quarter to full-body photograph shot on 35mm Kodak Portra film with a 50mm prime lens, Wong Kar-wai nostalgic warm-cyan cinematography. A real-life 18-year-old delicate Chinese actress (165cm, slender fragile frame) portraying Chen Wenwen, seated quietly on a worn wooden bench in a sunlit early-2000s southern Chinese high school concrete corridor. Pale fair natural skin with soft realistic texture, minimal bare-faced beauty, gentle clear dark eyes reflecting soft afternoon light, quiet wistful literary expression, silky fine straight long jet-black hair parted naturally and pinned on one side with a tiny cute white-and-pink hairpin. Wearing a pure white lightweight cotton knee-length dress glowing softly in backlit sunlight, delicate white lace-trimmed ankle socks, and plain flat black leather Mary Jane shoes. Holding an open worn vintage paperback novel gently in her hands, with a small tied bunch of pale blue bellflowers resting on the wooden bench beside her. Billowing translucent white cotton curtains fluttering in the warm afternoon breeze along the corridor windows, dappled golden-cyan sunlight and floating natural dust in the air, authentic live-action Chinese youth film photography, natural cotton creases, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "portrait_prompt": "Prestige Chinese youth romance film still, cinematic medium three-quarter portrait shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke prime lens, Shunji Iwai and Wong Kar-wai luminous golden-cyan afternoon cinematography. A breathtakingly pure, tender 18-year-old Chinese youth-cinema lead actress portraying Chen Wenwen, natural harmonious delicate East Asian features, luminous fair youthful skin, gentle deer-like clear dark eyes, soft wistful serene expression looking gently three-quarters off-camera with quiet natural grace. Fine silky straight jet-black long hair tucked softly behind one ear with a tiny cute white-and-pink bow hairpin. Seated naturally on a sunlit vintage wooden bench in an early-2000s southern Chinese high school corridor, wearing a breezy pure white lightweight cotton dress softly glowing in afternoon backlight, gently holding an open worn vintage paperback novel in her lap with a small tied bunch of pale blue bellflowers beside her. Sheer white cotton curtains billowing gracefully in the warm afternoon breeze along the corridor windows, dreamy golden-cyan lens bloom and creamy shallow depth of field, flattering soft cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Nostalgic cinematic wide shot of a southern Chinese high school corridor in late afternoon sunlight. Billowing white cotton sheets drying in the breeze frame a delicate black-haired girl in a white dress reading quietly on a wooden bench, while in the shadowed foreground far away, an awkward shy teenage boy watches her silently. Golden dust motes, bittersweet coming-of-age cinema aesthetic --ar 16:9 --v 6.1",
+  "storyboard_prompt": "Live-action Chinese youth romance film still, shot on ARRI Alexa 65 with anamorphic cinema prime lens, nostalgic wide composition along a sunlit early-2000s southern Chinese high school corridor in late afternoon. Sheer billowing white cotton bedsheets drying in the breeze softly veil and frame a delicate 18-year-old Chinese girl with fine straight jet-black hair in a pure white cotton dress reading quietly on a wooden bench, while in the shadowed foreground far down the corridor, a slim shy teenage boy watches her silently from behind a concrete pillar. Floating golden dust motes, luminous golden-cyan natural window bloom, bittersweet coming-of-age cinema cinematography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "white_cotton_dress",
+      "label_zh": "校园纯白棉布裙主定妆",
+      "arc_scope": "S1 EP02",
+      "prompt_snippet_en": "real-life 18yo 165cm delicate pale Chinese actress with fine straight jet-black hair and tiny white-and-pink bow hairpin, no baseball cap, wearing a breezy pure white cotton dress, white lace-trimmed ankle socks, and flat black leather shoes holding a vintage paperback"
+    },
+    {
+      "state_id": "interview_navy_suit",
+      "label_zh": "卡塞尔面试学院风深蓝套裙",
+      "arc_scope": "S1",
+      "prompt_snippet_en": "real-life 18yo delicate Chinese actress with straight black hair pinned by a pearl-shell clip, wearing a tailored dark navy skirt suit, crisp white neck scarf, white lace-trimmed ankle socks, and flat black leather shoes"
+    },
+    {
+      "state_id": "rain_soaked_plea",
+      "label_zh": "雨夜湿透白裙泪肿求援态",
+      "arc_scope": "S2",
+      "prompt_snippet_en": "real-life 19yo pale Chinese actress with drenched straight black hair clinging to her cheeks, swollen tear-reddened eyes, wearing a rain-soaked semi-sheer white cotton dress shivering in cold night rain"
+    },
+    {
+      "state_id": "minimalist_reunion",
+      "label_zh": "唱诗班白裙与校友重逢黑白极简装",
+      "arc_scope": "S2–S4",
+      "prompt_snippet_en": "real-life 22yo delicate Chinese actress with shoulder-length straight black hair, wearing either a wide-collar pure white choir gown or minimalist black-and-white casual attire with a colored alumni ribbon on her wrist"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "quiet_reading_serene",
+      "label_zh": "午后垂眸静读温婉",
+      "prompt_snippet_en": "serene downward gaze resting gently on an open paperback book, peaceful soft literary poise"
+    },
+    {
+      "expression_id": "polite_distant_smile",
+      "label_zh": "礼貌微笑保持分寸",
+      "prompt_snippet_en": "gentle curved polite smile with clear eyes maintaining a quiet untouchable emotional boundary"
+    },
+    {
+      "expression_id": "shy_blush_whisper",
+      "label_zh": "聚光灯下泛红羞怯轻应",
+      "prompt_snippet_en": "warm crimson blush spreading across pale cheeks and neck, shyly parted lips whispering softly under spotlight"
+    },
+    {
+      "expression_id": "teary_goldfish_plea",
+      "label_zh": "雨夜泪肿惊惶拉手",
+      "prompt_snippet_en": "puffy tear-swollen red eyes and trembling lips filled with helpless panic in cold night rain"
+    }
+  ],
+  "signature_sfx": [
+    "vintage paperback pages turning softly in quiet afternoon breeze",
+    "white cotton corridor curtains fluttering gently in sunlight",
+    "rainwater dripping off soaked cotton hem and panicked breathing",
+    "distant cathedral choir organ harmony"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "Hello Kitty 发卡与绒毛挂件",
+      "safe_visual_substitute": "无商标粉白色简约蝴蝶结发卡与小猫轮廓绒毛挂件（unbranded pastel pink-and-white bow hairpin / cat charm）"
+    },
+    {
+      "canon_item": "玛格丽特·杜拉斯《情人》书封字样",
+      "safe_visual_substitute": "泛黄无字米色复古平装文艺小说（worn vintage literary paperback with blank cream cover）"
+    },
+    {
+      "canon_item": "《WALL-E》毕业放映电影",
+      "safe_visual_substitute": "原创双机器人末日依偎致敬动画片（original two-robot tender sci-fi tribute film）"
+    },
+    {
+      "canon_item": "Tiffany 戒指 / 施华洛世奇挂坠 / 大众帕萨特 / QQ",
+      "safe_visual_substitute": "无标银戒与水晶吊坠、深色低调家用轿车、通用复古即时通讯界面"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一·标志校园白裙装（主定妆）：纯白棉布裙（阳光下微透）+ 蕾丝花边白短袜 + 平底黑皮鞋/运动鞋 + 粉白简约蝴蝶结/白色蝴蝶发卡",
+    "龙一·面试正装：深蓝色套裙 + 白领巾 + 蕾丝白短袜 + 平底黑皮鞋 + 珍珠贝发卡",
+    "龙二·夏日外出：蓝白相间布裙 + 浅跟白色凉鞋",
+    "龙四·重逢装：披肩黑发 + 黑白极简穿搭 / 白T牛仔裤"
+  ],
+  "voice_casting": {
+    "character_slug": "chen-wenwen",
+    "name": "陈雯雯",
+    "role_type": "supporting",
+    "voice_profile_zh": "轻柔细软、带文艺距离感的少女音；答应表白时如蚊鸣般羞怯轻声",
+    "emotion_modes": [
+      "gentle_literary",
+      "shy_whisper"
+    ],
+    "tts_guidance_en": "Soft delicate Chinese high school girl voice, breathy gentle cadence with polite distance, dropping to a shy faint whisper during the confession response",
+    "minimax_voice_anchor_en": "18yo soft delicate Chinese high school girl voice, airy tender light timbre, slow polite unhurried phrasing with gentle literary distance, fading into an intimate shy whisper",
+    "audio_fx_filter": "warm_airy_youth_presence for daily scenes; soft_nostalgic_tape_flutter for flashback memories",
+    "language_notes": "Soft standard Mandarin Chinese with delicate breathy endings and polite softened tone",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/chen-wenwen/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "纯白棉布裙午后走廊怀旧定妆立绘"
+        "description": "纯白棉布裙午后走廊怀旧定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "纯白棉布裙与蕾丝白短袜三视图全身参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪特写表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "16:9",
-        "description": "白床单午后走廊远远凝望对照分镜"
+        "description": "白床单午后走廊远远凝望对照电影分镜"
       }
     ]
-  },
-  "physical_profile": {
-    "age": "18岁",
-    "height_cm": 165,
-    "build": "纤弱瘦白，略显病弱的素白肤色（中学曾患红斑狼疮住院）",
-    "hair": "细软笔直的漆黑长发，从不戴棒球帽遮掩",
-    "eyes": "温婉清澈如水面反射阳光，害羞时极易脸红到脖子"
-  },
-  "canon_outfits": [
-    "龙一·标志校园白裙装（主定妆）：纯白棉布裙（阳光下微透）+ 蕾丝花边白短袜 + 平底黑皮鞋/运动鞋 + Hello Kitty/白色蝴蝶发卡",
-    "龙一·面试正装：深蓝色套裙 + 白领巾 + 蕾丝白短袜 + 平底黑皮鞋 + 珍珠贝发卡",
-    "龙二·夏日外出：蓝白相间布裙 + 浅跟白色凉鞋",
-    "龙四·重逢装：披肩黑发 + 黑白极简穿搭 / 白T牛仔裤"
-  ]
+  }
 }

@@ -6,35 +6,138 @@
   "tier": 3,
   "tier_label": "三梯队 · 蛇岐八家老辈名宿",
   "faction": "蛇岐八家（犬山家家主 / 初代日本分部长 / 已牺牲）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "素白",
     "暗金",
     "靛青"
   ],
   "symbols": [
-    "白发剑道服",
+    "花白头发黑丝和服与阎魔刺青",
     "名刀“鬼丸国纲”",
-    "玉藻前俱乐部",
-    "九阶极速残影"
+    "玉藻前金粉舞姬俱乐部",
+    "九阶刹那极速残影"
   ],
-  "visual_anchor": "花白头发和蔼笑脸剑圣 + 复古和服剑道装 + 名刀“鬼丸国纲”",
+  "visual_anchor": "带疤花白发如巨熊般老剑圣 + 黑丝和服掩《能战阎魔图》刺青 + 鬼丸国纲 + 九阶刹那残影",
+  "short_anchor_en": "Venerable, bear-built 80-year-old scarred white-haired Japanese yakuza swordmaster actor (180cm muscular vigorous frame, weathered facial scars from 1945 leather-buckle lashes, deep brow crease), wearing a sleek black silk kimono with subtle dark indigo hakama loosely draped at the collar concealing a full traditional Enma back tattoo, gripping the crimson-hilted katana Onimaru Kunitsuna.",
+  "physical_profile": {
+    "age": "逾八旬（1945–1946 年战败时约 16–18 岁，2011 年登场时年逾八十仍体格矫健如巨熊）",
+    "height_cm": 180,
+    "height_with_shoes_cm": 183,
+    "build": "体格雄浑壮硕如扑击巨熊，混血种骨骼坚硬到足以截停高射机枪实弹（注：原著未明示具体厘米数值，180 cm 为实拍选角基准）",
+    "hair": "花白头发（战后少年期为昭和式短发）",
+    "eyes": "平素慈祥圆滑笑眼，死斗激怒后燃起暴虐黄金瞳，眉心紧锁深重“川字纹”",
+    "distinctive_marks": "面颊留有 1945 年美军钢扣皮带抽伤的陈旧疤痕；背部刺有栩栩如生的《能战阎魔图》传统刺青"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁画成瘦弱驼背的普通老头，必须呈现强健如巨熊的雄浑筋骨",
+    "名刀“鬼丸国纲”须保持深红色木柄，不可改成科幻光剑或浮夸奇幻大剑",
+    "严格限定于《龙族Ⅰ–Ⅳ》原著设定，严禁偏离原著魔改"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "inuyama-ga@club_black_kimono",
+      "label_zh": "玉藻前黑丝和服与靛青剑道服常态",
+      "arc_scope": "龙族Ⅲ·上/中",
+      "prompt_snippet_en": "wearing a sleek black silk kimono over dark indigo kendo hakama (optional white haori), collar subtly concealing traditional Enma back tattoo, gripping crimson-hilted katana Onimaru Kunitsuna with white paper fan and smoking pipe"
+    },
+    {
+      "state_id": "inuyama-ga@enma_bared_duel",
+      "label_zh": "《能战阎魔图》赤膊决斗与护师战损态",
+      "arc_scope": "龙族Ⅲ·中（玉藻前死斗）",
+      "prompt_snippet_en": "bare-chested above dark indigo hakama, revealing full traditional Japanese Enma demon back irezumi tattoo and scarred muscular torso, blazing golden eyes, wielding Onimaru Kunitsuna amid 9th-order Setsuna afterimages and heavy gunfire bloodstains"
+    },
+    {
+      "state_id": "inuyama-ga@postwar_1946_youth",
+      "label_zh": "1946–1948战后东京少年态",
+      "arc_scope": "龙族Ⅲ·中（战后回忆）",
+      "prompt_snippet_en": "16-to-18-year-old Showa-era short-haired Japanese teenager with fresh bleeding belt-buckle scars on his face, worn ragged kimono and wooden geta sandals in postwar Tokyo rain"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "jovial_club_boss",
+      "label_zh": "玉藻前主人豪爽笑颜",
+      "prompt_snippet_en": "hearty worldly laugh scratching the back of his head, warm crinkles hiding razor-sharp yakuza elder poise"
+    },
+    {
+      "expression_id": "stern_kendo_lion",
+      "label_zh": "川字纹紧锁剑圣威压",
+      "prompt_snippet_en": "deep vertical crease between furrowed brows, roaring lion aura as he grips Onimaru Kunitsuna's crimson hilt"
+    },
+    {
+      "expression_id": "setsuna_9th_focus",
+      "label_zh": "九阶刹那破音爆瞬斩态",
+      "prompt_snippet_en": "fierce blazing golden eyes locked forward with supersonic wind whipping his white hair during 512x speed strike"
+    },
+    {
+      "expression_id": "final_embrace_peace",
+      "label_zh": "绝命伏膝温柔和解笑意",
+      "prompt_snippet_en": "blood-stained breathless serene whisper and tender childlike relief asking his mentor for a final embrace"
+    }
+  ],
+  "signature_sfx": [
+    "White paper fan snapping onto wooden dance floor before wooden pipe taps",
+    "Supersonic sonic boom crack and metallic blade hum of 9th-order Setsuna (512x speed)",
+    "Twin heavy anti-aircraft machine guns shredding crystal skylight while bullets ricochet off Onimaru Kunitsuna"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "衣阿华号战列舰 / 阿帕杰克斯火箭筒",
+      "safe_visual_substitute": "无舷号二战灰漆巨型战列舰甲板及无军事厂家铭文的军绿肩扛式反装甲火箭筒"
+    }
+  ],
+  "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a venerable silver-haired Japanese swordmaster (Inuyama Ga) wearing traditional dark indigo Hakama and white Haori inside an ornate wooden dojo, warm rugged laugh contrasting with razor-sharp kendo master aura, gripping the legendary katana Onimaru Kunitsuna with faint supersonic air distortion trails around his silhouette, semi-realistic anime cinematic painting, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese live-action yakuza dark-fantasy drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A formidable, bear-built 80-year-old white-haired Japanese yakuza swordmaster actor (Inuyama Ga, 180cm muscular vigorous build) with weathered facial scars, bushy brows, and a rugged charismatic half-smile masking lethal kendo authority. Wearing a tailored black silk kimono over dark indigo hakama trousers, collar slightly loosened to hint at traditional Japanese irezumi Enma demon tattoo ink across his shoulders and back, gripping the deep crimson-hilted legendary katana Onimaru Kunitsuna. Standing inside the opulent Tamamo-no-Mae club cedar gallery with seamless glass floor and blurred silhouettes of golden-painted female dancers glowing softly in warm amber bokeh behind him, authentic heavy silk weave and skin texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "casual_portrait_prompt": "Prestige Japanese live-action action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The same scarred white-haired Japanese elder swordmaster turned three-quarters to show his broad muscular bare back and shoulders covered in an intricate traditional Japanese irezumi tattoo of the wrathful underworld king Enma amid dark flames, wearing dark indigo hakama trousers around his waist, holding the drawn katana Onimaru Kunitsuna with crimson wood hilt and an ivory paper fan tucked at his sash. Warm lantern light and drifting bamboo leaves inside a cedarwood hall, realistic muscle scars and tattoo ink texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Heartbreaking action wide shot inside a shattered glass-roofed Japanese club hall: heavy machine gun tracer fire rains down from above as silver-haired Inuyama Ga leaps midair holding Onimaru Kunitsuna to shield silver-haired Principal Anjou beneath him, bright orange sparks exploding across the katana blade in torrential rain, IMAX dark fantasy action, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the shattered crystal-glass-roofed Tamamo-no-Mae club hall during a torrential night storm. Heavy twin anti-aircraft machine guns hidden along the crimson eaves pour blazing orange tracer rounds downward as golden-painted dancers scatter in blurred shadows behind. White-haired swordmaster Inuyama Ga triggers 9th-order Setsuna at 512x speed, leaving subtle optical motion-blur afterimages in midair as he dives across the rain-drenched glass floor with crimson-hilted katana Onimaru Kunitsuna pressed across his own heart to shield silver-haired Principal Anjou in a black suit beneath him. Hundreds of white-hot sparks explode off the steel blade amid heavy practical rain, splintered cedar wood, and shattering glass shards, high-contrast noir storm lighting, authentic stunt wirework, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
     "directory": "characters/inuyama-ga/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "靛青剑道服按刀鬼丸国纲定妆立绘"
+        "description": "黑丝和服按刀“鬼丸国纲”与玉藻前背景定妆剧照"
+      },
+      {
+        "filename": "portrait-tattoo.png",
+        "aspect_ratio": "2:3",
+        "description": "褪衣显露《能战阎魔图》背脊刺青半裸差分剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "黑丝和服剑道服与阎魔刺青三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "以鬼丸国纲护心替昂热挡尽机枪弹雨分镜"
+        "description": "九阶刹那残影横刀护心替昂热挡尽机枪弹雨宽银幕分镜"
       }
     ]
+  },
+  "voice_casting": {
+    "character_slug": "inuyama-ga",
+    "name": "犬山贺",
+    "role_type": "supporting",
+    "voice_profile_zh": "豪爽浑厚、底气足如洪钟的中老年男性嗓音；平日带着老江湖的圆滑笑意与自嘲叹息，拔刀上阵时凝聚武人金铁质感，临终伏膝退回十八岁笨蛋学生的湿哑温柔耳语",
+    "emotion_modes": [
+      "jovial_club_boss",
+      "kendo_master_command",
+      "bloodstained_filial_whisper"
+    ],
+    "tts_guidance_en": "Veteran gravelly Japanese elder male voice; jovial, worldly club-owner warmth shifting cleanly into fierce, disciplined kendo master command and finally a breathless, tender, blood-stained whisper of filial loyalty.",
+    "minimax_voice_anchor_en": "Veteran gravelly 80-year-old Japanese male baritone, hearty club-owner laughter flipping into disciplined roaring kendo authority and a weak blood-choked tender final whisper",
+    "audio_fx_filter": "warm_elder_presence_or_wet_breath_close_mic_eq",
+    "language_notes": "地道日语或厚重老派男声中文，临终戏段保留肺部渗血后的气息颤抖与微弱吞咽感。",
+    "sub_voices": []
   }
 }

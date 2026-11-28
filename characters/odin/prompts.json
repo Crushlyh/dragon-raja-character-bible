@@ -6,6 +6,7 @@
   "tier": 1,
   "tier_label": "一梯队 · 跨全系终极天敌",
   "faction": "龙族神王 / 独立于黑王或与之抗衡的至高存在",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "白银",
     "深宝蓝",
@@ -19,23 +20,127 @@
     "神枪昆古尼尔"
   ],
   "visual_anchor": "白银面具喷熔岩金光 + 血符白裹尸布与深蓝风氅 + 八足金鳞天马 + 枯枝神枪昆古尼尔",
+  "short_anchor_en": "Odin (towering mythic Dragon King presence, smooth cold silver iron mask pouring blinding molten orange-gold lava light from eye and mouth slits, blood-runed white mummy wrappings beneath tarnished dark-gold armor and a billowing deep royal-blue cape, wielding the rough gnarled glowing branch spear Gungnir)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of the terrifying Dragon Lord Odin astride his eight-legged golden-scaled stallion Sleipnir with lightning sparking from its nostrils on a boiling mist-shrouded highway storm: draped in a deep royal blue cloak over dark-gold armor and blood-runed white mummy wrappings, wearing a smooth silver mask whose eye and mouth slits blaze with molten lava light, holding the jagged glowing twig-like spear Gungnir, surrounding storm rain instantly vaporizing into white steam, dark mythic fantasy art, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Live-action dark-fantasy blockbuster character portrait, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The terrifying mythic Dragon King Odin astride his colossal eight-legged golden-scaled stallion Sleipnir with authentic blue-white electrical arcs sparking from its nostrils on a rain-drenched concrete highway overpass at night, torrential rain instantly vaporizing into thick churning white steam fog around him. Odin wears a smooth cold forged silver mask whose eye and mouth slits pour blinding molten orange-gold lava light, draped in a heavy weathered deep royal-blue wool cape over tarnished dark-gold plate armor and blood-runed white linen mummy wrappings tightly bound around his hands and limbs, gripping the rough gnarled twig-like spear Gungnir pulsing with eerie golden energy. Dramatic low-angle moonlight and steam backlighting contrasting against the fiery lava slit glow, Hollywood practical wardrobe and forged metal textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Epic apocalyptic cinematic wide shot in a rain-drenched hospital garden where flowers blacken and wither instantaneously: Odin astride eight-legged lightning horse Sleipnir hurls the radiant cursed spear Gungnir tethered by an unbreakable fate thread toward a red-haired woman, as a lone dragon-winged boy leaps into its path taking the divine strike head-on, blinding crimson-gold impact, IMAX mythic dark fantasy, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a torrential rainstorm outside a historic stone hospital glass conservatory at night. Garden red-and-yellow tulips and evergreen pines instantaneously drain of color, blacken, wither, and shatter into swirling dead ash petals as the Dragon King Odin advances amid billowing superheated white steam fog astride his eight-legged golden-scaled warhorse Sleipnir. Odin hurls the rough glowing spear Gungnir, trailing a taut blinding crimson-gold causal thread straight toward a sleek dark-red-haired young woman, while a black-winged 18-year-old boy leaps arms-outstretched directly into the spear's path taking the catastrophic impact head-on. Blinding gold-crimson practical pyrotechnic flare, flying rain droplets frozen in storm light, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/odin/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "白银面具深蓝风氅八足天马执昆古尼尔立绘"
+        "description": "白银面具熔岩瞳深蓝风氅与八足天马执昆古尼尔定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "战甲三视图与武器定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "面具光焰四态特写参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "奥丁投出昆古尼尔与路明非硬接对撞分镜"
+        "description": "圣心仁爱医院花坛黑枯与昆古尼尔贯胸对撞宽银幕分镜"
       }
     ]
+  },
+  "physical_profile": {
+    "age": "太古神王（无凡人年龄概念）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "太古神王压迫感身形（步战立姿约 205cm，骑乘八足天马斯莱普尼尔时整体高度逾 310cm）",
+    "build": "威严挺拔、非人化神像般的宽肩厚甲身形，指掌缠满白色裹尸布，极少有多余动作",
+    "hair": "被白银面具与盔甲风氅完全遮蔽，不露毛发",
+    "eyes": "面具后如巨型探照灯般的炽烈独目黄金瞳，在《龙族Ⅳ》中眼孔与嘴孔同时喷薄赤金熔岩光芒",
+    "distinctive_marks": "光滑反冷光的白银铁面具、写满血红色古老咒符的紧身白色裹尸布、周身暴雨瞬间蒸腾为浓白热雾与植物瞬间黑枯的死神异象"
+  },
+  "negative_anchors": [
+    "unmasked human face or exposed facial skin",
+    "cheap glowing neon plastic helmet",
+    "exaggerated fantasy demon or angel wings",
+    "theatrical melodramatic gestures",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "odin@storm_armored_sleipnir",
+      "label_zh": "暴雨神王战甲骑乘八足天马态（主定妆）",
+      "arc_scope": "龙族Ⅱ序幕 / 龙族Ⅳ",
+      "prompt_snippet_en": "wearing a smooth cold silver iron mask pouring molten orange-gold lava light from eye and mouth slits, blood-runed white mummy wrappings beneath tarnished dark-gold armor and a billowing deep royal-blue cape, riding eight-legged golden-scaled Sleipnir holding gnarled glowing spear Gungnir amid steaming storm fog"
+    },
+    {
+      "state_id": "odin@avalon_white_shroud",
+      "label_zh": "阿瓦隆冰海白衣死神态",
+      "arc_scope": "龙族Ⅳ第一章",
+      "prompt_snippet_en": "standing motionless at the bow of a small lantern-lit wooden boat in tight white mummy burial robes and shroud-like hood, single blinding golden eye glare illuminating blood-red Arctic pack ice"
+    },
+    {
+      "state_id": "odin@hospital_greatsword",
+      "label_zh": "圣心仁爱医院步战重剑态",
+      "arc_scope": "龙族Ⅳ终章",
+      "prompt_snippet_en": "on foot in a rain-drenched marble corridor, molten lava light steaming like vapor across the wet floor from his silver mask slits, wielding a massive iron-grey curved greatsword while bullets melt in his superheated air barrier"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "impassive_divine_decree",
+      "label_zh": "正视冷漠神谕态",
+      "prompt_snippet_en": "upright silver mask reflecting cold storm rain, steady blinding molten-gold light pouring from the eye slits like twin searchlights"
+    },
+    {
+      "expression_id": "contemplative_gungnir_gaze",
+      "label_zh": "低首凝视昆古尼尔缅怀态",
+      "prompt_snippet_en": "silver mask tilted faintly downward gazing at the rough gnarled branch spear Gungnir, dimmed ember glow suggesting millennia-old stillness"
+    },
+    {
+      "expression_id": "mocking_avalon_tilt",
+      "label_zh": "阿瓦隆死神冷笑侧首态",
+      "prompt_snippet_en": "white-hooded shroud framing a cold contemptuous slight tilt of the silver mask, razor-sharp gold glinting menacingly from the narrow eye slit"
+    },
+    {
+      "expression_id": "wrathful_lava_eruption",
+      "label_zh": "天马折戟暴怒死战态",
+      "prompt_snippet_en": "violent eruption of blinding molten orange-gold lava light and white-hot steam pouring from both eye and mouth slits as he raises his iron-grey greatsword"
+    }
+  ],
+  "signature_sfx": [
+    "torrential_rain_vaporizing_into_hissing_steam",
+    "sleipnir_eight_hooves_thunder_and_electric_snort",
+    "bullets_spinning_and_melting_in_superheated_air",
+    "gungnir_causal_thread_whistling_launch",
+    "withering_black_petals_crumbling_in_gale"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "迈巴赫 62 防爆轿车（对手同框载具）",
+      "safe_visual_substitute": "unbranded elongated obsidian-black armored German luxury limousine without hood ornament"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙二序幕 & 龙四高架桥主战：光滑白银面具（眼嘴喷薄熔岩光芒）+ 血红符文白色裹尸布 + 暗金重甲 + 深宝蓝风氅 + 八足金鳞天马斯莱普尼尔 + 昆古尼尔/铁灰色弧形重剑",
+    "龙四第一章·阿瓦隆：紧身白衣木乃伊死神装，乘挂提灯小船巡游极地死亡之岛"
+  ],
+  "voice_casting": {
+    "character_slug": "odin",
+    "name": "奥丁（Odin）",
+    "role_type": "main_antagonist",
+    "voice_profile_zh": "极度深沉空旷、毫无凡人烟火温度的太古神王共鸣低音；吐字沉重舒缓如远古雷霆滚过阴云，带面具金属腔体共振与冰冷神谕压迫感",
+    "emotion_modes": [
+      "divine_decree",
+      "mocking_god",
+      "king_battle_wrath"
+    ],
+    "tts_guidance_en": "Cavernous, ancient mythic baritone-bass voice devoid of mortal emotion, slow thunderous cadence resonating behind an iron-silver mask; utterly impassive when delivering fatal decrees, shifting to cold mocking amusement and terrifying Dragon King wrath in final battle.",
+    "minimax_voice_anchor_en": "Ultra-deep ancient mythic baritone-bass, slow unhurried thunderous rhythm, zero mortal warmth or colloquial cadence, cold metallic mask resonance",
+    "audio_fx_filter": "silver_mask_metallic_resonance_cavern_reverb",
+    "language_notes": "Measured formal Mandarin Chinese or archaic mythic phrasing; cold unhurried pauses between clauses",
+    "sub_voices": []
   }
 }

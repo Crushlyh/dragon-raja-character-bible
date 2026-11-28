@@ -6,6 +6,7 @@
   "tier": 3,
   "tier_label": "三梯队 · 《龙族Ⅳ》关键配角",
   "faction": "卡塞尔学院（已毕业前任狮心会会长）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "翡翠绿",
     "沙金",
@@ -17,23 +18,125 @@
     "柑橘薄荷水烟壶",
     "狮心会王旗"
   ],
-  "visual_anchor": "碧绿如波斯猫瞳孔 + 漂亮髭须阿拉伯肌肉猛男 + 金绿波斯地毯与水烟壶",
+  "visual_anchor": "188cm 健硕猛虎型阿拉伯精英战士 + 精致髭须 + 波斯猫般翡翠碧绿眼瞳 + 翡翠金波斯地毯与柑橘薄荷水烟壶",
+  "short_anchor_en": "Abdul Abbas (real-life handsome powerfully built muscular 188cm young Arab elite warrior actor, neatly trimmed Arab mustache, piercing emerald Persian-cat green eyes, lounging in a loosely draped ivory-gold tunic on emerald-and-gold Persian carpets beside a citrus-mint hookah or wearing a dark tactical trench coat carrying an aluminum weapon case)",
+  "physical_profile": {
+    "age": "20余岁（已毕业一年左右的前狮心会会长）",
+    "height_cm": 188,
+    "height_with_shoes_cm": 191,
+    "build": "肩宽背阔、肌肉块垒分明如丛林猛虎与沙漠雄狮的强悍战士体魄",
+    "hair": "浓密微卷的深黑阿拉伯精英短中发与修剪精致漂亮的阿拉伯髭须",
+    "eyes": "晶莹澄澈、神秘异域如波斯猫又如猛虎的翡翠碧绿双瞳",
+    "distinctive_marks": "修剪讲究的阿拉伯髭须、柑橘薄荷黄铜水烟壶、英灵殿金绿马赛克王室套房、银色航空铝制武器箱"
+  },
+  "negative_anchors": [
+    "scrawny weak physique or pale Northern European facial structure",
+    "coarse scowling thug or stereotypical chaotic villain",
+    "brown or blue eyes instead of piercing emerald Persian-cat green eyes",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a handsome, powerfully built young Arab elite warrior (Abdul Abbas) with neat mustache and piercing emerald-green catlike eyes, lounging gracefully like a poised desert tiger on ornate gold-and-emerald Persian carpets in a luxurious Valhalla suite, citrus hookah smoke drifting through warm chandelier light, dark luxury fantasy painting, 8k --ar 2:3 --v 6.1",
-  "storyboard_aspect_ratio": "16:9",
-  "storyboard_prompt": "Cinematic wide shot on a dark rain-slicked private airfield tarmac at night: emerald-eyed Arab warrior Abdul Abbas carrying an aluminum weapon case meets golden-haired Caesar Gattuso at the boarding stairs of a sleek Gulfstream jet, former rivals nodding with fierce mutual respect before flying into the storm, 8k --ar 16:9 --v 6.1",
+  "portrait_prompt": "Prestige international dark-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A handsome, powerfully built muscular 20-something 188cm Arab elite warrior actor portraying Abdul Abbas, with sculpted bronzed shoulders, a neatly trimmed Arab mustache, sharp regal features, and piercing emerald Persian-cat green eyes radiating poised desert-tiger calm. Lounging gracefully atop ornate emerald-and-gold Persian carpets and white gold-embroidered silk cushions inside his luxurious Valhalla suite, wearing a loosely draped ivory-and-gold silk tunic open at his muscular chest. Beside him, an ornate brass citrus-mint hookah emits delicate drifting wisps of translucent smoke through warm golden chandelier light and emerald mosaic reflections. Authentic woven carpet, silk, and skin textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a rain-slicked private airfield tarmac at night. Powerfully built emerald-eyed Arab warrior Abdul Abbas in a dark tailored tactical coat carrying a brushed-aluminum weapon case meets golden-haired Caesar Gattuso in a sharp dark formal suit at the illuminated boarding stairs of a sleek unbranded silver-white twin-engine private business jet. Swirling night rain droplets and jet exhaust mist catch cold cyan tarmac floodlights and warm cabin stair lights as the two former rivals exchange a sharp, chivalrous nod of mutual respect before flying into the storm. Hollywood practical wet-down rain and aircraft lighting, anamorphic lens flares, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "outfit_states": [
+    {
+      "state_id": "abdul-abbas@valhalla_suite_default",
+      "label_zh": "英灵殿金绿波斯寝室禅修态（主定妆）",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "powerfully built muscular 188cm young Arab elite warrior with neat mustache and piercing emerald Persian-cat green eyes, wearing a loosely draped ivory-and-gold open silk tunic lounging on ornate emerald-and-gold Persian carpets beside a citrus-mint hookah"
+    },
+    {
+      "state_id": "abdul-abbas@lionheart_handover_suit",
+      "label_zh": "狮心会交接正装纪念态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "wearing a sharp dark charcoal formal university suit pinned with a crimson Lionheart lion-crest badge while holding the crimson Lionheart Society banner"
+    },
+    {
+      "state_id": "abdul-abbas@tarmac_combat_coat",
+      "label_zh": "夜间停机坪登机出征战术风衣态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "wearing a tailored dark desert-tactical trench coat over a black turtleneck, carrying a brushed-aluminum weapon case on a rain-slicked airfield tarmac"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "meditating_tiger_calm",
+      "label_zh": "闭目禅定温和抚心",
+      "prompt_snippet_en": "eyes gently closed in serene meditative stillness with a faint knowing smile beneath his neat mustache"
+    },
+    {
+      "expression_id": "emerald_cat_awakening",
+      "label_zh": "猛虎睁眸碧绿璀璨锐光",
+      "prompt_snippet_en": "piercing emerald Persian-cat green eyes snapping open with dazzling predatory focus and poised strength"
+    },
+    {
+      "expression_id": "chivalrous_laughter",
+      "label_zh": "豪爽应战侠客朗笑",
+      "prompt_snippet_en": "bold open-hearted chivalrous grin accepting an honorable dragon-slaying challenge without hesitation"
+    },
+    {
+      "expression_id": "rival_mutual_respect",
+      "label_zh": "夜雨登机宿敌相视点头",
+      "prompt_snippet_en": "composed stoic nod of fierce mutual respect beneath rain droplets on a dark tarmac"
+    }
+  ],
+  "signature_sfx": [
+    "hookah_water_bubble_and_citrus_mint_exhale",
+    "knuckle_and_spine_bone_crack_rising",
+    "private_jet_turbine_idle_rain_tarmac",
+    "aluminum_weapon_case_latch_snap"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "湾流私人公务喷气机（Gulfstream）",
+      "safe_visual_substitute": "sleek unbranded silver-white twin-engine long-range private business jet"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙四·狮心会交接纪念照：毕业正装 + 猩红狮心会旗帜",
+    "龙四·英灵殿金绿寝室禅修态（主定妆）：赤裸健硕上身或敞开象牙金丝袍 + 白色绣金软枕 + 翡翠金波斯地毯 + 柑橘薄荷水烟壶",
+    "龙四·夜雨停机坪出征态：深色战术长风衣 + 银色铝制武器箱"
+  ],
+  "voice_casting": {
+    "character_slug": "abdul-abbas",
+    "name": "阿卜杜拉·阿巴斯",
+    "role_type": "supporting",
+    "voice_profile_zh": "浑厚有力、共鸣饱满、兼具波斯王子丝绸慵懒与沙漠雄狮威仪的青年男中低音；禅修时如水烟般舒缓，应战时金石震鸣",
+    "emotion_modes": [
+      "poised_tiger_calm",
+      "chivalrous_acceptance",
+      "tarmac_rival_nod"
+    ],
+    "tts_guidance_en": "Rich, resonant young Middle Eastern aristocratic warrior male voice, relaxed silk-and-smoke calm when meditating like a poised desert tiger, surging into bold, chivalrous, chesty baritone power when accepting a dragon-slaying challenge.",
+    "minimax_voice_anchor_en": "Resonant 24yo Middle Eastern warrior baritone, calm silk-and-hookah-smoke composure surging into bold chivalrous power",
+    "audio_fx_filter": "warm_marble_chamber_presence in Valhalla suite; rain_and_jet_tarmac_ambience at airfield",
+    "language_notes": "Resonant formal Mandarin Chinese or dignified Arabic-inflected English",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/abdul-abbas/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "碧绿眼瞳金绿英灵殿寝室定妆立绘"
+        "description": "金绿波斯地毯与柑橘薄荷水烟壶英灵殿定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与服化道参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情参考表"
       },
       {
         "filename": "storyboard-01.png",
-        "aspect_ratio": "16:9",
-        "description": "与恺撒并肩登机飞往中国分镜"
+        "aspect_ratio": "21:9",
+        "description": "夜雨停机坪与恺撒并肩登机飞往中国宽银幕分镜"
       }
     ]
   }

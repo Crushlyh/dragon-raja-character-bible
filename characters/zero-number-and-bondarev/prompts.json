@@ -6,6 +6,7 @@
   "tier": 3,
   "tier_label": "三梯队 · 《冰海王座》关键人物",
   "faction": "黑天鹅港 / 苏维埃克格勃（前传人物组）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "冰海白",
     "铁灰",
@@ -13,28 +14,177 @@
     "煤黑"
   ],
   "symbols": [
-    "铁丝面罩与拘束衣（零号）",
-    "红旗勋章与马卡洛夫手枪（邦达列夫）",
-    "列宁号核动力破冰船",
-    "天鹅之死燃烧港"
+    "铁丝面罩与白麻拘束衣（零号）",
+    "铁灰背头与马卡洛夫手枪（邦达列夫）",
+    "极地核动力破冰船",
+    "天鹅之死燃烧港与苍青黑蛇"
   ],
-  "visual_anchor": "拘束衣解脱展开骨翼的零号 / 严寒短袖滑雪的铁灰发军官邦达列夫",
+  "visual_anchor": "铁丝面罩白麻拘束衣燃起熔金瞳与骨翼的零号 / 严寒短袖滑雪或深灰军大衣持枪的铁灰发军官邦达列夫",
+  "short_anchor_en": "1991 Black Swan Port duo: Zero Number (real-life slight 156cm East Asian teenage boy in torn white hemp straitjacket and wire-mesh mask with black hair over broad forehead, blazing golden king pupils, bone wings & 60m pale-cyan Black Serpent summons) alongside Bondarev (real-life handsome muscular 183cm Russian KGB Major around 30yo with neatly combed iron-grey hair, either skiing in sleeveless T-shirt & military shorts at -10°C or wearing a crisp grey Soviet officer greatcoat with Makarov pistol)",
+  "physical_profile": {
+    "age": "零号（外观十余岁少年）；邦达列夫（约30岁年轻军官）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "build": "双人对照：零号约156cm清瘦孱弱东亚少年（腕部布满针孔勒痕）；邦达列夫约183cm精壮修长俄罗斯特种军官体格",
+    "hair": "零号：覆额漆黑短发（初期轮椅曾示垂萎金发假象）；邦达列夫：铁灰色短发用发胶梳得一丝不苟",
+    "eyes": "零号：木偶般呆滞黑瞳，苏醒时化作冷酷熔金王权黄金瞳；邦达列夫：冰原狼般礼貌而冷酷的灰蓝眼眸",
+    "distinctive_marks": "零号手腕采血针孔与皮带深痕、铁丝面罩印；邦达列夫晚期潜伏日本时背部刺满传统刺青"
+  },
+  "negative_anchors": [
+    "NO portraying Zero Number as a bulky Western adult villain",
+    "NO messy disheveled hair on Bondarev even in extreme blizzard action",
+    "NO stylized non-photorealistic serpent design for the 60m pale-cyan Black Serpent",
+    "NO modern smartphone or post-1991 digital gadgets in Black Swan Port 1991 scenes",
+    "NO anime, illustration, digital painting, concept art, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "zero-number@zero_ward_straitjacket",
+      "label_zh": "零号·零号房铁丝面罩与白麻拘束衣囚徒态",
+      "arc_scope": "龙族Ⅲ·上 黑天鹅港零号房",
+      "prompt_snippet_en": "slight pale East Asian teenage boy locked in a cast-iron chair wearing a wire-mesh face mask and rugged white hemp straitjacket bound with heavy black leather straps, needle-scarred thin wrists, blazing molten golden king pupils beneath dark hair"
+    },
+    {
+      "state_id": "zero-number@bone_wings_apocalypse",
+      "label_zh": "零号·极夜撕裂拘束衣白骨双翼觉醒态",
+      "arc_scope": "龙族Ⅲ·上 1991圣诞夜黑天鹅港突围",
+      "prompt_snippet_en": "slender East Asian boy standing in Arctic blizzard with shredded white hemp straitjacket, massive ivory dragon-bone wings erupting from his back, blazing golden pupils, levitating a ring of heavy 12.7mm brass bullets as a 60m pale-cyan Black Serpent rises from frozen sea waves"
+    },
+    {
+      "state_id": "zero-number@moscow_overcoat",
+      "label_zh": "零号·莫斯科雪夜黑风衣与雪茄",
+      "arc_scope": "龙族Ⅲ·上 逃亡莫斯科与铁轨南下",
+      "prompt_snippet_en": "slight dark-haired teenage boy in an aristocratic black wool trench coat dusted with snow, seated by a crackling fireplace holding a Cuban cigar with absolute sovereign calm"
+    },
+    {
+      "state_id": "bondarev@subzero_ski_singlet",
+      "label_zh": "邦达列夫·零下十度背心短裤滑雪态",
+      "arc_scope": "龙族Ⅲ·上 极夜暴风雪潜入黑天鹅港",
+      "prompt_snippet_en": "handsome muscular 30yo Russian man with neatly combed iron-grey hair skiing swiftly through a -10°C Arctic blizzard wearing only military shorts and a sleeveless white T-shirt, hot body steam rising into freezing air"
+    },
+    {
+      "state_id": "bondarev@kgb_officer_greatcoat",
+      "label_zh": "邦达列夫·深灰苏联军官大衣与马卡洛夫手枪",
+      "arc_scope": "龙族Ⅲ·上 拉斯普京隧道与码头背刺",
+      "prompt_snippet_en": "poised handsome Russian KGB Major with neatly combed iron-grey hair wearing a crisp charcoal-grey Soviet-era wool officer greatcoat with vintage red star medal, holding a matte steel Makarov pistol with a polite predator smile"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "zero_number_seal_plea",
+      "label_zh": "零号·面罩后小海豹式狡黠讨好笑",
+      "prompt_snippet_en": "Zero Number peering slyly through a wire-mesh mask with bright teeth and pitifully sweet little-seal eyes begging for friendship"
+    },
+    {
+      "expression_id": "zero_number_sovereign_glare",
+      "label_zh": "零号·熔金王座降临神威怒视",
+      "prompt_snippet_en": "Zero Number with glowing molten golden king pupils and icy sovereign arrogance commanding kneeling submission"
+    },
+    {
+      "expression_id": "bondarev_tunnel_v_smile",
+      "label_zh": "邦达列夫·冻土白骨隧道“V”字优雅笑",
+      "prompt_snippet_en": "Bondarev flashing a refined polite Moscow salon smile and casual V-sign beside frozen bones in Rasputin tunnel"
+    },
+    {
+      "expression_id": "bondarev_cold_betrayal",
+      "label_zh": "邦达列夫·枪击战友前毫无波澜的冷笑",
+      "prompt_snippet_en": "Bondarev maintaining an unblinking courteous smile with razor-cold Arctic wolf eyes while aiming a Makarov pistol"
+    }
+  ],
   "portrait_aspect_ratio": "16:9",
-  "portrait_prompt": "Dual historical dark fantasy concept art in the burning Arctic ruins of Black Swan Harbor 1991: left, a frail pale Asian boy (Zero Number) tearing free from white straitjacket straps with blazing molten-gold eyes and white bone wings erupting as a massive azure dragon rises from frozen waves behind; right, a cold iron-haired KGB major (Bondarev) in grey military greatcoat holding a Makarov pistol beside a frozen steel cryo-capsule, gripping snowstorm realism, 8k --ar 16:9 --v 6.1",
+  "portrait_prompt": "Prestige historical dark-fantasy live-action film dual character still set in 1991 Arctic Russia, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside the burning snow-swept ruins of Black Swan Port. On the left, Zero Number—a slight, pale 156cm East Asian teenage boy tearing free from a strapped white hemp straitjacket and wire-mesh mask, dark hair over his broad forehead and blazing molten-gold king pupils igniting as frost-white bone wings begin unfurling behind him toward a rising 60-meter pale-cyan Black Serpent in dark Arctic waves. On the right, Bondarev—a handsome muscular 183cm Russian KGB Major around 30 years old with neatly combed iron-grey hair, wearing a crisp charcoal-grey Soviet-era wool officer greatcoat with vintage red star medal, holding a steel Makarov pistol beside a frosted cryo-capsule with a calm, coldly polite smile. Swirling real snowflakes, burning timber embers, cold steel blue twilight against golden firelight, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Apocalyptic cinematic wide shot on the frozen Arctic ocean at midnight 1991: behind a rising vacuum-bomb mushroom cloud over Black Swan Harbor, a slender boy with white bone wings levitates a ring of heavy 12.7mm brass machine-gun bullets in midair, blasting down supersonic Su-27 fighter jets as a colossal 60-meter pale-cyan dragon bursts out of shattering ice waves, IMAX sci-fi dark fantasy, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action apocalyptic dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on the frozen Arctic sea at midnight 1991. Beyond a towering vacuum-bomb mushroom cloud rising in burning orange sparks over ruined Black Swan Port, the slight East Asian boy Zero Number stands on shattered sea ice with torn white hemp straitjacket, glowing golden king pupils, and massive white bone wings unfurled, levitating a halo of heavy 12.7mm brass machine-gun cartridges in midair to shoot down diving supersonic twin-tail fighter jets while a colossal 60-meter scarred pale-cyan Black Serpent dragon bursts upward through exploding ice floes behind him. Real practical snow blast, aviation explosions, freezing sea spray, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "signature_sfx": [
+    "heavy_iron_door_and_wooden_clapper_knock",
+    "wire_mesh_mask_and_leather_straitjacket_creak",
+    "subzero_ski_blade_carving_arctic_snow",
+    "silver_lighter_snap_and_makarov_pistol_gunshot",
+    "levitating_12mm_brass_shells_hum_and_black_serpent_ice_shatter_roar"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "苏联红旗勋章 / 克格勃徽章 / 列宁号",
+      "safe_visual_substitute": "generic vintage red star military medal / unmarked Soviet-era grey officer uniform / unbranded 134m red polar nuclear icebreaker"
+    },
+    {
+      "canon_item": "苏-27 战机 / 德什卡 1938 / 马卡洛夫手枪",
+      "safe_visual_substitute": "unmarked twin-tail Cold War supersonic fighter jet / vintage 12.7mm wheeled heavy machine gun / vintage compact steel military semi-automatic pistol"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "zero-number-and-bondarev:zero-number",
+      "name": "零号（Zero Number）",
+      "short_anchor_en": "Zero Number (real-life slight 156cm East Asian teenage boy with black hair over broad forehead, needle-scarred wrists, wire-mesh mask and strapped white hemp straitjacket in Zero Ward, shifting to blazing golden king pupils, white bone wings, and 60m pale-cyan Black Serpent summons)"
+    },
+    {
+      "sub_id": "zero-number-and-bondarev:bondarev",
+      "name": "邦达列夫（Bondarev）",
+      "short_anchor_en": "Bondarev (real-life handsome muscular 183cm Russian KGB Major around 30yo with neatly combed iron-grey hair and cold polite aristocratic smile, either skiing in sleeveless T-shirt & military shorts at -10°C or wearing a crisp charcoal-grey Soviet officer wool greatcoat holding a Makarov pistol)"
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "zero-number-and-bondarev",
+    "name": "零号 & 邦达列夫",
+    "role_type": "supporting_composite_prequel",
+    "voice_profile_zh": "前传双人档案：(1) 零号为清亮却深不见底的东亚少年音，讨好时如小海豹般狡黠清甜，暴走诵经瞬间转为冷酷金属回响的帝王音；(2) 邦达列夫为30岁磁沉优雅、带俄式军官冷冽绅士腔的男中音，背刺开枪亦呼吸平稳如参加舞会",
+    "emotion_modes": [
+      "zero_number_seal_playful",
+      "zero_number_sovereign_apocalypse",
+      "bondarev_polite_predator"
+    ],
+    "tts_guidance_en": "Dual character profile: (1) Zero Number — youthful, deceptively sweet teenage male voice capable of instant chilling shift into ancient sovereign resonance; (2) Bondarev — icy, poised Russian-accented baritone KGB officer, polished aristocratic courtesy masking ruthless predator chill.",
+    "minimax_voice_anchor_en": "Dual prequel voices: slight cunning teenage boy shifting into deep resonant kingly authority, paired with poised cold Russian-accented 30s military baritone",
+    "audio_fx_filter": "zero_number_subtle_stone_cell_and_wire_mask_muffle_in_ward; sovereign_cathedral_sub_reverb_during_summon; bondarev_crisp_cold_exterior_dialogue",
+    "language_notes": "Mandarin primary; Zero Number uses solemn biblical/Latin-style cadence for Apocalypse chant; Bondarev carries poised Russian cadence on names and Soviet military terms",
+    "sub_voices": [
+      {
+        "sub_id": "zero-number-and-bondarev:zero-number",
+        "name": "零号（Zero Number）",
+        "voice_profile_zh": "十余岁东亚少年声线，受控时木讷沙哑、讨好雷娜塔时清亮狡黠如小海豹，撕裂拘束衣诵《启示录》唤醒黑蛇时瞬间降调为古奥冷酷带低频回响的魔王之声",
+        "emotion_modes": [
+          "puppet_dazed_mumble",
+          "little_seal_sly_sweet",
+          "sovereign_apocalypse_chant"
+        ],
+        "tts_guidance_en": "Youthful, deceptively sweet East Asian teenage male voice; dull puppet-like mumble under sedation, sly playful warmth with Renata, snapping instantaneously into icy, ancient, commanding sovereign resonance with subtle low-end reverb when summoning the Black Serpent."
+      },
+      {
+        "sub_id": "zero-number-and-bondarev:bondarev",
+        "name": "邦达列夫（Bondarev）",
+        "voice_profile_zh": "约30岁俄罗斯精英军官男中音，磁沉克制、礼貌温和如莫斯科贵族沙龙绅士，却在杀人背刺与践踏骸骨时毫无呼吸紊乱与情绪波澜",
+        "emotion_modes": [
+          "aristocratic_salon_courtesy",
+          "arctic_predator_calm",
+          "ruthless_betrayal_deadpan"
+        ],
+        "tts_guidance_en": "Icy, poised 30-year-old Russian-accented baritone KGB Major; polished aristocratic courtesy and velvet warmth masking ruthless predator chill, maintaining steady calm breathing even when pulling the trigger on an ally."
+      }
+    ]
+  },
   "images": {
     "directory": "characters/zero-number-and-bondarev/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "16:9",
-        "description": "黑天鹅港零号与邦达列夫对照概念卡"
+        "description": "1991黑天鹅港零号与邦达列夫双人历史实拍对照剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "零号与邦达列夫双人造型对照与四态核心微表情参考表"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "双人核心微表情高清特写对照参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "1991圣诞夜零号悬浮子弹击落战机与黑蛇苏醒分镜"
+        "description": "1991圣诞夜零号悬浮子弹击落战机与60米黑蛇破冰苏醒宽银幕分镜"
       }
     ]
   }

@@ -2,41 +2,180 @@
   "id": "sakadoku_mai",
   "slug": "sakadoku-mai",
   "name": "酒德麻衣",
-  "alias": "神秘阵营队长",
+  "alias": "神秘阵营队长 / 长腿妞",
   "tier": 2,
   "tier_label": "二梯队 · 高人气配角",
   "faction": "老板神秘小队（“长腿妞” / 前线执行队长）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "漆黑",
     "绯红",
-    "银灰"
+    "银灰",
+    "紫电炽金"
   ],
   "symbols": [
     "高马尾与两尺长鬓",
     "雕花银蝶发箍",
     "绯红眼影",
-    "格洛克双枪",
-    "白玫瑰"
+    "加长弹匣战术双枪",
+    "天羽羽斩与布都御魂"
   ],
-  "visual_anchor": "高马尾 + 两尺长黑鬓银蝶发箍 + 血色绯红眼影 + 黑色紧身战术服 + 格洛克双枪",
+  "visual_anchor": "高马尾 + 两尺长黑鬓银蝶发箍 + 血色绯红眼影 + 黑色紧身战术服 + 双直刃短刀与加长双枪",
+  "short_anchor_en": "Sakadoku Mai (real-life glamorous athletic 176cm mid-20s Japanese kunoichi actress, jet-black hair in a high ponytail with two striking two-foot-long temple sidelocks tipped with ornate carved silver butterfly hairpins, vivid crimson-red eyeshadow, sharp mocking eyes, wearing a skin-tight matte-black tactical ninja bodysuit with dual straight black spirit blades and extended-barrel tactical pistols)",
+  "physical_profile": {
+    "age": "24岁（东京大学音乐系毕业两年）",
+    "height_cm": 176,
+    "height_with_shoes_cm": 184,
+    "build": "高挑火辣沙漏型超模身材，极度修长紧致的武打女忍者长腿线条",
+    "hair": "漆黑长发束成高马尾，脸侧刻意蓄留两尺长漆黑发鬓垂落胸前，鬓梢扣雕花银蝶发箍",
+    "eyes": "魅惑锐利狭长眼眸，扫浓艳血色绯红眼影；获老板赐血时燃起炽烈黄金瞳",
+    "distinctive_marks": "两尺长鬓梢各一枚雕花银蝶发箍；《龙族Ⅲ·中》深海超限曾全身生青鳞并留胸腹撕裂旧伤"
+  },
+  "negative_anchors": [
+    "NO missing two-foot-long temple sidelocks or silver butterfly hairpins",
+    "NO plain natural no-makeup eyes without vivid crimson-red eyeshadow",
+    "NO cute short petite teenager frame",
+    "NO cheap green wireframe or translucent horror-ghost invisibility for Meiying",
+    "NO anime, illustration, digital painting, concept art, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "sakadoku-mai@kunoichi_stealth",
+      "label_zh": "卡塞尔夜袭紧身黑忍者战衣",
+      "arc_scope": "龙族Ⅰ 潜入卡塞尔 / 龙族Ⅳ 尾声暴雨高架",
+      "prompt_snippet_en": "wearing a skin-tight matte-black technical ninja tactical bodysuit, thigh holsters with unbranded extended-magazine pistols, dual straight black Japanese spirit blades, high ponytail with two-foot-long sidelocks tipped with carved silver butterfly hairpins, and crimson-red eyeshadow"
+    },
+    {
+      "state_id": "sakadoku-mai@tokyo_director_prada",
+      "label_zh": "《Tokyo Love Story》女导演黑高定套裙",
+      "arc_scope": "龙族Ⅲ·下 东京导播室",
+      "prompt_snippet_en": "wearing an unbranded sleek black haute-couture tailored skirt suit, sheer black stockings, sharp black stiletto heels, tactical earpiece and silver voice recorder in hand"
+    },
+    {
+      "state_id": "sakadoku-mai@sharkskin_swimsuit",
+      "label_zh": "深潜黑色“鲨鱼皮”泳衣与战损纱裙态",
+      "arc_scope": "龙族Ⅲ·上/中 8600米深海与热海逃亡",
+      "prompt_snippet_en": "wearing an ultra-tight matte-black technical compression diving suit (sharkskin) with golden chiffon wrap draped hastily over injured dragon-scaled shoulders, five-inch high heels and dark sunglasses"
+    },
+    {
+      "state_id": "sakadoku-mai@sniper_overwatch",
+      "label_zh": "三峡与海边机车皮衣狙击态",
+      "arc_scope": "龙族Ⅰ 三峡江心洲 / 龙族Ⅲ·下 海边",
+      "prompt_snippet_en": "wearing a fitted black leather biker jacket and tactical pants crouched behind a large unbranded .50-caliber anti-materiel sniper rifle with telephoto scope"
+    },
+    {
+      "state_id": "sakadoku-mai@arabian_veil_auction",
+      "label_zh": "索斯比拍卖会 88 号金色面纱礼服",
+      "arc_scope": "龙族Ⅱ 索斯比拍卖会",
+      "prompt_snippet_en": "wearing a lavish black-and-gold haute-couture gown with a sheer embroidered golden facial veil revealing only her crimson-shadowed mocking eyes"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "mai_lazy_femme_fatale",
+      "label_zh": "日常慵懒傲慢坏笑",
+      "prompt_snippet_en": "languid arrogant smirk on sharp lips, half-lidded seductive eyes under crimson eyeshadow, effortless queenly poise"
+    },
+    {
+      "expression_id": "mai_blade_clash_smirk",
+      "label_zh": "近身交锋迸火狂气冷笑",
+      "prompt_snippet_en": "razor-sharp cold combat grin illuminated by flying orange steel sparks, fierce focused eyes locking onto opponent"
+    },
+    {
+      "expression_id": "mai_blazing_golden_pupils",
+      "label_zh": "湮没之井烈焰黄金瞳战栗态",
+      "prompt_snippet_en": "blazing molten golden dragon pupils erupting with awe and breathless tremor after receiving blood-empowered spirit swords"
+    },
+    {
+      "expression_id": "mai_hall_of_heroes_sigh",
+      "label_zh": "英灵殿妹妹遗像前失神轻叹",
+      "prompt_snippet_en": "unguarded quiet sorrow, smirk completely vanished, softened eyes gazing upward in a barely audible sigh"
+    },
+    {
+      "expression_id": "mai_sniper_hesitation",
+      "label_zh": "983米瞄准镜前额汗恻隐迟疑",
+      "prompt_snippet_en": "cold sweat beading on temple behind sniper scope, tense parted lips and conflicted reluctant hesitation in eyes"
+    }
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Full-body character design of a breathtakingly alluring, tall Japanese femme fatale assassin (175cm+) with an hourglass supermodel physique. Jet-black hair tied in a high ponytail with two striking two-foot-long side locks framing her sharp face, each tipped with an ornate silver butterfly hair clasp. Vivid crimson-red eyeshadow accenting her sharp mocking eyes. Wearing a sleek skin-tight matte black tactical ninja bodysuit, tactical thigh holsters with extended-barrel Glock pistols, holding dual sleek matte-black straight blades. Dark gothic hall shadows, high-fashion cyberpunk-fantasy painterly style --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international dark-fantasy action drama still, cinematic medium-full portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A glamorous athletic 176cm Japanese actress in her mid-20s with sharp oval jawline, mocking seductive eyes accented by vivid crimson-red eyeshadow, and jet-black hair pulled into a sleek high ponytail with two striking two-foot-long temple sidelocks framing her face, each tipped with an ornate carved silver butterfly hairpin. She wears a realistic skin-tight matte-black technical tactical ninja bodysuit with stitched Kevlar seams, thigh holsters carrying unbranded extended-magazine tactical pistols, and holds dual matte-black straight Japanese spirit blades. Softly blurred dark stone gothic hall background with faint subtle air-refraction optical shimmer along one shoulder, cool slate blue key light and dramatic crimson rim light, authentic fabric sheen, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Dramatic ultra-dark cinematic freeze-frame in a pitch-black gothic cathedral hall. A shower of bright orange sparks erupts from the clash of a black hunting knife and a Japanese tactical straight blade, momentarily illuminating the sharp smirking face and crimson eye makeup of a dark-haired female assassin leaning inches away from a blonde aristocratic young man. While her right hand locks his blade, her left hand presses the cold muzzle of a Glock pistol flush against his forehead. Faint silver butterfly hairpins glinting in the surrounding darkness on invisible threads. Intense neo-noir martial arts thriller style --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy action blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a pitch-black gothic cathedral hall. Ultra-high-contrast freeze-frame: a shower of bright practical orange steel sparks erupts where a matte-black hunting knife clashes against a straight Japanese tactical blade, illuminating the sharp smirking face, crimson eyeshadow, and flying two-foot black sidelocks of the tall Japanese kunoichi leaning inches away from a handsome blonde aristocratic young man. While her right hand locks his blade, her left hand presses the cold steel muzzle of an unbranded extended-barrel black pistol flush against his forehead. Eight carved silver butterfly hairpins glint faintly in the surrounding pitch darkness suspended on nearly invisible fine wires, subtle optical air-refraction distortion nearby. Hollywood practical pyrotechnics and neo-noir cinematography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a vast flooded subterranean chamber filled with 1,200 tons of shimmering liquid mercury. The tall Japanese kunoichi actress in her black tactical suit with flying two-foot-long sidelocks, silver butterfly hairpins, and blazing molten-gold dragon pupils leaps through splashed droplets of silver mercury, dual-wielding two radiant Japanese spirit swords—her left hand slashing a curved crimson-gold blazing blade (Ame-no-Habakiri) and her right hand sweeping a long straight blade (Futsunomitama) emitting crackling high-voltage violet lightning arcs—shattering a colossal ten-meter crimson bone scythe midair. Dramatic mercury reflections, practical sparks and electric plasma glow, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "signature_sfx": [
+    "three_inch_stiletto_click_on_stone_floor",
+    "taut_invisible_wire_and_silver_butterfly_chime",
+    "straight_katana_draw_and_sparking_blade_clash",
+    "extended_mag_pistol_slide_rack",
+    "violet_alchemy_lightning_arc_crackle_over_mercury"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "Prada 职业套裙",
+      "safe_visual_substitute": "unbranded sleek black haute-couture tailored wool skirt suit"
+    },
+    {
+      "canon_item": "格洛克（Glock）33发加长弹匣手枪",
+      "safe_visual_substitute": "unbranded matte-black tactical polymer pistol with extended 33-round magazine"
+    },
+    {
+      "canon_item": "AS50 反器材狙击步枪",
+      "safe_visual_substitute": "unbranded .50-caliber semi-automatic anti-materiel sniper rifle"
+    },
+    {
+      "canon_item": "SPEEDO 鲨鱼皮泳衣",
+      "safe_visual_substitute": "unbranded matte-black compression technical diving suit"
+    },
+    {
+      "canon_item": "巴黎之花美丽时光香槟 / 兰博基尼 / 北欧女神",
+      "safe_visual_substitute": "unbranded vintage emerald floral champagne bottle / matte-silver Italian V12 supercar / dark Norse console RPG"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "sakadoku-mai",
+    "name": "酒德麻衣",
+    "role_type": "supporting_core",
+    "voice_profile_zh": "极富磁性与挑逗张力的24岁艳丽日本御姐音，尾音带三分慵懒傲慢笑意与刀锋般冷峭，战斗瞬间切为极干脆凌厉的金属质感，私下独白流露极轻沙哑悲凉",
+    "emotion_modes": [
+      "teasing_femme_fatale",
+      "razor_combat_precision",
+      "melancholic_quiet_sigh"
+    ],
+    "tts_guidance_en": "Seductive, confident, sharp-tongued Japanese femme fatale voice in her mid-20s, velvety teasing cadence with aristocratic poise that snaps into razor-cold tactical precision in combat, revealing rare, quiet melancholic vulnerability during private reflections.",
+    "minimax_voice_anchor_en": "Velvety seductive confident mid-20s woman voice, teasing playful drawl in banter that flips instantaneously into crisp cold tactical command",
+    "audio_fx_filter": "clean_close_mic_studio; subtle_encrypted_earpiece_comms_bandpass_on_missions",
+    "language_notes": "Fluent Mandarin with refined Tokyo Japanese inflection on Japanese names, swords, and waka poetry lines",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/sakadoku-mai/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "黑色忍者战术服+银蝶长鬓双刀定妆立绘"
+        "description": "黑色忍者战术服+银蝶长鬓双刀实拍定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人演员三视图与四态核心微表情连戏参考表"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心微表情高清特写对照参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "漆黑奥丁厅刀光迸火枪抵额心分镜"
+        "description": "漆黑奥丁厅刀光迸火枪抵额心宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "湮没之井黄金瞳双灵剑轰碎死神巨镰宽银幕分镜"
       }
     ]
-  },
-  "cross_book_storyboard_prompt": "Cinematic wide action shot inside a flooded 1200-ton mercury alchemy chamber: a tall alluring Japanese female ninja in black tactical bodysuit with flying long side-locks and blazing golden dragon eyes leaps across shimmering liquid silver, dual-wielding two glowing ancient Japanese spirit blades (Ame-no-Habakiri and Futsunomitama) that unleash intersecting violet lightning domains against a massive crimson bone scythe, ultra-detailed dark fantasy cinema, 8k --ar 21:9 --v 6.1"
+  }
 }

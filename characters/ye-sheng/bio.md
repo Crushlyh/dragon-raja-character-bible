@@ -151,3 +151,53 @@
   2. **水底释放“蛇”虚弱态**：声音瞬间抽空力气，转为极低沉、微颤却字字清晰的无线电贴耳喘息声。
   3. **青铜密室诀别态**：先是隔着水流略微闷沉的坚定回应“我也爱你”，随后尾音必须强行提亮成熟悉到令人流泪的痞气哄劝“笨蛋，相信我，足够”，把所有惨烈吞进肚里。
 * **TTS / 选角参考**：`Warm, athletic 24-year-old Chinese male voice with a slightly teasing roguish charm and steady confidence. Lighthearted banter normally; dropping to faint breathless intensity while channeling bio-electric current underwater, and fiercely reassuring tender grit during his final underwater goodbye.`
+
+---
+
+## 九、漫剧制片与导演执行卡
+
+### 1. 视觉状态锁、身高比例与红线禁忌
+* **身高比例尺与同框基准**：**180 cm**（穿战术潜水靴约 **182 cm**），宽肩长臂的游泳与帆船队长体格；与[酒德亚纪](../sakadoku-aki/README.md)（163 cm）同框呈现约 **17 cm** 身高差，水下虚弱时恰好由亚纪从背后环抱固定；与[路明非](../lu-mingfei/README.md)（173 cm）同框高出约半个头，面试时站姿舒展松弛，形成稳重学长的安全感对照。
+* **造型与战损状态 ID 锁（Outfit & State IDs）**：
+  * `ye-sheng@kassel-interviewer`（《龙族Ⅰ》中国区面试与日常）：合体卡塞尔墨绿镶银边羊毛西装 + 白衬衫 + 深玫瑰红丝绸领巾 + 编号 `08203118` 铭牌；不戴眼镜，阳光短发，眉飞入鬓带坏笑。
+  * `ye-sheng@tactical-diver`（《龙族Ⅰ》夔门下潜常规态）：全封闭深色高科技纳米战术潜水服、透明全视野高压面罩头盔（内嵌微光与氙气射灯）、双背氧气钢瓶、金属脚蹼钢爪、腰配改造 SSP-1 水下手枪。
+  * `ye-sheng@serpent-channeling`（《龙族Ⅰ》言灵·蛇释放与战损态）：面罩内面色转为极度寒冷失温的死灰苍白、双瞳亮起淡金微光、嘴唇微颤吐出细碎气泡，周身水中游走淡幽蓝生物电流“蛇”脉络；魔方城超频过载后太阳穴青筋微凸。
+  * `ye-sheng@seven-sins-sacrifice`（《龙族Ⅰ》青铜门前殉道遗骸态）：背部氧气钢瓶已暗中留给亚纪，改为索带死死捆缚的“七宗罪”长形铁匣；前臂被青铜蛇脸活灵齿牙死咬，化作被深渊暗流包裹的静止白骨纪念碑（仅作氛围背影与面罩局部特写处理）。
+* **核心表情表清单（Expression Sheet）**：
+  1. `roguish_half_smirk`（阳光坏笑态：浓眉微挑、嘴角一侧略欠地歪起露出雪白牙齿，既欠揍又令人安心）
+  2. `interview_courtesy`（职业考官态：礼貌微笑中藏着对古德里安脱线考题的无奈苦笑）
+  3. `serpent_ash_exhaustion`（蛇灵失温态：面色死灰、淡金瞳微亮、紧闭唇齿忍受心脏骤降与冰冷）
+  4. `commanding_urgent`（组长决断态：剑眉紧锁、面罩后目光如铁，下令“不必救援，首先撤离”）
+  5. `tender_farewell_grin`（密室诀别哄骗笑：眼底藏着必死的决意，嘴角却硬扯出熟悉的痞气坏笑哄劝“笨蛋，相信我，足够！”）
+* **视觉红线 / 负面锚点（DON'T）**：
+  * **严禁戴眼镜**：全书均不戴眼镜，不可误加斯文眼镜男配件。
+  * **严禁笨重复古铜头盔**：必须使用流线型现代特种深潜战术纳米服与高透面罩，保证水下唇语与微表情清晰可读。
+  * **严禁廉价科幻光效**：言灵·蛇必须呈现高频微弱的幽蓝水下生物电丝网络与真实水体焦散折射，禁止粗暴激光束或网游特效贴图。
+  * **严禁诀别戏哭嚎崩溃**：最后一口吻与“我也爱你”后必须立刻回到痞笑哄劝状态，绝不可在亚纪面前露出悲痛绝望表情。
+
+### 2. 表演肢体词典、运镜布光与 I2V 特效语法
+* **2.5D 招牌微动作与静态姿态**：
+  * **面试与日常**：单手插兜、斜倚门框或椅背，偏头听路明非回答时下巴微抬，嘴角挂着坏笑用指节轻敲桌面；
+  * **水下常规与虚弱**：双手微张向深水探测，释放“蛇”失温瞬间身体自然向后倾靠进亚纪怀抱，下颌轻搁在她肩头借取体温，手指因低心率微微痉挛。
+* **20% 高光 I2V 动态母题 & 言灵 VFX 语法**：
+  * **言灵·蛇启动（I2V Prompt Focus）**：`Extreme macro eye close-up transitioning to medium underwater shot: faint pale-gold glow ignites inside dark pupils, facial skin drains to cold ashen pallor, delicate electric-blue bio-electric filaments branch silently from fingertips into murky teal Yangtze river water, suspended silt and fine silver air bubbles drifting upward in slow motion.`
+  * **青铜地宫最后唇语（I2V Prompt Focus）**：`Submerged dark bronze chamber, heavy debris sinking slowly, beam of xenon flashlight sweeps across tear-streaked visor, male diver tilts his head forward with a sudden fierce tender smirk, silent lip movement 'I love you too', gentle bubble trail rising as he pulls partner into tight embrace.`
+* **专属机位与布光规范**：
+  * **岸上/学院篇**：85mm f/1.4 中近景三点柔光，暖调铁壁灯与自然窗光勾勒阳光小麦肌理；
+  * **三峡深水篇**：Anamorphic 2.39:1 宽银幕浅景深，以青绿浊水环境光为冷底色，仅靠头盔内微光（3200K 暖色贴面光）与强光氙气手电丁达尔光束（6000K 冷光柱）切割悬浮淤泥与铜锈碎屑，确保头盔玻璃反光不遮挡双眼与唇部表演。
+
+### 3. 听觉识别系统（SFX / 配乐母题 / TTS 规格）
+* **标志性音效（Signature SFX）**：高频微弱的水下生物电流嘶鸣（`bio_electric_hum`）、深水高压调节阀低沉吞吐呼吸声（`scuba_regulator_breath`）、氧气表三分钟低频警报滴声、水底岩石碎裂闷响、钢爪脚蹼刮擦青铜岩壁的金属刺响。
+* **角色配乐母题（Leitmotif）**：清澈温暖的木吉他分解和弦搭配大提琴低吟（日常与回忆），潜入三峡后转为水下合成器脉冲与极简钢琴单音敲击，诀别时刻转入克制却撕裂肺腑的弦乐慢板，在无声处留白。
+* **机读配音与后期滤镜**：
+  * `casting_slug`: `"ye-sheng"`
+  * `emotion_modes`: `["teasing_charming", "breathless_serpent_weakness", "commanding_leader", "tender_roguish_farewell"]`
+  * **多语种与后期滤镜**：标准普通话（带自然京沪校园青年松弛口音，偶夹英文学院术语）；水下无线电台词须叠加 `underwater_comms_bandpass`（300Hz–3kHz 窄带滤波 + 轻微电流底噪 + 呼吸调节阀混响）；青铜密室摘面罩后转为极近距离 `intimate_muffled_submerged_breath` 贴耳气声。
+
+### 4. 台词指纹、分集定位与版权脱敏
+* **语言指纹与防 OOC 红线**：说话轻快爱开损友玩笑（“笨鸭子”“日本人腿短”），面对上级吐槽带幽默分寸感，绝不讲空洞口号；越是绝境语气越干脆简短（“不必救援，首先撤离”“我也爱你”“笨蛋，相信我，足够！”）。**防 OOC 红线**：不可塑造成苦大仇深的传统硬汉或油腻霸总，其魅力根基在于“少年气痞笑下的古典骑士式赴死”。
+* **分集出场与情绪职能（S1–S4 / OVA）**：
+  * **S1 前期（中国面试篇）**：塑造温暖可靠的学院派引路人印象，通过“你们怎么还不结婚”埋下五年禁恋伏笔；
+  * **S1 中段（夔门三峡篇）**：高燃专业深潜组长兼情绪虐点爆发核心，以青铜城偷换氧气瓶与背负“七宗罪”化骨，完成全季首次真正意义上的“屠龙代价”献祭；
+  * **S1 尾声 & S2（英灵殿/追忆）**：作为路明非与诺诺在水底见到的无声路标，以及曼施坦因警示施耐德的悲剧注脚反复闪回。
+* **版权脱敏与去品牌替代方案**：SSP-1 水下手枪去俄军特定铭文，统一作无商标磨砂黑特种水下飞镖手枪处理；潜水服与头盔仅保留卡塞尔银线世界树暗纹，规避现实商业潜水品牌标识。

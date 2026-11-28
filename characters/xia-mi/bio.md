@@ -222,3 +222,56 @@
   2. **月下孤寂态（Quiet Vulnerable Mode）**：剥离表演性元气，气声轻柔中夹杂极细微的凉意与疲惫（如病房问糖桂花、摩天轮讲小时候）；
   3. **龙王/海拉爆发态（Dragon Lord Wrath Mode）**：骤然沉降转为极具穿透力与神性冷漠的金属质感御姐威音；痛哭质问“可他是我哥哥啊”时则必须爆发带血气破音的悲怆哭吼，最后临终交还钥匙再悄然滑落为极轻、极柔的气声“再见……”。
 * **TTS / 选角参考**：`18-year-old bright, expressive Chinese female voice with lively Beijing-tinged tsundere charm in everyday dialogue; shifting effortlessly into chilly, majestic Dragon Queen resonance in battle, breaking into raw agonizing sobs over her twin brother, and fading to a tender breathless whisper at death.`
+
+---
+
+## 九、漫剧制片与导演执行卡
+
+### 1. 视觉状态锁、身高比例与红线禁忌
+* **身高比例尺与同框基准**：**166 cm**（穿平底帆布鞋约 **168 cm**），准确体重 **49 kg（98 斤）**、体脂率约 **23%** 的纤细灵动少女体态；与[楚子航](../chu-zihang/README.md)（180 cm）同框低一头左右（**14 cm**），踮脚偷接可乐或抬头眨眼时极具邻家少女娇俏感；在 000 号尼伯龙根赤足凌空时，以柔弱白裙身形反衬十米死神巨镰与[芬里厄](../fenrir/README.md)（30–40 米）巨躯的强烈神性压迫。
+* **造型与战损状态 ID 锁（Outfit & State IDs）**：
+  * `xia-mi@school-disguise`（《龙族Ⅱ》档案照与芝加哥/学院日常）：深咖啡色及腰长发配明黄蝴蝶结发带、深色美瞳掩盖黄金瞳；简约白衬衣配刺绣花边 + 束腰天蓝色仕兰/预科校服裙，常怀抱相机或十米巨幅白布。
+  * `xia-mi@tombstone-host`（番外《非诚勿扰》喜剧主持）：黑色幽默“墓碑女主持”造型——利落黑色修身小西装连衣裙配复古手持麦克风，俏皮毒舌毫无阴森鬼气。
+  * `xia-mi@ice-vault-stealth`（《龙族Ⅱ》冰窖潜行战损态）：紧身黑色潜行作战服，肩背与肘部被涌出的青灰色铁鳞及吸附凝结的金属结晶撕裂，指尖迸发十万伏白紫色电离磁化静电。
+  * `xia-mi@nibelungen-white-dress`（《龙族Ⅱ》000 地铁白裙赤足终战态）：一袭轻盈白色蕾丝波西米亚风长裙、光脚无袜踩踏铁轨（脚踝沾染鲜血），长发在青碧风暴漩涡中如百合花般狂舞，手持或凌空召唤十米电离磁化金属死神巨镰；断气前舌下含着 201 室铜钥匙。
+  * `xia-mi@jormungandr-demon`（《龙族Ⅱ》“青面恶鬼”龙王杀戮态）：黄金瞳灼亮如烈火、面骨微突异化、四指并拢为青灰刃爪、双膝呈螳螂般爆发反曲结构、背后展开森严巨大的黑色骨翼。
+* **核心表情表清单（Expression Sheet）**：
+  1. `playful_tsundere_smirk`（元气傲娇坏笑：星星眼歪头眨眼、嘴角狡黠挑起，自嘲又带点北京小妞灵气）
+  2. `melancholy_ferris_wheel`（摩天轮落寞态：卸下伪装笑意，清亮眼眸微垂望向窗外灯火，流露千年孤寂）
+  3. `ice_vault_terrified_awe`（冰窖三问“你是谁”震骇态：瞳孔骤缩为细竖线，冷汗浸湿鬓发，遭遇降维打击）
+  4. `jormungandr_tragic_wrath`（“他是我哥哥啊”泣血怒吼态：黄金瞳燃烧、泪水混着鲜血滑过苍白瓜子脸，神性与人性同时撕裂）
+  5. `dying_key_whisper`（含匙赴死微笑态：唇角带血却挑起一抹微凉笑意，将含在舌下的 201 室铜钥匙套上折刀抛还）
+* **视觉红线 / 负面锚点（DON'T）**：
+  * **严禁熟女大胸或网红蛇精脸**：严格保留 49 kg 少女的精致小巧瓜子脸与一丝自然婴儿肥、长睫毛清纯感。
+  * **严禁把“墓碑女主持”拍成恐怖片**：必须呈现黑色幽默青春综艺主持的俏皮跳脱感。
+  * **严禁无逻辑全裸**：000 地铁战斗与临终告别以白色蕾丝波西米亚长裙（战损破损但保有礼服轮廓与光影遮蔽）为主视觉，确保院线剧集级唯美悲怆质感。
+
+### 2. 表演肢体词典、运镜布光与 I2V 特效语法
+* **2.5D 招牌微动作与静态姿态**：
+  * **日常软妹**：单腿踮脚翘起小腿、双手背在身后歪头吐舌、十指交叠捂嘴假装崇拜理科生；
+  * **龙王战斗**：赤足微离地面半尺悬浮，四指微曲凝出金属电离细丝，十米巨镰斜拖过红热铁轨溅起大片白紫电弧与铁水火星。
+* **20% 高光 I2V 动态母题 & 言灵 VFX 语法**：
+  * **言灵·风王之瞳与红热铁轨风暴（I2V Prompt Focus）**：`Anamorphic slow-motion inside collapsing dark subway tunnel: slender girl in flowing white lace bohemian dress hovers barefoot above glowing crimson-hot twisted steel rails, massive translucent cyan-gold storm vortex (Eye of the Wind King) whipping her waist-length dark hair outward as crackling white-violet electromagnetic arcs coalesce into a ten-meter jagged iron reaper scythe in her hands.`
+  * **青面恶鬼骨翼展开（I2V Prompt Focus）**：`Dramatic low-angle practical VFX transformation: molten-gold dragon pupils flare violently, slate-gray metallic scales ripple across collarbone and forearms as colossal obsidian skeletal bone wings erupt cleanly from her back amid swirling rose petals and embers.`
+* **专属机位与布光规范**：
+  * **日常与 201 室回忆**：85mm f/1.4 逆光黄金时刻柔焦，夕阳透过生锈铁窗格在她身上投下斑驳温柔的光影，突出岩井俊二式通透青春胶片感；
+  * **000 地铁终战**：Anamorphic 2.39:1 大广角仰拍，红热铁轨的 2000K 橘红底光与风王之瞳 5600K 青碧冷风暴形成极致冷暖撕裂光效，用漫天飘落的白/红玫瑰花瓣与金属火星压低血腥感、拉满悲剧史诗感。
+
+### 3. 听觉识别系统（SFX / 配乐母题 / TTS 规格）
+* **标志性音效（Signature SFX）**：风王之瞳抽空氧气的深邃风洞呼啸（`wind_king_vacuum_vortex`）、十万伏电离磁化金属碎屑嗡鸣与电弧噼啪声（`electromagnetic_scythe_crackle`）、高频结构应力崩裂声（“万物的眼”金属呻吟）、201 室铜钥匙套上金属刀环的清脆叮当声（`brass_key_clink`）。
+* **角色配乐母题（Leitmotif）**：轻快跳跃的木琴与京味三弦拨奏点缀青春弦乐（日常软妹），转入大提琴与空灵女声合唱配风声呼吸（201 室孤寂），终战爆发管风琴与交响打击乐轰鸣，最后以一把极轻的孤独小提琴单音伴随花瓣落地声收尾。
+* **机读配音与后期滤镜**：
+  * `casting_slug`: `"xia-mi"`
+  * `emotion_modes`: `["playful_beijing_tsundere", "quiet_lonely_girl", "majestic_dragon_queen", "agonizing_sobbing_wrath", "breathless_dying_whisper"]`
+  * **多语种与后期滤镜**：地道灵动京腔普通话（带京韵大鼓哼唱感），涉猎炼金文献《翠玉录》时切换标准古典拉丁语朗诵；龙王威压态微加 `subharmonic_dragon_resonance`（极低频次声波胸腔混响，保持少女声线本质不变粗俗）。
+
+### 4. 台词指纹、分集定位与版权脱敏
+* **语言指纹与防 OOC 红线**：日常满嘴星座八卦、冷笑话、自恋自嘲（“上升巨蟹”“省钱买镜头”），语气灵动跳脱；摊牌后仍保持骄傲与哲思感（“龙和人一样，最开始只是降临在这个世界的孩子”）。**防 OOC 红线**：绝不可写成纯然恶毒的反派妖女，她所有的阴谋算计都必须与“怕黑的 201 室配电房细节”和“对楚子航的半拍迟疑”形成互文。
+* **分集出场与情绪职能（S1–S4 / OVA）**：
+  * **OVA《非诚勿扰》**：喜剧彩蛋主持，首次埋下“风王之瞳”伏笔；
+  * **S2 核心（《龙族Ⅱ·悼亡者之瞳》全季主线）**：以元气学妹切入，承担全季悬疑铺垫、六旗救美转折、冰窖降维对峙与 000 地铁终局情感核爆，是本季最令观众心碎的悲剧灵魂；
+  * **S3–S4（楚子航回忆与宿命对照）**：以无声幻影和 201 室钥匙形式贯穿楚子航余生，成为全剧“伪装成真”的永恒悼亡符号。
+* **版权脱敏与去品牌替代方案**：
+  * 201 室“表情认真的黄色轻松熊”枕头脱敏为**无品牌标志的黄色卡通小熊毛绒枕（带有认真缝线表情）**；
+  * 芝加哥偷接可乐的“Subway 栏杆”脱敏为**复古绿黄配色的连锁三明治快餐店金属汽水机档口**；
+  * “eBay 邮购”与“移动小秘书”分别简化为**跨洋网购牛皮纸包裹**与**匿名定时短信提醒**。

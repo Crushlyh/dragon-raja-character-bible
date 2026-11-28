@@ -6,42 +6,136 @@
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
   "faction": "卡塞尔学院（社团组织部部长 / 加图索家准新娘 / A级）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "葡萄酒红",
     "深紫",
-    "银白"
+    "银白",
+    "火焰红"
   ],
   "symbols": [
     "10cm 玛丽珍高跟鞋",
-    "法拉利 599 GTB",
-    "银色嵌钻四叶草耳坠"
+    "无标火焰红意式 V12 双门超跑",
+    "银色嵌钻四叶草耳坠",
+    "极客风跑路小闹钟"
   ],
   "visual_anchor": "170cm/49kg 纤瘦20岁少女 + 顺直微垂葡萄酒暗红长发（非大波浪）+ 罕见暗红偏色瞳 + 略带男孩气修眉 + 深紫套裙/10cm紫金玛丽珍高跟鞋/黄金嵌紫晶首饰/银色四叶草耳坠",
+  "short_anchor_en": "Nono / Chen Motong (real-life 20yo 170cm 49kg slender Chinese actress, sleek straight deep burgundy wine-red long hair with subtle natural tips, slightly boyish crisp eyebrows, rare deep wine-red tinted sharp eyes, tailored dark purple wool skirt suit, gold-and-amethyst custom jewelry, silver clover earrings and 10cm purple-gold Mary Jane heels)",
   "physical_profile": {
     "age": "20岁（《龙族Ⅳ》22岁）",
     "height_cm": 170,
+    "height_with_shoes_cm": 180,
+    "build": "身高 170cm / 体重 49kg / 三围 B34-W24-H34，体态紧致纤瘦、春竹纤腰与笔直长腿",
     "weight_kg": 49,
     "measurements": "B34-W24-H34",
     "hair": "顺直微垂葡萄酒暗红长发（绝非大波浪；行动高束马尾，礼服以银簪或红丝带盘发）",
     "eyes": "罕见暗红偏色锐利瞳孔",
+    "distinctive_marks": "略带男孩气的修长眉形；《龙族Ⅰ》三峡行动后胸口留有愈合伤疤",
     "brows": "略带男孩气的修长眉形",
     "scar": "胸口愈合伤疤（三峡青铜城行动后）",
     "accessories": [
       "纯银嵌钻四叶草耳坠",
-      "银色嵌钻欧米茄腕表",
+      "银色嵌钻纤细腕表",
       "黄金嵌紫晶定制首饰",
       "银发簪"
     ]
   },
+  "negative_anchors": [
+    "no big curls, no perm, and no wavy hair—must keep sleek straight dark burgundy wine-red hair",
+    "no pure pitch-black eyes or neon glowing eyes—preserve subtle deep wine-red tinted dark eyes",
+    "no heavy stocky build or bulky oversized garments hiding her 170cm 49kg slender frame",
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Live-action movie production still, full-body photograph shot on 35mm Kodak Vision3 film with a 50mm prime lens. A real-life 20-year-old slender Chinese actress (170cm, 49kg, slim waist and long straight legs) portraying Nono, standing confidently with one hand lightly resting on her hip on a concrete urban building rooftop at twilight. Sculpted refined youthful East Asian facial features, natural fair skin with subtle real pores and light makeup, slightly boyish crisp natural eyebrows, sharp expressive dark eyes with a rare subtle deep wine-red tint catching the dusk light, and a confident mischievous half-smile. Neatly combed long silky straight dark burgundy wine-red hair falling smoothly past her chest with natural individual strands and only slight organic softness at the tips, completely straight rather than curled or wavy. Wearing a real tailored dark purple wool skirt suit over a lustrous moon-white silk blouse, sheer dark purple nylon stockings, 10cm dark purple Mary Jane heels with metallic gold heels and straps, a delicate custom gold-and-amethyst pendant necklace and matching gold-amethyst bracelet, small sterling silver diamond four-leaf clover earrings, and a slim silver steel wristwatch. Practical twilight city skyline bokeh behind the metal railing with warm golden-hour rim light grazing her hair and shoulders, authentic live-action cinema photography, natural fabric creases, subtle film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
-  "casual_portrait_prompt": "Keep the exact same real-life 20-year-old slender Chinese actress from <Picture 1>, preserving her exact real face, natural skin texture, slightly boyish crisp eyebrows, rare deep wine-red tinted sharp eyes, mischievous half-smile, tall slender build, and sleek straight dark burgundy wine-red long hair (no curls, no big waves). Change her outfit, pose, and location into a candid live-action full-body photograph shot on 35mm film with a 50mm prime lens: bare-faced clean natural look, wearing a dark casual cotton baseball cap with her sleek straight dark burgundy hair falling smoothly down her shoulders, a fitted white cotton sleeveless tank top layered under an unbuttoned light-blue vertical-striped short-sleeve button-up shirt with oversized dark sunglasses hooked casually on the neckline, fitted slim blue denim jeans showing long straight legs, purple athletic running sneakers with subtle dark woven pattern, her small sterling silver diamond four-leaf clover earrings, and her slim silver wristwatch. Standing in a relaxed, sprightly, slightly playful candid posture on a real sunlit tree-lined southern Chinese riverside walkway in warm late-afternoon golden light with scattered fallen white locust blossoms on the pavement and gentle lens bokeh, authentic live-action film photography, natural fabric folds, subtle 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium three-quarter portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly gorgeous, effortlessly charismatic 20-year-old Chinese lead actress portraying Nono, campus-stopping beauty with natural harmonious delicate East Asian facial proportions, luminous clear porcelain skin, subtle fresh editorial makeup, crisp slightly boyish natural eyebrows, captivating bright dark eyes catching a subtle warm wine-red glint, and a relaxed, alluring, playfully confident half-smile as she turns gently three-quarters toward the camera. Neatly combed long silky straight dark burgundy wine-red hair falling smoothly past her shoulders with soft dusk breeze catching a few natural strands, completely straight with no big curls or waves. Wearing a sleek tailored dark purple wool blazer over a lustrous moon-white silk blouse and fitted dark purple skirt, a delicate custom gold-and-amethyst pendant necklace, sparkling sterling silver diamond four-leaf clover earrings, and a slim silver wristwatch, one hand resting naturally near her hip by a rooftop railing. Dreamy golden-violet twilight sky and soft glowing city skyline bokeh behind her, flattering soft golden-hour rim light and gentle cinematic fill on her face, relaxed natural pose, subtle organic 35mm film grain, creamy shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "casual_portrait_prompt": "Keep the exact same breathtakingly gorgeous 20-year-old Chinese lead actress from <Picture 1>, preserving her exact harmonious face, luminous fair skin, crisp slightly boyish eyebrows, captivating eyes, playful magnetic charm, and sleek straight dark burgundy wine-red long hair (no big curls, no waves). Change her outfit, pose, and setting into a candid medium three-quarter youth-cinema portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke prime lens: fresh bare-faced youthful radiance, wearing a casual dark cotton baseball cap with her sleek straight dark burgundy hair flowing smoothly over her shoulders, a crisp white fitted cotton tank top layered under an unbuttoned light-blue vertical-striped short-sleeve shirt with dark sunglasses hooked casually on the neckline, fitted slim blue denim jeans, her sterling silver diamond four-leaf clover earrings, and slim silver wristwatch. Caught candidly in a lively relaxed three-quarter turn with a bright mischievous smile on a sun-dappled southern Chinese tree-lined riverside street with soft drifting white locust blossoms and dreamy warm late-afternoon golden sunlight bokeh behind her, flattering soft cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic movie still, dramatic backlit entrance shot inside a dim movie theater. Double doors swing wide open, blinding golden-white light flooding the dark aisle. A tall slender 20-year-old girl with sleek straight dark burgundy wine-red long hair, slightly boyish crisp eyebrows and rare crimson-tinted sharp eyes in a sharp dark purple skirt suit and 10cm high heels strides in like a descending avenging angel, fierce knife-like gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of a flame-red Ferrari 599 GTB supercar. Shocked high school students frozen in shadow in the foreground. Volumetric light rays, floating dust motes, Wong Kar-wai meets modern fantasy cinema --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action urban-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, dramatic low-angle backlit entrance shot inside a dim early-2000s Chinese movie theater. Double doors swing wide open as blinding warm golden-white volumetric god rays flood the dark aisle through swirling airborne dust motes. A tall slender 20-year-old Chinese actress with sleek straight dark burgundy wine-red long hair, crisp slightly boyish eyebrows, and sharp wine-red tinted eyes in a tailored dark purple wool skirt suit and 10cm heels strides inward like a descending avenging angel with a fierce commanding gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of an unbadged flame-red Italian V12 supercar cuts through the mist. Shocked high school students freeze in cold blue foreground shadow, Hollywood practical atmospheric lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, tense wide action shot inside a dimly lit marble wedding hall corridor under swarming pale winged humanoid silhouettes. A striking 21-year-old Chinese actress portraying Nono, with sleek dark burgundy hair tied in a taut bun with a crimson silk ribbon and fierce wine-red tinted eyes, wears an embroidered crimson Chinese bridal dress and red patent ankle boots, standing in defiant combat stance dual-wielding two heavy galvanized steel demolition pipes like twin blades. Practical sparks, shattered glass, and drifting pale feathers erupt in moody high-contrast volumetric lighting, authentic fabric and wet marble reflections, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "purple_skirt_suit",
+      "label_zh": "天使降临深紫套裙主定妆",
+      "arc_scope": "S1 EP02",
+      "prompt_snippet_en": "real-life 20yo 170cm slender Chinese actress with sleek straight dark burgundy wine-red hair, tailored dark purple wool blazer and skirt over moon-white silk blouse, sheer purple tights, 10cm purple-gold Mary Jane heels, gold-and-amethyst jewelry, and silver clover earrings"
+    },
+    {
+      "state_id": "casual_baseball_cap",
+      "label_zh": "初遇日常棒球帽运动装",
+      "arc_scope": "S1",
+      "prompt_snippet_en": "real-life 20yo 170cm slender Chinese actress with sleek straight dark burgundy hair under a dark baseball cap, white fitted tank top, unbuttoned blue vertical-striped short-sleeve shirt with sunglasses hooked at collar, slim blue jeans, and purple-patterned running shoes"
+    },
+    {
+      "state_id": "crimson_combat_scar",
+      "label_zh": "自由一日深红作战服与温泉战损态",
+      "arc_scope": "S1–S2",
+      "prompt_snippet_en": "real-life 20yo slender Chinese actress with dark burgundy hair in a high taut ponytail, wearing a sleek crimson tactical bodysuit with waist pistol holster, or white off-shoulder swimsuit revealing a healed chest scar"
+    },
+    {
+      "state_id": "wedding_qipao_pipes",
+      "label_zh": "婚庆大厦大红喜服双铁管战斗装",
+      "arc_scope": "S2",
+      "prompt_snippet_en": "real-life 21yo slender Chinese actress with dark burgundy hair bound in a crimson silk ribbon bun, wearing an embroidered bright crimson Chinese bridal gown and red patent ankle boots, dual-wielding two heavy galvanized steel demolition pipes"
+    },
+    {
+      "state_id": "malta_noble_escape",
+      "label_zh": "马耳他淑媛与高架雨夜全红机车装",
+      "arc_scope": "S4",
+      "prompt_snippet_en": "real-life 22yo slender Chinese actress with sleek burgundy hair tied up by a silver hairpin with C-shaped side locks in a white backless summer gown, or high ponytail in a cropped dark-red leather jacket, white turtleneck, slim crimson pants, rain boots, and dual short curved blades"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "playful_smirk",
+      "label_zh": "挑眉戏谑咯咯笑",
+      "prompt_snippet_en": "playfully arched boyish eyebrow, bright mischievous wine-tinted eyes and teasing half-smile"
+    },
+    {
+      "expression_id": "icy_avenging_angel",
+      "label_zh": "推门冷冽锋芒",
+      "prompt_snippet_en": "icy knife-sharp commanding stare with composed unyielding jaw under harsh backlight"
+    },
+    {
+      "expression_id": "profiling_detached",
+      "label_zh": "侧写沉思疏离态",
+      "prompt_snippet_en": "cool analytical expression, slightly narrowed eyes scanning room details with detached aristocratic poise"
+    },
+    {
+      "expression_id": "lonely_hopscotch",
+      "label_zh": "赤袜跳格子孤单微垂",
+      "prompt_snippet_en": "all sharp defenses dropped, unexpectedly soft downward gaze tinged with quiet childhood loneliness"
+    },
+    {
+      "expression_id": "rain_awakening_tears",
+      "label_zh": "终战认出真相哽咽",
+      "prompt_snippet_en": "rain-soaked pale face, wide shocked wine-tinted eyes brimming with trembling tearful recognition"
+    }
+  ],
+  "signature_sfx": [
+    "10cm stiletto heels crisp rhythmic clicks on marble and wood floors",
+    "unbadged flame-red V12 Italian supercar engine roar and wet-asphalt tire screech",
+    "heavy double cinema doors slamming open with metallic latch echo",
+    "dual steel demolition pipes heavy whoosh and sparking impact"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "法拉利 Ferrari 599 GTB 车标与品牌字样",
+      "safe_visual_substitute": "无车标火焰红意式 V12 双门超跑（unbadged flame-red Italian V12 grand tourer coupe）"
+    },
+    {
+      "canon_item": "欧米茄 Omega 腕表 / 梵克雅宝 Van Cleef & Arpels 胸针",
+      "safe_visual_substitute": "无商标银色嵌钻纤细腕表与复古宝石马赛克胸针"
+    },
+    {
+      "canon_item": "QQ 大脸猫头像与极客风跑路小闹钟",
+      "safe_visual_substitute": "原创极简卡通猫矢量头像与原创无标圆脸机械小闹钟"
+    }
+  ],
+  "sub_entities": [],
   "canon_outfits": [
     "龙一·初遇日常运动装：棒球帽 + 大墨镜 + 白小背心 + 蓝竖条纹短袖衬衣 + 贴身牛仔裤 + 紫暗纹慢跑鞋",
     "龙一·天使降临深紫套裙装：顺直暗红长发 + 深紫套裙 + 月白丝绸衬衣 + 紫丝袜 + 10cm 紫金玛丽珍高跟鞋 + 黄金嵌紫晶首饰（雨夜撑黑伞）",
-    "龙一·自由一日深红作战服：深红作战服 + 高马尾 + 柯尔特手枪",
+    "龙一·自由一日深红作战服：深红作战服 + 高马尾 + 银色半自动手枪",
     "龙一·3E考试混搭监考装：贴身牛仔裤 + 紫金色玛丽珍高跟鞋",
     "龙一·卡塞尔校服裙：深绿学院校服裙",
     "龙一·三峡深潜与火红比基尼：重型潜水服 / 火红色三点式比基尼",
@@ -52,27 +146,58 @@
     "龙三·旧影集造型：印度纱丽 / 雨夜湿透红裙 / 黑天鹅黑纱裙",
     "龙四·马耳他淑媛学院系列：银簪盘发C形鬓角 + 白露背夏礼服 / 白沙滩裙 / 白芭蕾纱裙 / 围裙 / 超薄蕾丝睡袍",
     "龙四·仕兰校服与高架雨夜战：白羊毛罩衫（仕兰校徽）+ 红格子短裙 + 黑长袜 + 方口皮鞋 + 高马尾",
-    "龙四·全红机车皮衣雨战装与终局装：深红短皮衣 + 高领白衬衫 + 深红修身长裤 + 高筒雨靴 + 深红马尾 + 双持沙漠之鹰与双短弧刀"
+    "龙四·全红机车皮衣雨战装与终局装：深红短皮衣 + 高领白衬衫 + 深红修身长裤 + 高筒雨靴 + 深红马尾 + 双持大口径手枪与双短弧刀"
   ],
+  "voice_casting": {
+    "character_slug": "chen-motong-nono",
+    "name": "陈墨瞳（诺诺）",
+    "role_type": "main",
+    "voice_profile_zh": "20岁清亮御姐声线带锋利戏谑感；推门喊“李嘉图”冰冽清晰，路边跳格子时陡然柔和孤单",
+    "emotion_modes": [
+      "icy_commanding",
+      "playful_teasing",
+      "cool_butler_polite",
+      "soft_lonely"
+    ],
+    "tts_guidance_en": "20-year-old bright crisp young woman voice, sharp teasing arrogance with playful cadence, commanding icy clarity when entering the theater, shifting unexpectedly gentle and faintly lonely while playing hopscotch",
+    "minimax_voice_anchor_en": "20yo crisp bright young Chinese woman lead voice, poised aristocratic articulation with razor-sharp playful edge, commanding icy projection on entrance lines dropping suddenly into quiet tender loneliness",
+    "audio_fx_filter": "crisp_dry_close_mic for dialogue; hall_natural_reverb when shouting 'Ricardo' at cinema doors",
+    "language_notes": "Crisp standard Mandarin Chinese with teasing upward inflections; smooth natural English pronunciation for terms like 'Ricardo', 'Nono', and 'Profiling'",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/chen-motong-nono/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "深紫套裙正式定妆立绘"
+        "description": "深紫套裙正式定妆剧照"
       },
       {
         "filename": "portrait-casual.png",
         "aspect_ratio": "2:3",
-        "description": "棒球帽+牛仔裤+紫色慢跑鞋日常装（可选）"
+        "description": "棒球帽+白背心+蓝条纹短袖+牛仔裤+紫色慢跑鞋日常装"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "深紫套裙与 10cm 玛丽珍高跟鞋三视图全身参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪特写表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "放映厅逆光推门“天使之门”名场面分镜"
+        "description": "放映厅逆光推门“天使之门”名场面宽银幕分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》婚庆大厦大红喜服双铁管战斗宽银幕分镜"
       }
     ]
-  },
-  "cross_book_storyboard_prompt": "Cinematic wide action still inside a dim marble building corridor under swarming pale winged monsters (Kamaitachi). A striking burgundy-haired young woman in a crimson Lionheart dress stands back-to-back in defiance, dual-wielding two broken steel pipes like dual katanas with fierce arrogant eyes, sparks and feathers flying in moody volumetric light, semi-realistic anime cinematic painting style, 8k --ar 21:9 --v 6.1"
+  }
 }

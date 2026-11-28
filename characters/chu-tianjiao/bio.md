@@ -169,3 +169,52 @@
   2. **暴雨拔刀硬汉态（Time-Zero Warrior Mode）**：踏出车门面对死侍与奥丁时陡然沉降为铁板般的冷冽沉稳，漫不经心里藏着杀人不眨眼的绝世锋芒；
   3. **血战断后托付态（Desperate Father Roar）**：声音夹杂肺腑血气与疼痛颤抖，却强咬牙关扯出半点潇洒笑意咆哮，把万丈悲伤压成一句震耳欲聋的“跑！”。
 * **TTS / 选角参考**：`Warmly raspy, relaxed 40-year-old Chinese male voice with playful, streetwise chauffeur swagger in everyday scenes; dropping into razor-sharp, ice-cold warrior resolve in the rainstorm and roaring with fiercely protective, heartbreaking fatherly defiance at his final stand.`
+
+---
+
+## 九、漫剧制片与导演执行卡
+
+### 1. 视觉状态锁、身高比例与红线禁忌
+* **身高比例尺与同框基准**：**182 cm**（穿皮鞋约 **184 cm**），40 岁上下精悍如猎豹的中年男演员体格；平时微躬背靠迈巴赫抽烟显得略带市井惫懒，拔刀挺直脊背时则比 15 岁的[楚子航](../chu-zihang/README.md)高出半头有余，撑起一道隔绝神明与死侍的铁血城墙。
+* **造型与战损状态 ID 锁（Outfit & State IDs）**：
+  * `chu-tianjiao@chauffeur-rain`（《龙族Ⅱ》序幕市井司机常规态）：微湿黑色司机西装、松散白衬衫领口，讲究的油光大背头，嘴里叼烟靠在超长防爆黑色豪车（迈巴赫 62 原型）旁，单手拎着藏有“村雨”的长柄黑伞。
+  * `chu-tianjiao@underground-playboy`（《龙族Ⅳ》地下三层私服复原态）：复古油光背头、勾勒猎豹般贲张胸背线条的纯黑/深灰紧身 T 恤，左手古巴雪茄右手琥珀威士忌，站于暗房洗相水槽、爵士黑胶架与汇向墙头墨字 `Nidhogg` 的漫天红线命运网中央。
+  * `chu-tianjiao@time-zero-stand`（《龙族Ⅱ》2004 台风高架路死战态）：狂风暴雨彻底浸透贴身黑西装，油头被打湿散落额前几缕湿发，双目血红（黄金瞳燃烧）、浑身蒸腾出血红色高热雾气，劈腿立于强光车灯前拔出白木柄“村雨”，在“时间零”凝固的黑血雨幕中迎战八足天马奥丁（肩背受昆古尼尔贯穿重创飙血）。
+* **核心表情表清单（Expression Sheet）**：
+  1. `streetwise_rogue_grin`（吹牛痞笑态：嬉皮笑脸靠在豪车旁吞云吐雾，活脱脱爱吃卤大肠的市井老爸）
+  2. `darkroom_tender_melancholy`（地下室暗房思念态：凝视偷拍的妻儿落日合影，眼底流露极深沉克制的中年温柔）
+  3. `time_zero_killer_glare`（暴雨拔刀孤狼态：脊背陡直、黄金瞳如烧红烙铁死锁前方神明，嘴角仍挂一丝冷硬狠笑）
+  4. `bleeding_father_roar`（被贯背断后咆哮态：满嘴鲜血却强撑傲气笑意对儿子吼出“跑！”与“老爹还有一些大招”）
+* **视觉红线 / 负面锚点（DON'T）**：
+  * **严禁肥头大耳油腻中年发福**：西装或紧身 T 恤下必须是极低体脂、肩宽腰窄的“猎豹式精悍肌肉体魄”。
+  * **严禁一开始就穿夸张特工风衣墨镜**：前期必须彻底伪装成最不起眼的普通私企中年司机，才能打出拔出黑伞村雨瞬间的颠覆性张力。
+  * **严禁弱化台风大雨氛围**：2004 高架桥之夜的“时间零”核心视觉奇观，在于千万颗悬滞半空的暴雨雨滴与喷溅停格的漆黑死侍血液，禁止干爽棚拍打光。
+
+### 2. 表演肢体词典、运镜布光与 I2V 特效语法
+* **2.5D 招牌微动作与静态姿态**：
+  * **日常市井**：单肩斜靠车门抖烟灰、用拇指抹过鼻尖嘿嘿吹牛、一巴掌拍在儿子屁股上笑骂“小兔崽子”；
+  * **拔刀孤狼**：左手压住长黑伞柄前端轻轻一旋抽剑出鞘，双膝微沉踏裂积水路面，单刀斜指地面迎风而立。
+* **20% 高光 I2V 动态母题 & 言灵 VFX 语法**：
+  * **言灵·时间零雨滴凝滞斩（I2V Prompt Focus）**：`Extreme high-speed bullet-time live-action cinematography on a flooded typhoon elevated highway at night: thousands of heavy raindrops and splashes of viscous black blood freeze midair inside a shimmering transparent distortion dome around Chu Tianjiao as crimson heat-mist steams off his drenched black suit, leaving silver katana trails as he blurs past hooded attackers.`
+  * **地下室红线命运墙（I2V Prompt Focus）**：`Slow atmospheric push-in inside a dimly lit third-level subterranean safehouse filled with cigar smoke, warm tungsten darkroom red-amber bulbs, vintage vinyl turntable spinning, and a dense web of crimson threads crisscrossing the room toward large black brush calligraphy reading 'Nidhogg'.`
+* **专属机位与布光规范**：
+  * **高架桥死战**：Anamorphic 2.39:1 低机位大广角与超高速升格（Phantom Flex 1000fps 质感），仅靠防爆豪车刺破浓雾的 6000K 刺眼雪白大灯作为主逆光，勾勒孤狼父亲在奥丁蓝金神焰前的铁血剪影；
+  * **地下室**：85mm f/1.4 电影胶片暖焦糖色调，暗房安全红光与雪茄烟雾营造王家卫式的沧桑怀旧男人浪漫。
+
+### 3. 听觉识别系统（SFX / 配乐母题 / TTS 规格）
+* **标志性音效（Signature SFX）**：防爆 V12 引擎低沉声纹轰鸣（`v12_engine_growl`）、长黑伞卡扣弹开“村雨”出鞘清越龙吟（`umbrella_katana_unsheathe`）、“时间零”开启瞬间周围暴雨与雷声陡然降频抽空成水下闷响的时间阻滞音（`time_zero_frequency_drop`）、红线暗室黑胶唱片沙沙底噪与猫王蓝调吉他（自建免版权怀旧摇滚变奏）。
+* **角色配乐母题（Leitmotif）**：带着淡淡爵士布鲁斯慵懒萨克斯与原声吉他的中年浪子主题（日常与地下室），雨夜拔刀瞬间切入厚重低音大提琴连续拨奏搭配钟摆倒计时滴答声，最终跃斩奥丁时升华为悲壮炽烈的男声合唱与失真电吉他交响。
+* **机读配音与后期滤镜**：
+  * `casting_slug`: `"chu-tianjiao"`
+  * `emotion_modes`: `["streetwise_boastful_dad", "warm_cigar_melancholy", "time_zero_cold_warrior", "desperate_bleeding_roar"]`
+  * **多语种与后期滤镜**：带淡淡江湖气与熟男磁哑烟嗓的普通话，地下室场景可带轻微老唱片温暖模拟电子管染色；高架路言灵时间零区间叠加 `time_dilation_rain_muffle`（背景雨声瞬间低通滤波降频，人声极度贴耳冷冽突出）。
+
+### 4. 台词指纹、分集定位与版权脱敏
+* **语言指纹与防 OOC 红线**：日常满嘴跑火车、“老爹”“小兔崽子”“九百万的货色”等市井大白话不离口，哪怕面对北欧神明也敢骂一句国骂壮胆，临死还要编个“老爹还有大招”把儿子哄走。**防 OOC 红线**：绝不可演成严肃刻板的苦情面瘫或纯优雅绅士，他的高贵品味全藏在地下三层关起门后的角落里，站在儿子面前的永远是那个“厚脸皮吹牛却能替你挡下天塌地陷的老爸”。
+* **分集出场与情绪职能（S1–S4 / OVA）**：
+  * **S2 序幕高能炸场（《龙族Ⅱ》第一集）**：以一场暴雨高架桥史诗级父爱断后确立整季悲剧英雄底色与“时间零”顶级战力悬念；
+  * **S4 终局解密（《龙族Ⅳ》地下室篇）**：通过路明非深入地下三层，补全这位“无名守望者”长达六年的草丛偷拍、红线研究与冰窖时间零旧识伏笔，成为逆转奥丁篡改世界线的关键精神锚点。
+* **版权脱敏与去品牌替代方案**：
+  * “迈巴赫 62”车头双 M 立标与字母商标脱敏为**无商标超长款黑色防爆顶级行政加长轿车**；
+  * “徕卡 / 哈苏相机”与“猫王《伤心旅馆》黑胶”分别脱敏为**无品牌标志复古银黑机械旁轴/中画幅胶片机**与**50 年代复古摇滚蓝调风格原创配乐唱片**；
+  * 军火箱内枪械保留工业写实外型，擦除伯莱塔/S&W/乌兹等商业商标刻字。

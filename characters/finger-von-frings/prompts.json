@@ -2,10 +2,11 @@
   "id": "finger_von_frings",
   "slug": "finger-von-frings",
   "name": "芬格尔·冯·弗林斯",
-  "alias": "Jumanji / 废柴师兄",
+  "alias": "Jumanji / 废柴师兄 / 炎之龙斩者",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
   "faction": "卡塞尔学院（G级留级生 / 新闻部部长 / 副校长隐藏王牌）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "脏绿",
     "灰褐",
@@ -13,29 +14,158 @@
   ],
   "symbols": [
     "蓬乱蒲公英乱发与胡茬",
-    "一叠美钞",
+    "哲学书纸条捆扎的一叠美钞",
     "发光电脑显示器",
-    "透明青铜城地图胶片"
+    "透明青铜城地图胶片",
+    "暝杀炎魔刀"
   ],
-  "visual_anchor": "蒲公英乱发 + 浓密胡茬 + 银灰精明眼眸 + 皱巴墨绿格子衬衫",
+  "visual_anchor": "192cm 高大精瘦德国青年 + 蒲公英乱发 + 浓密胡茬 + 银灰精明眼眸 + 皱巴墨绿格子衬衫",
+  "short_anchor_en": "Finger von Frings (real-life 26yo tall 192cm lanky German actor, wildly messy dandelion-like unkempt hair, thick scruffy beard over sharp handsome features, piercing silver-grey eyes, wrinkled dark green plaid shirt and baggy trousers)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character design of a tall, lanky 26-year-old German young man with wildly messy long hair like a dandelion, thick unkempt beard, sharp handsome features underneath, piercing silver-grey eyes gleaming like candlelight. Wearing a wrinkled dark green plaid shirt and baggy trousers. Leaning lazily against a cluttered desk covered in glowing laptops, coffee cups, and stacks of cash, holding a half-eaten chicken leg with a shameless rogue grin. Warm cluttered dorm lighting, cinematic illustration --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A tall, lanky 26-year-old 192cm German male lead actor portraying Finger von Frings, with wildly messy shoulder-length dandelion-like unkempt sandy-brown hair, thick scruffy beard and stubble, sharp handsome Germanic bone structure underneath, and piercing silver-grey eyes gleaming with rogue wit. Wearing a wrinkled dark green plaid cotton shirt with rolled sleeves and baggy casual trousers, leaning lazily against a cluttered college dorm desk covered in glowing laptops, ceramic coffee mugs, and stacks of cash bound with torn book paper strips, holding a half-eaten crispy fried chicken leg with a shameless charming rogue grin. Warm cluttered tungsten dorm lamp light mixing with cool blue laptop screen glow, authentic cotton, skin, and dorm room textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic medium shot inside a dimly lit, chaotic college newsroom packed with glowing computer monitors and tangled cables. A tall, scruffy bearded German man with wild hair leaps onto a desk, holding two overlapping transparent blueprint slides of an ancient bronze labyrinth up against a harsh overhead fluorescent lamp. His usual goofy demeanor is completely gone—his silver-grey eyes are fiercely focused and dripping with sweat as he shouts into a headset. Blue monitor glow, dramatic high-stakes thriller cinematography --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit, chaotic college newsroom packed with glowing CRT and LCD monitors and tangled black cables at midnight. A tall, scruffy 26-year-old bearded German actor with wild messy hair leaps onto a cluttered desk in his wrinkled plaid shirt, holding two overlapping transparent architectural blueprint slides of an ancient bronze labyrinth up against a harsh flickering overhead fluorescent light. All goofy demeanor is completely stripped away—his piercing silver-grey eyes are fiercely focused and his face glistens with cold sweat as he shouts urgent coordinates into a tactical headset mic. Cool cyan monitor glow clashing with harsh overhead fluorescent spill, high-stakes thriller cinematography, authentic practical office clutter, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a torrential rain-lashed urban concrete highway overpass at night. Standing beside a masked East Asian female ninja assassin, a tall, scruffy 26-year-old bearded German actor with drenched wild hair windswept across his brow lights a glowing cigar while gripping a transformed ancient Japanese katana whose elongated, twisted pitch-black blade erupts with dense raging black flames that instantly vaporize falling rain droplets into billowing white steam, slicing the concrete highway bridge cleanly in two. Wet asphalt neon reflections, fiery cigar ember glow, and intense billowing steam contrasting with pitch-black flame VFX, Hollywood practical wet-down and pyrotechnic cinema photography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/finger-von-frings/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "303宿舍邋遢狗仔师兄定妆立绘"
+        "description": "303宿舍邋遢狗仔师兄定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与服化道定妆参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪与战备反差表情表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
         "description": "午夜新闻室高举青铜城胶片黑客救场分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅳ》暴雨高架路拔刀化“暝杀炎魔刀”断桥分镜"
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Cinematic wide shot on a torrential rain-lashed urban highway overpass at night. A tall, scruffy bearded German man with wild windswept hair stands beside a masked female ninja assassin, lighting a cigar while gripping a transformed ancient katana whose elongated twisted pitch-black blade erupts with raging black flames that vaporize falling rain droplets, slicing the concrete highway bridge cleanly in two, neon dark fantasy cinema, 8k --ar 21:9 --v 6.1"
+  "physical_profile": {
+    "age": "约26岁（留级八至九年，德国籍）",
+    "height_cm": 192,
+    "height_with_shoes_cm": 195,
+    "build": "极其高大精瘦（脱衣后肩宽臂长、小臂肌群如水波起伏，爆发力惊人）",
+    "hair": "常年不修边幅、蓬松枯黄仿佛枯萎蒲公英般的肩长乱发（束起后显露出干练保镖气场）",
+    "eyes": "乱发胡茬下藏着极具日耳曼雕塑感的英挺眉骨与银灰色精明眼眸",
+    "distinctive_marks": "浓密打结的铁青色络腮胡、哲学书纸条扎起的美钞、腰间暗藏航炮版改装沃尔特 PPK"
+  },
+  "negative_anchors": [
+    "short fat comic relief uncle",
+    "clean-shaven pretty boy idol",
+    "flamboyant dyed hair",
+    "exaggerated slapstick comedy face",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "finger-von-frings@dorm_slob_default",
+      "label_zh": "303宿舍邋遢狗仔日常态（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "wearing a wrinkled dark green plaid cotton shirt stained faintly with coffee, baggy casual trousers and dorm slippers, wildly messy dandelion-like hair and scruffy beard, holding a fried chicken leg or cash bound with book paper strips"
+    },
+    {
+      "state_id": "finger-von-frings@tied_hair_suit",
+      "label_zh": "安珀馆束发冷面保镖正装态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "wearing a slightly tight rented black formal suit, wild hair tied neatly back into a low ponytail exposing sharp handsome Germanic brow and silver-grey eyes, imposing tall bodyguard stance"
+    },
+    {
+      "state_id": "finger-von-frings@tokyo_ronin",
+      "label_zh": "东京潜行/飞行夹克突围态",
+      "arc_scope": "龙族Ⅲ",
+      "prompt_snippet_en": "wearing a weathered dark pilot flight jacket and tactical cargo trousers amidst rain and gunfire, alert razor-sharp elite operative posture"
+    },
+    {
+      "state_id": "finger-von-frings@dragon_slayer_blackflame",
+      "label_zh": "暴雨高架路黑炎暝杀炎魔刀觉醒态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "drenched wild hair swept across his brow in torrential rain, smoking a lit cigar, gripping an elongated twisted pitch-black katana blazing with black flames that vaporize raindrops"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "shameless_rogue_grin",
+      "label_zh": "啃鸡腿数钞票谄媚痞笑态",
+      "prompt_snippet_en": "shameless wide rogue grin with raised eyebrows, winking silver-grey eyes while chewing fried chicken"
+    },
+    {
+      "expression_id": "tied_hair_bodyguard",
+      "label_zh": "束发正装冷面保镖肃杀态",
+      "prompt_snippet_en": "hair tied back cleanly, stoic sharp Germanic jawline and cold vigilant silver-grey stare"
+    },
+    {
+      "expression_id": "focused_hacker_sweat",
+      "label_zh": "午夜黑客汗湿紧绷指挥态",
+      "prompt_snippet_en": "sweat-drenched tense face lit by blue CRT monitor glow, fiercely focused silver-grey eyes shouting into headset"
+    },
+    {
+      "expression_id": "cigar_flame_swordsman",
+      "label_zh": "暴雨叼烟拔刀狂狷沧桑态",
+      "prompt_snippet_en": "weary fearless half-smirk biting a lit cigar in pouring rain, ancient pride gleaming in his silver-grey eyes"
+    }
+  ],
+  "signature_sfx": [
+    "fried_chicken_crunch_and_cash_rustle",
+    "mechanical_keyboard_rapid_clatter",
+    "transparent_slide_snap_on_lightbox",
+    "cigar_lighter_flare_and_hiss",
+    "black_flame_vaporizing_rain_and_concrete_split"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "魔改红色防爆比亚迪轿车",
+      "safe_visual_substitute": "unbranded matte-crimson reinforced compact sedan with hidden flip-down dual rotary miniguns behind headlights"
+    },
+    {
+      "canon_item": "沃尔特 PPK 改装手枪",
+      "safe_visual_substitute": "unbranded matte-black compact semi-automatic pistol with oversized custom heavy-caliber barrel"
+    },
+    {
+      "canon_item": "肯德基全家桶",
+      "safe_visual_substitute": "unbranded red-and-white striped cardboard fried chicken bucket"
+    },
+    {
+      "canon_item": "1989 年奥比安红酒",
+      "safe_visual_substitute": "unbranded vintage Bordeaux glass wine bottle with plain cream parchment label"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一至二·303宿舍宅男装（主定妆）：皱巴巴沾污渍的墨绿格子旧衬衫 + 松垮裤子 + 拖鞋 + 蒲公英乱发与络腮胡",
+    "龙一·安珀馆舞会保镖装：略紧身的借来纯黑西装 + 脑后束起小辫子",
+    "龙三·东京潜行/心神战机突围：旧和服风衣 / 飞行夹克与军裤",
+    "龙四·高架路决战态：雪茄 + 暴雨湿发 + 暝杀炎魔刀（村雨黑炎化）"
+  ],
+  "voice_casting": {
+    "character_slug": "finger-von-frings",
+    "name": "芬格尔·冯·弗林斯",
+    "role_type": "main",
+    "voice_profile_zh": "26岁略带烟酒沙哑质感、厚实却又天生带笑意与懒散腔调的青年男中低音；日常油滑夸张搞笑，危机黑客或暴雨拔刀时油滑清零、沉稳极具压迫感",
+    "emotion_modes": [
+      "shameless_comic_slacker",
+      "tactical_hacker_authority",
+      "weary_flame_swagger"
+    ],
+    "tts_guidance_en": "26-year-old rough-around-the-edges German-accented or slightly raspy baritone, slick shameless comic timing when begging for food or bragging; instantaneously stripping away all goofiness into razor-sharp, urgent, rock-solid tactical authority during hacking rescues and combat, finishing with weary swagger when igniting the black-flamed blade.",
+    "minimax_voice_anchor_en": "26-year-old raspy warm German-accented baritone, fast playful comic patter when slacking, dropping instantly into rock-solid crisp tactical urgency during crises and smoky weary bravado in battle",
+    "audio_fx_filter": "clean_close_mic_or_tactical_headset_subtle_eq_in_newsroom",
+    "language_notes": "Expressive humorous Mandarin Chinese with slight German inflection; crisp tactical English or fluent Berlin-style German during hacking & combat",
+    "sub_voices": []
+  }
 }

@@ -2,10 +2,11 @@
   "id": "caesar_gattuso",
   "slug": "caesar-gattuso",
   "name": "恺撒·加图索",
-  "alias": "Caesar Gattuso / 狄克推多 / 索尼克",
+  "alias": "Caesar Gattuso / 狄克推多 / 索尼克 / Basara King",
   "tier": 1,
   "tier_label": "一梯队 · 核心主角团",
   "faction": "加图索家代理家长 & 校董 / 前学生会主席（A级）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "璨金",
     "纯白",
@@ -17,25 +18,160 @@
     "红玫瑰",
     "布加迪威龙"
   ],
-  "visual_anchor": "璨金长发 + 冰蓝瞳孔 + 纯白高定礼服 / 双持银色沙漠之鹰与黑猎刀",
+  "visual_anchor": "186cm 意大利贵族青年 + 璨金蓬松长发 + 冰蓝瞳孔 + 纯白高定礼服配水钻蕾丝领巾 / 双持银色沙漠之鹰与黑猎刀“狄克推多”",
+  "short_anchor_en": "Caesar Gattuso (real-life 20yo 186cm sculpted Italian aristocratic male actor, radiant flowing golden hair, piercing ice-blue eyes, bespoke white formal suit with crystal-embellished lace cravat, dual-wielding custom silver heavy pistols and matte black hunting knife Dictator)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character portrait of a regal 20-year-old Italian aristocratic young man, radiant flowing golden hair, piercing ice-blue eyes, sculpted Greco-Roman facial features with a proud composed expression. Wearing an immaculate bespoke white formal suit with a crystal-embellished lace cravat. Dual-wielding customized silver Desert Eagle pistols with ebony and ivory grips, a matte black tactical hunting knife Dictator sheathed at his waist. Baroque gothic palace hall background with warm chandelier bokeh, dark luxury fantasy concept art, ultra-detailed --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A handsome, sculpted 20-year-old 186cm Italian aristocratic male lead actor portraying Caesar Gattuso, with radiant flowing golden blond hair, piercing ice-blue eyes, sharp Greco-Roman facial bone structure, and a composed proud half-smile with chin slightly raised. Wearing an immaculate tailored bespoke white formal wool suit with a crisp white shirt and crystal-embellished ivory lace cravat, dual-wielding two customized brushed-silver heavy pistols with ebony-and-ivory grips, and a matte black tactical alchemical hunting knife Dictator sheathed at his waist. Set inside a real European baroque gothic palace hall with warm golden crystal chandelier bokeh and velvet shadows, flattering directional cinema key light, authentic tailored wool and metal textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic wide action still on the tilting deck of a burning ship in a torrential night storm on the Yangtze River. A handsome blonde young man in a drenched black tactical suit, a white silk handkerchief tied tightly over his eyes as a blindfold, golden hair plastered to his forehead. Standing fearlessly against roaring wind and dense white steam, aiming a heavy Barrett sniper rifle into the glowing boiling water. Subtle swirling wind currents and blue tracer rounds streaking into the dark waves, explosive orange firelight behind him, epic dark fantasy blockbuster --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on the tilting wet steel deck of a burning vessel during a torrential midnight rainstorm on the Yangtze River. A sculpted 20-year-old Italian actor portraying Caesar Gattuso in a drenched black tactical combat suit, golden hair plastered wet to his forehead, a crisp white silk handkerchief tied tightly over his eyes as a blindfold with faint blood trickling near his ear. Standing fearlessly amidst howling wind, dense white steam, and practical pyrotechnic orange firelight behind him, he shoulders and aims a heavy matte-black Barrett anti-materiel sniper rifle toward the glowing boiling river waves. Subtle realistic atmospheric air-refraction ripples (Sickle Weasel wind currents) swirl rain droplets around him as blue-white muzzle tracers streak across the storm. Hollywood practical wet-down and pyrotechnic VFX, anamorphic lens flares, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a collapsing Beijing marble banquet hall filled with swirling high-pressure air-refraction shockwaves and shattered stone debris (Vampire Sickle). A 20-year-old golden-haired Italian actor in a tattered dust-and-blood-stained bespoke white suit stands defiantly with blazing molten-gold dragon pupils beside a sleek silver-haired male secretary in a dark suit, crossing two twin matte-black alchemical hunting knives (Dictator and Augustus) that erupt with crackling deep-violet high-voltage electric arc domes illuminating the dusty hall. High-contrast Hollywood practical stunt debris and electrical VFX lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "images": {
     "directory": "characters/caesar-gattuso/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "纯白高定礼服+双沙鹰贵族定妆立绘"
+        "description": "纯白高定礼服+双沙鹰贵族定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员三视图与高定服化道参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
         "description": "暴风雨摩尼亚赫号甲板蒙眼听风狙击分镜"
+      },
+      {
+        "filename": "storyboard-02.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》暴血“吸血镰”与双刀紫电领域共鸣分镜"
       }
     ]
   },
-  "cross_book_storyboard_prompt": "Cinematic wide shot inside a collapsing Beijing marble hall filled with swirling razor wind blades (Vampire Sickle). A regal golden-haired young aristocrat in a drenched white bespoke suit stands with blazing ice-blue eyes alongside a silver-haired secretary, crossing two twin black alchemical hunting knives (Dictator and Augustus) that erupt with crackling violet lightning domes, dark luxury fantasy painting, 8k --ar 21:9 --v 6.1"
+  "physical_profile": {
+    "age": "20岁（初登场三年级，意大利籍）",
+    "height_cm": 186,
+    "height_with_shoes_cm": 189,
+    "build": "修长魁梧、肩宽臂长如古希腊罗马大理石雕塑般的贵族体格",
+    "hair": "耀眼如热那亚正午阳光的灿金色蓬松长发",
+    "eyes": "平时为冷冽地中海冰蓝色瞳孔，暴怒或发动爆血时转为灼亮黄金瞳",
+    "distinctive_marks": "镶水钻蕾丝领巾、双银色定制沙漠之鹰、黑刃炼金猎刀“狄克推多”、耳畔暴风雨听风渗血痕"
+  },
+  "negative_anchors": [
+    "greasy sleazy playboy or exaggerated villain smirk",
+    "short dark buzzcut hair",
+    "effeminate frail physique",
+    "red or brown eyes in normal state",
+    "anime, illustration, digital painting, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "caesar-gattuso@white_suit_default",
+      "label_zh": "纯白高定西装礼服态（主定妆）",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "wearing an immaculate bespoke white formal wool suit with a crystal-embellished ivory lace cravat, dual-wielding silver custom Desert Eagle pistols and black knife Dictator at waist"
+    },
+    {
+      "state_id": "caesar-gattuso@storm_blindfold",
+      "label_zh": "三峡暴风雨蒙眼黑作战服态",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "wearing a rain-drenched black tactical combat suit with a white silk handkerchief tied tightly as a blindfold over his eyes, wet golden hair plastered to his forehead, holding a Barrett sniper rifle"
+    },
+    {
+      "state_id": "caesar-gattuso@vampire_sickle_blood",
+      "label_zh": "北京爆血吸血镰战损态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "tattered dust-and-blood-stained white bespoke suit, blazing molten-gold dragon eyes, subtle slate-grey scales surfacing on cheekbones and neck, gripping black knife Dictator amidst crackling violet arc light"
+    },
+    {
+      "state_id": "caesar-gattuso@tokyo_ukiyoe",
+      "label_zh": "东京浮世绘黑风衣潜行态",
+      "arc_scope": "龙族Ⅲ",
+      "prompt_snippet_en": "wearing a sleek black trench coat lined inside with vibrant red-and-gold ukiyo-e silk patterns, concealed silver pistols"
+    },
+    {
+      "state_id": "caesar-gattuso@acting_patriarch",
+      "label_zh": "罗马代理家长三件套正装态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "wearing a tailored dark charcoal pinstripe three-piece Italian formal suit pinned with a silver World Tree academy lapel badge, composed solemn patriarch bearing"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "aristocratic_swagger",
+      "label_zh": "阳光从容贵族骄傲笑意",
+      "prompt_snippet_en": "confident relaxed half-smile with chin slightly raised, bright piercing ice-blue eyes radiating effortless aristocratic charisma"
+    },
+    {
+      "expression_id": "blindfolded_focus",
+      "label_zh": "蒙眼听风绝对冷静战备态",
+      "prompt_snippet_en": "white silk blindfold tied across eyes, composed stoic mouth, heightened listening stillness amidst rain"
+    },
+    {
+      "expression_id": "blood_rage_golden",
+      "label_zh": "暴怒爆血黄金瞳天罚态",
+      "prompt_snippet_en": "clenched jaw with faint blood at lip corner, piercing eyes transformed into blazing molten-gold dragon pupils, terrifying regal fury"
+    },
+    {
+      "expression_id": "solitary_melancholy",
+      "label_zh": "独望和服沉默孤寂态",
+      "prompt_snippet_en": "quiet haunted gaze lowered in silence, subtle weight in his shoulders, soft nostalgic sorrow"
+    }
+  ],
+  "signature_sfx": [
+    "silver_desert_eagle_slide_rack",
+    "barrett_sniper_shockwave_and_deaf_ringing",
+    "dictator_blade_metallic_draw",
+    "sickle_weasel_wind_vortex_hum",
+    "violet_alchemy_lightning_arc_crackle"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "布加迪威龙跑车",
+      "safe_visual_substitute": "custom midnight-blue streamlined European W16 hypercar without front grille emblems"
+    },
+    {
+      "canon_item": "哈雷·戴维森巡航摩托",
+      "safe_visual_substitute": "custom matte-black and chrome V-twin American cruiser motorcycle with unbranded fuel tank"
+    },
+    {
+      "canon_item": "百达翡丽腕表",
+      "safe_visual_substitute": "unbranded luxury Swiss mechanical dress watch with silver dial and alligator strap"
+    },
+    {
+      "canon_item": "沙漠之鹰商标刻字",
+      "safe_visual_substitute": "custom brushed-silver heavy semi-automatic pistols bearing only fictional Gattuso phoenix grip emblems"
+    }
+  ],
+  "sub_entities": [],
+  "canon_outfits": [
+    "龙一至二·学院经典白西装礼服（主定妆）：纯白高定西装礼服 + 镶水钻蕾丝领巾 + 双持银色沙漠之鹰 + 黑色猎刀“狄克推多”",
+    "龙一·三峡暴风雨作战服：湿透黑色作战服 + 纯白丝绸手帕蒙眼 + 巴雷特狙击枪",
+    "龙二·爆血战损白西装：尘血浸染的残破白西装 + 黄金瞳与龙鳞",
+    "龙三·东京黑风衣 / 高天原牛郎天鹅绒西装 / 歌舞伎座纯黑纹付羽织",
+    "龙四·加图索代理家长：三件套宽条纹正装西装 + 卡塞尔世界树校徽"
+  ],
+  "voice_casting": {
+    "character_slug": "caesar-gattuso",
+    "name": "恺撒·加图索",
+    "role_type": "main",
+    "voice_profile_zh": "20岁磁性亮泽的华丽男中音（带轻微欧式咏叹调般的松弛与自信质感），日常坦荡敞亮，战时冷冽极具胸腔爆发力，忆及亡母与和服时收轻低哑",
+    "emotion_modes": [
+      "aristocratic_swagger",
+      "battlefield_command_steel",
+      "restrained_solitude"
+    ],
+    "tts_guidance_en": "Confident, bright, charismatic 20-year-old Italian aristocrat baritone voice, relaxed effortless swagger with clear projection; crisp commanding steel during battle, shifting to quiet, slightly hoarse restrained vulnerability when speaking of his late mother or staring at forgotten memories.",
+    "minimax_voice_anchor_en": "20-year-old resonant bright European baritone, rich chest resonance and effortless aristocratic cadence, razor-sharp commanding shouts in combat and quiet breathy restraint in solitary scenes",
+    "audio_fx_filter": "clean_cinematic_presence_or_deafened_muffled_subjective_fx_in_storm",
+    "language_notes": "Fluent authoritative Mandarin Chinese or Italian-accented English with authentic Italian phrases (e.g. Gattuso family honor terms)",
+    "sub_voices": []
+  }
 }

@@ -6,34 +6,159 @@
   "tier": 2,
   "tier_label": "二梯队 · 神秘阵营核心",
   "faction": "老板神秘小队（财务总管兼战术统筹）",
+  "style_mode": "live_action_35mm_cinema",
   "palette": [
     "奶白",
     "水洗蓝",
-    "香槟金"
+    "香槟金",
+    "暗夜青光"
   ],
   "symbols": [
-    "膨胀薯片袋",
+    "无商标充气薯片袋",
     "黑胶框眼镜",
-    "夹脚拖鞋",
-    "200亿欧元黑卡与战斧导弹控制台"
+    "白衬衫牛仔裤夹脚拖",
+    "双联彭博风金融行情屏与导弹火控"
   ],
-  "visual_anchor": "栗色长发 + 黑胶框眼镜 + 白衬衫牛仔裤拖鞋 + 薯片袋与全息金融/导弹光幕",
+  "visual_anchor": "栗色长发 + 黑胶框眼镜 + 宽松白衬衫水洗牛仔裤夹脚拖 + 纯色薯片袋 + 加密耳麦与双联金融屏幕",
+  "short_anchor_en": "Su Enxi (real-life pretty grounded Chinese woman in her late 20s, ~168cm, chestnut-brown long wavy hair shading half her face, black horn-rimmed glasses, wearing an oversized loose white cotton shirt, washed blue jeans and flat flip-flops or plush marble-suite bathrobe, holding a plain unbranded potato chip bag beside dual glowing financial monitors and a sleek comms headset)",
+  "physical_profile": {
+    "age": "26–28岁（原著二十余岁年轻女性）",
+    "height_cm": 168,
+    "height_with_shoes_cm": 169,
+    "build": "娇俏修长、略带居家慵懒曲线的东方女性身形",
+    "hair": "略显蓬松微卷的栗色长发，常自然垂落遮住半侧脸颊",
+    "eyes": "温润而深藏精明锐气的深棕色眼眸，架一副标志性黑色胶框眼镜",
+    "distinctive_marks": "黑色胶框眼镜、清晨割腕救麻衣后左腕缠有白色医用纱布"
+  },
+  "negative_anchors": [
+    "NO removing black horn-rimmed glasses in daily trader scenes",
+    "NO sci-fi floating blue magic holograms replacing real physical dual financial monitors",
+    "NO recognizable commercial snack bag logos or designer trademarks",
+    "NO heavy melee warrior armor or katana combat poses",
+    "NO anime, illustration, digital painting, concept art, 3D CGI render"
+  ],
+  "outfit_states": [
+    {
+      "state_id": "su-enxi@casual_trader",
+      "label_zh": "白衬衫牛仔裤夹脚拖居家操盘态",
+      "arc_scope": "龙族Ⅱ/Ⅲ 高频日常与移动指挥室",
+      "prompt_snippet_en": "wearing black horn-rimmed glasses, an oversized loose white cotton shirt, washed blue jeans, and flat flip-flops, holding a plain unbranded foil potato chip bag beside dual glowing financial monitors and wearing a single-ear tactical comms headset"
+    },
+    {
+      "state_id": "su-enxi@bubble_bath_suite",
+      "label_zh": "奢华大理石泡泡浴绒边浴袍指挥态",
+      "arc_scope": "龙族Ⅰ/Ⅱ 酒店套房遥控态",
+      "prompt_snippet_en": "wearing black horn-rimmed glasses, wet hair wrapped in a crisp white bath towel, plush fur-trimmed silk bathrobe beside a candlelit marble bubble-bath tub, holding a plain potato chip bag and tactical comms headset near dual financial screens"
+    },
+    {
+      "state_id": "su-enxi@cliffside_yukata",
+      "label_zh": "热海黑石官邸暴雨丝绸浴袍态",
+      "arc_scope": "龙族Ⅲ·中 热海高崖导弹清场夜",
+      "prompt_snippet_en": "wearing black horn-rimmed glasses and a thin wind-blown silk bathrobe clinging in stormy night gale, holding a warm ceramic teacup and encrypted phone while watching distant cruise missile strikes"
+    },
+    {
+      "state_id": "su-enxi@black_swan_diplomat",
+      "label_zh": "高天原“黑金天鹅”黑色高定套裙",
+      "arc_scope": "龙族Ⅲ·下 高天原金融压迫夜",
+      "prompt_snippet_en": "wearing black horn-rimmed glasses, an unbranded sharp black haute-couture tailored skirt suit and black lacquer red-sole stiletto heels, swirling a crystal whiskey glass"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "enxi_lazy_chip_munch",
+      "label_zh": "懒散啃薯片狡黠吐槽笑",
+      "prompt_snippet_en": "relaxed playful half-smile while munching a potato chip, slightly tilted head, sly clever eyes behind black horn-rimmed glasses"
+    },
+    {
+      "expression_id": "enxi_black_swan_command",
+      "label_zh": "“黑金天鹅”冷峻统帅下令态",
+      "prompt_snippet_en": "razor-sharp aristocratic calm, cool unblinking gaze behind glasses issuing a multi-hundred-million-dollar financial or missile strike command"
+    },
+    {
+      "expression_id": "enxi_crisis_wide_eyed",
+      "label_zh": "失控龙王突发薯片跌落惊变态",
+      "prompt_snippet_en": "rare startled wide-eyed urgency, parted lips dropping potato chips as unexpected dragon crisis erupts on screen"
+    },
+    {
+      "expression_id": "enxi_wrist_bleed_vigil",
+      "label_zh": "割腕输血后持枪守望惨白温柔态",
+      "prompt_snippet_en": "exhausted blood-drained pale complexion with bandaged wrist, resolute sorrowful tenderness while holding a compact pistol steady"
+    },
+    {
+      "expression_id": "enxi_night_melancholy",
+      "label_zh": "深夜孤寂悲悯淡笑态",
+      "prompt_snippet_en": "quiet wistful reflection in soft warm lamplight, faint empathetic smile beneath glasses lenses"
+    }
+  ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Character concept portrait of a clever, laid-back 22-year-old Chinese woman (Su Enxi), chestnut brown long hair shading half her face, black plastic-rimmed glasses, wearing an oversized white shirt, washed blue jeans and flip-flops, casually eating potato chips from a bag while reclining in a luxury leather armchair surrounded by glowing financial charts and satellite missile maps in a dark stone mansion, sleek urban gothic fantasy art style, 8k --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese urban-fantasy drama still, cinematic medium portrait from waist/mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A pretty, grounded Chinese woman in her late 20s with luminous natural skin, chestnut-brown long wavy hair shading half her face, and classic black horn-rimmed glasses. She wears a relaxed oversized white cotton button-down shirt, washed blue jeans, and flat flip-flops tucked casually onto a dark brown leather armchair inside a dimly lit cliffside mansion command study, wearing a sleek single-ear tactical comms headset and holding a plain unbranded foil potato chip bag in one hand while beside her glow dual Bloomberg-style financial candlestick monitors and maritime satellite tracking screens. Warm amber desk lamp contrasting with cool cyan monitor glow, authentic cotton and denim textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
-  "storyboard_prompt": "Cinematic wide shot inside a dark cliffside glass mansion overlooking a stormy night ocean: a relaxed bespectacled young woman in a white shirt holding a bag of potato chips watches calmly as a fleet of Tomahawk cruise missiles streaks across the lightning-lit horizon to obliterate monsters on the beach below, dramatic cyan screen glow and orange explosions, dark luxury thriller cinematography, 8k --ar 21:9 --v 6.1",
+  "storyboard_prompt": "Live-action dark-fantasy thriller blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dark glass-walled cliffside mansion overlooking a raging stormy night ocean. In the foreground, the pretty late-20s Chinese woman wearing black horn-rimmed glasses and a thin wind-blown silk bathrobe stands calmly beside the rain-lashed floor-to-ceiling glass, holding a warm ceramic teacup in one hand and an encrypted windproof phone in the other, chestnut hair framing her poised face. Outside across the lightning-lit dark sea horizon, dozens of real-scale tactical cruise missiles streak downward through storm clouds with blazing orange rocket plumes to detonate across the monster-infested beach below. Cyan dashboard glow contrasting with distant orange fireball flashes and wet glass reflections, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
+  "signature_sfx": [
+    "crisp_potato_chip_crunch_and_foil_bag_rustle",
+    "windproof_lighter_metallic_snap",
+    "financial_terminal_trade_execution_chime",
+    "highland_fireworks_whistle_and_cruise_missile_salvo_boom",
+    "leather_armchair_creak_and_flip_flop_slap"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "韩国烤肉味薯片品牌包装",
+      "safe_visual_substitute": "plain unbranded matte foil potato chip bag"
+    },
+    {
+      "canon_item": "Christian Dior 2号套裙与 Christian Louboutin 红底高跟鞋",
+      "safe_visual_substitute": "unbranded sharp black haute-couture tailored skirt suit and black lacquer red-sole stiletto heels"
+    },
+    {
+      "canon_item": "iPad / 加长悍马 / 战斧导弹",
+      "safe_visual_substitute": "unbranded sleek aluminum tablet / armored black stretch SUV command limousine / tactical sea-skimming cruise missiles"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "su-enxi",
+    "name": "苏恩曦",
+    "role_type": "supporting_core",
+    "voice_profile_zh": "20余岁清脆灵动中带三分慵懒随性与狡黠吐槽感的中国年轻女声；平时伴随脆响吃薯片与俏皮叹气，危机时刻秒切“黑金天鹅”统帅的沉稳冷冽御姐指令",
+    "emotion_modes": [
+      "lazy_snacking_banter",
+      "black_swan_commander",
+      "trembling_vigil_tenderness"
+    ],
+    "tts_guidance_en": "Playful, sharp-witted 20s Chinese female voice with a relaxed, slightly lazy everyday cadence suitable for snacking and banter, snapping effortlessly into an icy, commanding financial-empire mastermind baritone-alto during crisis operations.",
+    "minimax_voice_anchor_en": "Playful bright late-20s Chinese female voice, relaxed conversational banter tone that switches seamlessly to cool authoritative executive command",
+    "audio_fx_filter": "clean_close_mic_studio; subtle_encrypted_satellite_phone_EQ_when_remote_commanding",
+    "language_notes": "Native Mandarin with crisp natural English pronunciation for global finance terms",
+    "sub_voices": []
+  },
   "images": {
     "directory": "characters/su-enxi/images",
     "planned_assets": [
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "黑框眼镜白衬衫盘腿吃薯片操盘手立绘"
+        "description": "黑胶框眼镜白衬衫牛仔裤夹脚拖吃薯片操盘手实拍剧照"
+      },
+      {
+        "filename": "portrait-bubble-bath.png",
+        "aspect_ratio": "2:3",
+        "description": "豪华泡泡浴套房绒边浴袍耳麦指挥实拍剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人演员三视图与四态核心微表情连戏参考表"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心微表情高清特写对照参考表"
       },
       {
         "filename": "storyboard-01.png",
         "aspect_ratio": "21:9",
-        "description": "黑石官邸落地窗前遥观战斧导弹清场分镜"
+        "description": "黑石官邸玻璃窗前持茶杯观战斧导弹洗地宽银幕分镜"
       }
     ]
   }
