@@ -154,15 +154,15 @@
       "quiet_mourner"
     ],
     "tts_guidance_en": "Refined, charismatic British gentleman baritone-bass carrying the poise of a century-old aristocrat yet the lethal tension of a young panther. Smooth conversational warmth when teasing or drinking tea, freezing into razor-sharp, soft-spoken menace during intimidation, and erupting with raw solemn fury only in life-or-death blood rage.",
-    "minimax_voice_anchor_en": "A weathered, distinguished late-70s British aristocratic gentleman-warrior with a deeply aged, century-worn gravelly bass-baritone voice—rich dry old-man patina and seasoned gravitas paired with razor-sharp, coiled panther-like breath control and lethal poised energy; never frail or shaky, never sounding young or middle-aged; speaks cultured aged Received Pronunciation British English natively and fluent Mandarin Chinese with a refined elderly British accent",
+    "minimax_voice_anchor_en": "A weathered, distinguished late-70s aristocratic gentleman-warrior with a deeply aged, century-worn gravelly bass-baritone voice—rich dry old-man patina and seasoned gravitas paired with razor-sharp, coiled panther-like breath control and lethal poised energy; never frail or shaky, never sounding young or middle-aged; speaks cultured aged Received Pronunciation British English natively and pure, completely standard fluent Mandarin Chinese with no foreign accent",
     "audio_fx_filter": "warm_baritone_presence_eq",
-    "language_notes": "英式英语腔调与带轻微英伦贵族韵律的字正腔圆中文，可偶带德语词（Erinnerungstag）或极生硬的日语短句反差。",
+    "language_notes": "纯正标准普通话（无外籍口音）；本土语素材为纯粹英式英语",
     "sub_voices": [],
     "vocal_anatomy": {
       "apparent_age": "外观约65岁精悍英伦绅士（实龄约130岁猎豹老兵）",
       "vocal_register": "丝绒般醇厚稳健的英伦贵族男中低音（distinguished aristocratic baritone-bass）",
       "resonance_and_texture": "如陈年威士忌配黑巧克力，气息极长极稳，微笑说话时仍暗藏随时暴起的张力",
-      "accent": "带轻微英伦戏剧优雅顿挫的高级标准普通话，吐字从容贵气"
+      "accent": "字正腔圆、无外籍口音的纯正标准普通话，吐字从容贵气、自带百年沙龙底蕴"
     },
     "speech_habits_zh": "举重若轻、常用绅士反讽与优雅比喻；越是要屠龙或杀人，语气越像在午后花园品茶；只有追忆 1900 年亡友或绝境迎战时才吐露滚烫执念。",
     "breath_and_phrasing_zh": "开口前呼吸悠长沉稳；威慑敌人时声音反而放轻放慢；海萤岛爆血怒吼则释放出百岁雄狮般胸腹悲鸣。",
@@ -174,10 +174,10 @@
     "voice_master": {
       "master_file": "characters/hilbert-jean-anjou/voice/voice-master.wav",
       "audition_text_zh": "不必拘束，年轻人，红茶还温着，我们可以慢慢谈谈你的未来。",
-      "master_acting_en": "weathered, unmistakably elderly late-70s British aristocratic headmaster speaking fluent, clearly intelligible Mandarin Chinese with a subtle cultured British accent, dry gravelly aged bass-baritone patina and coiled panther poise",
-      "master_breath_en": "deep weathered unhurried breath, aged aristocratic gravitas with quiet dangerous composure",
-      "base_seed": 614867,
-      "use_native_ref_for_zh_master": true
+      "master_acting_en": "weathered, unmistakably elderly late-70s aristocratic headmaster speaking pure, completely standard fluent Mandarin Chinese with NO foreign accent—deep dry gravelly aged bass-baritone patina, century-old gravitas, and coiled panther poise, never sounding young or middle-aged",
+      "master_breath_en": "deep weathered unhurried breath, aged commanding gravitas with quiet dangerous composure",
+      "base_seed": 614973,
+      "use_native_ref_for_zh_master": false
     },
     "emotion_profiles": {
       "salon_gentleman": {

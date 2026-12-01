@@ -170,32 +170,33 @@
       "anger_defiance"
     ],
     "tts_guidance_en": "Confident, bright, charismatic 20-year-old Italian aristocrat baritone voice, relaxed effortless swagger with clear projection; crisp commanding steel during battle, shifting to quiet, slightly hoarse restrained vulnerability when speaking of his late mother or staring at forgotten memories.",
-    "minimax_voice_anchor_en": "A proud, magnetic 20-year-old northern Italian aristocratic prince with a rich, sunlit, commanding baritone—effortless noble swagger on the surface backed by fearless classical heroism and steel dignity beneath knowing the world is cruel; speaks proud expressive Italian natively and fluent Mandarin Chinese with a natural noble Italian accent",
+    "minimax_voice_anchor_en": "A proud, haughty, commanding 20-year-old northern Italian aristocratic prince with a bold, resonant, slightly sharp-edged baritone—unmistakable noble arrogance and fearless swagger on the surface backed by unyielding classical heroism beneath knowing the world is cruel; never soft, never gentle, never timid; speaks bold assertive Italian natively and pure, completely standard fluent Mandarin Chinese with no foreign accent",
     "audio_fx_filter": "clean_cinematic_presence_or_deafened_muffled_subjective_fx_in_storm",
-    "language_notes": "Fluent authoritative Mandarin Chinese or Italian-accented English with authentic Italian phrases (e.g. Gattuso family honor terms)",
+    "language_notes": "标准流畅的普通话（无外籍口音）；本土语素材为纯粹意大利语",
     "sub_voices": [],
     "vocal_anatomy": {
       "apparent_age": "20岁意大利豪门少主（186cm）",
       "vocal_register": "磁性亮泽华丽男中音（resonant bright European baritone）",
       "resonance_and_texture": "胸腔共鸣饱满敞亮，带轻微古典咏叹调般的松弛与贵族骄傲质感",
-      "accent": "字正腔圆而舒展的普通话，带有欧式骑士腔调的直爽重音与从容尾音"
+      "accent": "字正腔圆、不带外籍口音的标准普通话，语调昂扬果断、自带豪门骄傲与掌控感"
     },
     "speech_habits_zh": "话风坦荡直球、充满古典荣耀感（“我是正义的朋友”“我的骄傲”）；绝不阴沉算计或小家子气；面对家族长辈时哪怕愤怒也依然保有骑士脊梁与洁癖。",
     "breath_and_phrasing_zh": "日常与战前说话气息极其充沛敞亮、带一丝阳光笑意；战地指挥短促咬死如金属撞击；忆及亡母古尔薇格时音量突轻、气息略发哑。",
     "negative_voice_anchors": [
       "no sleazy playboy drawl or oily villainous chuckle",
       "no timid hesitant mumble",
-      "no flat robotic newsreader cadence"
+      "no flat robotic newsreader cadence",
+      "no soft gentle comforting tone, no background piano or soundtrack"
     ],
     "voice_master_file": "characters/caesar-gattuso/voice/voice-master.wav",
-    "voice_master_audition_zh": "既然决定了，就昂首大步走进阳光里，没什么值得退缩的。",
+    "voice_master_audition_zh": "我从不向任何人低头。既然决定了，就昂首大步走进去，没人能挡我的路。",
     "voice_master": {
       "master_file": "characters/caesar-gattuso/voice/voice-master.wav",
-      "audition_text_zh": "既然决定了，就昂首大步走进阳光里，没什么值得退缩的。",
-      "master_acting_en": "proud, radiant 20-year-old Italian young nobleman speaking fluent, clearly intelligible Mandarin Chinese with a subtle authentic Italian accent—effortless aristocratic pride and sunlit fearless heroism, warm open chest resonance, never flat",
-      "master_breath_en": "confident open chest breath, lifted proud cadence with natural European rhythmic lilt",
-      "base_seed": 409867,
-      "use_native_ref_for_zh_master": true
+      "audition_text_zh": "我从不向任何人低头。既然决定了，就昂首大步走进去，没人能挡我的路。",
+      "master_acting_en": "proud, haughty, commanding 20-year-old aristocratic young man speaking pure, completely standard fluent Mandarin Chinese with NO foreign accent—unmistakable noble arrogance, bold resonant baritone chest projection, fearless confident edge, NEVER gentle, NEVER soft, strictly zero music",
+      "master_breath_en": "strong decisive chest breath, crisp assertive projection, proud lifted cadence with effortless authority",
+      "base_seed": 409973,
+      "use_native_ref_for_zh_master": false
     },
     "emotion_profiles": {
       "aristocratic_swagger": {
@@ -244,10 +245,10 @@
       "language_name_en": "Italian",
       "language_name_zh": "意大利语",
       "master_file": "characters/caesar-gattuso/voice/voice-master-it.wav",
-      "audition_text_native": "Il mondo è sporco e il sangue è crudele, lo so bene. Ma io cammino comunque a testa alta, sotto il sole.",
-      "master_acting_en": "proud, bold 20-year-old Italian young nobleman speaking everyday Italian unaccompanied inside a completely silent booth—charismatic noble swagger on the surface, fearless pride beneath acknowledging a cruel world, open baritone chest resonance, strictly zero music",
-      "master_breath_en": "confident chest breath, slight proud pause before lifting tone with fearless dignity",
-      "base_seed": 409823
+      "audition_text_native": "Io sono Caesar Gattuso. Lo so bene che questo mondo è sporco, ma io cammino a testa alta e non mi piego a nessuno.",
+      "master_acting_en": "proud, haughty, commanding 20-year-old Italian aristocratic heir speaking bold, assertive everyday Italian unaccompanied in a dead-silent dry recording booth—unmistakable arrogant swagger, bold resonant chest projection, fearless defiance, NEVER gentle or soft, strictly zero music",
+      "master_breath_en": "assertive strong chest breath, sharp confident pause after his name, rising bold aristocratic conviction with zero softness",
+      "base_seed": 409931
     }
   }
 }

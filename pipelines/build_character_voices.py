@@ -242,7 +242,7 @@ def build_studio_prompt(
         "integrated_multimodal_description:\n"
         f"[Shot 1] Static close-up inside a dark, completely silent soundproof studio voice-acting booth. "
         f"{anchor_en.rstrip('.')}{ref_clause} speaks directly into a condenser studio microphone with pop filter, "
-        f"delivering one {language_name_en} line with candid, natural, real-human film voice acting ({cue_part}): "
+        f"delivering one {language_name_en} line with candid, natural, real-human unaccompanied studio voiceover acting ({cue_part}): "
         f"<d>{spoken_text.strip()}</d> Speak strictly in {language_name_en} and speak only the words inside the dialogue tags and nothing else. "
         "After finishing this exact line, the speaker closes their mouth and remains completely silent for the rest of the clip.\n\n"
         "overall_soundscape:\n"
@@ -250,8 +250,8 @@ def build_studio_prompt(
         "preserving organic breathiness, subtle natural cadence imperfections, emotional inflection, and vocal micro-dynamics, "
         "with zero room echo, zero footsteps, zero crowd noise, and zero background ambient noise.\n\n"
         "non_diegetic_music:\n"
-        "Strictly silent. No background music, no score, no musical instruments, and no sound effects of any kind. "
-        "Isolated dry vocal performance only."
+        "Strictly silent. Absolutely no background music, no piano, no strings, no synth pad, no score, no musical instruments, and no sound effects of any kind. "
+        "Isolated pure dry human vocal recording only."
     )
     stripped = re.sub(r"<d>.*?</d>", "", prompt, flags=re.DOTALL)
     leaks = CJK_RE.findall(stripped)

@@ -164,15 +164,15 @@
       "quiet_confession"
     ],
     "tts_guidance_en": "26-year-old rough-around-the-edges German-accented or slightly raspy baritone, slick shameless comic timing when begging for food or bragging; instantaneously stripping away all goofiness into razor-sharp, urgent, rock-solid tactical authority during hacking rescues and combat, finishing with weary swagger when igniting the black-flamed blade.",
-    "minimax_voice_anchor_en": "A warm, slightly smoky-raspy 26-year-old German college senior with an easygoing roguish baritone; speaks casual colloquial German natively and fluent clearly intelligible Mandarin Chinese with a light natural German accent, crisp consonant energy and lively humor",
+    "minimax_voice_anchor_en": "A smoky-raspy 26-year-old roguish college senior with a thick, cheeky, shamelessly teasing baritone—full of sly grinning slacker mischief, playful mocking wheedling charm, and effortless rogue swagger; speaks casual colloquial German natively and pure, completely standard fluent colloquial Mandarin Chinese with no foreign accent",
     "audio_fx_filter": "clean_close_mic_or_tactical_headset_subtle_eq_in_newsroom",
-    "language_notes": "Expressive humorous Mandarin Chinese with slight German inflection; crisp tactical English or fluent Berlin-style German during hacking & combat",
+    "language_notes": "无外籍口音的纯正搞笑口语普通话（带贱笑油滑感）；本土语素材为地道口语德语",
     "sub_voices": [],
     "vocal_anatomy": {
       "apparent_age": "26岁留级八年的高大德国青年（192cm）",
       "vocal_register": "略带烟酒沙哑质感的厚实青年男中低音（raspy warm baritone）",
       "resonance_and_texture": "日常满是嬉皮笑脸和油滑腔调，一旦认真则如重型军用无线电般浑厚稳重",
-      "accent": "极富喜剧表现力的市井活宝普通话，危机中英文战术指令干脆标准"
+      "accent": "无外籍口音、极富喜剧表现力的纯正市井活宝普通话，嘴贫带贱笑；本土语素材为地道德语"
     },
     "speech_habits_zh": "满嘴“废柴师弟”“负三米底线”“妹子”“暝杀炎魔刀”等混账网文油嘴；极擅长装穷蹭饭、讨价还价；但真正出事一秒清零搞笑滤镜，吐字精确如特种兵。",
     "breath_and_phrasing_zh": "日常插科打诨语速快、常带夸张叹气和贱笑；黑客接管或拔刀战斗时呼吸稳如磐石，句间无多余油腔滑调。",
@@ -181,14 +181,14 @@
       "no stiff emotionless formal lecture tone during comedy"
     ],
     "voice_master_file": "characters/finger-von-frings/voice/voice-master.wav",
-    "voice_master_audition_zh": "嘿，师弟，别苦着一张脸了，先吃顿好的，天塌下来有师兄顶着。",
+    "voice_master_audition_zh": "嘿，师弟，别苦着一张脸了嘛，先请师兄吃顿好的，天塌下来不还有我顶着么！",
     "voice_master": {
       "master_file": "characters/finger-von-frings/voice/voice-master.wav",
-      "audition_text_zh": "嘿，师弟，别苦着一张脸了，先吃顿好的，天塌下来有师兄顶着。",
-      "master_acting_en": "warm, slightly raspy 26-year-old German senior speaking fluent, clearly intelligible Mandarin Chinese with a light natural German accent, crisp consonant energy and friendly roguish humor",
-      "master_breath_en": "easygoing chuckle breath before speaking, candid foreign-tinted colloquial rhythm",
-      "base_seed": 716955,
-      "use_native_ref_for_zh_master": true
+      "audition_text_zh": "嘿，师弟，别苦着一张脸了嘛，先请师兄吃顿好的，天塌下来不还有我顶着么！",
+      "master_acting_en": "cheeky, sly, shamelessly roguish 26-year-old slacker senior speaking pure, completely standard fluent colloquial Mandarin Chinese with NO foreign accent—smoky slightly raspy baritone dripping with a mischievous teasing smirk, playful mocking wheedling drawl, and shameless big-brother grin",
+      "master_breath_en": "sly amused scoff-chuckle breath before speaking, teasing bouncy colloquial cadence with a cheeky drawn-out grin",
+      "base_seed": 716973,
+      "use_native_ref_for_zh_master": false
     },
     "emotion_profiles": {
       "shameless_comic_slacker": {
