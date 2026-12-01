@@ -1,0 +1,185 @@
+{
+  "id": "sakurai_nanami_and_ryoma_genichiro",
+  "slug": "sakurai-nanami-and-ryoma-genichiro",
+  "name": "樱井七海 & 龙马弦一郎",
+  "alias": "五小姓核心双壁 / 第七十五代大家长与一等空佐",
+  "tier": 3,
+  "tier_label": "三梯队 · 蛇岐八家家主复合双人组",
+  "faction": "蛇岐八家（五小姓·樱井家家主 & 龙马家家主）",
+  "palette": [
+    "深红镜框褐",
+    "留袖黑金",
+    "空佐军装橄榄灰"
+  ],
+  "symbols": [
+    "深红色粗框眼镜与黑留袖和服（樱井七海）",
+    "一等空佐军装与沾血岩石对讲机（龙马弦一郎）",
+    "樱花树下黑色尸袋与怀剑"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "168cm深红粗框眼镜丰腴美艳黑留袖樱井七海 + 176cm一丝不苟倦容西装与空佐军装龙马弦一郎",
+  "short_anchor_en": "Middle-aged Japanese Snake-Eight clan duo: Sakurai Nanami (168cm voluptuous yet poised 40s actress wearing signature thick dark-crimson framed glasses, youthful radiant smile, wearing conservative tailored skirt suit or luxurious Kurotomesode black kimono), beside Ryoma Genichiro (176cm sturdy weary-looking 40s Japanese officer with neatly combed hair in an immaculate dark suit or olive-grey air self-defense force colonel uniform holding a cigarette and radio).",
+  "physical_profile": {
+    "age": "二人皆约40余岁中年（龙马弦一郎为卡塞尔83级校友，牺牲于《龙族Ⅲ·下》红井外围；樱井七海战后继任第七十五代大家长）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "双人组实体比例基准：樱井七海约168cm（穿高跟鞋约175cm，和服木屐约171cm）丰腴优雅成熟少妇体态；龙马弦一郎约176cm（穿西装皮鞋/军靴约179cm）敦实略微驼背疲惫的中年男性体格",
+    "build": "樱井七海曲线火热而着装刻意端庄保守；龙马弦一郎中等敦实、略显被加班压弯肩背的中年男子体态",
+    "hair": "樱井七海优雅盘发或柔顺深色长发（高天原狂风血战时散落咬发）；龙马弦一郎短黑发梳理得十分精心",
+    "eyes": "二人皆为普通深色人眼（高阶血统但原文未现黄金瞳）；樱井七海鼻梁架标志性深红色粗框眼镜、盈盈一笑如少女",
+    "distinctive_marks": "樱井七海戴深红粗框眼镜素颜如盛妆；龙马弦一郎着一等空佐军装或西装总带疲惫闷声神态，死前喉部重创手握对讲机"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "樱井七海必须保留深红粗框眼镜（日常/职场定妆）与端庄成熟美艳质感，严禁画成低俗暴露风或青涩少女",
+    "龙马弦一郎严禁画成帅气偶像或张牙舞爪反派，须体现一丝不苟发丝下的中年上班族倦容与方正军人骨气"
+  ],
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Prestige Japanese live-action yakuza political thriller still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens on an overcast high-rise rooftop Shinto shrine terrace overlooking Tokyo skyscrapers beside a vermilion torii gate and stone water basin. Left: Sakurai Nanami, a captivating 40s Japanese actress (168cm voluptuous yet dignified build) wearing signature thick dark-crimson framed glasses and an immaculate tailored white-and-charcoal conservative executive skirt suit with subtle restrained authority. Right: Ryoma Genichiro, a sturdy 176cm 40s Japanese actor with neatly combed hair and quiet weary middle-aged salaryman gravitas, wearing an immaculate tailored dark charcoal suit and tie with hands clasped respectfully. Cool overcast daylight, authentic wool tailoring, damp granite stone and distant steel cityscape, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy crime thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a windswept mountain gravel road beside dark pine woods under storm clouds at night. Gravely wounded and bleeding at the throat in his dirtied olive-grey Japanese air self-defense force colonel uniform, sturdy middle-aged Ryoma Genichiro lies collapsed against dark roadside rocks, his trembling blood-stained hand clutching a rugged military walkie-talkie and tapping Morse signals desperately against a flat stone beside abandoned roadblocks and distant glowing car headlights. Visceral cold blue twilight clashing with faint amber warning flares, zero magic glow, authentic wet gravel and wool uniform texture, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "sakurai-nanami-and-ryoma-genichiro@executive_office_formal",
+      "label_zh": "分部监察官白裙套装与一丝不苟西装主定妆",
+      "arc_scope": "龙族Ⅲ·上/中",
+      "prompt_snippet_en": "Sakurai Nanami in conservative tailored executive skirt suit or white office uniform with signature dark-crimson framed glasses; Ryoma Genichiro in immaculate charcoal business suit with neatly combed hair and weary middle-aged composure"
+    },
+    {
+      "state_id": "sakurai-nanami-and-ryoma-genichiro@kurotomesode_and_jasdf",
+      "label_zh": "黑留袖和服提怀剑与一等空佐自卫队军装战时态",
+      "arc_scope": "龙族Ⅲ·下",
+      "prompt_snippet_en": "Sakurai Nanami in luxurious gold-phoenix Kurotomesode black kimono (later sleeves tied back gripping a tanto dagger with storm-blown hair bitten between bloodied teeth); Ryoma Genichiro in olive-grey air self-defense force colonel uniform smoking a cigarette with military radio"
+    },
+    {
+      "state_id": "sakurai-nanami-and-ryoma-genichiro@aftermath_mourning_and_chief",
+      "label_zh": "樱花树下跪别尸袋与战后第七十五代大家长态",
+      "arc_scope": "龙族Ⅲ·下（终章）",
+      "prompt_snippet_en": "Sakurai Nanami kneeling gracefully in black kimono beneath falling cherry blossoms beside an unzipped black body bag, later standing windswept on a rooftop helipad as the 75th Clan Patriarch"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "nanami_crimson_glasses_charm",
+      "label_zh": "樱井七海·深红镜框盈盈少女笑",
+      "prompt_snippet_en": "Sakurai Nanami wearing thick dark-crimson glasses flashing a remarkably youthful, charming yet guarded smile"
+    },
+    {
+      "expression_id": "nanami_kendo_slap_fury",
+      "label_zh": "樱井七海·21层怒斥右雉掌风肃杀",
+      "prompt_snippet_en": "Sakurai Nanami glaring with icy martial-arts fury mid-command at tardy subordinates"
+    },
+    {
+      "expression_id": "nanami_silent_widow_grief",
+      "label_zh": "樱井七海·樱花树下克制至极丧偶悲恸",
+      "prompt_snippet_en": "Sakurai Nanami maintaining an unreadable porcelain face hollowed out by quiet, devastating widow grief"
+    },
+    {
+      "expression_id": "ryoma_weary_salaryman_sigh",
+      "label_zh": "龙马弦一郎·加班中年危机倦容沉默",
+      "prompt_snippet_en": "Ryoma Genichiro looking like an exhausted middle-aged corporate bureaucrat quietly bearing heavy unspoken duty"
+    },
+    {
+      "expression_id": "ryoma_bloodied_morse_resolve",
+      "label_zh": "龙马弦一郎·碎喉濒死死盯对讲机敲石执念",
+      "prompt_snippet_en": "dying Ryoma Genichiro with clenched jaw and fierce unwavering eyes tapping out a final warning on stone"
+    }
+  ],
+  "signature_sfx": [
+    "Sharp crisp martial-arts palm slap echoing across 21st-floor library bookshelves",
+    "Cigarette paper crackling in mountain night wind followed by screaming sports-car ceramic brake sparks",
+    "Crackling military radio static punctuated by weak bloodied knuckles tapping Morse rhythm on roadside rock"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "爱马仕手提包 / 阿尔法·罗密欧跑车 / F-2战斗机",
+      "safe_visual_substitute": "无商标黑色高定奢华皮质手提包、无标绯红色意式双门跑车及无涂装编号现代喷气式战斗机"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "sakurai-nanami-and-ryoma-genichiro:sakurai-nanami",
+      "name": "樱井七海",
+      "short_anchor_en": "168cm poised captivating 40s Japanese clan matriarch with voluptuous figure, wearing signature thick dark-crimson framed glasses, radiant youthful smile, dressed in either a conservative white-and-charcoal tailored skirt suit or luxurious black Kurotomesode kimono with tanto dagger."
+    },
+    {
+      "sub_id": "sakurai-nanami-and-ryoma-genichiro:ryoma-genichiro",
+      "name": "龙马弦一郎",
+      "short_anchor_en": "176cm sturdy 40s Japanese clan head and air force reserve colonel with neatly combed hair and quiet weary salaryman face, wearing either an immaculate dark charcoal suit or olive-grey self-defense force military uniform with cigarette and radio."
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "sakurai-nanami-and-ryoma-genichiro",
+    "name": "樱井七海 & 龙马弦一郎",
+    "role_type": "composite_duo",
+    "voice_profile_zh": "双人成人写实声线：樱井七海为40余岁妩媚从容与铁腕凛冽切换自如的日式成熟女中音；龙马弦一郎为40余岁沉稳朴实、略带疲惫沙哑却方正可靠的男中音",
+    "emotion_modes": [
+      "executive_poise",
+      "weary_colonel_duty",
+      "widow_silent_grief",
+      "rooftop_commander"
+    ],
+    "tts_guidance_en": "Mature Japanese executive duo: Sakurai Nanami, a poised 40s seductive-yet-iron-willed alto shifting from velvet diplomatic charm to sharp kendo-drill commands; paired with Ryoma Genichiro, a weary, grounded, stone-steady 40s military colonel baritone whose quiet dignity outlasts his broken throat.",
+    "minimax_voice_anchor_en": "40s poised seductive-yet-iron-willed Japanese female alto paired with weary grounded 40s military colonel male baritone",
+    "audio_fx_filter": "clean_executive_dialogue_or_windy_helipad_and_radio_static",
+    "language_notes": "樱井七海斥责下属可夹带日语感叹词“ばかやろう”；龙马弦一郎通讯频道台词略带无线电高频滤波。",
+    "sub_voices": [
+      {
+        "character_slug": "sakurai-nanami-and-ryoma-genichiro:sakurai-nanami",
+        "name": "樱井七海",
+        "role_type": "duo_member",
+        "voice_profile_zh": "40余岁音色醇厚妩媚又不失铁血威仪的成熟御姐女中音，寒暄温柔如水、训斥如刀锋劈下，丧夫及战后继任时极度克制隐忍",
+        "emotion_modes": [
+          "diplomatic_velvet",
+          "kendo_drill_command",
+          "silent_widow_restraint",
+          "patriarch_resolve"
+        ],
+        "tts_guidance_en": "Poised 40s Japanese matriarch alto, warm velvet grace in diplomacy flipping cleanly into sharp commanding military authority and tight, tearless widow restraint.",
+        "minimax_voice_anchor_en": "40s poised Japanese female alto flipping from velvet diplomatic charm to crisp commanding authority and tight tearless grief",
+        "audio_fx_filter": "warm_clean_presence_or_helipad_wind",
+        "language_notes": "严禁娇媚轻浮；须突出前演艺明星出身的优雅咬字与多年监察官的干练底气。"
+      },
+      {
+        "character_slug": "sakurai-nanami-and-ryoma-genichiro:ryoma-genichiro",
+        "name": "龙马弦一郎",
+        "role_type": "duo_member",
+        "voice_profile_zh": "40余岁沉稳方正、微带中年疲惫与烟草砂砾感的低沉男中音，话不多却句句踏实有分量",
+        "emotion_modes": [
+          "weary_bureaucrat_calm",
+          "colonel_radio_briefing",
+          "stern_clan_rebuke"
+        ],
+        "tts_guidance_en": "Grounded, slightly weary 40s Japanese colonel baritone with unassuming salaryman cadence, crisp radio discipline, and rock-solid upright clan dignity.",
+        "minimax_voice_anchor_en": "Grounded slightly weary 40s Japanese male baritone with steady radio discipline and unyielding upright dignity",
+        "audio_fx_filter": "military_walkie_talkie_bandpass_or_clean_baritone",
+        "language_notes": "对讲机向宫本志雄通报时叠加轻度无线电窄带滤波。"
+      }
+    ]
+  },
+  "images": {
+    "directory": "characters/sakurai-nanami-and-ryoma-genichiro/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "醒神寺露台樱井七海与龙马弦一郎双人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "职场套装/黑留袖和服与西装/航空自卫队军装三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "五态核心情绪表情表实拍参考"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "红井公路血夜龙马弦一郎死握对讲机敲石发讯宽银幕分镜"
+      }
+    ]
+  }
+}

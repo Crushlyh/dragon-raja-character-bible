@@ -1,0 +1,181 @@
+{
+  "id": "xu_twins",
+  "slug": "xu-twins",
+  "name": "徐岩岩 & 徐淼淼",
+  "alias": "仕兰中学双胞胎 / “I Love You”两个“o”",
+  "tier": 3,
+  "tier_label": "三梯队 · 仕兰中学与日常世界群像",
+  "faction": "中国高中日常世界 / 仕兰中学文学社",
+  "palette": [
+    "西装炭黑",
+    "条纹T恤蓝白",
+    "影院聚光白",
+    "披萨馆暖橙"
+  ],
+  "symbols": [
+    "一模一样的蓝白条纹T恤",
+    "并排两只篮球/保龄球瓶般圆胖黑西装",
+    "影院表白白色“o”字灯牌",
+    "无限续杯可乐与校庆瘦身逆袭"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "高中圆胖如两只保龄球瓶同穿条纹T恤或黑西装举“o”字牌 + 龙族Ⅳ四年后瘦身成瘦长脸清秀小帅哥双胞胎",
+  "short_anchor_en": "Identical 18yo Chinese twin brothers Xu Yanyan and Xu Miaomiao (171cm round chubby teen build standing like twin bowling pins in Shilan High arcs, wearing slightly tight black graduation suits or identical blue-white striped T-shirts; slimming down years later in Book IV into lean long-faced neat alumni).",
+  "physical_profile": {
+    "age": "18岁（《龙族Ⅰ》）→ 19岁（《龙族Ⅱ》）→ 22岁（《龙族Ⅳ》）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "双胞胎跨卷体格演进（原著未明示精确厘米数）：高中《龙族Ⅰ–Ⅱ》参照约 170–172cm 圆胖孪生体型（并排如两只篮球/保龄球瓶）；《龙族Ⅳ》四年后瘦成约 175cm 瘦长脸清秀小帅哥",
+    "build": "《龙族Ⅰ–Ⅱ》极圆胖憨厚，互相拍打圆滚肚皮；《龙族Ⅳ》显着瘦身抽条为清瘦修长体态",
+    "hair": "兄弟俩一模一样的短碎黑发",
+    "eyes": "普通人类黑色眼眸（无龙血黄金瞳），常带无辜憨气或惊恐偷瞄八卦的灵动神色",
+    "distinctive_marks": "高中期一模一样的横条纹T恤或紧绷黑西装与白色“o”字牌；成年重逢期清秀瘦长脸与同步捅胳膊肘动作"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not cartoon, not 3D CGI render, not concept art, no text, no watermark",
+    "in Book I-II high school arcs, NEVER make them lean or muscular—must preserve their round chubby bowling-pin silhouettes; in Book IV alumni arc, clearly reflect their slimmed-down long-faced change",
+    "no fantasy weapons, dragon scales, or glowing supernatural eyes"
+  ],
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Prestige Chinese 2000s youth coming-of-age live-action drama still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside a vintage warmly lit Chinese movie theater lobby hallway. Identical 18-year-old round, chubby 171cm Chinese twin brothers portraying Xu Yanyan and Xu Miaomiao, standing side by side like twin bowling pins with matching round cheerful faces and short dark hair, both wearing slightly snug tailored black formal suits over white dress shirts. Left twin Xu Yanyan holds a large glowing white letter 'o' placard with an innocent deadpan shrug; right twin Xu Miaomiao grins playfully holding an unbranded brown paper fast-food takeout bag while tapping his brother's round belly. Warm tungsten lobby sconce lighting, natural teenage skin texture, authentic wool suit creases, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not cartoon, not 3D CGI render, no text, no watermark --ar 16:9",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action Chinese youth comedy-drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a bright cozy 2010s Western-style casual pizza diner booth bathed in warm overhead pendant lighting. On the near side of the table laden with steaming seafood-and-meat pizza and tall unlimited dark cola pitchers, identical round chubby 19yo twin brothers Xu Yanyan and Xu Miaomiao in matching blue-white striped T-shirts perch nervously on the very edge of the vinyl bench, sweating slightly as they exchange horrified sidelong glances toward the boy across from them (seen over-the-shoulder in an oversized white T-shirt holding a white ceramic toilet seat while practicing a stiff eerie smile). Rich nostalgic 2010s color grading, authentic glass condensation and diner details, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not cartoon, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "xu-twins@shilan_chubby_suits",
+      "label_zh": "仕兰影院告白黑西装圆胖双子态（主定妆 / EP02）",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "identical 18yo round chubby 171cm Chinese twin brothers standing like twin bowling pins in slightly snug black formal suits over white shirts, holding a glowing white letter 'o' sign"
+    },
+    {
+      "state_id": "xu-twins@striped_twin_tees",
+      "label_zh": "同款蓝白条纹T恤必胜客聚会态",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "chubby identical twin teen brothers wearing matching blue-white horizontal striped crew-neck T-shirts sitting nervously at a casual pizza booth"
+    },
+    {
+      "state_id": "xu-twins@book4_slim_alumni",
+      "label_zh": "《龙族Ⅳ》四年后瘦身长脸小帅哥校友态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "22yo visibly slimmed-down twin brothers with lean long handsome faces in neat smart-casual college jackets and button-down shirts nudging each other at a reunion"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "innocent_extra_shrug",
+      "label_zh": "无辜摊手笑称拿工资群众演员",
+      "prompt_snippet_en": "innocent matter-of-fact shrug explaining they are just paid background extras in the confession stunt"
+    },
+    {
+      "expression_id": "belly_pat_giggle",
+      "label_zh": "后台互相拍打圆滚肚皮憨笑",
+      "prompt_snippet_en": "identical round twin brothers giggling mischievously while patting each other's chubby stomachs outside the hall"
+    },
+    {
+      "expression_id": "toilet_seat_dread",
+      "label_zh": "餐桌偷瞄马桶圈神人冷汗惊恐",
+      "prompt_snippet_en": "wide-eyed sweaty panic nervously perched on the edge of a diner bench staring at a classmate clutching a toilet seat"
+    },
+    {
+      "expression_id": "slim_alumni_gossip_wink",
+      "label_zh": "《龙族Ⅳ》瘦身帅哥咬耳朵递八卦",
+      "prompt_snippet_en": "slimmed-down Book IV young alumni twins elbowing each other conspiratorially while whispering reunion gossip"
+    }
+  ],
+  "signature_sfx": [
+    "snug_suit_hands_patting_round_bellies",
+    "theater_overhead_spotlight_heavy_clunk",
+    "ice_cubes_and_straw_slurping_unlimited_cola",
+    "twin_elbow_nudge_and_hushed_reunion_whisper"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "麦当劳 / 必胜客 / 可口可乐",
+      "safe_visual_substitute": "unbranded brown paper fast-food burger bag, cozy Western-style casual pizza diner booth, and unlimited dark cola pitcher"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "xu-twins:xu-yanyan",
+      "name": "徐岩岩",
+      "short_anchor_en": "Xu Yanyan (elder identical Chinese twin brother: 171cm chubby teen in snug black suit or blue-white striped tee in Books I-II, slimmed to 175cm lean long-faced young man in Book IV, slightly more observant and quick to elbow his brother)."
+    },
+    {
+      "sub_id": "xu-twins:xu-miaomiao",
+      "name": "徐淼淼",
+      "short_anchor_en": "Xu Miaomiao (younger identical Chinese twin brother: matching 171cm chubby teen build in Books I-II, slimmed to 175cm lean long-faced young man in Book IV, slightly more outspoken and eager to chime in with teasing remarks)."
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "xu-twins",
+    "name": "徐岩岩 & 徐淼淼",
+    "role_type": "composite_duo",
+    "voice_profile_zh": "憨直圆润又爱凑热闹的双胞胎青年喜剧搭档声线：兄长徐岩岩略显稳重察言观色，弟弟徐淼淼高半度爱插科打诨起哄",
+    "emotion_modes": [
+      "chubby_innocent_comic",
+      "nervous_diner_whisper",
+      "slim_alumni_gossip"
+    ],
+    "tts_guidance_en": "Identical Chinese twin brothers voices: elder brother Xu Yanyan slightly rounder, earnestly apologetic yet observant; younger brother Xu Miaomiao half a pitch brighter, loud and eager to gossip over free pizza and soda.",
+    "minimax_voice_anchor_en": "Comedic Chinese twin male duo: warm round-toned observant elder twin paired with slightly brighter fast-talking teasing younger twin",
+    "audio_fx_filter": "youth_ensemble_dry_room or pizza_diner_ambience",
+    "language_notes": "Natural lively southern-Chinese Mandarin teenage banter shifting to relaxed college-graduate conversational tone in Book IV.",
+    "sub_voices": [
+      {
+        "character_slug": "xu-twins:xu-yanyan",
+        "name": "徐岩岩",
+        "role_type": "duo_member",
+        "voice_profile_zh": "18–22岁憨直无辜、略带察言观色与劝架圆滑感的大哥男声；台词常带小心翼翼试探与捅人咬耳朵节奏",
+        "emotion_modes": [
+          "innocent_matter_of_fact",
+          "cautious_diner_probe",
+          "reunion_brother_whisper"
+        ],
+        "tts_guidance_en": "18-to-22yo Chinese elder twin brother voice, earnest, slightly rounder comedic tone with innocent matter-of-fact delivery shifting to cautious hushed whispers.",
+        "minimax_voice_anchor_en": "18-22yo cheerful earnest Chinese elder twin male voice, innocent comic cadence and cautious whispered gossip",
+        "audio_fx_filter": "youth_ensemble_dry_room",
+        "language_notes": "Natural relaxed Mandarin with innocent shrugging cadence."
+      },
+      {
+        "character_slug": "xu-twins:xu-miaomiao",
+        "name": "徐淼淼",
+        "role_type": "duo_member",
+        "voice_profile_zh": "18–22岁略高半度、爽快大嗓门、爱吐槽起哄与传小道消息的弟弟男声；吃披萨喊无限续杯可乐时兴致勃勃",
+        "emotion_modes": [
+          "boisterous_freeload_cheer",
+          "snarky_diner_banter",
+          "reunion_gossip_chime"
+        ],
+        "tts_guidance_en": "18-to-22yo Chinese younger twin brother voice, half a pitch brighter and louder than his twin, enthusiastic about free pizza and eager to chime in with gossip.",
+        "minimax_voice_anchor_en": "18-22yo bright lively Chinese younger twin male voice, enthusiastic teasing banter and playful gossip chime-in",
+        "audio_fx_filter": "youth_ensemble_dry_room",
+        "language_notes": "Lively rapid Mandarin banter matching his brother's comedic timing."
+      }
+    ]
+  },
+  "images": {
+    "directory": "characters/xu-twins/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "影院走廊黑西装双胞胎定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "同款条纹T恤与黑西装双人三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "跨卷体型演变与四态核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "披萨餐厅惊恐偷瞄“马桶圈神人”宽银幕分镜"
+      }
+    ]
+  }
+}

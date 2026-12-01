@@ -28,8 +28,7 @@ import imageio_ffmpeg
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_COLAB_URL_FILE = Path(r"D:\AGY_Projcet\minimax-h3-colab\.comfyui_url")
-DEFAULT_RAW_DIR = Path(r"D:\AGY_Projcet\minimax-h3-colab\outputs\dragonraja-ep02-audio")
+DEFAULT_RAW_DIR = ROOT / "output" / "tts_raw"
 
 PUNCT_RE = re.compile(r"[\s，。？！、：；“”‘’（）《》…—\-\.,!?\"'\n]")
 SAMPLE_RATE = 24000
@@ -295,15 +294,32 @@ def build_filter_chain(line: dict) -> str:
     return ",".join(filters) if filters else "anull"
 
 
+def load_character_voice_casting(slug: str) -> dict[str, Any]:
+    card_path = ROOT / "characters" / slug / "prompts.json"
+    if not card_path.is_file():
+        return {}
+    try:
+        data = load_json(card_path)
+        vc = data.get("voice_casting")
+        return vc if isinstance(vc, dict) else {}
+    except Exception:
+        return {}
+
+
 def target_peak_for_line(line: dict) -> float:
     dtype = line.get("delivery_type", "")
     emo = line.get("emotion_mode", "")
+    slug = line.get("speaker_slug", "")
     if dtype == "phone_fx":
         return 0.62
     if dtype == "ai_system":
         return 0.72
     if emo in TARGET_PEAK_BY_EMOTION:
         return TARGET_PEAK_BY_EMOTION[emo]
+    vc = load_character_voice_casting(slug)
+    ep = (vc.get("emotion_profiles") or {}).get(emo)
+    if isinstance(ep, dict) and ep.get("target_peak") is not None:
+        return float(ep["target_peak"])
     if dtype in ("os", "vo"):
         return 0.68
     return 0.80
@@ -407,13 +423,15 @@ def transcode_to_wav(
 # MiniMax-H3 (Colab ComfyUI FL2VA Audio-Only Synthesis)
 # ---------------------------------------------------------------------------
 
-def resolve_comfy_url(cli_url: str | None) -> str:
+def resolve_comfy_url(cli_url: str | None, url_file: str | None = None) -> str:
     url = cli_url or os.environ.get("COMFYUI_URL")
-    if not url and DEFAULT_COLAB_URL_FILE.exists():
-        url = DEFAULT_COLAB_URL_FILE.read_text(encoding="utf-8").strip()
+    if not url and url_file:
+        uf = Path(url_file)
+        if uf.is_file():
+            url = uf.read_text(encoding="utf-8").strip()
     if not url:
         raise SystemExit(
-            "未配置 Colab ComfyUI 地址。请设置 --comfy-url、COMFYUI_URL 或运行 minimax_h3_client.py set-url。"
+            "未配置 Colab ComfyUI 地址。请设置 --comfy-url、--url-file 或环境变量 COMFYUI_URL。"
         )
     return url.rstrip("/")
 
@@ -572,8 +590,17 @@ def build_minimax_h3_prompt(line: dict, use_ref_audio: bool = False) -> str:
     lid = line["line_id"]
     slug = line["speaker_slug"]
     emo = line["emotion_mode"]
-    voice_anchor, _ = CHARACTER_VOICE_ANCHORS[slug]
-    acting_en = EMOTION_ACTING_EN.get(emo, "natural expressive film voice acting")
+    vc = load_character_voice_casting(slug)
+    fallback_anchor, _ = CHARACTER_VOICE_ANCHORS.get(slug, ("", 100000))
+    voice_anchor = str(vc.get("minimax_voice_anchor_en") or fallback_anchor).rstrip(".")
+    ep = (vc.get("emotion_profiles") or {}).get(emo)
+    if isinstance(ep, dict) and ep.get("acting_en"):
+        acting_en = str(ep["acting_en"])
+        breath_en = str(ep.get("breath_cue_en") or "").strip()
+        if breath_en:
+            acting_en = f"{acting_en}; {breath_en}"
+    else:
+        acting_en = EMOTION_ACTING_EN.get(emo, "natural expressive film voice acting")
     spoken_text = line["text_zh"].strip()
 
     ref_clause = (
@@ -593,7 +620,7 @@ def build_minimax_h3_prompt(line: dict, use_ref_audio: bool = False) -> str:
             "two or three Chinese teenage boys shouting together enthusiastically across an auditorium, playful teasing commotion"
         )
 
-    return (
+    prompt = (
         "integrated_multimodal_description:\n"
         f"[Shot 1] Static close-up inside a dark, completely silent soundproof studio voice-acting booth. "
         f"{voice_anchor}{ref_clause} speaks directly into a condenser studio microphone with pop filter, "
@@ -608,6 +635,11 @@ def build_minimax_h3_prompt(line: dict, use_ref_audio: bool = False) -> str:
         "Strictly silent. No background music, no score, no musical instruments, and no sound effects of any kind. "
         "Isolated dry vocal performance only."
     )
+    stripped = re.sub(r"<d>.*?</d>", "", prompt, flags=re.DOTALL)
+    leaks = re.findall(r"[\u4e00-\u9fff]", stripped)
+    if leaks:
+        raise ValueError(f"CJK leaked outside <d> in {lid}: {''.join(leaks[:16])}")
+    return prompt
 
 
 def build_h3_audio_workflow(
@@ -797,13 +829,28 @@ def synthesize_minimax_h3_all(
     ffmpeg_exe: str,
     args: argparse.Namespace,
 ) -> dict[str, float]:
-    base_url = resolve_comfy_url(args.comfy_url)
+    base_url = resolve_comfy_url(args.comfy_url, args.url_file)
     raw_dir = Path(args.raw_dir)
     raw_dir.mkdir(parents=True, exist_ok=True)
 
     models: dict[str, str] | None = None
     uploaded_ref_by_speaker: dict[str, str] = {}
     durations: dict[str, float] = {}
+
+    if args.ref_audio_mode == "auto":
+        needed_slugs = {l["speaker_slug"] for l in lines}
+        with tempfile.TemporaryDirectory() as ref_tmp:
+            for sp_slug in sorted(needed_slugs):
+                master_wav = ROOT / "characters" / sp_slug / "voice" / "voice-master.wav"
+                if master_wav.is_file() and master_wav.stat().st_size > 4096:
+                    if models is None:
+                        models = discover_h3_models(base_url)
+                    ref_mp3 = Path(ref_tmp) / f"{sp_slug}_master.mp3"
+                    subprocess.run(
+                        [ffmpeg_exe, "-y", "-hide_banner", "-loglevel", "error", "-i", str(master_wav), "-c:a", "libmp3lame", "-b:a", "320k", str(ref_mp3)],
+                        check=True,
+                    )
+                    uploaded_ref_by_speaker[sp_slug] = upload_audio_to_comfy(base_url, ref_mp3)
 
     total = len(lines)
     steps = args.steps if args.steps is not None else (8 if args.turbo else 20)
@@ -1084,7 +1131,8 @@ def main() -> None:
         help="TTS engine (default: minimax-h3 via Colab ComfyUI)",
     )
     parser.add_argument("--comfy-url", default=None, help="Override Colab ComfyUI URL")
-    parser.add_argument("--raw-dir", default=str(DEFAULT_RAW_DIR), help="Cache directory for raw MP3s outside git")
+    parser.add_argument("--url-file", default=None, help="Optional file containing ComfyUI URL")
+    parser.add_argument("--raw-dir", default=str(DEFAULT_RAW_DIR), help="Cache directory for raw MP3s (gitignored)")
     parser.add_argument("--width", type=int, default=608, help="MiniMax-H3 latent width (32 multiple)")
     parser.add_argument("--height", type=int, default=352, help="MiniMax-H3 latent height (32 multiple)")
     parser.add_argument(

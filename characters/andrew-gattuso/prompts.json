@@ -1,0 +1,137 @@
+{
+  "id": "andrew_gattuso",
+  "slug": "andrew-gattuso",
+  "name": "安德鲁·加图索",
+  "alias": "调查团团长 / 中年怪叔叔（副校长戏称）",
+  "tier": 3,
+  "tier_label": "三梯队 · 家族与学院政治配角",
+  "faction": "卡塞尔学院校董会 / 意大利加图索家族",
+  "palette": [
+    "象牙白",
+    "官僚炭灰",
+    "尴尬绯红"
+  ],
+  "symbols": [
+    "《亚伯拉罕血统契》精装法典",
+    "一叠校董会弹劾档案",
+    "夏威夷花环与加冰透明烈酒杯",
+    "泳裤与池畔躺椅"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "微胖白皙的意大利中年贵族法务官僚 + 端正炭灰三件套西装 + 手捧《亚伯拉罕血统契》与气到抽搐的圆脸",
+  "short_anchor_en": "Andrew Gattuso (real-life middle-aged European character actor, slightly chubby build, fair pale skin, neat swept-back brown-grey hair, pompous aristocratic legal demeanor, wearing a crisp tailored dark charcoal three-piece suit, white dress shirt, silk tie, clutching a leather-bound Abraham Bloodline Covenant book and thick investigation dossiers)",
+  "physical_profile": {
+    "age": "中年（《龙族Ⅱ》L8858 明确调侃为“中年怪叔叔”）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "原著未明示精确厘米数；仅写明其“微胖白皙的脸”（《龙族Ⅱ》L8690），在修长秘书帕西与老油条弗拉梅尔身旁呈现中等偏矮、养尊处优的微胖中年文官体量，选角视觉基准约 172–175 cm。",
+    "build": "微胖敦实、养尊处优的欧陆中年贵族文官体格",
+    "hair": "梳理得一丝不苟的深棕带银丝欧式背头",
+    "eyes": "平时严肃锐利审视下属，气极败坏时瞪得几乎突出或裂出眼眶（《龙族Ⅱ》L8784、L8930）",
+    "distinctive_marks": "微胖白皙且极易因气愤或憋屈微微抽搐涨红的脸庞（《龙族Ⅱ》L8690）"
+  },
+  "negative_anchors": [
+    "tall lean intimidating villain or handsome young action hero",
+    "battle armor, weapons, or glowing golden dragon eyes",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige international dark-fantasy legal-comedy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A slightly chubby, fair-skinned middle-aged European character actor portraying Gattuso family legal envoy Andrew Gattuso, with neatly combed dark-grey hair, rounded aristocrat cheeks twitching slightly in suppressed indignation, adjusting his crisp white collar with one hand while pressing the other onto a thick leather-bound legal tome and stacked investigation dossiers on a gothic oak hearing desk. Wearing an immaculate tailored charcoal-grey three-piece wool suit and muted silk tie inside a dimly lit stone gothic assembly hall. Balanced warm tungsten overhead and cool stained-glass rim light, realistic fine wool weave and natural skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy satirical courtroom film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the grand stone gothic Valhalla assembly hall. In the foreground right behind a polished oak council table strewn with scattered dossiers and an unbranded luxury restaurant receipt, slightly chubby fair-skinned middle-aged envoy Andrew Gattuso in his immaculate charcoal three-piece suit stands stiffly, his face flushed deep crimson with bulging eyes and trembling cheeks in utter humiliated outrage. Across the aisle, blurry out-of-focus rows of uniformed college students erupt into thunderous mocking applause while a scruffy red-Hawaiian-shirted vice principal winks outrageously from afar. Rich gothic stone architecture lit by warm theater chandeliers and projector screen glow, authentic fabric and wood reflections, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "andrew-gattuso@council-suit",
+      "label_zh": "加图索调查团钦差炭灰三件套正装态（主定妆）",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "slightly chubby fair-skinned middle-aged European man in an immaculate charcoal-grey three-piece wool suit and silk tie, holding a leather-bound legal tome and thick dossiers"
+    },
+    {
+      "state_id": "andrew-gattuso@flower-car-pool",
+      "label_zh": "车站套夏威夷花环与泳池喝烈酒崩坏态",
+      "arc_scope": "龙族Ⅱ学院招待四日",
+      "prompt_snippet_en": "same chubby fair-skinned middle-aged European man wearing colorful tropical flower leis over his wrinkled suit or sitting in plain dark swim trunks on a poolside lounger holding an iced clear liquor glass with a dazed bewildered expression"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "pompous_collar_adjust",
+      "label_zh": "列车板脸整衣领自负态",
+      "prompt_snippet_en": "chin raised with pompous self-important aristocratic gravity while straightening shirt collar"
+    },
+    {
+      "expression_id": "drunk_confused_stare",
+      "label_zh": "二锅头花环三观崩塌呆滞态",
+      "prompt_snippet_en": "glazed woozy bewilderment after unexpectedly downing harsh clear liquor, mouth slightly open"
+    },
+    {
+      "expression_id": "cheek_twitching_rage",
+      "label_zh": "脸肉抽搐摔桌怒斥态",
+      "prompt_snippet_en": "chubby pale cheeks twitching violently in furious indignation while slamming palms onto oak table"
+    },
+    {
+      "expression_id": "humiliated_staring_collapse",
+      "label_zh": "遭全场嘲讽掌声淹没社死态",
+      "prompt_snippet_en": "face flushed deep red, eyes bulging in horrified disbelief as mocking applause shatters his dignity"
+    }
+  ],
+  "signature_sfx": [
+    "dossier_slam_on_oak",
+    "station_welcome_fanfare",
+    "iced_liquor_glass_clink",
+    "mocking_hall_applause"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "二锅头小酒壶与 Aspasia 餐馆名牌底单",
+      "safe_visual_substitute": "unbranded clear glass mini-decanter of strong white spirits, and unbranded gold-embossed fine-dining restaurant receipt"
+    },
+    {
+      "canon_item": "迈克尔·杰克逊挑衅动作与《超人》《蜘蛛侠》新闻配图",
+      "safe_visual_substitute": "generic theatrical retro pop-star hip-thrust taunt gesture, and original fictional caped/masked superhero comic parody slide"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "andrew-gattuso",
+    "name": "安德鲁·加图索",
+    "role_type": "minor",
+    "voice_profile_zh": "字正腔圆却习惯性拿腔拿调带有一丝官僚鼻音的中年欧陆男中音；得意时重音庄严，破防发怒时瞬间音调拔高劈叉，富有轻喜剧受气反差感",
+    "emotion_modes": [
+      "pompous_legal_authority",
+      "hungover_bewildered",
+      "furious_desk_slam",
+      "humiliated_collapse"
+    ],
+    "tts_guidance_en": "Pompous, clipped, self-important middle-aged European aristocrat baritone with crisp legal diction; easily flustered into breathless, high-pitched outraged stammering when trolled by absurdity.",
+    "minimax_voice_anchor_en": "Stuffily pompous middle-aged Italian-European aristocrat baritone with crisp courtroom cadence, cracking into comical breathless outrage under ridicule.",
+    "audio_fx_filter": "valhalla_hearing_hall_reverb in courtroom; clean_outdoor_ambient at train station",
+    "language_notes": "Formal stiff Mandarin Chinese or aristocratic Italian-inflected English",
+    "sub_voices": []
+  },
+  "images": {
+    "directory": "characters/andrew-gattuso/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "英灵殿炭灰三件套钦差正装定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "微胖体型与法务正装全身三视图"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联自负、宿醉、暴怒与社死表情表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》英灵殿听证会遭全场嘲笑社死宽银幕分镜"
+      }
+    ]
+  }
+}

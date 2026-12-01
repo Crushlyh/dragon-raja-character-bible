@@ -28,7 +28,8 @@
     "build": "双人对照：三无少女约160cm娇小玲珑却端正笔挺；薯片女约168cm高挑修长、露出光滑长腿",
     "hair": "三无少女：全覆黑色战术头套遮盖；薯片女：湿发以白毛巾盘起或栗色长发半遮面庞",
     "eyes": "三无少女：面罩外仅露毫无情绪起伏的清冷双眸；薯片女：慵懒戏谑却遇险极锐的深眸",
-    "distinctive_marks": "三无少女全程佩戴黑色全覆面战术面罩（《龙族Ⅰ》绝不摘面罩）；薯片女手握无商标纯色充气薯片袋与单耳战术麦"
+    "distinctive_marks": "三无少女全程佩戴黑色全覆面战术面罩（《龙族Ⅰ》绝不摘面罩）；薯片女手握无商标纯色充气薯片袋与单耳战术麦",
+    "scale_note": "二人组合：蒙面三无少女原著明示约 160cm 娇小敏捷；薯片女约 165–168cm 居家纤柔身形"
   },
   "negative_anchors": [
     "NO unmasking Sanwu Girl or labeling her as Zero / Mirror Pupils during Book I",
@@ -124,17 +125,16 @@
     "language_notes": "Mandarin dialogue; Sanwu Girl recites Sequence 89 Dragonic Junyan chant in crisp cold ancient syllable cadence; Potato Chip Girl mixes casual banter with rapid English financial/database cues",
     "sub_voices": [
       {
-        "sub_id": "mystery-faction-support:sanwu-girl",
         "name": "蒙面三无少女（Sanwu Girl）",
         "voice_profile_zh": "音色极度冷清平直、近乎机械却不失少女质感的单调嗓音，语速偏慢却字字清晰，即便与楚子航三度以“言灵·君焰”正面硬撼亦保持零喘息冷静",
         "emotion_modes": [
           "flat_monotone_dialogue",
           "calm_junyan_dragonic_chant"
         ],
-        "tts_guidance_en": "Ultra-flat, emotionless yet youthful East Asian female monotone; slow crisp articulation, zero breathlessness or vocal tremor even while chanting Sequence 89 Junyan fire spells in combat."
+        "tts_guidance_en": "Ultra-flat, emotionless yet youthful East Asian female monotone; slow crisp articulation, zero breathlessness or vocal tremor even while chanting Sequence 89 Junyan fire spells in combat.",
+        "character_slug": "mystery-faction-support:sanwu-girl"
       },
       {
-        "sub_id": "mystery-faction-support:potato-chip-girl",
         "name": "薯片女（Potato Chip Girl）",
         "voice_profile_zh": "20余岁清亮慵懒、略带娇媚戏谑感的御姐音，日常夹杂咔嚓嚼薯片声与拖长尾音调侃；闻及失控龙王或三峡险情时薯片脆响戛然而止，秒切冷硬铁血指令腔",
         "emotion_modes": [
@@ -142,7 +142,8 @@
           "urgent_crisis_command",
           "cold_three_gorges_directive"
         ],
-        "tts_guidance_en": "Playful, languid, teasing late-20s Chinese female voice with relaxed snack-crunching cadence in the bubble bath, snapping instantaneously into razor-sharp, urgent high-alert command when unexpected dragon crises erupt."
+        "tts_guidance_en": "Playful, languid, teasing late-20s Chinese female voice with relaxed snack-crunching cadence in the bubble bath, snapping instantaneously into razor-sharp, urgent high-alert command when unexpected dragon crises erupt.",
+        "character_slug": "mystery-faction-support:potato-chip-girl"
       }
     ]
   },

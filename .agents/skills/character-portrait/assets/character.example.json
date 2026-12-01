@@ -1,0 +1,32 @@
+{
+  "id": "char_lin_001",
+  "name": "林栖",
+  "role": "主角 / 都市写实",
+  "face": {
+    "shape": "oval face",
+    "jawline": "softly defined jawline",
+    "cheekbones": "gently rounded cheekbones",
+    "forehead": "full forehead",
+    "brow_ridge": "flat brow ridge",
+    "chin": "slightly rounded chin",
+    "eyes": {
+      "shape": "almond eyes",
+      "inner_corner": "sharp inner corner",
+      "eyelid": "narrow double eyelids",
+      "aegyo_sal": "visible aegyo-sal",
+      "iris": "dark brown irises",
+      "catchlight": "crisp catchlight in the upper-left of the iris",
+      "lashes": "individual eyelashes"
+    },
+    "nose": "straight nose with a slight bridge, narrow alae",
+    "lips": "defined cupid's bow, lower lip slightly fuller, short philtrum",
+    "ears": "hidden by hair (avoid drawing)"
+  },
+  "skin": "matte skin with visible pores, fine vellus hair on the cheek, subtle subsurface scattering, slight natural oil sheen on the nose bridge, soft blush across the cheekbone",
+  "hair": "black hair tied back, a few loose strands framing the face",
+  "body": "slim, 168cm",
+  "wardrobe": "grey knit sweater",
+  "light": "single softbox key light 45° camera-left, 1:3 ratio, subtle rim light",
+  "camera": "85mm lens, f/2.0, focus on the eyes, eye-level",
+  "negatives": "plastic skin, waxy skin, airbrushed, over-smoothed, poreless, doll-like face, cgi render, blurry face, deformed eyes, mismatched pupils, crossed eyes, asymmetric eyes, fused eyelashes, extra teeth, watermark, text, signature"
+}

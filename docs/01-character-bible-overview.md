@@ -1,7 +1,7 @@
 # 《龙族Ⅰ–Ⅳ + 前传》全员角色设定集（总纲）
 
 > 本文档覆盖《龙族Ⅰ·火之晨曦》《龙族Ⅱ·悼亡者之瞳》《龙族Ⅲ·黑月之潮（上/中/下 + 冰海王座）》《龙族Ⅳ·奥丁之渊》及《龙族前传·哀悼之翼》的底层母题与全阵营人物总览。  
-> 点击任一角色即可进入对应独立目录，全 **49 个角色目录**汇总请参阅 [characters/README.md](../characters/README.md)，世界观与言灵大典请参阅 [docs/03-worldbuilding-and-lore-bible.md](03-worldbuilding-and-lore-bible.md)。
+> 点击任一角色即可进入对应独立目录，全 **61 个角色目录**汇总请参阅 [characters/README.md](../characters/README.md)，世界观与言灵大典请参阅 [docs/03-worldbuilding-and-lore-bible.md](03-worldbuilding-and-lore-bible.md)。
 
 ## 一、角色塑造的底层母题
 
@@ -80,14 +80,14 @@ flowchart LR
 ## 四、按篇章归属快速索引（二、三梯队重点人物）
 
 * **卡塞尔学院中枢与老男孩盟友**：
-  [希尔伯特·让·昂热](../characters/hilbert-jean-anjou/README.md) ｜ [尼古拉斯·弗拉梅尔（副校长/守夜人）](../characters/flamel-vice-principal/README.md) ｜ [芬格尔·冯·弗林斯](../characters/finger-von-frings/README.md) ｜ [EVA / 诺玛](../characters/eva-norma/README.md) ｜ [古德里安教授](../characters/guderian/README.md) ｜ [曼施坦因教授](../characters/manstein/README.md) ｜ [冯·施耐德教授](../characters/schneider/README.md) ｜ [曼斯·龙德施泰特](../characters/mans-rundstedt/README.md) ｜ [叶胜](../characters/ye-sheng/README.md) ｜ [酒德亚纪](../characters/sakadoku-aki/README.md) ｜ [苏茜](../characters/su-xi/README.md) ｜ [Gates（钥匙）](../characters/gates/README.md)
+  [希尔伯特·让·昂热](../characters/hilbert-jean-anjou/README.md) ｜ [尼古拉斯·弗拉梅尔（副校长/守夜人）](../characters/flamel-vice-principal/README.md) ｜ [芬格尔·冯·弗林斯](../characters/finger-von-frings/README.md) ｜ [EVA / 诺玛](../characters/eva-norma/README.md) ｜ [古德里安教授](../characters/guderian/README.md) ｜ [曼施坦因教授](../characters/manstein/README.md) ｜ [冯·施耐德教授](../characters/schneider/README.md) ｜ [曼斯·龙德施泰特](../characters/mans-rundstedt/README.md) ｜ [叶胜](../characters/ye-sheng/README.md) ｜ [酒德亚纪](../characters/sakadoku-aki/README.md) ｜ [万博倩](../characters/wan-boqian/README.md) ｜ [苏茜](../characters/su-xi/README.md) ｜ [Gates（钥匙）](../characters/gates/README.md) ｜ [伊莎贝拉 & 巴布鲁](../characters/isabella-and-babulu/README.md)
 * **神秘阵营与《冰海王座》**：
   [零（雷娜塔）](../characters/zero/README.md) ｜ [酒德麻衣](../characters/sakadoku-mai/README.md) ｜ [苏恩曦（薯片妞）](../characters/su-enxi/README.md) ｜ [零号 & 邦达列夫](../characters/zero-number-and-bondarev/README.md) ｜ [神秘阵营补充索引](../characters/mystery-faction-support/README.md)
 * **《龙族Ⅱ》与《龙族Ⅳ》家族、父辈与高架之敌**：
-  [芬里厄](../characters/fenrir/README.md) ｜ [楚天骄（楚子航生父）](../characters/chu-tianjiao/README.md) ｜ [庞贝·加图索](../characters/pompeii-gattuso/README.md) ｜ [弗罗斯特·加图索](../characters/frost-gattuso/README.md) ｜ [帕西·加图索](../characters/pacy-gattuso/README.md) ｜ [伊丽莎白·洛朗](../characters/elizabeth-laurent/README.md) ｜ [阿卜杜拉·阿巴斯](../characters/abdul-abbas/README.md)
+  [芬里厄](../characters/fenrir/README.md) ｜ [楚天骄（楚子航生父）](../characters/chu-tianjiao/README.md) ｜ [苏小妍（楚子航生母）](../characters/su-xiaoyan/README.md) ｜ [路麟城 & 乔薇尼（路明非父母）](../characters/lu-lincheng-and-qiao-weini/README.md) ｜ [庞贝·加图索](../characters/pompeii-gattuso/README.md) ｜ [弗罗斯特·加图索](../characters/frost-gattuso/README.md) ｜ [帕西·加图索](../characters/pacy-gattuso/README.md) ｜ [安德鲁·加图索](../characters/andrew-gattuso/README.md) ｜ [伊丽莎白·洛朗](../characters/elizabeth-laurent/README.md) ｜ [贝奥武夫（嗜龙血者）](../characters/beowulf/README.md) ｜ [汉高（北美十三家族）](../characters/han-gao/README.md) ｜ [阿卜杜拉·阿巴斯](../characters/abdul-abbas/README.md)
 * **《龙族Ⅲ》日本蛇岐八家与猛鬼众**：
-  [赫尔佐格（橘政宗 / 王将）](../characters/herzog-tachibana/README.md) ｜ [上杉越](../characters/uesugi-etsu/README.md) ｜ [矢吹樱](../characters/yabuki-sakura/README.md) ｜ [犬山贺](../characters/inuyama-ga/README.md) ｜ [樱井小暮](../characters/sakurai-komure/README.md) ｜ [夜叉 & 乌鸦](../characters/yasha-and-karasu/README.md)
+  [赫尔佐格（橘政宗 / 王将）](../characters/herzog-tachibana/README.md) ｜ [上杉越](../characters/uesugi-etsu/README.md) ｜ [矢吹樱](../characters/yabuki-sakura/README.md) ｜ [犬山贺](../characters/inuyama-ga/README.md) ｜ [风魔小太郎](../characters/fuma-kotaro/README.md) ｜ [宫本志雄](../characters/miyamoto-shio/README.md) ｜ [樱井七海 & 龙马弦一郎](../characters/sakurai-nanami-and-ryoma-genichiro/README.md) ｜ [座头鲸 & 藤原勘助](../characters/zatouji-fujiwara/README.md) ｜ [樱井小暮](../characters/sakurai-komure/README.md) ｜ [夜叉 & 乌鸦](../characters/yasha-and-karasu/README.md)
 * **《龙族前传·哀悼之翼》（1900 初代狮心会）**：
   [梅涅克·卡塞尔](../characters/meineke-cassell/README.md) ｜ [路山彦](../characters/lu-shanyan/README.md) ｜ [1900 初代狮心会群像 & 古龙李雾月](../characters/lionheart-1900-and-li-wuyue/README.md)
 * **日常中国与青春对照组**：
-  [陈雯雯](../characters/chen-wenwen/README.md) ｜ [苏晓樯（小天女）](../characters/su-xiaoqiang/README.md) ｜ [赵孟华](../characters/zhao-menghua/README.md) ｜ [路明非亲属组](../characters/lu-family/README.md)
+  [陈雯雯](../characters/chen-wenwen/README.md) ｜ [苏晓樯（小天女）](../characters/su-xiaoqiang/README.md) ｜ [赵孟华](../characters/zhao-menghua/README.md) ｜ [徐岩岩 & 徐淼淼](../characters/xu-twins/README.md) ｜ [路明非亲属组](../characters/lu-family/README.md)

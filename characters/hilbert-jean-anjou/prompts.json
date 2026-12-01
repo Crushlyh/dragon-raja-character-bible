@@ -102,7 +102,7 @@
   ],
   "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige international live-action fantasy thriller drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A distinguished British gentleman actor in his late 60s representing a century-old immortal principal (185cm slender athletic panther posture), impeccably combed silver-white hair, deeply weathered clean-shaven face with piercing silver-grey eyes and a poised faintly amused expression. Wearing a razor-sharp bespoke jet-black British three-piece wool suit, crisp white shirt, dark silver tie, and a single fresh crimson rose pinned in the left breast pocket. Holding an antique Damascus-steel folding knife with brass-inlaid wooden handle. Standing in a mahogany antique study lined with leather-bound books, warm amber directional window light, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "portrait_prompt": "Prestige international live-action thriller cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A dashing, dangerously charismatic 55-to-60-year-old 185cm British silver-fox gentleman lead actor portraying Principal Hilbert Jean Anjou: lean panther-like aristocratic posture, impeccably swept silver-white hair, razor-sharp calculating silver-grey predator eyes behind delicate thin-rimmed tortoiseshell non-prescription eyeglasses, wearing a poised polite yet lethally composed gentlemanly smile. Dressed in a razor-sharp bespoke jet-black British three-piece wool suit, crisp white shirt, slate-grey silk tie, and a single fresh crimson rose pinned cleanly in his left lapel buttonhole, one hand resting naturally near a polished black ebony umbrella handle at his side with zero knives. Standing inside a mahogany antique library study lined with leather-bound books, dramatic warm directional window chiaroscuro, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "casual_portrait_prompt": "Prestige international live-action action thriller still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A lean, muscular silver-haired British gentleman actor turned three-quarters to show his bare back and shoulders covered in intricate traditional Japanese-style irezumi tattoos of vermilion yaksha demons and indigo tigers clashing amidst fire clouds, wearing tailored black wool trousers, holding a folded Damascus pocketknife in his right hand. Atmospheric warm wooden kendo dojo interior with rain mist outside sliding shoji doors, high-contrast directional rim lighting highlighting lean muscle scars and tattoo ink, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens. Epic wide shot on a torrential stormy night at the Three Gorges Dam lock. A colossal capsized steel ship hull floats in churning pitch-black river water. Standing completely alone and composed atop the slick wet hull is the slender silver-haired British gentleman in a soaked bespoke black three-piece suit holding a long black British umbrella, gently cradling a crying swaddled infant against his chest. Dozens of blinding cool-white searchlight beams from hovering helicopters and patrol boats cut through sheets of heavy practical rain to converge on him. Stark noir high contrast, anamorphic lens flares, authentic wet fabric and water spray, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
@@ -154,9 +154,82 @@
       "quiet_mourner"
     ],
     "tts_guidance_en": "Refined, charismatic British gentleman baritone-bass carrying the poise of a century-old aristocrat yet the lethal tension of a young panther. Smooth conversational warmth when teasing or drinking tea, freezing into razor-sharp, soft-spoken menace during intimidation, and erupting with raw solemn fury only in life-or-death blood rage.",
-    "minimax_voice_anchor_en": "Distinguished British aristocratic male baritone-bass, late 60s velvet texture with lethal panther breath control, poised unhurried cadence, subtle warm humor flipping instantly into razor-sharp ice-cold authority.",
+    "minimax_voice_anchor_en": "A weathered, distinguished late-70s British aristocratic gentleman-warrior with a deeply aged, century-worn gravelly bass-baritone voice—rich dry old-man patina and seasoned gravitas paired with razor-sharp, coiled panther-like breath control and lethal poised energy; never frail or shaky, never sounding young or middle-aged; speaks cultured aged Received Pronunciation British English natively and fluent Mandarin Chinese with a refined elderly British accent",
     "audio_fx_filter": "warm_baritone_presence_eq",
     "language_notes": "英式英语腔调与带轻微英伦贵族韵律的字正腔圆中文，可偶带德语词（Erinnerungstag）或极生硬的日语短句反差。",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "外观约65岁精悍英伦绅士（实龄约130岁猎豹老兵）",
+      "vocal_register": "丝绒般醇厚稳健的英伦贵族男中低音（distinguished aristocratic baritone-bass）",
+      "resonance_and_texture": "如陈年威士忌配黑巧克力，气息极长极稳，微笑说话时仍暗藏随时暴起的张力",
+      "accent": "带轻微英伦戏剧优雅顿挫的高级标准普通话，吐字从容贵气"
+    },
+    "speech_habits_zh": "举重若轻、常用绅士反讽与优雅比喻；越是要屠龙或杀人，语气越像在午后花园品茶；只有追忆 1900 年亡友或绝境迎战时才吐露滚烫执念。",
+    "breath_and_phrasing_zh": "开口前呼吸悠长沉稳；威慑敌人时声音反而放轻放慢；海萤岛爆血怒吼则释放出百岁雄狮般胸腹悲鸣。",
+    "negative_voice_anchors": [
+      "no young or middle-aged smooth 40-year-old voice, no frail trembling weak grandpa voice, no flat newsreader tone"
+    ],
+    "voice_master_file": "characters/hilbert-jean-anjou/voice/voice-master.wav",
+    "voice_master_audition_zh": "不必拘束，年轻人，红茶还温着，我们可以慢慢谈谈你的未来。",
+    "voice_master": {
+      "master_file": "characters/hilbert-jean-anjou/voice/voice-master.wav",
+      "audition_text_zh": "不必拘束，年轻人，红茶还温着，我们可以慢慢谈谈你的未来。",
+      "master_acting_en": "weathered, unmistakably elderly late-70s British aristocratic headmaster speaking fluent, clearly intelligible Mandarin Chinese with a subtle cultured British accent, dry gravelly aged bass-baritone patina and coiled panther poise",
+      "master_breath_en": "deep weathered unhurried breath, aged aristocratic gravitas with quiet dangerous composure",
+      "base_seed": 614867,
+      "use_native_ref_for_zh_master": true
+    },
+    "emotion_profiles": {
+      "salon_gentleman": {
+        "label_zh": "常/喜 · 沙龙绅士鼓励点拨",
+        "emotion_category": "joy",
+        "pace_cps": "2.9-3.4",
+        "breath_cue_en": "warm indulgent smile in the breath, smooth unhurried pacing",
+        "acting_en": "refined salon charm, warm paternal amusement and magnetic encouragement",
+        "sample_text_zh": "你是我选择的人，你所到之处，必将光辉四射。",
+        "target_peak": 0.8,
+        "slow": true
+      },
+      "icy_intimidation": {
+        "label_zh": "怒 · 冰锋轻声威慑",
+        "emotion_category": "anger",
+        "pace_cps": "2.5-3.0",
+        "breath_cue_en": "quiet cold stillness before each phrase, soft razor-sharp consonants",
+        "acting_en": "soft-spoken razor-sharp menace, unhurried icy aristocratic intimidation far scarier than shouting",
+        "sample_text_zh": "就让老师成为你人生里最大的恶吧，你会把命豁出去的。",
+        "target_peak": 0.78,
+        "slow": true
+      },
+      "blood_rage_roar": {
+        "label_zh": "怒/决 · 海萤岛三度爆血孤勇",
+        "emotion_category": "resolve",
+        "pace_cps": "2.9-3.5",
+        "breath_cue_en": "deep roaring chest breath fueled by century-old grief and defiance",
+        "acting_en": "raw solemn tragic roar of a century-old warrior refusing to let dead friends be forgotten",
+        "sample_text_zh": "老朋友都死了！如果我也死了没人记得他们，所以我还不想死！",
+        "target_peak": 0.88,
+        "slow": false
+      },
+      "quiet_mourner": {
+        "label_zh": "哀 · 百年送葬人低叹",
+        "emotion_category": "sadness",
+        "pace_cps": "2.3-2.8",
+        "breath_cue_en": "heavy sorrowful exhale, lowered warm rasp carrying quiet exhaustion",
+        "acting_en": "weary, tender, deeply sorrowful mourning tone of an old soldier holding a dying student",
+        "sample_text_zh": "对家族尽忠，对老师守义……真是愚蠢啊。",
+        "target_peak": 0.6,
+        "slow": true
+      }
+    },
+    "voice_master_native": {
+      "language_code": "en-gb",
+      "language_name_en": "British English",
+      "language_name_zh": "英式英语",
+      "master_file": "characters/hilbert-jean-anjou/voice/voice-master-en-gb.wav",
+      "audition_text_native": "Take a seat, young man. After a hundred years of war, I still prefer my tea warm and my blade sharp.",
+      "master_acting_en": "weathered, unmistakably elderly late-70s British aristocratic headmaster speaking cultured Received Pronunciation British English with dry gravelly century-old gravitas, subtle dangerous wit, and taut predatory panther poise—aged and seasoned yet razor-sharp and strong",
+      "master_breath_en": "deep gravelly unhurried elderly breath, slight dark amused pause before mentioning the sharp blade, rock-solid lethal breath support",
+      "base_seed": 614823
+    }
   }
 }

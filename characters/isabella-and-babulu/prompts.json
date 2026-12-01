@@ -1,0 +1,172 @@
+{
+  "id": "isabella_and_babulu",
+  "slug": "isabella-and-babulu",
+  "name": "伊莎贝拉 & 巴布鲁",
+  "alias": "《龙族Ⅳ》学生会主席秘书 & 狮心会长",
+  "tier": 3,
+  "tier_label": "三梯队 · 《龙族Ⅳ》卡塞尔学院学生会与狮心会高层",
+  "faction": "卡塞尔学院（学生会 / 狮心会）",
+  "palette": [
+    "象牙蕾丝白",
+    "威尼斯落日金棕",
+    "狮心猩红",
+    "炭黑西装"
+  ],
+  "symbols": [
+    "威尼斯落日般的手冲咖啡",
+    "白蕾丝裙摆与3英寸罗马鞋",
+    "安珀馆红枫大门与武器公文箱",
+    "猩红狮纹交接王旗合影"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "长发末梢小卷白蕾丝裙罗马鞋西班牙裔秘书伊莎贝拉 + 炭黑西装猩红狮徽非洲裔优雅狮心会长巴布鲁",
+  "short_anchor_en": "Cassell sophomore officer duo: graceful 20yo Spanish-descent 168cm Isabella with glossy long hair curled at tips, tailored trench coat over white lace dress and 3-inch Roman sandals holding coffee; beside dignified 183cm African-heritage Lionheart President Babulu in a sharp charcoal suit with crimson lion crest.",
+  "physical_profile": {
+    "age": "均约19–20岁（《龙族Ⅳ》卡塞尔学院二年级学生干部）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "双人复合档（原著未明示精确厘米数）：伊莎贝拉参照约 168cm（着3英寸罗马鞋约 175cm）腰细腿长西班牙裔美少女体态；巴布鲁参照约 183cm 举止优雅干练非洲裔青年体态",
+    "build": "伊莎贝拉腰细腿长、敏捷如舞者兼保镖；巴布鲁修长挺拔干练",
+    "hair": "伊莎贝拉为丝绸般光亮、末端打细碎小卷的长发；巴布鲁为利落整洁深黑短发",
+    "eyes": "伊莎贝拉明媚温暖眼眸；巴布鲁沉稳礼貌眼神（均未开启黄金瞳）",
+    "distinctive_marks": "伊莎贝拉常着风衣内露白蕾丝裙摆配3英寸罗马鞋与咖啡杯；巴布鲁佩戴猩红狮心会徽章、手持狮心会合影手机或文件"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, no text, no watermark",
+    "NEVER confuse Isabella with European Board Baroness Elizabeth Laurent (no sheer black mourning veil, no silver Laurent crest, no ancient elder council gown)",
+    "do not depict Babulu as a scowling brute; maintain his courteous, poised sophomore Lionheart scholar-leader demeanor"
+  ],
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside the warm mahogany-paneled foyer of Cassell College's Amber Hall beneath tall arched leaded windows. Left: Isabella (20yo 168cm graceful Spanish-descent sophomore actress with warm radiant features and glossy dark hair curled softly at the tips), wearing a tailored light-camel trench coat parted over a white lace dress and 3-inch Roman heeled sandals, holding a delicate porcelain coffee cup radiating warm amber steam. Right: Babulu (20yo 183cm dignified, well-tailored African-heritage sophomore actor with poised aristocratic carriage), wearing a crisp dark charcoal Lionheart suit pinned with a subtle crimson lion-crest badge and holding a formal society folder. Warm golden afternoon window light, authentic wool and lace textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy psychological thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the grand wood-paneled Amber Hall conference room at dusk. Beside the long polished mahogany table, a poised 20yo Spanish-descent secretary Isabella in her camel trench and white lace dress leans forward with genuine gentle concern reaching toward an unseen off-camera chairman's forehead, a warm cup of sunset-amber coffee cooling beside an open brushed-aluminum briefcase holding twin silver pistols. Opposite her, dignified African-heritage Lionheart President Babulu in a dark tailored suit stands earnestly holding out a glowing smartphone screen displaying a formal handover photo beneath a crimson lion banner, his expression caught between wounded pride and genuine worry. Rich mahogany shadows colliding with cold smartphone screen glow, authentic fabric and glass reflections, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "isabella-and-babulu@amber_hall_default",
+      "label_zh": "安珀馆秘书白蕾丝罗马鞋与狮心会长正装态（主定妆）",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "20yo Spanish-descent Isabella in light-camel trench coat parted over a white lace dress and 3-inch Roman sandals holding sunset-warm espresso beside 183cm African-heritage Babulu in dark charcoal Lionheart suit with crimson lion-crest badge"
+    },
+    {
+      "state_id": "isabella-and-babulu@chauffeur_and_valhalla",
+      "label_zh": "专车接驾护卫与英灵殿走廊急报态",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "Isabella in sleek dark chauffeur blazer opening an unbranded blue-black hypercar door at night, paired with Babulu in a dark long coat sprinting down a stone corridor clutching a signed joint-mission dossier"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "secretarial_grace_coffee",
+      "label_zh": "微笑敬奉威尼斯落日手冲咖啡",
+      "prompt_snippet_en": "Isabella smiling warmly with poised secretarial grace while presenting a steaming cup of rich espresso"
+    },
+    {
+      "expression_id": "concerned_forehead_check",
+      "label_zh": "微蹙秀眉轻触额头柔声劝体检",
+      "prompt_snippet_en": "Isabella leaning close with furrowed brows and genuine worry while gently touching a forehead to check for concussion"
+    },
+    {
+      "expression_id": "diplomatic_lionheart_smile",
+      "label_zh": "礼貌优雅的狮心会长外交寒暄",
+      "prompt_snippet_en": "Babulu offering a polished, courteous Lionheart diplomatic smile before shifting into wounded earnestness"
+    },
+    {
+      "expression_id": "disciple_breath_relief",
+      "label_zh": "阿巴斯香雾前跪定平复心跳",
+      "prompt_snippet_en": "Babulu kneeling devoutly on a Persian carpet, exhaling slowly with loyal relief upon hearing his former mentor's calm voice"
+    }
+  ],
+  "signature_sfx": [
+    "roman_sandal_heels_mahogany_hall_steps",
+    "unbranded_hypercar_garage_idle_and_door_open",
+    "porcelain_espresso_cup_and_briefcase_latch",
+    "corridor_sprint_footsteps_and_wooden_door_burst"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "布加迪威龙（Bugatti Veyron）",
+      "safe_visual_substitute": "unbranded sleek blue-and-black W16 luxury hypercar"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "isabella-and-babulu:isabella",
+      "name": "伊莎贝拉",
+      "short_anchor_en": "Isabella (20yo 168cm graceful Spanish-descent sophomore actress with glossy long hair curled softly at the tips, wearing a light-camel trench coat over a white lace dress and 3-inch Roman heeled sandals, holding a porcelain coffee cup or chairman's briefcase)."
+    },
+    {
+      "sub_id": "isabella-and-babulu:babulu",
+      "name": "巴布鲁",
+      "short_anchor_en": "Babulu (20yo 183cm dignified, well-tailored African-heritage sophomore actor with poised athletic build, wearing a sharp dark charcoal Lionheart suit pinned with a crimson lion-crest badge and holding a society dossier or smartphone)."
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "isabella-and-babulu",
+    "name": "伊莎贝拉 & 巴布鲁",
+    "role_type": "composite_duo",
+    "voice_profile_zh": "明媚周全、带拉丁微甜质感的学生会秘书女声，与礼貌沉稳、在导师面前尽显赤诚忠义的非洲裔狮心会长男中音形成校园双强对照",
+    "emotion_modes": [
+      "polished_campus_elite",
+      "concerned_disbelief_urgency"
+    ],
+    "tts_guidance_en": "Complementary Cassell sophomore officer duo: Isabella with a bright, poised, subtly warm Spanish-accented young woman voice balancing crisp secretarial efficiency and gentle concern; Babulu with a dignified, courteous African-heritage young baritone shifting from formal society poise to fervent disciple loyalty.",
+    "minimax_voice_anchor_en": "Poised 20yo Spanish-heritage young woman mezzo-soprano paired with courteous dignified 20yo African-heritage young male baritone",
+    "audio_fx_filter": "amber_hall_wood_presence or stone_corridor_reverb",
+    "language_notes": "Clean standard Mandarin Chinese with subtle aristocratic campus poise and clear articulation.",
+    "sub_voices": [
+      {
+        "character_slug": "isabella-and-babulu:isabella",
+        "name": "伊莎贝拉",
+        "role_type": "duo_member",
+        "voice_profile_zh": "20岁清亮温柔、进退有度、语调自带阳光优雅感与秘书干练度；劝主席做体检时软语关切却步步笃定",
+        "emotion_modes": [
+          "secretarial_poise",
+          "gentle_medical_concern"
+        ],
+        "tts_guidance_en": "20-year-old graceful, bright young woman voice with polished secretarial efficiency, warm conversational ease, and soft genuine concern when urging a concussion checkup.",
+        "minimax_voice_anchor_en": "20yo poised bright Spanish-heritage female voice, crisp warm secretarial articulation shifting to tender worried persuasion",
+        "audio_fx_filter": "amber_hall_wood_presence",
+        "language_notes": "Smooth standard Mandarin with polite upward cadence and reassuring warmth."
+      },
+      {
+        "character_slug": "isabella-and-babulu:babulu",
+        "name": "巴布鲁",
+        "role_type": "duo_member",
+        "voice_profile_zh": "20岁洪亮沉稳、外交辞令得体的青年男中音；面对主席质疑时先茫然微恼后诚恳劝医，喊出阿巴斯“会长”时满怀赤子崇敬",
+        "emotion_modes": [
+          "diplomatic_president_poise",
+          "fervent_disciple_loyalty"
+        ],
+        "tts_guidance_en": "20-year-old dignified, resonant African-heritage baritone, courteous and composed in diplomatic greetings, earnest when defending Lionheart lineage, and deeply reverent when reporting to Abdul Abbas.",
+        "minimax_voice_anchor_en": "20yo dignified resonant African-heritage male baritone, poised diplomatic elegance shifting to fervent loyal reverence",
+        "audio_fx_filter": "amber_hall_wood_presence or valhalla_carpet_soft_reverb",
+        "language_notes": "Measured formal Mandarin Chinese with clear chest resonance and respectful cadence."
+      }
+    ]
+  },
+  "images": {
+    "directory": "characters/isabella-and-babulu/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "安珀馆伊莎贝拉与巴布鲁双人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "双人身高比例与服化道三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "安珀馆记忆错位对峙宽银幕分镜"
+      }
+    ]
+  }
+}

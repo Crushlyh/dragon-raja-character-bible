@@ -1,0 +1,131 @@
+{
+  "id": "miyamoto_shio",
+  "slug": "miyamoto-shio",
+  "name": "宫本志雄",
+  "alias": "宫本家主 / 岩流研究所所长",
+  "tier": 2,
+  "tier_label": "二梯队 · 蛇岐八家智将与首席炼金学者",
+  "faction": "蛇岐八家（五小姓·宫本家家主 / 岩流研究所所长）",
+  "palette": [
+    "实验服白",
+    "玳瑁褐",
+    "红井赤水橙"
+  ],
+  "symbols": [
+    "白色实验服与古板玳瑁框眼镜",
+    "铁穹神殿与超级掘进机",
+    "名刀菊一文字则宗与五千吨水银"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "175cm不到30岁清秀儒雅白大褂玳瑁框眼镜青年学者 + 抗噪耳机佩菊一文字则宗 + 红井超级掘进机狂笑破壁",
+  "short_anchor_en": "Refined late-20s Japanese scholar-engineer Miyamoto Shio (175cm slender intellectual build, neat combed black hair, handsome gentle features, old-fashioned tortoiseshell-framed glasses), wearing a crisp white laboratory coat over a tidy dress shirt and tie, carrying an ancestral sheathed katana Kikuichimonji at his waist inside monumental industrial underground facilities.",
+  "physical_profile": {
+    "age": "不到30岁青年学者（牺牲于《龙族Ⅲ·下》多摩川红井隧道）",
+    "height_cm": 175,
+    "height_with_shoes_cm": 177,
+    "scale_note": "原著未明示具体厘米身高；依不到30岁清秀端正戴眼镜文弱青年学者基准定标约175cm（穿皮鞋/工程靴约177cm）",
+    "build": "清瘦文弱如学院年轻教师的非战斗型体型",
+    "hair": "黑色短发梳理得整整齐齐，红井激战时沾汗略显凌乱",
+    "eyes": "清秀温和的黑色眼瞳（无战时狂态黄金瞳渲染），佩戴古板玳瑁框眼镜",
+    "distinctive_marks": "不论身处神社宗家会议还是地下隧道皆着标志性白色实验服，红井阶段颈挂抗噪耳机、腰佩名刀菊一文字则宗"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁画成肌肉黑道硬汉、阴沉邪恶反派或白发老教授；必须严格保留不到30岁清秀端正青年、玳瑁框眼镜与白色实验服锚点",
+    "严禁添加魔法阵或奇幻发光特效"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Japanese live-action sci-fi crime drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a colossal 12-meter-diameter steel underground flood-control tunnel beneath Tokyo. A handsome, refined late-20s Japanese actor (Miyamoto Shio, 175cm slender scholar build) with neatly combed black hair and old-fashioned tortoiseshell-framed glasses, wearing an immaculate white laboratory coat over a crisp dress shirt and dark tie, holding a sleek technical tablet with calm professorial poise. Behind him, dark rushing tunnel water, cool xenon ceiling lights, and distant high-altitude welding sparks around a suspended deep-sea bathyscaphe hull cast crisp industrial blue-and-amber reflections, authentic cotton lab-coat fabric and brushed steel texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens deep inside a subterranean 6-meter bored rock tunnel flooded knee-deep with steaming crimson-tinted Red Well water. Wearing a drenched, mud-stained white lab coat with industrial ear-protection around his neck and tortoiseshell glasses gleaming wildly, Miyamoto Shio leans from the control deck of a towering four-story conical diamond-studded tunnel boring machine, throwing his ancestral katana forward into the dark mist toward a distant petite girl silhouette while laughing with triumphant maniacal defiance as the massive rotating drill head shatters the final rock wall into blinding red water spray and silver mercury vapor. Dramatic practical amber sodium tunnel lamps clashing with violent red torrent mist, zero magic glow, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "miyamoto-shio@white_lab_coat",
+      "label_zh": "白色实验服与玳瑁框眼镜学者主定妆",
+      "arc_scope": "龙族Ⅲ·上/中/下",
+      "prompt_snippet_en": "immaculate white laboratory coat over crisp dress shirt and dark tie, old-fashioned tortoiseshell-framed glasses, neatly combed black hair, holding technical tablet"
+    },
+    {
+      "state_id": "miyamoto-shio@red_well_tunnel_gear",
+      "label_zh": "红井隧道抗噪耳机佩菊一文字则宗战损态",
+      "arc_scope": "龙族Ⅲ·下（红井终局）",
+      "prompt_snippet_en": "white lab coat or protective work gear stained knee-high with crimson tunnel water, heavy industrial ear-protection headset around neck, ancestral katana Kikuichimonji at waist, tortoiseshell glasses gleaming in amber sodium light"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "polite_scholar_bow",
+      "label_zh": "铁穹神殿儒雅斯文讲解鞠躬态",
+      "prompt_snippet_en": "warm courteous university-lecturer composure behind tortoiseshell glasses with calm poised smile"
+    },
+    {
+      "expression_id": "analytical_stare",
+      "label_zh": "考场发呆式极速静算推演态",
+      "prompt_snippet_en": "intense still hyper-focused stare as fluttering eyelashes betray three-times-speed strategic calculation"
+    },
+    {
+      "expression_id": "epiphany_maniac_laugh",
+      "label_zh": "斧刃逃生后识破王将死穴仰天狂笑态",
+      "prompt_snippet_en": "wide triumphant maniacal laughter of an intellectual flipping the chessboard in the face of death"
+    },
+    {
+      "expression_id": "final_comrade_salute",
+      "label_zh": "掷出菊一文字则宗深鞠躬致敬态",
+      "prompt_snippet_en": "solemn, liberated, respectful final bow toward an unnamed ally in the dark tunnel"
+    }
+  ],
+  "signature_sfx": [
+    "12-meter underground flood tunnel tidal surge echoing against steel walls",
+    "Sonar ping countdown followed by underwater steel-ball depth-charge chain detonation",
+    "Deafening 170-decibel super tunnel boring machine grinding rock and roaring Red Well floodwaters"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "迪里雅斯特号（Trieste） / 英法海底隧道超级掘进机 / iPhone 4S",
+      "safe_visual_substitute": "白底红点涂装球舱深海原型潜水器、无商标巨型锥形金刚石合金隧道掘进机及去Logo智能手机"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "miyamoto-shio",
+    "name": "宫本志雄",
+    "role_type": "main_supporting",
+    "voice_profile_zh": "不到30岁清朗斯文、条理分明如年轻大学教授的日式青年男中音；危局顿悟瞬间语速三倍提速并迸发张狂透亮的悍匪般大笑，临终鞠躬重归澄澈坦荡",
+    "emotion_modes": [
+      "scholarly_precision",
+      "crisis_command",
+      "maniac_epiphany",
+      "tunnel_farewell"
+    ],
+    "tts_guidance_en": "Refined late-20s Japanese scholar-alchemist tenor-baritone, gentle measured university-lecturer clarity in everyday dialogue, transforming into lightning-fast hyper-focused analytical cadence and defiant, unhinged maniacal laughter amid roaring tunnel machinery.",
+    "minimax_voice_anchor_en": "Late-20s refined Japanese scholar tenor-baritone flipping into hyper-fast analytical intensity and triumphant defiant tunnel laughter",
+    "audio_fx_filter": "clean_laboratory_presence_or_underground_tunnel_machinery_reverb",
+    "language_notes": "报工程数值干脆精确，红井最后三十分钟狂笑须听得出纯粹智谋逆转的痛快而非神经质崩溃。",
+    "sub_voices": []
+  },
+  "images": {
+    "directory": "characters/miyamoto-shio/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "铁穹神殿白实验服玳瑁眼镜定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "白色实验服与红井工程配刀装束三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "红井隧道超级掘进机狂笑破壁殉职宽银幕分镜"
+      }
+    ]
+  }
+}

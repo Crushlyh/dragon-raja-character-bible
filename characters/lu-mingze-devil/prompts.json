@@ -104,7 +104,7 @@
   ],
   "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A 13-to-14-year-old pale delicate Chinese boy actor with luminous porcelain skin, neatly combed jet-black hair, pale-gold irises catching warm light, and an enigmatic expression blending boyish innocence with ancient sorrowful mischief. Wearing an immaculate tailored jet-black miniature evening suit, crisp white stand-collar shirt, crisp white silk cravat, white handkerchief in the breast pocket, pristine white socks and vintage white square-toe leather shoes. Sitting gracefully on an ivy-covered gothic stone ledge bathed in warm late-afternoon golden sunlight casting soft long shadows, realistic wool tailoring and silk sheen, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "portrait_prompt": "Prestige Chinese dark-fantasy live-action drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extraordinarily delicate, porcelain-skinned 10-to-12-year-old Chinese boy actor portraying the little devil Lu Mingze: finely sculpted youthful round-cheeked aristocratic face, straight jet-black eyebrows, immaculately slick-combed glossy jet-black short hair, clear luminous pale-gold irises gazing straight into the camera lens with an angelic yet subtly mocking omniscient half-smile. Wearing an immaculate bespoke jet-black miniature evening suit, crisp white stand-collar shirt, neat crisp white silk bow tie, and a fine white lace-edged handkerchief neatly folded in the breast pocket, leaning gracefully against a weathered ivy-draped gothic stone balustrade while lightly holding one single pure white rose in one hand, clean framing above the knees with no shoes visible. Late afternoon golden sunlight slicing across cool gothic stone shadows, authentic wool and silk textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens. Surreal wide shot at the summit of a towering gothic stone clocktower backlit by an impossibly large blood-red setting sun hanging low on the horizon. The 13-to-14-year-old pale Chinese boy actor in his tailored jet-black miniature suit and white silk cravat stands poised on the weathered stone ledge, dark coat hem fluttering in high-altitude wind, waving goodbye calmly while two faint glistening tear tracks catch the crimson rim light on his cheeks. Far below stretches an endless abyss of jagged gothic rooftops and drifting storm mist. Anamorphic crimson lens flare, tactile weathered stone and wet windblown hair, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy sci-fi blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in the pitch-black upper stratosphere 30,000 meters above the curved horizon and glowing city grid of night Tokyo far below. The pale Chinese teenage boy in a 100-percent dragon fusion state—bone-white dorsal spines and translucent tattered jet-black dragon wings erupting from torn black formalwear, subtle dark-gold scale patterns across cheeks and pale-gold eyes blazing—locks in high-speed midair combat against a colossal pale-gold winged serpent dragon rendered with hyper-realistic practical-scale textures. Six blinding white-hot orbital kinetic tungsten rods streak downward from space like incandescent judgment spears lighting up ice clouds. High-altitude atmospheric scattering, IMAX practical explosion embers, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
@@ -153,6 +153,70 @@
     "minimax_voice_anchor_en": "Refined young East Asian boy soprano-tenor, poised stage-actor clarity with soft velvety cadence, effortless switch between teasing innocence and ancient icy sovereign gravity.",
     "audio_fx_filter": "ethereal_dream_reverb",
     "language_notes": "标准京腔/普通话夹带极优雅的戏剧咏叹顿挫，极少数英文契约词（Something for nothing / Noglues）发音地道从容。",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "外观约13–14岁精致少年（实为跨越千年太古君王）",
+      "vocal_register": "清亮纯良却暗藏深沉咏叹底色的少年男高/变声前清音（refined boy soprano-tenor）",
+      "resonance_and_texture": "吐字考究如古典小提琴般顺滑天鹅绒质感，绝非刺耳吵闹熊孩子音",
+      "accent": "优雅从容、带淡淡戏剧咏叹顿挫的京味标准普通话，偶吐地道英文契约词"
+    },
+    "speech_habits_zh": "永远叫路明非“哥哥”或戏称“小天使”；喜欢用轻描淡写、哄孩子吃糖般的温柔语调开出残酷生命契约；只有在兄弟绝对死局时才露太古帝王凶戾或卸下伪装告别。",
+    "breath_and_phrasing_zh": "常态呼吸轻盈从容、带一点微笑尾音；悲悯独白时放慢成绵长叹息；帝王敕令则声压陡冷，字字如黄金铸铁。",
+    "negative_voice_anchors": [
+      "no shrill annoying bratty kid screeching",
+      "no gruff middle-aged villain rasp",
+      "no rushed sloppy slang"
+    ],
+    "voice_master_file": "characters/lu-mingze-devil/voice/voice-master.wav",
+    "voice_master_audition_zh": "晚风还不错，哥哥，先坐下来喝杯热茶，我们慢慢聊。",
+    "voice_master": {
+      "master_file": "characters/lu-mingze-devil/voice/voice-master.wav",
+      "audition_text_zh": "晚风还不错，哥哥，先坐下来喝杯热茶，我们慢慢聊。",
+      "master_acting_en": "poised, refined 13-year-old aristocratic boy speaking with warm unhurried theatrical grace and gentle moonlit calmness",
+      "master_breath_en": "soft velvety breath control, gentle respectful pauses framing the word brother",
+      "base_seed": 512000
+    },
+    "emotion_profiles": {
+      "playful_seductive": {
+        "label_zh": "喜/诡 · 奸商魔鬼优雅诱契",
+        "emotion_category": "joy",
+        "pace_cps": "3.0-3.6",
+        "breath_cue_en": "silky amused intake of breath, playful musical cadence teasing gently",
+        "acting_en": "sweet, velvety aristocratic teasing cadence delivering chilling bargains like offering candy",
+        "sample_text_zh": "这个交易很划算的，哥哥，这一次我只收你四分之一条命哦。",
+        "target_peak": 0.78,
+        "slow": false
+      },
+      "melancholic_ancient": {
+        "label_zh": "哀 · 跨越千年孤独与陪淋雨",
+        "emotion_category": "sadness",
+        "pace_cps": "2.4-2.9",
+        "breath_cue_en": "long ancient quiet exhale carrying gentle shared sorrow without sobbing",
+        "acting_en": "ancient theatrical melancholy, tender hushed empathy carrying timeless loneliness and devotion",
+        "sample_text_zh": "我会永远跟你在一起，哥哥，你淋雨，我就不会打伞。",
+        "target_peak": 0.64,
+        "slow": true
+      },
+      "tyrannical_dragon": {
+        "label_zh": "怒/决 · 太古暴君融合敕令",
+        "emotion_category": "anger",
+        "pace_cps": "2.8-3.4",
+        "breath_cue_en": "cold steady breath expanding into chilling metallic sovereign projection",
+        "acting_en": "chilling ancient sovereign wrath, icy cold majesty radiating terrifying lethal power",
+        "sample_text_zh": "去吧，路明非！既然哥哥难过，那我们就把他们全都杀光！",
+        "target_peak": 0.88,
+        "slow": false
+      },
+      "soft_vulnerable": {
+        "label_zh": "惧/哀 · 昆古尼尔前褪去神通告别",
+        "emotion_category": "sadness",
+        "pace_cps": "2.2-2.7",
+        "breath_cue_en": "fading fragile breath barely holding together, gentle exhausted whisper",
+        "acting_en": "exhausted tender childlike whisper stripped of all divine poise in quiet farewell",
+        "sample_text_zh": "哥哥……这一次，我真的尽力了。",
+        "target_peak": 0.5,
+        "slow": true
+      }
+    }
   }
 }

@@ -1,0 +1,82 @@
+{
+  "character_slug": "lu-mingfei",
+  "name": "路明非",
+  "role_type": "main",
+  "voice_profile_zh": "18岁略带沙哑的懒散少年吐槽音；日常碎快自嘲，心碎与接电话瞬间转为极低克制气声",
+  "emotion_modes": [
+    "self_deprecating_comic",
+    "humiliated_numb",
+    "quiet_vulnerable",
+    "resolving_calm"
+  ],
+  "tts_guidance_en": "18-year-old slender Chinese male voice, slightly raspy and lazy everyday tone, fast self-mocking delivery for inner monologue, dropping into hushed restrained breathy calm during heartbreak and phone authorization",
+  "minimax_voice_anchor_en": "An 18-year-old slender Chinese teenage boy with a youthful, slightly raspy, lazy everyday Mandarin male voice in a mid-tenor register",
+  "audio_fx_filter": "dry_intimate_inner_monologue for daily VO; subtle_cold_reverb_lowpass for contract/underwater moments",
+  "language_notes": "Mandarin Chinese everyday slang and movie/RTS banter; occasional casual English phrases spoken with unpolished teenage Chinese accent",
+  "sub_voices": [],
+  "vocal_anatomy": {
+    "apparent_age": "18岁高中生（《龙族Ⅳ》沉稳微沙约20岁）",
+    "vocal_register": "偏轻瘦弱男中高音（light slightly raspy tenor），切忌厚重播音低音炮",
+    "resonance_and_texture": "略带慵懒鼻音与一点少年变声尾期的轻微沙哑，平常发声懒散省力",
+    "accent": "自然大众普通话偏南方生活腔，夹杂港片台词腔调与轻度校园俚语尾音"
+  },
+  "speech_habits_zh": "日常喜欢用碎快短句自嘲吐槽（“衰仔”“秀逗”“其实吧”），受欺负习惯先打哈哈退半步；一旦触发护短底线或心碎破防，瞬间切断一切调侃助词，转为极简短句。严禁写成播音腔或喊麦口号。",
+  "breath_and_phrasing_zh": "日常内心吐槽常在开口前漏一声懒散轻叹；受羞辱麻木时先沉沉吐空一口气再平声开口；关键守约或保护别人时，在重字前稳顿 0.35–0.4s 留足心理蓄力。",
+  "negative_voice_anchors": [
+    "no deep booming news-anchor baritone",
+    "no overly polished radio announcer diction",
+    "no generic shonen-anime constant yelling",
+    "no elderly or thick middle-aged timbre"
+  ],
+  "voice_master": {
+    "master_file": "characters/lu-mingfei/voice/voice-master.wav",
+    "audition_text_zh": "其实吧，这事儿也没你想的那么复杂，慢慢来，总归有办法的。",
+    "master_acting_en": "relaxed, natural neutral teenage everyday conversation with a light conversational pause at the commas, calm unforced warmth without extreme grief or exaggeration",
+    "target_duration_sec": 6.0,
+    "base_seed": 102400
+  },
+  "emotion_profiles": {
+    "neutral_mask": {
+      "label_zh": "常态懒散敷衍",
+      "pace_cps": "3.4-4.0",
+      "breath_cue_en": "light casual exhale before speaking, relaxed unhurried pauses at commas",
+      "acting_en": "casual lazy everyday teenage tone, relaxed slightly wry conversational phrasing",
+      "target_peak": 0.72
+    },
+    "self_deprecating_comic": {
+      "label_zh": "日常自嘲吐槽（EP02主态）",
+      "pace_cps": "3.5-4.3",
+      "breath_cue_en": "starts with a quick wry sigh, snappy tempo with playful drop on the punchline",
+      "acting_en": "fast, relaxed, self-deprecating comic inner banter with lively micro-pauses, wry sighing inflection, and expressive youthful timing",
+      "target_peak": 0.68
+    },
+    "humiliated_numb": {
+      "label_zh": "心碎麻木断电",
+      "pace_cps": "2.6-3.1",
+      "breath_cue_en": "hollow drained exhale before speaking, minimal inflection, energy fading flat at sentence end",
+      "acting_en": "hollow, numb, cold, restrained voice drained of energy, slow dry articulation with quiet bitterness",
+      "target_peak": 0.58
+    },
+    "quiet_vulnerable": {
+      "label_zh": "深夜脆弱微颤",
+      "pace_cps": "2.5-3.0",
+      "breath_cue_en": "tight held breath before delicate confession, soft breathy trailing ending",
+      "acting_en": "hushed, tender, quietly aching breathy voice dropping softly at the end of phrases",
+      "target_peak": 0.58
+    },
+    "anger_protective": {
+      "label_zh": "护短冷冽反扑",
+      "pace_cps": "2.8-3.4",
+      "breath_cue_en": "short sharp intake of breath, icy focused consonants with zero comic looseness",
+      "acting_en": "cold, razor-focused teenage defiance dropping every trace of humor, tight intense jaw and restrained menace",
+      "target_peak": 0.86
+    },
+    "resolving_calm": {
+      "label_zh": "命运签字笃定",
+      "pace_cps": "2.6-3.1",
+      "breath_cue_en": "deliberate 0.4s quiet pause before the decisive promise, steady controlled exhale",
+      "acting_en": "steady, deeply sincere, quiet resolve with a faint vulnerable tremor beneath calm composure",
+      "target_peak": 0.80
+    }
+  }
+}

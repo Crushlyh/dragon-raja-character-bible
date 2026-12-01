@@ -1,0 +1,185 @@
+{
+  "id": "zatouji_fujiwara",
+  "slug": "zatouji-fujiwara",
+  "name": "座头鲸 & 藤原勘助",
+  "alias": "座头鲸（藤原勘助） / 高天原店长与镇店前辈",
+  "tier": 2,
+  "tier_label": "二梯队 · 高天原核心双壁",
+  "faction": "高天原夜总会 / 老板神秘阵营外围庇护线",
+  "palette": [
+    "海蓝",
+    "缎面金",
+    "黑樱红"
+  ],
+  "symbols": [
+    "光头蓝鲸纹身与海蓝缎面西装（座头鲸）",
+    "120公斤相扑体格与“风林火山”条纹和服（藤原勘助）",
+    "环形虎鲨水族馆与巴洛克蓝真皮沙发"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "186cm光头蓝鲸刺青墨镜海蓝缎面西装雪茄座头鲸 + 196cm120kg武士头风林火山和服相扑前辈藤原勘助",
+  "short_anchor_en": "Takamagahara host-club duo: Zatouji, a 186cm bear-built 40s Japanese ex-naval manager with a glossy shaved bald head tattooed with a blue whale, steel-brush stubble, huge dark sunglasses, ocean-blue satin suit, aquamarine ring, red coral brooch, and thick cigar; beside Fujiwara Kansuke, a 196cm 120kg former Ozeki sumo giant with a samurai topknot, solemn diamond-king face, and muscular forearms in a striped kimono inscribed with Wind Forest Fire Mountain.",
+  "physical_profile": {
+    "age": "座头鲸约40余岁熟男；藤原勘助约20余至30余岁青壮年",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "双人组实体比例基准：座头鲸约186cm（穿海蓝色皮鞋约188cm）魁梧如巨熊般壮硕退役海军军官体格；藤原勘助依原著《龙族Ⅲ·中》'身高接近两米、体重120公斤'定标约196cm（穿47码高跟鞋达203cm，木屐约199cm）相扑大关级巨汉",
+    "build": "座头鲸宽肩厚背如巨熊；藤原勘助120kg相扑国手级庞然巨躯、小臂健壮如小牛腿",
+    "hair": "座头鲸光头寸草不生；藤原勘助日常与正装梳传统武士头",
+    "eyes": "二人皆为普通黑色人眼（无龙血黄金瞳）；座头鲸终日以巨大墨镜遮面，濒死摘镜显露海军上尉般英挺眉眼；藤原勘助眼神肃穆如金刚明王",
+    "distinctive_marks": "座头鲸光头顶纹有显眼蓝色鲸鱼刺青、钢刷般硬胡须，终局酒窖之战被死侍撕断一条手臂；藤原勘助和服衣襟印'风林火山'四字"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁将座头鲸与藤原勘助合并画成单人或瘦削美少年；严禁出现龙血黄金瞳或超自然光效",
+    "座头鲸须保留光头蓝鲸刺青、钢刷胡须、大墨镜与全套海蓝缎面西装；藤原勘助须保持近两米120kg巨汉体格"
+  ],
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Prestige Japanese live-action yakuza drama still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside a lavish ocean-blue circular club lounge lined with a massive glowing floor-to-ceiling aquarium wall showing silhouettes of coral and a prowling tiger shark. Left: Zatouji, a 186cm bear-built 40s Japanese actor with a shaved bald head tattooed with a sleek blue whale, steel-brush stubble, oversized dark sunglasses, wearing an immaculate ocean-blue satin suit, large aquamarine ring, and red coral lapel brooch while holding a thick unbranded cigar and cradling a fluffy Himalayan cat. Right: Fujiwara Kansuke, a towering 196cm 120kg former Ozeki sumo giant with a samurai topknot, solemn stone-faced diamond-king expression, and thick muscular forearms resting folded inside a crisp striped traditional kimono inked with bold calligraphy. Rich underwater caustic blue reflections against warm tungsten crystal light, authentic silk satin and woven cotton texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a waist-deep flooded luxury club corridor outside a locked heavy wine-cellar door during a catastrophic night tsunami. Soaked and bleeding beneath a hooded rain poncho worn over his tailored ocean-blue suit, bear-built bald Zatouji stands his ground with dark sunglasses reflecting flickering crimson emergency lights, gripping a bent steel pipe tightly in both hands as he steps defiantly forward toward a horrific reptilian Dead Servitor serpent-monster lunging from churning dark water. Broken floating wooden sake boxes and shimmering water spray, visceral practical lighting clashing deep flooded teal against urgent emergency red, zero supernatural magic glow, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "zatouji-fujiwara@takamagahara_blue_suit",
+      "label_zh": "高天原海蓝缎面西装与风林火山和服主定妆",
+      "arc_scope": "龙族Ⅲ·中/下",
+      "prompt_snippet_en": "Zatouji in immaculate ocean-blue satin suit, ocean-blue dress shoes, oversized sunglasses, aquamarine ring, red coral brooch, and blue-whale scalp tattoo; beside Fujiwara Kansuke in striped Wind Forest Fire Mountain kimono with samurai topknot"
+    },
+    {
+      "state_id": "zatouji-fujiwara@stage_show_and_kimono",
+      "label_zh": "高天原舞台黑羽吊翼与47码高跟鞋狂欢态",
+      "arc_scope": "龙族Ⅲ·中",
+      "prompt_snippet_en": "Zatouji suspended mid-air over the dancefloor on steel wires wearing artificial black-feather wings and ocean-blue suit holding a mic; Fujiwara Kansuke dancing in a tight stretched miniskirt and size-47 heels with a solemn diamond-king face"
+    },
+    {
+      "state_id": "zatouji-fujiwara@cellar_raincoat_injured",
+      "label_zh": "海啸酒窖披雨衣断臂浴血及终局支票大会态",
+      "arc_scope": "龙族Ⅲ·下",
+      "prompt_snippet_en": "Zatouji soaked under a hooded rain poncho gripping a steel pipe or slumped bleeding with one torn arm on a gold-embroidered blue Baroque leather sofa, later returning in a one-armed pinned-sleeve blue suit beside host Fujiwara holding the golden ticket box"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "theatrical_flower_way_hype",
+      "label_zh": "舞台张臂咏叹男派花道狂热态",
+      "prompt_snippet_en": "Zatouji throwing one arm wide in flamboyant opera-like host-club euphoria beneath confetti and champagne spray"
+    },
+    {
+      "expression_id": "cigar_calm_appraiser",
+      "label_zh": "水族馆叼雪茄锐利阅人常态",
+      "prompt_snippet_en": "Zatouji puffing a thick cigar behind dark sunglasses with serene philosophical authority while stroking a Himalayan cat"
+    },
+    {
+      "expression_id": "cellar_steadfast_bluff",
+      "label_zh": "海啸酒窖强装镇定安抚名媛态",
+      "prompt_snippet_en": "Zatouji flashing a reassuringly breezy smile while pouring iced brandy despite sweat and subtle jaw tension"
+    },
+    {
+      "expression_id": "unmasked_dying_confession",
+      "label_zh": "墨镜滑落露海军上尉面容临终告白态",
+      "prompt_snippet_en": "Zatouji with sunglasses gone revealing handsome ex-naval officer eyes gazing upward in bittersweet, childlike clarity"
+    },
+    {
+      "expression_id": "fujiwara_diamond_king_glare",
+      "label_zh": "藤原勘助金刚明王般不怒自威直视",
+      "prompt_snippet_en": "towering Fujiwara Kansuke staring forward with unblinking stone-faced sumo dignity and silent protective weight"
+    }
+  ],
+  "signature_sfx": [
+    "Champagne corks popping in rapid succession followed by cherry-blossom firecracker bursts",
+    "Heavy military pistol slide racking sharply amid waist-deep sloshing cellar floodwater",
+    "Heavy cellar door deadbolt clicking shut and bent steel pipe splashing against concrete stairs"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "丘吉尔雪茄 / McAllen与白州威士忌 / Burberry风衣 / Max Mara大衣 / 柯尔特左轮与伯莱塔军用手枪 / 路虎越野车",
+      "safe_visual_substitute": "无商标手工粗大雪茄、无品牌标识水晶瓶装单一麦芽威士忌、去Logo高定羊毛大衣与风衣、无厂商刻字黑色军用半自动手枪及无标英伦硬派越野车"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "zatouji-fujiwara:zatouji",
+      "name": "座头鲸",
+      "short_anchor_en": "186cm bear-built 40s Japanese ex-naval club manager with a shaved bald head tattooed with a blue whale, steel-brush stubble, oversized dark sunglasses hiding a handsome captain face, wearing an ocean-blue satin suit, aquamarine ring, red coral brooch, and holding a thick unbranded cigar."
+    },
+    {
+      "sub_id": "zatouji-fujiwara:fujiwara-kansuke",
+      "name": "藤原勘助",
+      "short_anchor_en": "196cm 120kg former Ozeki sumo giant Japanese senior host and MC with a samurai topknot, solemn stone-faced diamond-king expression, and thick muscular forearms in a traditional striped kimono bearing four bold ink characters."
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "zatouji-fujiwara",
+    "name": "座头鲸 & 藤原勘助",
+    "role_type": "supporting_duo",
+    "voice_profile_zh": "双人搭档声线：座头鲸为40余岁浑厚饱满、歌剧男中低音般的舞台控场嗓音，危机独白转为沉稳沙哑退役军官音；藤原勘助为洪亮厚重、胸腔共鸣强烈的相扑国手级男低中音，礼貌严谨且英文流利",
+    "emotion_modes": [
+      "theatrical_host",
+      "cigar_mentor",
+      "cellar_guardian",
+      "hospital_recovery"
+    ],
+    "tts_guidance_en": "Takamagahara host-club duo: Zatouji, a 40s booming theatrical baritone with ex-naval officer gravitas capable of snapping from flamboyant stage hype into hushed, resolute, bloodied tenderness; paired with Fujiwara Kansuke, a deep resonant heavyweight sumo-veteran bass-baritone shifting between earnest senior mentorship and crisp club MC projection.",
+    "minimax_voice_anchor_en": "40s booming theatrical Japanese male baritone shifting to hushed naval grit, paired with deep heavyweight sumo-veteran bass-baritone",
+    "audio_fx_filter": "club_stage_pa_reverb_or_flooded_cellar_damp_reverb",
+    "language_notes": "座头鲸主持带日式英语感叹与咏叹调尾音，临终独白极轻极清；藤原勘助英语发音地道、日文稳重克制。",
+    "sub_voices": [
+      {
+        "character_slug": "zatouji-fujiwara:zatouji",
+        "name": "座头鲸",
+        "role_type": "duo_lead",
+        "voice_profile_zh": "40余岁极具舞台张力与戏剧感的大气男中低音，平时分花拂柳念诗极富煽动力，独对死侍与临终独白收归沙哑沉着的军人低音",
+        "emotion_modes": [
+          "theatrical_host",
+          "cigar_mentor",
+          "cellar_guardian",
+          "unmasked_confession"
+        ],
+        "tts_guidance_en": "Booming 40s theatrical Japanese baritone capable of grand romantic stage rhetoric, snapping seamlessly into calm naval-officer steel and quiet, heartfelt dying tenderness.",
+        "minimax_voice_anchor_en": "40s booming theatrical Japanese baritone flipping cleanly into calm ex-naval officer grit and quiet dying tenderness",
+        "audio_fx_filter": "warm_club_reverb_or_flooded_cellar_echo",
+        "language_notes": "日常可带歌剧腔，酒窖与独白段落严禁浮夸。"
+      },
+      {
+        "character_slug": "zatouji-fujiwara:fujiwara-kansuke",
+        "name": "藤原勘助",
+        "role_type": "duo_support",
+        "voice_profile_zh": "20余至30余岁洪亮厚重、吐字工整稳重的男低中音，礼貌谦逊中透着相扑前国手的威严压迫感，兼备流利英语台词",
+        "emotion_modes": [
+          "calm_senior_mentor",
+          "stage_mc_projection",
+          "protective_enforcer"
+        ],
+        "tts_guidance_en": "Deep, grounded heavyweight Japanese bass-baritone with crisp formal politeness, fluent English capability, and quiet physical authority.",
+        "minimax_voice_anchor_en": "Heavyweight Japanese sumo-veteran bass-baritone with calm senior dignity and fluent English delivery",
+        "audio_fx_filter": "clean_chest_presence_eq",
+        "language_notes": "面试前叮嘱与舞台主持形成克制与洪亮对比。"
+      }
+    ]
+  },
+  "images": {
+    "directory": "characters/zatouji-fujiwara/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "高天原水族馆大厅座头鲸与藤原勘助双人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "双人身高体型、海蓝缎面西装与风林火山和服及舞台造型三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "五态核心情绪表情表实拍参考"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "海啸酒窖锁门握钢管迎战死侍宽银幕分镜"
+      }
+    ]
+  }
+}

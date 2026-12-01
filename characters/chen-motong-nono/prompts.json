@@ -19,8 +19,8 @@
     "银色嵌钻四叶草耳坠",
     "极客风跑路小闹钟"
   ],
-  "visual_anchor": "170cm/49kg 纤瘦20岁少女 + 顺直微垂葡萄酒暗红长发（非大波浪）+ 罕见暗红偏色瞳 + 略带男孩气修眉 + 深紫套裙/10cm紫金玛丽珍高跟鞋/黄金嵌紫晶首饰/银色四叶草耳坠",
-  "short_anchor_en": "Nono / Chen Motong (real-life 20yo 170cm 49kg slender Chinese actress, sleek straight deep burgundy wine-red long hair with subtle natural tips, slightly boyish crisp eyebrows, rare deep wine-red tinted sharp eyes, tailored dark purple wool skirt suit, gold-and-amethyst custom jewelry, silver clover earrings and 10cm purple-gold Mary Jane heels)",
+  "visual_anchor": "170cm/49kg 纤瘦正宗19–20岁校花少女（希腊雕塑般立体清瘦鹅蛋瓜子小脸，绝非宽圆大饼脸 + 35mm胶片自然象牙肌理与毛孔、零美颜滤镜）+ 顺直微垂葡萄酒暗红长发（非大波浪）+ 偏暗红狐狸眼与略带男孩气修眉 + 窄肩深紫套裙/10cm紫金玛丽珍高跟鞋/黄金嵌紫晶首饰/银色四叶草耳坠",
+  "short_anchor_en": "Nono / Chen Motong (real-life breathtaking 19-to-20yo 170cm 49kg slender Chinese sophomore college lead actress photographed on unretouched 35mm cinema film, narrow three-dimensional Greek-sculpture oval-V face with razor-slim tapered jawline and high straight nose bridge, natural ivory-warm skin with visible fine pores and zero beauty filter, glossy pin-straight deep burgundy wine-red long hair, crisp slightly boyish eyebrows, striking fox-like upturned dark wine-red tinted eyes and cool teasing little-witch smirk, slim narrow-shouldered tailored dark purple wool skirt suit, moon-white silk blouse, gold-and-amethyst custom jewelry, silver clover earrings and 10cm purple-gold Mary Jane heels)",
   "physical_profile": {
     "age": "20岁（《龙族Ⅳ》22岁）",
     "height_cm": 170,
@@ -42,43 +42,46 @@
   },
   "negative_anchors": [
     "no big curls, no perm, and no wavy hair—must keep sleek straight dark burgundy wine-red hair",
+    "no wide face, no round pancake face, no broad jaw, and no puffy flat cheeks—must preserve sculpted narrow Greek-sculpture oval-V facial bone structure",
+    "no beauty filter, no airbrushed skin smoothing, no bleached porcelain skin, and no tired dark eye bags",
+    "no mature 26-30yo corporate executive face, no deep nasolabial smile lines, and no boxy broad shoulder pads on 19-20yo Nono",
     "no pure pitch-black eyes or neon glowing eyes—preserve subtle deep wine-red tinted dark eyes",
     "no heavy stocky build or bulky oversized garments hiding her 170cm 49kg slender frame",
     "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
   ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium three-quarter portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly gorgeous, effortlessly charismatic 20-year-old Chinese lead actress portraying Nono, campus-stopping beauty with natural harmonious delicate East Asian facial proportions, luminous clear porcelain skin, subtle fresh editorial makeup, crisp slightly boyish natural eyebrows, captivating bright dark eyes catching a subtle warm wine-red glint, and a relaxed, alluring, playfully confident half-smile as she turns gently three-quarters toward the camera. Neatly combed long silky straight dark burgundy wine-red hair falling smoothly past her shoulders with soft dusk breeze catching a few natural strands, completely straight with no big curls or waves. Wearing a sleek tailored dark purple wool blazer over a lustrous moon-white silk blouse and fitted dark purple skirt, a delicate custom gold-and-amethyst pendant necklace, sparkling sterling silver diamond four-leaf clover earrings, and a slim silver wristwatch, one hand resting naturally near her hip by a rooftop railing. Dreamy golden-violet twilight sky and soft glowing city skyline bokeh behind her, flattering soft golden-hour rim light and gentle cinematic fill on her face, relaxed natural pose, subtle organic 35mm film grain, creamy shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
-  "casual_portrait_prompt": "Keep the exact same breathtakingly gorgeous 20-year-old Chinese lead actress from <Picture 1>, preserving her exact harmonious face, luminous fair skin, crisp slightly boyish eyebrows, captivating eyes, playful magnetic charm, and sleek straight dark burgundy wine-red long hair (no big curls, no waves). Change her outfit, pose, and setting into a candid medium three-quarter youth-cinema portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke prime lens: fresh bare-faced youthful radiance, wearing a casual dark cotton baseball cap with her sleek straight dark burgundy hair flowing smoothly over her shoulders, a crisp white fitted cotton tank top layered under an unbuttoned light-blue vertical-striped short-sleeve shirt with dark sunglasses hooked casually on the neckline, fitted slim blue denim jeans, her sterling silver diamond four-leaf clover earrings, and slim silver wristwatch. Caught candidly in a lively relaxed three-quarter turn with a bright mischievous smile on a sun-dappled southern Chinese tree-lined riverside street with soft drifting white locust blossoms and dreamy warm late-afternoon golden sunlight bokeh behind her, flattering soft cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "portrait_prompt": "Authentic 35mm theatrical cinema film still, medium portrait from waist to mid-thigh, shot on Kodak Vision3 250D film with ARRI Alexa Mini LF and 85mm f/1.4 Cooke cinema prime lens, eye-level camera angle, prestige Chinese theatrical film cinematography. A breathtakingly beautiful, campus-stopping real-life 19-to-20-year-old Chinese sophomore college lead actress (170cm, 49kg, ultra-slender narrow frame, slender graceful neck) portraying Chen Motong / Nono with exquisite three-dimensional Greek-sculpture East Asian facial beauty. Narrow, slender, finely chiseled oval-V face with a razor-clean slim tapered jawline, refined delicate narrow chin, high straight slender nose bridge, subtly sculpted brow bone and defined refined cheekbones—strictly slim sculptural bone structure with zero wide cheeks, zero flat round pancake face, and zero chubby jaw. Crisp slightly boyish straight-angled dark eyebrows, striking large fox-like upturned almond eyes with narrow double eyelids, clean rested bright under-eyes with subtle natural aegyo-sal, individual dark lashes, and rare deep dark burgundy wine-red tinted irises catching sharp golden dusk catchlights. Natural fair ivory-warm real human skin (canon ivory complexion, not bleached white) with realistic fine pores, delicate vellus hair catching side rim light, subtle natural sheen on the nose bridge, completely unretouched raw 35mm cinema skin texture with zero beauty filter and zero airbrushing. Poised in a candid eye-level three-quarter turn with her head angled slightly so her slim sculpted jawline is crisply defined, looking toward the camera with cool, proud, haughty little-fox allure and a subtle teasing closed-lip half-smirk. Neatly combed glossy pin-straight dark burgundy wine-red long hair falling smoothly along both sides of her narrow face and past her chest with a few wind-caught strands, completely straight with zero big curls or waves. Wearing a youthful ultra-slim narrow-shouldered tailored dark-purple wool blazer (no boxy padded shoulders) over a slightly unbuttoned moon-white silk blouse showing her delicate collarbones, fitted dark-purple skirt, custom gold-and-amethyst pendant necklace, sparkling sterling silver diamond four-leaf clover earrings, and slim silver wristwatch, standing candidly near a rooftop railing. Clean directional golden-hour twilight key light from 45 degrees camera-left creating sculptural 1:2.5 natural shadow modeling along the far side of her slim jaw and neck, warm sunset rim light grazing her straight burgundy hair against softly blurred city dusk bokeh, authentic wool and silk fabric grain, organic 35mm Kodak film grain, raw theatrical movie frame, no wide face, no round pancake face, no broad jaw, no puffy cheeks, no beauty filter, no skin smoothing, no mature 28-year-old corporate look, no wavy or curly hair, no waxy plastic skin, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "casual_portrait_prompt": "Keep the exact same breathtaking real-life 19-to-20-year-old Chinese college lead actress identity from <Picture 1>, strictly preserving her exact narrow sculpted Greek-sculpture oval-V face, razor-slim tapered jawline, refined narrow chin, high straight nose bridge, crisp slightly boyish eyebrows, striking fox-like upturned dark burgundy-tinted eyes, glossy pin-straight dark burgundy wine-red long hair (completely straight with no curls or waves), and completely unretouched raw 35mm film ivory-warm skin texture (visible fine pores, zero beauty filter or skin smoothing). Change her outfit, pose, and setting into an unretouched candid 35mm theatrical cinema film still from waist to mid-thigh, shot on Kodak Vision3 250D film with ARRI Alexa Mini LF and 85mm f/1.4 Cooke cinema prime lens at eye level: fresh minimal-makeup 19-to-20-year-old college beauty wearing a casual dark cotton baseball cap with her sleek straight dark burgundy hair framing her narrow sculpted cheeks and flowing over her shoulders, a plain fitted white cotton tank top layered under an unbuttoned light-blue vertical-striped short-sleeve shirt with dark sunglasses hooked casually on the neckline, fitted slim blue denim jeans, sterling silver diamond four-leaf clover earrings, and slim silver wristwatch. Caught candidly turning three-quarters at eye level with a cool teasing little-fox closed-lip half-smirk along a sun-dappled southern Chinese tree-lined riverside walkway; real directional late-afternoon sunlight sculpting natural 1:2.5 shadows across one side of her slim jaw, shallow depth of field at f/1.4 with razor-sharp focus locked strictly onto her eyes, crisp eyelashes, eyebrows, and fine natural facial skin pores while keeping the striped shirt folds, distant sunlit trees, stone river railing, and white locust blossoms noticeably softer out of focus in creamy bokeh around her, authentic cotton and denim, organic 35mm Kodak film grain, raw theatrical movie frame, no wide face, no round pancake face, no beauty filter, no skin smoothing, no wavy or curly hair, no waxy plastic skin, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action urban-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, dramatic low-angle backlit entrance shot inside a dim early-2000s Chinese movie theater. Double doors swing wide open as blinding warm golden-white volumetric god rays flood the dark aisle through swirling airborne dust motes. A tall slender 20-year-old Chinese actress with sleek straight dark burgundy wine-red long hair, crisp slightly boyish eyebrows, and sharp wine-red tinted eyes in a tailored dark purple wool skirt suit and 10cm heels strides inward like a descending avenging angel with a fierce commanding gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of an unbadged flame-red Italian V12 supercar cuts through the mist. Shocked high school students freeze in cold blue foreground shadow, Hollywood practical atmospheric lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, tense wide action shot inside a dimly lit marble wedding hall corridor under swarming pale winged humanoid silhouettes. A striking 21-year-old Chinese actress portraying Nono, with sleek dark burgundy hair tied in a taut bun with a crimson silk ribbon and fierce wine-red tinted eyes, wears an embroidered crimson Chinese bridal dress and red patent ankle boots, standing in defiant combat stance dual-wielding two heavy galvanized steel demolition pipes like twin blades. Practical sparks, shattered glass, and drifting pale feathers erupt in moody high-contrast volumetric lighting, authentic fabric and wet marble reflections, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "outfit_states": [
     {
-      "state_id": "purple_skirt_suit",
+      "state_id": "chen-motong-nono@purple_skirt_suit",
       "label_zh": "天使降临深紫套裙主定妆",
       "arc_scope": "S1 EP02",
       "prompt_snippet_en": "real-life 20yo 170cm slender Chinese actress with sleek straight dark burgundy wine-red hair, tailored dark purple wool blazer and skirt over moon-white silk blouse, sheer purple tights, 10cm purple-gold Mary Jane heels, gold-and-amethyst jewelry, and silver clover earrings"
     },
     {
-      "state_id": "casual_baseball_cap",
+      "state_id": "chen-motong-nono@casual_baseball_cap",
       "label_zh": "初遇日常棒球帽运动装",
       "arc_scope": "S1",
       "prompt_snippet_en": "real-life 20yo 170cm slender Chinese actress with sleek straight dark burgundy hair under a dark baseball cap, white fitted tank top, unbuttoned blue vertical-striped short-sleeve shirt with sunglasses hooked at collar, slim blue jeans, and purple-patterned running shoes"
     },
     {
-      "state_id": "crimson_combat_scar",
+      "state_id": "chen-motong-nono@crimson_combat_scar",
       "label_zh": "自由一日深红作战服与温泉战损态",
       "arc_scope": "S1–S2",
       "prompt_snippet_en": "real-life 20yo slender Chinese actress with dark burgundy hair in a high taut ponytail, wearing a sleek crimson tactical bodysuit with waist pistol holster, or white off-shoulder swimsuit revealing a healed chest scar"
     },
     {
-      "state_id": "wedding_qipao_pipes",
+      "state_id": "chen-motong-nono@wedding_qipao_pipes",
       "label_zh": "婚庆大厦大红喜服双铁管战斗装",
       "arc_scope": "S2",
       "prompt_snippet_en": "real-life 21yo slender Chinese actress with dark burgundy hair bound in a crimson silk ribbon bun, wearing an embroidered bright crimson Chinese bridal gown and red patent ankle boots, dual-wielding two heavy galvanized steel demolition pipes"
     },
     {
-      "state_id": "malta_noble_escape",
+      "state_id": "chen-motong-nono@malta_noble_escape",
       "label_zh": "马耳他淑媛与高架雨夜全红机车装",
       "arc_scope": "S4",
       "prompt_snippet_en": "real-life 22yo slender Chinese actress with sleek burgundy hair tied up by a silver hairpin with C-shaped side locks in a white backless summer gown, or high ponytail in a cropped dark-red leather jacket, white turtleneck, slim crimson pants, rain boots, and dual short curved blades"
@@ -159,11 +162,76 @@
       "cool_butler_polite",
       "soft_lonely"
     ],
-    "tts_guidance_en": "20-year-old bright crisp young woman voice, sharp teasing arrogance with playful cadence, commanding icy clarity when entering the theater, shifting unexpectedly gentle and faintly lonely while playing hopscotch",
-    "minimax_voice_anchor_en": "20yo crisp bright young Chinese woman lead voice, poised aristocratic articulation with razor-sharp playful edge, commanding icy projection on entrance lines dropping suddenly into quiet tender loneliness",
+    "tts_guidance_en": "Real-life 20-year-old Chinese young woman voice in a warm grounded lower-mezzo register, natural relaxed chest warmth and effortless cool big-sister charm without shrillness or robotic polish",
+    "minimax_voice_anchor_en": "A real-life 20-year-old Chinese young woman with a naturally warm, grounded, slightly low-mezzo relaxed alto voice—smooth chest warmth and effortless cool big-sister charm, zero shrillness, zero high-pitched nasal or duck-like squeakiness",
     "audio_fx_filter": "crisp_dry_close_mic for dialogue; hall_natural_reverb when shouting 'Ricardo' at cinema doors",
     "language_notes": "Crisp standard Mandarin Chinese with teasing upward inflections; smooth natural English pronunciation for terms like 'Ricardo', 'Nono', and 'Profiling'",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "20岁大学生（早熟御姐气质）",
+      "vocal_register": "清亮锋利的女高偏中音（crisp bright alto-soprano）",
+      "resonance_and_texture": "中高频通透有穿透力、吐字干脆利落像擦亮的刀片，绝不发闷或发甜",
+      "accent": "标准都市普通话带高傲轻快的尾音挑起，英文外号（Ricardo / Nono）发音流畅自然"
+    },
+    "speech_habits_zh": "嘴硬毒舌、气场先声夺人，习惯称路明非“李嘉图 / 小白兔 / 小弟”；外人面前切换无懈可击的豪门礼貌假面；从不卖惨哭诉，哪怕决定牺牲也用玩笑掩饰。严禁演成软糯甜妹或苦情圣母。",
+    "breath_and_phrasing_zh": "破局出场吸气饱满、人名后必留 0.3–0.4s 压迫空白；贴耳逗弄时先含一点鼻腔坏笑、语速猛然加快；唯独吐露孤单真心时后半句突然变轻慢。",
+    "negative_voice_anchors": [
+      "no high-pitched nasal or duck-like sharp tone, no shrill squeaky voice, no robotic announcer polish",
+      "no overly sweet cutesy anime idol pitch",
+      "no weak hesitant whining or tearful melodrama"
+    ],
+    "voice_master_file": "characters/chen-motong-nono/voice/voice-master.wav",
+    "voice_master_audition_zh": "别发呆了，把外套披上吧，外面起风了，走，带你出去逛逛。",
+    "voice_master": {
+      "master_file": "characters/chen-motong-nono/voice/voice-master.wav",
+      "audition_text_zh": "别发呆了，把外套披上吧，外面起风了，走，带你出去逛逛。",
+      "master_acting_en": "warm, grounded, relaxed 20-year-old Chinese young woman speaking softly and casually in her lower comfortable alto-mezzo register, unforced genuine warmth and natural everyday flow",
+      "master_breath_en": "gentle low relaxed breath, unhurried warm chest tone throughout the entire sentence without pitching up",
+      "base_seed": 205103,
+      "use_native_ref_for_zh_master": false
+    },
+    "emotion_profiles": {
+      "playful_teasing": {
+        "label_zh": "喜/乐 · 小巫婆狡黠戏谑",
+        "emotion_category": "joy",
+        "pace_cps": "3.4-4.2",
+        "breath_cue_en": "subtle sly nasal half-chuckle before speaking, brisk teasing pace with playful upward endings",
+        "acting_en": "mischievous, teasing, smiling young woman voice with brisk playful cadence and sly confident charm",
+        "sample_text_zh": "你以为我对谁都像对你这么够兄弟？来，叫姐姐！",
+        "target_peak": 0.8,
+        "slow": false
+      },
+      "icy_commanding": {
+        "label_zh": "怒/决 · 破门女王压迫",
+        "emotion_category": "anger",
+        "pace_cps": "2.9-3.5",
+        "breath_cue_en": "full poised chest breath, sharp commanding pause after the opening name",
+        "acting_en": "icy, crystal-clear commanding authority projecting effortlessly across a hall with sharp poised pauses",
+        "sample_text_zh": "李嘉图，我们的时间不够了，还要继续参加活动吗？",
+        "target_peak": 0.88,
+        "slow": false
+      },
+      "cool_butler_polite": {
+        "label_zh": "常 · 豪门疏离礼宾假面",
+        "emotion_category": "neutral",
+        "pace_cps": "3.0-3.6",
+        "breath_cue_en": "even unruffled breathing, polished courteous boundaries with icy emotional distance",
+        "acting_en": "impeccably polite, aristocratic, detached courtesy hiding icy aloofness",
+        "sample_text_zh": "各位同学好，李嘉图晚上还有活动，我们就先走了，大家慢慢玩。",
+        "target_peak": 0.8,
+        "slow": false
+      },
+      "soft_lonely": {
+        "label_zh": "哀 · 独处微弱孤单与终悟",
+        "emotion_category": "sadness",
+        "pace_cps": "2.5-3.1",
+        "breath_cue_en": "sudden softening exhale mid-line, voice dropping quiet and vulnerable toward the end",
+        "acting_en": "unexpectedly gentle, understated, faintly wistful tone dropping quiet and solitary",
+        "sample_text_zh": "我以前老是自己玩跳格子，没人陪我玩，规则都不熟悉。",
+        "target_peak": 0.6,
+        "slow": true
+      }
+    }
   },
   "images": {
     "directory": "characters/chen-motong-nono/images",

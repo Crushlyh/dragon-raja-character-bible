@@ -8,17 +8,17 @@
 * **视觉主色调**：`璨金` / `纯白` / `冰蓝`
 * **核心意象符号**：双银色定制沙漠之鹰、黑色炼金猎刀“狄克推多”、纯白高定西装礼服、白手帕蒙眼、鲜红玫瑰
 * **身高比例与演员选角锚点**：真实 **186cm**（鞋高约 189cm）的 20 岁意大利贵族青年男演员，肩宽挺拔如古希腊罗马大理石雕塑，灿金色蓬松长发、冷冽如地中海寒冰的**冰蓝色眼眸**（爆血时化作炽亮黄金瞳），下颌微扬、自带松弛骄傲的古典骑士气质。
-* **英文短视觉锁（`short_anchor_en`）**：`Caesar Gattuso (real-life 20yo 186cm sculpted Italian aristocratic male actor, radiant flowing golden hair, piercing ice-blue eyes, bespoke white formal suit with crystal-embellished lace cravat, dual-wielding custom silver heavy pistols and matte black hunting knife Dictator)`
-* **视觉红线**：严禁油腻油头或纤细阴柔花美男画风；日常必须锁定**灿金长发 + 冰蓝眼眸**，不得画成短寸或灰暗发色；全套设定与分镜严格锁定 35mm 真人胶片电影摄影质感，绝不偏向非写实手绘或游戏 CG 渲染。
+* **英文短视觉锁（`short_anchor_en`）**：`Caesar Gattuso (real-life 20yo 186cm handsome youthful Italian aristocratic male actor, smooth clean-shaven youthful jaw, radiant shoulder-length flowing golden blond hair, piercing ice-blue eyes, bespoke white formal suit with crystal-embellished ivory lace cravat)`
+* **视觉红线**：严禁油腻油头、显老胡茬或纤细阴柔花美男画风；日常必须锁定**20岁青年骨相 + 灿金及肩长发 + 冰蓝眼眸**，不得画成短寸、大叔相或手部武器穿模；全套设定与分镜严格锁定 35mm 真人胶片电影摄影质感，绝不偏向非写实手绘或游戏 CG 渲染。
 
 ## 二、AI 实拍电影绘图提示词
 
 ### A. 角色定妆剧照（建议比例 `--ar 2:3`）
 
-* **画面锚点**：20岁意大利贵族青年演员中近景实拍剧照，灿金色蓬松长发、冰蓝色眼眸、古希腊雕塑般立体凌厉的五官与自信克制的微扬嘴角；身着剪裁极致的纯白色高定礼服西装配镶水钻蕾丝领巾；双手持乌木镶象牙握柄与纯银家徽的定制银色沙漠之鹰手枪，腰间佩黑色炼金猎刀“狄克推多”，置身欧洲实景巴洛克宫廷大厅暖色水晶吊灯虚化背景前。
+* **画面锚点**：20岁意大利贵族青年演员中近景实拍剧照，灿金色及肩蓬松长发、冰蓝色眼眸、干净青涩却雕塑般立体的年轻五官与自信克制的微扬嘴角；身着剪裁极致的纯白色高定三件套礼服西装配镶水钻象牙白蕾丝领巾，礼服自然合体、双手轻松垂放或插袋无杂乱漂浮道具，置身欧洲实景巴洛克宫廷大厅暖色水晶吊灯虚化背景前。
 
 ```text
-Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A handsome, sculpted 20-year-old 186cm Italian aristocratic male lead actor portraying Caesar Gattuso, with radiant flowing golden blond hair, piercing ice-blue eyes, sharp Greco-Roman facial bone structure, and a composed proud half-smile with chin slightly raised. Wearing an immaculate tailored bespoke white formal wool suit with a crisp white shirt and crystal-embellished ivory lace cravat, dual-wielding two customized brushed-silver heavy pistols with ebony-and-ivory grips, and a matte black tactical alchemical hunting knife Dictator sheathed at his waist. Set inside a real European baroque gothic palace hall with warm golden crystal chandelier bokeh and velvet shadows, flattering directional cinema key light, authentic tailored wool and metal textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1
+Prestige international youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly handsome, youthful 20-year-old 186cm Italian aristocratic college student lead male actor portraying Caesar Gattuso: smooth youthful clean-shaven classical Greco-Roman jawline with zero aging creases, radiant shoulder-length flowing golden blond hair catching warm sunlight, piercing ice-blue eyes, chin slightly raised with a relaxed proud aristocratic knightly half-smile. Wearing an immaculate razor-tailored pure ivory-white bespoke three-piece formal wool suit, crisp white shirt, and crystal-embellished ivory silk lace cravat with a single small fresh crimson rose tucked cleanly in his left lapel buttonhole, both hands resting casually in his white trouser pockets with zero props or weapons. Set inside a grand European baroque marble hall with soft warm golden crystal chandelier bokeh and velvet shadows, flattering directional cinema key light, natural youthful skin pores and crisp tailored wool texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1
 ```
 
 ### B. 核心情绪表情表与三视图参考（建议比例 `--ar 16:9`）

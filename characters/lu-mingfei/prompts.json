@@ -19,8 +19,8 @@
     "定制暗纹黑西装",
     "生命刻度轮盘触屏手机"
   ],
-  "visual_anchor": "173cm/二尺一腰极消瘦塌肩少年 + 半长乱黑发 + 眼角微垂（原著不戴眼镜）+ 墨绿银边校服 + 玫瑰红领巾 + 暗金短刀（贪婪）",
-  "short_anchor_en": "Lu Mingfei (real-life 18yo 173cm very slender Chinese teenage actor, slightly relaxed shoulders, messy medium-short black hair, subtly downturned tired dark eyes, no glasses, wearing either a humble oversized white T-shirt/simple black suit or tailored dark emerald Cassell blazer with rose-red cravat)",
+  "visual_anchor": "173cm/二尺一腰极消瘦塌肩少年 + 正宗18岁高三清瘦真实电影胶片面孔（可见毛孔与自然光影、零美颜滤镜、不幼化不老气）+ 半长乱黑发 + 眼角微垂微倦衰仔感（原著不戴眼镜）+ 墨绿银边校服 + 玫瑰红领巾 + 暗金短刀（贪婪）",
+  "short_anchor_en": "Lu Mingfei (real-life genuinely 18yo 173cm very slender Chinese high-school senior male lead actor with unretouched raw 35mm film skin texture and pores, lean slim jawline, slightly slouched narrow shoulders, unkempt half-long messy black hair, heavy-lidded subtly downturned dark eyes with faint late-night teenage shadows and deadpan slacker aura, zero beauty filter, strictly no glasses, wearing either a humble oversized white T-shirt/simple black suit or tailored dark emerald Cassell blazer with rose-red cravat)",
   "physical_profile": {
     "age": "18岁（《龙族Ⅳ》20岁）",
     "height_cm": 173,
@@ -33,49 +33,50 @@
   },
   "negative_anchors": [
     "no eyeglasses, no frames, and no spectacles in daily, school, or Cassell Academy scenes",
-    "no muscular bodybuilder physique or aged wrinkled skin on 18-year-old Lu Mingfei",
+    "no baby-faced childish round cheeks, no muscular bodybuilder physique, and no gaunt aged wrinkled skin on 18-year-old Lu Mingfei",
+    "no beauty filter, no airbrushed skin smoothing, no bleached porcelain skin, and no plastic studio look",
     "no bright neon superhero costume glow in normal human scenes",
     "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
   ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A fresh-faced, genuinely 18-year-old slender Chinese teenage male lead actor portraying Lu Mingfei, authentic high-school boy youthfulness with soft boyish jawline, smooth clear teenage skin with zero wrinkles, natural harmonious East Asian facial proportions, soft slightly messy medium-short black hair with natural wispy bangs across his forehead, no glasses, expressive slightly downturned dark teenage eyes mixing quiet daydreaming melancholy with gentle hidden resolve, and a relaxed, endearing, slightly wry teenage half-smile as he turns three-quarters toward the camera with slim relaxed shoulders. Wearing a sharp tailored dark emerald-green wool academy blazer with fine silver lapel piping, brass buttons, and a small silver-embroidered World Tree crest on the left breast pocket, crisp white shirt, and deep rose-red silk cravat tie, left hand casually tucked in pocket, right hand resting naturally on the hilt of a weathered curved dark-gold antique dagger at his side. Soft cool afternoon window light and warm glowing brass desk lamps inside an atmospheric European gothic university library melting into creamy shallow bokeh behind him, flattering youth-cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
-  "casual_portrait_prompt": "Keep the exact same genuinely 18-year-old slender Chinese teenage lead actor portraying Lu Mingfei from <Picture 1>, preserving his exact soft boyish jawline, smooth clear teenage skin, messy medium-short black hair with wispy bangs, subtly downturned dark eyes, and strictly no glasses. Change his outfit, pose, and setting into a candid medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens: wearing a slightly oversized faded pure white crew-neck cotton T-shirt with relaxed slouched shoulders, cradling a closed unbranded matte-black vintage boxy laptop on his lap inside a dimly lit early-2000s southern Chinese internet cafe corridor bathed in soft cool cyan fluorescent bounce and warm amber late-afternoon window light. Relaxed candid daydreaming expression with a subtle self-mocking half-smile, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "portrait_prompt": "Unretouched candid 35mm theatrical cinema film still, medium portrait from waist up, shot on Kodak Vision3 500T film with ARRI Alexa Mini LF and vintage 85mm f/1.8 Cooke cinema lens, raw realistic cinematography like a serious Chinese coming-of-age theatrical movie. A real-life 18-year-old slender Chinese high-school senior male lead actor (173cm, very thin narrow build) portraying Lu Mingfei with genuine 18-year-old bone structure and unmistakable slacker shuai-zai aura—neither a chubby 14-year-old baby-face nor a gaunt 23-year-old adult. Lean youthful 18-year-old oval face with a clean slim teenage jawline and natural youthful cheek fullness (not hollow or weathered), straight nose, natural untidy dark eyebrows, relaxed thin-medium lips settled into a candid deadpan, lazy, mildly self-deprecating crooked half-smirk (not a bright posed smile). Heavy-lidded, slightly downturned dark almond eyes with faint authentic late-night teenage shadows and natural window catchlight, glancing slightly sideways with weary slacker nonchalance hiding quiet leading-man depth. Strictly no glasses. Completely unretouched raw teenage boy skin with natural warm East Asian undertone, visible fine pores, faint natural skin-tone variation, slight natural sheen on the nose bridge, zero makeup and zero beauty filter. Unkempt half-long messy choppy black hair with uneven bangs falling naturally near his eyebrows. Noticeably slouched relaxed narrow shoulders in a candid un-posed three-quarter stance, wearing a slightly loose-draped tailored dark emerald-green wool Cassell academy blazer with fine silver lapel piping, matte brass buttons, small silver-embroidered World Tree crest on the left breast pocket, slightly eased white cotton shirt collar, and a loosely knotted deep rose-red silk cravat; left hand jammed lazily in pocket, right hand resting loosely on the straight etched antique dark-gold bronze hilt of a sheathed short dagger at his waist. Natural overcast afternoon window light from 45 degrees camera-left inside an old European gothic university library creating authentic 1:3 cinematic shadow modeling across the far side of his face and jaw, warm tungsten brass desk lamp softly glowing in the dark wood bokeh behind him, authentic wool fabric texture, organic 35mm Kodak film grain, raw unretouched movie frame, no beauty filter, no skin smoothing, no studio ring light, no eyeglasses, not baby-faced child, not gaunt 25-year-old, no waxy plastic skin, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "casual_portrait_prompt": "Keep the exact same real-life 18-year-old slender Chinese high-school senior lead actor identity portraying Lu Mingfei from <Picture 1>, preserving his exact lean youthful 18-year-old jawline, natural unretouched warm teenage skin with visible fine pores, faint late-night under-eye shadows, lazy self-mocking slacker aura, unkempt messy choppy black bangs, heavy-lidded downturned dark eyes, zero beauty filter, and strictly no glasses. Change his outfit, pose, and setting into an unretouched candid 35mm theatrical cinema film still from waist up, shot on Kodak Vision3 500T film with ARRI Alexa Mini LF and vintage 85mm f/1.8 Cooke cinema lens: wearing a slightly oversized faded pure white crew-neck cotton T-shirt with slouched narrow shoulders, cradling a closed unbranded matte-black vintage boxy laptop on his lap inside a dimly lit early-2000s southern Chinese internet cafe corridor lit by natural directional cyan fluorescent bounce and warm amber late-afternoon window light creating real shadow depth across his face. Candid lazy daydreaming deadpan gaze with a slight crooked self-mocking half-smirk, organic 35mm Kodak film grain, raw unretouched movie frame, no beauty filter, no airbrushed smoothing, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, dramatic low-angle underwater shot 80 meters beneath a murky dark emerald-green river. A slender 18-year-old Chinese teenage male actor in a tight black tactical wetsuit (no glasses, wet messy black hair floating in the current), glowing molten-gold dragon rings igniting in his dark pupils, gripping an ancient curved dark-gold bronze dagger tightly with both hands. Above him, a faint silver rescue cable ascends toward distant surface light; below him in the pitch-black abyss, the colossal silhouetted bronze dragon head with burning molten-gold eyes and underwater thermal heat distortion lunges upward. Swirling practical silver air bubbles, intense high-contrast chiaroscuro underwater cinema lighting, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, rain-lashed hospital courtyard at night. A slender 20-year-old Chinese male lead actor with short layered wet black hair and no glasses, wearing a tattered rain-soaked tailored black wool trench coat over a dark suit, spreads both arms wide like a shield in front of a slender red-haired young woman with sleek straight dark burgundy hair. He takes a blazing cursed golden spear straight through his chest as dark bronze-black dragon scales and bruised crimson-gold bio-luminous veins erupt across his torn back under storm lightning, practical rain droplets, sparks, and flying debris backlit by cold blue moonlight and warm fiery gold reflections, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "outfit_states": [
     {
-      "state_id": "casual_slouch",
+      "state_id": "lu-mingfei@casual_slouch",
       "label_zh": "日常衰仔宽白T装",
       "arc_scope": "S1–S2",
       "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor with messy black hair and no glasses, wearing a slightly oversized faded pure white crew-neck cotton T-shirt and loose shorts, slouched shoulders cradling an unbranded matte-black vintage laptop"
     },
     {
-      "state_id": "confession_suit",
+      "state_id": "lu-mingfei@confession_suit",
       "label_zh": "表白局廉价合身黑西装",
       "arc_scope": "S1 EP02",
       "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor with messy black hair and no glasses, wearing an inexpensive slim-cut two-button black Korean-style suit, crisp white shirt, and narrow black tie, holding a wilted dandelion or folded paper sheet"
     },
     {
-      "state_id": "cassell_uniform",
+      "state_id": "lu-mingfei@cassell_uniform",
       "label_zh": "卡塞尔墨绿银边校服主定妆",
       "arc_scope": "S1–S3",
       "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor with messy black hair and no glasses, wearing a tailored dark emerald-green wool academy blazer with silver lapel piping, brass buttons, silver World Tree crest, white shirt, deep rose-red silk cravat, and curved dark-gold antique dagger Greed at his side"
     },
     {
-      "state_id": "three_gorges_dive",
+      "state_id": "lu-mingfei@three_gorges_dive",
       "label_zh": "三峡深潜战损态",
       "arc_scope": "S1",
       "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor in a tight black tactical wetsuit with torn wrist glove, wet messy black hair floating underwater, no glasses, faint molten-gold rings igniting in his dark pupils while gripping the curved dark-gold bronze dagger"
     },
     {
-      "state_id": "tokyo_host_date",
+      "state_id": "lu-mingfei@tokyo_host_date",
       "label_zh": "东京公关黑西装与赭色猎装",
       "arc_scope": "S3",
       "prompt_snippet_en": "real-life 19yo slender Chinese actor with messy black hair and no glasses, wearing either a sleek black host-club suit or an unbranded ochre safari hunting jacket with red contrast stitching and polished leather shoes"
     },
     {
-      "state_id": "chairman_trench_16x",
+      "state_id": "lu-mingfei@chairman_trench_16x",
       "label_zh": "学生会主席风衣与16倍融合终局态",
       "arc_scope": "S4",
       "prompt_snippet_en": "real-life 20yo lean athletic Chinese actor with neat layered short black hair and no glasses, wearing a tattered rain-soaked tailored charcoal-black suit and dark British trench coat, molten-gold dragon eyes and dark bronze-black scales erupting under 16x fusion"
@@ -150,13 +151,89 @@
       "self_deprecating_comic",
       "humiliated_numb",
       "quiet_vulnerable",
-      "resolving_calm"
+      "resolving_calm",
+      "anger_protective"
     ],
     "tts_guidance_en": "18-year-old slender Chinese male voice, slightly raspy and lazy everyday tone, fast self-mocking delivery for inner monologue, dropping into hushed restrained breathy calm during heartbreak and phone authorization",
     "minimax_voice_anchor_en": "18yo slender Chinese male lead voice, natural slightly raspy lazy teenage timbre, conversational Beijing-meets-southern relaxed cadence, snappy dry self-mocking wit shifting effortlessly to hushed breathy stillness and icy low-register command",
     "audio_fx_filter": "dry_intimate_inner_monologue for daily VO; subtle_cold_reverb_lowpass for contract/underwater moments",
     "language_notes": "Mandarin Chinese everyday slang and movie/RTS banter; occasional casual English phrases ('what', 'show me the money', 'blacksheepwall') spoken with unpolished teenage Chinese accent",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "18岁高中生（《龙族Ⅳ》沉稳微沙约20岁）",
+      "vocal_register": "偏轻瘦弱男中高音（light slightly raspy tenor），切忌厚重播音低音炮",
+      "resonance_and_texture": "略带慵懒鼻音与少年变声尾期的轻微沙哑，平常发声懒散省力",
+      "accent": "自然大众普通话偏南方生活腔，夹杂港片台词腔调与轻度校园俚语尾音"
+    },
+    "speech_habits_zh": "日常喜欢用碎快短句自嘲吐槽（“衰仔”“秀逗”“其实吧”），受欺负习惯先打哈哈退半步；一旦触发护短底线或心碎破防，瞬间切断一切调侃助词，转为极简短句。严禁写成播音腔或喊麦口号。",
+    "breath_and_phrasing_zh": "日常内心吐槽常在开口前漏一声懒散轻叹；受羞辱麻木时先沉沉吐空一口气再平声开口；关键守约或保护别人时，在重字前稳顿 0.35–0.4s 留足心理蓄力。",
+    "negative_voice_anchors": [
+      "no deep booming news-anchor baritone",
+      "no overly polished radio announcer diction",
+      "no generic shonen-anime constant yelling",
+      "no elderly or thick middle-aged timbre"
+    ],
+    "voice_master_file": "characters/lu-mingfei/voice/voice-master.wav",
+    "voice_master_audition_zh": "其实吧，这事儿也没你想的那么复杂，慢慢来，总归有办法的。",
+    "voice_master": {
+      "master_file": "characters/lu-mingfei/voice/voice-master.wav",
+      "audition_text_zh": "其实吧，这事儿也没你想的那么复杂，慢慢来，总归有办法的。",
+      "master_acting_en": "relaxed, natural neutral teenage everyday conversation with a light conversational pause at the commas, calm unforced warmth without extreme grief or exaggeration",
+      "master_breath_en": "light casual exhale before speaking, relaxed unhurried pacing",
+      "base_seed": 102400
+    },
+    "emotion_profiles": {
+      "self_deprecating_comic": {
+        "label_zh": "喜/乐 · 日常自嘲吐槽",
+        "emotion_category": "joy",
+        "pace_cps": "3.5-4.3",
+        "breath_cue_en": "starts with a quick wry sigh, snappy tempo dropping lightly on the punchline",
+        "acting_en": "fast, relaxed, self-deprecating comic inner banter with lively micro-pauses, wry sighing inflection, and expressive youthful timing",
+        "sample_text_zh": "闭嘴！我喜欢陈雯雯三年了！别是三年又三年，我可不想当一辈子好人！",
+        "target_peak": 0.78,
+        "slow": false
+      },
+      "anger_protective": {
+        "label_zh": "怒 · 护短发疯玩命",
+        "emotion_category": "anger",
+        "pace_cps": "3.2-3.9",
+        "breath_cue_en": "sharp tight intake of breath, stripping away every playful filler, fierce hoarse edge",
+        "acting_en": "raw, cold-to-fierce protective teenager outrage, deadly serious and stripped of all comic humor, tight jaw and sudden defiant burst",
+        "sample_text_zh": "谁他妈的删除师兄，我跟他玩命！只要我还活着，谁也别想动我的人！",
+        "target_peak": 0.88,
+        "slow": false
+      },
+      "humiliated_numb": {
+        "label_zh": "哀 · 羞辱麻木断电",
+        "emotion_category": "sadness",
+        "pace_cps": "2.6-3.1",
+        "breath_cue_en": "hollow drained exhale before speaking, minimal inflection, energy fading flat at sentence end",
+        "acting_en": "hollow, numb, cold, restrained voice drained of energy, slow dry articulation with quiet bitterness",
+        "sample_text_zh": "原来所有人都知道……只有我和苏晓樯，被蒙在鼓里。",
+        "target_peak": 0.58,
+        "slow": true
+      },
+      "quiet_vulnerable": {
+        "label_zh": "哀/惧 · 深夜脆弱微颤",
+        "emotion_category": "sadness",
+        "pace_cps": "2.5-3.0",
+        "breath_cue_en": "tight held breath before delicate confession, soft breathy trailing ending",
+        "acting_en": "hushed, tender, quietly aching breathy voice dropping softly at the end of phrases",
+        "sample_text_zh": "不想她死了……就算都是垃圾，你也不想什么都没有，对不对？",
+        "target_peak": 0.58,
+        "slow": true
+      },
+      "resolving_calm": {
+        "label_zh": "决 · 命运签字笃定",
+        "emotion_category": "resolve",
+        "pace_cps": "2.6-3.1",
+        "breath_cue_en": "deliberate 0.4s quiet pause before the decisive promise, steady controlled exhale",
+        "acting_en": "steady, deeply sincere, quiet resolve with a faint vulnerable tremor beneath calm composure",
+        "sample_text_zh": "古德里安教授，我想好了……签字，当然是同意了。",
+        "target_peak": 0.82,
+        "slow": true
+      }
+    }
   },
   "images": {
     "directory": "characters/lu-mingfei/images",

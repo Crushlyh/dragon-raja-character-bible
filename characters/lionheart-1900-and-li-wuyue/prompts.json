@@ -28,7 +28,8 @@
     "build": "群像多体型谱系：李雾月约170cm清瘦如白玉；夏洛子爵约186cm瘦高如竹；甘贝特约176cm清癯儒雅；鬼约165cm匀称敏捷；酋长192cm魁梧如铁塔",
     "hair": "李雾月党项髡发（头顶剃秃周围留乌发一圈）；夏洛银发乱舞；甘贝特谢顶；鬼两条乌黑长辫；林凤隆灰白短发",
     "eyes": "李雾月苏醒绽放金色汽灯般龙瞳；夏洛深邃猫科绿瞳；鬼罕见灼亮金色瞳孔；林凤隆铁灰色眼眸",
-    "distinctive_marks": "李雾月胸口曾贯半米朱砂青钉、腕嵌小号锻钢手铐、背生折扇状铁青骨翼（800块无缝骨骼）；夏洛牙缝常叼纯银弹丸；三长老与四杰共享古银狮心会印记"
+    "distinctive_marks": "李雾月胸口曾贯半米朱砂青钉、腕嵌小号锻钢手铐、背生折扇状铁青骨翼（800块无缝骨骼）；夏洛牙缝常叼纯银弹丸；三长老与四杰共享古银狮心会印记",
+    "scale_note": "群像组合：甘贝特/夏洛/路山彦约 175–183cm、鬼约 165cm、古龙李雾月少年人形约 168cm（巨龙真身数倍于常人）"
   },
   "negative_anchors": [
     "no bearded Western demon horns or bulky muscular brute look for ancient dragon Li Wuyue (must stay jade-pale Tangut youth)",
@@ -167,7 +168,6 @@
     "language_notes": "李雾月使用清正古雅中文；甘贝特与夏洛为标准德/英腔调贵族中文或英语；“鬼”为带轻微母语韵律的沉静英语及对路山彦学来的温柔中文短句；林凤隆切换京片子/河南腔市井大爷与冷冽老派欧洲腔。",
     "sub_voices": [
       {
-        "sub_id": "lionheart-1900-and-li-wuyue:li-wuyue",
         "name": "李雾月（嵬名雾月）",
         "voice_profile_zh": "清冷寂寞、不带世俗烟火气却令人脊背发寒的十六七岁古中国党项少年龙王嗓音，语速偏缓，仿佛隔着千年雨夜从黑棺深处飘来",
         "emotion_modes": [
@@ -176,10 +176,10 @@
         ],
         "tts_guidance_en": "Eerie, softly melancholic 17-year-old ancient Chinese boy-monarch voice, calm unhurried archaic cadence echoing as if through a thousand years of cold rain.",
         "minimax_voice_anchor_en": "Ethereal, unnervingly calm 17-year-old Chinese male voice with glassy ancient detachment and subtle desolate echo.",
-        "audio_fx_filter": "hollow_tomb_reverb"
+        "audio_fx_filter": "hollow_tomb_reverb",
+        "character_slug": "lionheart-1900-and-li-wuyue:li-wuyue"
       },
       {
-        "sub_id": "lionheart-1900-and-li-wuyue:gambett",
         "name": "卡尔·冯·甘贝特侯爵",
         "voice_profile_zh": "儒雅温和、自带牛津学者风度与老银行家沉稳底气的欧洲老贵族男中低音，口叼烟斗却在撞向风暴时透出铁石决绝",
         "emotion_modes": [
@@ -188,10 +188,10 @@
         ],
         "tts_guidance_en": "Warm, cultivated elder German-British aristocratic baritone with refined Oxford scholarship and quiet pipe-smoking composure turning steel-hard in his final carriage charge.",
         "minimax_voice_anchor_en": "Cultivated 70-year-old European aristocratic baritone, warm gentlemanly cadence with subtle gravelly pipe-smoke texture.",
-        "audio_fx_filter": "vintage_pipe_baritone_eq"
+        "audio_fx_filter": "vintage_pipe_baritone_eq",
+        "character_slug": "lionheart-1900-and-li-wuyue:gambett"
       },
       {
-        "sub_id": "lionheart-1900-and-li-wuyue:charlotte",
         "name": "夏洛子爵（银翼）",
         "voice_profile_zh": "铿锵有力、像老雄狮般气场饱满又略带老顽童傲气的维多利亚英国贵族男高/中音，谈笑风生间暗藏“刹那”雷霆威仪",
         "emotion_modes": [
@@ -200,10 +200,10 @@
         ],
         "tts_guidance_en": "Crisp, commanding Victorian British elder aristocratic voice like a fierce old lion—witty and boisterous with old friends, razor-sharp in rapid combat.",
         "minimax_voice_anchor_en": "Commanding, sharp-tongued 70-year-old British nobleman baritone with crisp theatrical projection and fierce lionlike authority.",
-        "audio_fx_filter": "victorian_elder_presence"
+        "audio_fx_filter": "victorian_elder_presence",
+        "character_slug": "lionheart-1900-and-li-wuyue:charlotte"
       },
       {
-        "sub_id": "lionheart-1900-and-li-wuyue:gui",
         "name": "“鬼”（21岁印第安女战士）",
         "voice_profile_zh": "清冷微哑、带着荒原风沙寂寥感的21岁少女低音，平时惜字如金、吐字极稳；唯有回忆十八岁舞会向路山彦提问时显露清脆微颤的憧憬与心碎",
         "emotion_modes": [
@@ -212,7 +212,8 @@
         ],
         "tts_guidance_en": "Quiet, smoky, stoic 21-year-old Native American woman's low voice, steady sniper calm cracking into breathless, heartbreakingly fragile youth when recalling her 18th birthday dance.",
         "minimax_voice_anchor_en": "Low, reserved 21-year-old female voice with quiet stoic stillness softening abruptly into delicate, tearful vulnerability.",
-        "audio_fx_filter": "intimate_breath_close_mic"
+        "audio_fx_filter": "intimate_breath_close_mic",
+        "character_slug": "lionheart-1900-and-li-wuyue:gui"
       }
     ]
   }

@@ -51,12 +51,26 @@
     "name": "{{角色中文名}}",
     "role_type": "supporting",
     "voice_profile_zh": "",
-    "emotion_modes": ["calm_default", "intense_resolve"],
+    "emotion_modes": ["neutral_mask", "self_deprecating_or_calm", "intense_resolve"],
     "tts_guidance_en": "",
     "minimax_voice_anchor_en": "",
     "audio_fx_filter": "none",
     "language_notes": "",
-    "sub_voices": []
+    "sub_voices": [],
+    "speech_habits_zh": "",
+    "breath_and_phrasing_zh": "",
+    "negative_voice_anchors": [],
+    "voice_master_file": "characters/{{slug}}/voice/voice-master.wav",
+    "voice_master_audition_zh": "",
+    "emotion_profiles": {
+      "neutral_mask": {
+        "label_zh": "常态面具",
+        "pace_cps": "3.2-3.8",
+        "breath_cue_en": "",
+        "acting_en": "",
+        "target_peak": 0.78
+      }
+    }
   },
   "images": {
     "directory": "characters/{{slug}}/images",

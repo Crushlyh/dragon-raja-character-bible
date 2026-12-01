@@ -1,6 +1,6 @@
 # 《龙族Ⅰ–Ⅳ + 前传》全员角色资产目录（Characters Index）
 
-本项目覆盖《龙族Ⅰ·火之晨曦》至《龙族Ⅳ·奥丁之渊》及《龙族前传·哀悼之翼》，按**单个角色（或极紧密搭档/群像单元）**拆分为独立资产目录，现共收录 **49 个角色目录**。每个目录统一包含：
+本项目覆盖《龙族Ⅰ·火之晨曦》至《龙族Ⅳ·奥丁之渊》及《龙族前传·哀悼之翼》，按**单个角色（或极紧密搭档/群像单元）**拆分为独立资产目录，现共收录 **61 个角色目录**。每个目录统一包含：
 
 * `README.md` — 角色概览卡片与目录索引
 * `bio.md` — 全维度人物档案与制片执行卡（9大模块：基础轨迹、形象造型、能力装备、行为与心理实证、多维性格、精神内核、关系张力、台词与声线锚点、漫剧制片与导演执行卡）
@@ -51,6 +51,13 @@
 | **矢吹樱** | `yabuki-sakura/` | 玄黑 / 樱粉 / 冷银 | 高马尾黑西装平光镜、金属丝连身忍者内甲、30克涂毒银蝶飞刃 | [概览](yabuki-sakura/README.md) · [小传](yabuki-sakura/bio.md) · [视觉](yabuki-sakura/visual.md) · [图片](yabuki-sakura/images/README.md) |
 | **叶胜** | `ye-sheng/` | 幽蓝 / 青铜绿 / 暖金 | 纳米潜水服、淡金黄金瞳、幽蓝生物电流“蛇” | [概览](ye-sheng/README.md) · [小传](ye-sheng/bio.md) · [视觉](ye-sheng/visual.md) · [图片](ye-sheng/images/README.md) |
 | **零** | `zero/` | 霜白 / 冰青 / 赤金 / 血红 | 淡白金长发/发髻、言灵·镜瞳、布袋小熊“佐罗”与北极罂粟 | [概览](zero/README.md) · [小传](zero/bio.md) · [视觉](zero/visual.md) · [图片](zero/images/README.md) |
+| **贝奥武夫（嗜龙血者）** | `beowulf/` | 石灰岩苍白 / 深铁黑 / 血色熔金 | 细密白色龙鳞苍老双手、血色黄金瞳、古战场悼亡口琴 | [概览](beowulf/README.md) · [小传](beowulf/bio.md) · [视觉](beowulf/visual.md) · [图片](beowulf/images/README.md) |
+| **风魔小太郎** | `fuma-kotaro/` | 精铁灰 / 乌鸦黑 / 暮燃橘 | 黑色传统和服与呢子披肩、切腹短柄怀剑、蜘蛛家纹 | [概览](fuma-kotaro/README.md) · [小传](fuma-kotaro/bio.md) · [视觉](fuma-kotaro/visual.md) · [图片](fuma-kotaro/images/README.md) |
+| **汉高（北美十三家族领袖）** | `han-gao/` | 古旧马鞍棕 / 沧桑尘灰 / 炼金哑金 | 牛皮卷檐帽、圆框眼镜与木拐杖、金色炼金双左轮“德州拂晓” | [概览](han-gao/README.md) · [小传](han-gao/bio.md) · [视觉](han-gao/visual.md) · [图片](han-gao/images/README.md) |
+| **路麟城 & 乔薇尼** | `lu-lincheng-and-qiao-weini/` | 纯白亚麻 / 蔓墙墨绿 / 火漆暗红 | 卡塞尔夏日蔓墙合影、红火漆白信封、玻璃产房誓约 | [概览](lu-lincheng-and-qiao-weini/README.md) · [小传](lu-lincheng-and-qiao-weini/bio.md) · [视觉](lu-lincheng-and-qiao-weini/visual.md) · [图片](lu-lincheng-and-qiao-weini/images/README.md) |
+| **宫本志雄** | `miyamoto-shio/` | 实验服白 / 玳瑁褐 / 红井赤水橙 | 白色实验服与玳瑁框眼镜、铁穹神殿与超级掘进机、菊一文字则宗 | [概览](miyamoto-shio/README.md) · [小传](miyamoto-shio/bio.md) · [视觉](miyamoto-shio/visual.md) · [图片](miyamoto-shio/images/README.md) |
+| **苏小妍（兼述继父鹿天铭）** | `su-xiaoyan/` | 柔白真丝 / 葡萄酒暗红 / 暖暮金 | 丝带小枕头、《丝路花雨》壁画飞天、水钻高跟拖鞋 | [概览](su-xiaoyan/README.md) · [小传](su-xiaoyan/bio.md) · [视觉](su-xiaoyan/visual.md) · [图片](su-xiaoyan/images/README.md) |
+| **座头鲸 & 藤原勘助** | `zatouji-fujiwara/` | 海蓝 / 缎面金 / 黑樱红 | 光头蓝鲸纹身与海蓝缎面西装、120公斤相扑体格“风林火山”和服 | [概览](zatouji-fujiwara/README.md) · [小传](zatouji-fujiwara/bio.md) · [视觉](zatouji-fujiwara/visual.md) · [图片](zatouji-fujiwara/images/README.md) |
 
 ## 三、家族、学院、蛇岐八家与日常世界群像（三梯队）
 
@@ -73,3 +80,8 @@
 | **夜叉 & 乌鸦** | `yasha-and-karasu/` | 浮世绘黑 / 鳄鱼皮棕 / 火药灰 | 45码鳄鱼皮鞋与双管猎枪（夜叉）、细框眼镜与绑胶带双弹匣冲锋枪（乌鸦）、防晒油笑话 | [概览](yasha-and-karasu/README.md) · [小传](yasha-and-karasu/bio.md) · [视觉](yasha-and-karasu/visual.md) · [图片](yasha-and-karasu/images/README.md) |
 | **零号 & 邦达列夫** | `zero-number-and-bondarev/` | 冰海白 / 铁灰 / 暗金 / 煤黑 | 铁丝面罩与拘束衣（零号）、红旗勋章与马卡洛夫手枪（邦达列夫）、列宁号核动力破冰船 | [概览](zero-number-and-bondarev/README.md) · [小传](zero-number-and-bondarev/bio.md) · [视觉](zero-number-and-bondarev/visual.md) · [图片](zero-number-and-bondarev/images/README.md) |
 | **赵孟华** | `zhao-menghua/` | 深蓝 / 酒红 / 聚光白 | 剪裁西装、巨大深红玫瑰花束、电影院聚光灯 | [概览](zhao-menghua/README.md) · [小传](zhao-menghua/bio.md) · [视觉](zhao-menghua/visual.md) · [图片](zhao-menghua/images/README.md) |
+| **安德鲁·加图索** | `andrew-gattuso/` | 象牙白 / 官僚炭灰 / 尴尬绯红 | 《亚伯拉罕血统契》精装法典、校董会弹劾档案、夏威夷花环 | [概览](andrew-gattuso/README.md) · [小传](andrew-gattuso/bio.md) · [视觉](andrew-gattuso/visual.md) · [图片](andrew-gattuso/images/README.md) |
+| **伊莎贝拉 & 巴布鲁** | `isabella-and-babulu/` | 象牙蕾丝白 / 威尼斯落日金棕 / 狮心猩红 | 威尼斯落日手冲咖啡与3英寸罗马鞋（伊莎贝拉）、猩红狮纹交接王旗（巴布鲁） | [概览](isabella-and-babulu/README.md) · [小传](isabella-and-babulu/bio.md) · [视觉](isabella-and-babulu/visual.md) · [图片](isabella-and-babulu/images/README.md) |
+| **樱井七海 & 龙马弦一郎** | `sakurai-nanami-and-ryoma-genichiro/` | 深红镜框褐 / 留袖黑金 / 空佐军装橄榄灰 | 深红粗框眼镜与黑留袖和服（樱井七海）、一等空佐军装与对讲机（龙马弦一郎） | [概览](sakurai-nanami-and-ryoma-genichiro/README.md) · [小传](sakurai-nanami-and-ryoma-genichiro/bio.md) · [视觉](sakurai-nanami-and-ryoma-genichiro/visual.md) · [图片](sakurai-nanami-and-ryoma-genichiro/images/README.md) |
+| **万博倩** | `wan-boqian/` | 隧道水泥灰 / 短裙象牙白 / 筹码暗金 | 1977年福寿岭残破月台、白色短裙与黑丝袜、暗金筹码与“3、4”暗牌 | [概览](wan-boqian/README.md) · [小传](wan-boqian/bio.md) · [视觉](wan-boqian/visual.md) · [图片](wan-boqian/images/README.md) |
+| **徐岩岩 & 徐淼淼** | `xu-twins/` | 西装炭黑 / 条纹T恤蓝白 / 影院聚光白 | 并排两只保龄球瓶般黑西装、白色“o”字灯牌、无限续杯可乐 | [概览](xu-twins/README.md) · [小传](xu-twins/bio.md) · [视觉](xu-twins/visual.md) · [图片](xu-twins/images/README.md) |

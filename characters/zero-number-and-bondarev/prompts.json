@@ -28,7 +28,8 @@
     "build": "双人对照：零号约156cm清瘦孱弱东亚少年（腕部布满针孔勒痕）；邦达列夫约183cm精壮修长俄罗斯特种军官体格",
     "hair": "零号：覆额漆黑短发（初期轮椅曾示垂萎金发假象）；邦达列夫：铁灰色短发用发胶梳得一丝不苟",
     "eyes": "零号：木偶般呆滞黑瞳，苏醒时化作冷酷熔金王权黄金瞳；邦达列夫：冰原狼般礼貌而冷酷的灰蓝眼眸",
-    "distinctive_marks": "零号手腕采血针孔与皮带深痕、铁丝面罩印；邦达列夫晚期潜伏日本时背部刺满传统刺青"
+    "distinctive_marks": "零号手腕采血针孔与皮带深痕、铁丝面罩印；邦达列夫晚期潜伏日本时背部刺满传统刺青",
+    "scale_note": "二人组合：零号少年态约 155–160cm 清秀瘦削；邦达列夫约 182–185cm 西伯利亚硬汉少校体格"
   },
   "negative_anchors": [
     "NO portraying Zero Number as a bulky Western adult villain",
@@ -140,7 +141,6 @@
     "language_notes": "Mandarin primary; Zero Number uses solemn biblical/Latin-style cadence for Apocalypse chant; Bondarev carries poised Russian cadence on names and Soviet military terms",
     "sub_voices": [
       {
-        "sub_id": "zero-number-and-bondarev:zero-number",
         "name": "零号（Zero Number）",
         "voice_profile_zh": "十余岁东亚少年声线，受控时木讷沙哑、讨好雷娜塔时清亮狡黠如小海豹，撕裂拘束衣诵《启示录》唤醒黑蛇时瞬间降调为古奥冷酷带低频回响的魔王之声",
         "emotion_modes": [
@@ -148,10 +148,10 @@
           "little_seal_sly_sweet",
           "sovereign_apocalypse_chant"
         ],
-        "tts_guidance_en": "Youthful, deceptively sweet East Asian teenage male voice; dull puppet-like mumble under sedation, sly playful warmth with Renata, snapping instantaneously into icy, ancient, commanding sovereign resonance with subtle low-end reverb when summoning the Black Serpent."
+        "tts_guidance_en": "Youthful, deceptively sweet East Asian teenage male voice; dull puppet-like mumble under sedation, sly playful warmth with Renata, snapping instantaneously into icy, ancient, commanding sovereign resonance with subtle low-end reverb when summoning the Black Serpent.",
+        "character_slug": "zero-number-and-bondarev:zero-number"
       },
       {
-        "sub_id": "zero-number-and-bondarev:bondarev",
         "name": "邦达列夫（Bondarev）",
         "voice_profile_zh": "约30岁俄罗斯精英军官男中音，磁沉克制、礼貌温和如莫斯科贵族沙龙绅士，却在杀人背刺与践踏骸骨时毫无呼吸紊乱与情绪波澜",
         "emotion_modes": [
@@ -159,7 +159,8 @@
           "arctic_predator_calm",
           "ruthless_betrayal_deadpan"
         ],
-        "tts_guidance_en": "Icy, poised 30-year-old Russian-accented baritone KGB Major; polished aristocratic courtesy and velvet warmth masking ruthless predator chill, maintaining steady calm breathing even when pulling the trigger on an ally."
+        "tts_guidance_en": "Icy, poised 30-year-old Russian-accented baritone KGB Major; polished aristocratic courtesy and velvet warmth masking ruthless predator chill, maintaining steady calm breathing even when pulling the trigger on an ally.",
+        "character_slug": "zero-number-and-bondarev:bondarev"
       }
     ]
   },

@@ -41,25 +41,25 @@
   "storyboard_prompt": "Live-action Chinese youth drama film still, shot on ARRI Alexa 65 with anamorphic cinema prime lens, cinematic wide shot inside a crowded dimly lit early-2000s Chinese movie theater during a high school graduation party. Under a bright vertical theater spotlight cutting through floating dust, a tall handsome 18-year-old boy in a slim dark navy suit holds a huge deep crimson rose bouquet toward a girl in a pure white dress while teenage classmates cheer in the velvet rows, and a lonely slender boy holding a printed letter sheet stands awkwardly slouched in deep cold shadow near the screen edge. High-contrast nostalgic cinema lighting, practical spotlight flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "outfit_states": [
     {
-      "state_id": "spotlight_suit",
+      "state_id": "zhao-menghua@spotlight_suit",
       "label_zh": "影院表白聚光灯西装主定妆",
       "arc_scope": "S1 EP02",
       "prompt_snippet_en": "real-life 18yo tall athletic Chinese actor with neat short black hair, wearing a slim-tailored dark navy suit, white dress shirt, dark silk tie, and polished black leather shoes, cradling a lush bouquet of deep crimson roses under a theater spotlight"
     },
     {
-      "state_id": "pizza_luxury_smug",
+      "state_id": "zhao-menghua@pizza_luxury_smug",
       "label_zh": "苏菲拉德名流阔少装",
       "arc_scope": "S2",
       "prompt_snippet_en": "real-life 19yo handsome Chinese actor in smart-casual tailored blazer and crisp shirt, flashing an unbranded gold-and-blue steel mechanical watch and holding a robin's-egg blue velvet ring box"
     },
     {
-      "state_id": "nibelungen_panic",
+      "state_id": "zhao-menghua@nibelungen_panic",
       "label_zh": "地铁000号惊恐战损态",
       "arc_scope": "S2",
       "prompt_snippet_en": "real-life 19yo pale terrified Chinese actor with sweat-matted bangs and smudged rumpled suit, loosened tie, clutching an aluminum pocket compass and dark-gold coin in freezing subway darkness"
     },
     {
-      "state_id": "church_penitent",
+      "state_id": "zhao-menghua@church_penitent",
       "label_zh": "东四教堂福音礼服",
       "arc_scope": "S2–S4",
       "prompt_snippet_en": "real-life 20yo-22yo neat Chinese young man in clean dark formal suit and white shirt with red-rimmed earnest eyes under warm Christmas candlelight"

@@ -1,0 +1,138 @@
+{
+  "id": "han_gao",
+  "slug": "han-gao",
+  "name": "汉高（北美十三家族领袖）",
+  "alias": "快手汉高 / 汉高警长",
+  "tier": 2,
+  "tier_label": "二梯队 · 北美混血种最高领袖与百年旧时代神枪手",
+  "faction": "北美十三家族联盟（游离于卡塞尔学院校董会之外）",
+  "palette": [
+    "古旧马鞍棕",
+    "沧桑尘灰",
+    "炼金哑金"
+  ],
+  "symbols": [
+    "佩磨损警徽的牛皮卷檐帽",
+    "圆框眼镜与木拐杖",
+    "金色炼金双转轮“德州拂晓”",
+    "0.5英寸刻纹马格努姆子弹",
+    "泡蝴蝶幼虫的蓝龙舌兰与盐柠檬银碟"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "矮小干瘦佝偻的130岁德州骑警装扮老者 + 圆框眼镜与磨损警徽卷檐帽 + 金色炼金双转轮“德州拂晓”",
+  "short_anchor_en": "Han Gao (real-life frail, diminutive, hunched elderly North American actor in his 70s-80s appearance, thin weathered face with round wire-rimmed glasses, wearing a battered rolled-brim brown leather cowboy hat pinned with a tarnished sheriff badge, vintage earth-brown three-piece wool suit, leaning on a wooden cane beside two ornate matte-gold vintage alchemy revolvers)",
+  "physical_profile": {
+    "age": "约130岁以上（与昂热同时代，呈现明显苍老器官衰竭态）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "原著多次明写“矮小的人影”“矮小消瘦的老人”“瘦小的汉高蜷缩在巨大的单人沙发里”（《龙族Ⅱ》L5606、L12694、L13428），未明示精确厘米数；选角视觉基准约 158–163 cm 佝偻瘦小老者，比 185 cm 昂热低出整头有余。",
+    "build": "矮小干瘦、脊背微佝偻且拄拐杖行动的迟暮老者体格",
+    "hair": "藏于旧牛皮卷檐帽下、摘帽时显露稀疏苍白的细短老人发丝",
+    "eyes": "隐于圆形金属细框眼镜之后，日常慈祥眯眼微笑，论战局与拔枪时冷光如西部老杀手般毒辣犀利",
+    "distinctive_marks": "磨损金属警徽牛皮卷檐帽、圆框眼镜、胡桃木拐杖、一双金色老式转轮手枪“德州拂晓”"
+  },
+  "negative_anchors": [
+    "tall muscular Hollywood cowboy action hero or broad-shouldered giant",
+    "modern corporate CEO sleek suit without western sheriff hat and cane",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige dark-fantasy neo-western live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A diminutive, frail, slightly hunched elderly American actor portraying 130-year-old North American patriarch Han Gao (weathered 80s appearance), looking like a retired Texas Ranger with round wire-rimmed spectacles, deep crow's-feet wrinkles, and a worn rolled-brim brown leather cowboy hat bearing a tarnished metal sheriff star badge. Dressed in a vintage earth-brown tweed three-piece suit with a subtle pocket watch chain, one gnarled hand resting on a polished walnut cane while the other rests near two heavy ornate matte-gold vintage single-action revolvers and an oversized engraved 0.50-caliber brass cartridge on a dark mahogany table beside a silver-rimmed ice bucket and champagne flute. Moody crimson opera-vault wall shadows lit by warm amber table lamp, authentic leather and wool textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy espionage film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a hidden crimson-velvet-walled private salon behind an opera house at night. Seated small in a towering tufted brown leather armchair at the left, frail elderly patriarch Han Gao in his battered cowboy hat and round glasses pours amber blue-agave tequila containing a curled larva into a crystal glass beside a silver dish of sea salt and lime wedges, two matte-gold vintage revolvers gleaming softly beside his wooden cane. Across the dark mahogany table sits an athletic mysterious man in an unbranded tailored silver-grey luxury suit wearing an absurd unbranded red-and-white striped paper takeout bag with two rough eye holes and a mouth hole cut out over his head, holding a crispy french fry. Rich crimson and warm tungsten lighting, authentic leather, glass, and paper textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "han-gao@texas-sheriff-suit",
+      "label_zh": "歌剧院密室退休德州骑警正装态（主定妆）",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "diminutive hunched elderly American man in round wire-rimmed glasses, battered brown leather cowboy hat with tarnished sheriff badge, vintage earth-brown wool three-piece suit, holding a wooden cane beside two matte-gold vintage alchemy revolvers"
+    },
+    {
+      "state_id": "han-gao@kempinski-beer-casual",
+      "label_zh": "凯宾斯基啤酒坊与湾流专机常服态",
+      "arc_scope": "龙族Ⅱ终战",
+      "prompt_snippet_en": "same diminutive frail elderly man without hat showing sparse white hair, wearing a dark brown cardigan over a muted plaid shirt, curled inside an oversized armchair sipping a golden beer mug and tearing bread"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "kindly_sheriff_smile",
+      "label_zh": "和蔼微笑老牛仔敬酒态",
+      "prompt_snippet_en": "warm disarming grandfatherly smile behind round wire spectacles, raising a champagne flute or beer glass"
+    },
+    {
+      "expression_id": "weary_forehead_rub",
+      "label_zh": "面对奇葩盟友扶额叹气态",
+      "prompt_snippet_en": "weary dry exasperation rubbing forehead with wrinkled fingers while muttering at an eccentric ally"
+    },
+    {
+      "expression_id": "cold_revolver_warning",
+      "label_zh": "摸出金色双枪冷峻训诫态",
+      "prompt_snippet_en": "stone-cold veteran gunslinger stare over round glasses, inspecting a 0.50-caliber engraved cartridge beside golden revolvers"
+    },
+    {
+      "expression_id": "nostalgic_beer_toast",
+      "label_zh": "深夜啤酒坊追忆往昔淡笑态",
+      "prompt_snippet_en": "quiet wistful chuckle staring down at a wooden pub table, remembering youth and lost allies"
+    }
+  ],
+  "signature_sfx": [
+    "wooden_cane_tap",
+    "golden_revolver_cylinder_click",
+    "ice_bucket_champagne_clink",
+    "bavarian_beer_mug_clink"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "肯德基外卖纸袋与肯德基全家桶（同框“肯德基先生”场景）",
+      "safe_visual_substitute": "unbranded red-and-white striped paper fried-chicken takeout bag or fried-chicken paper bucket with two eye holes and a mouth hole cut out"
+    },
+    {
+      "canon_item": "Prada西装 / Hermes皮鞋 / Zenith腕表 / 玛莎拉蒂 / 湾流公务机 / 凯宾斯基普拉那啤酒坊",
+      "safe_visual_substitute": "unbranded silver-grey Italian tailored suit, unbranded sleek black leather dress shoes, unbranded rose-gold dress watch, unbranded twin-engine white private executive jet, and vintage Bavarian-style wooden craft brewhouse"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "han-gao",
+    "name": "汉高",
+    "role_type": "supporting",
+    "voice_profile_zh": "低微略带苍老砂砾感、带有德州西部退休老警长闲适幽默与百年老枭雄冷冽穿透力的130岁男中低音；日常轻声慢语似老爷爷唠嗑，定夺生死大事时一字一钉",
+    "emotion_modes": [
+      "kindly_sheriff_charm",
+      "cold_revolver_warning",
+      "urgent_jet_command",
+      "nostalgic_pub_toast"
+    ],
+    "tts_guidance_en": "Wry, weathered, gently raspy 130-year-old retired Texas Ranger elder voice—soft-spoken and frail on the surface with dry cowboy humor, turning into ice-cold lethal certainty when touching his golden revolvers or declaring total war on dragons.",
+    "minimax_voice_anchor_en": "Frail, dryly humorous aged American baritone with quiet Texas Ranger drawl, hardening effortlessly into steel-edged patriarch command.",
+    "audio_fx_filter": "warm_crimson_salon_acoustics in opera vault; subtle cabin_drone_ambient in private jet",
+    "language_notes": "Measured Mandarin Chinese or weathered American Texas-inflected English",
+    "sub_voices": []
+  },
+  "images": {
+    "directory": "characters/han-gao/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "歌剧院密室退休德州骑警与双金枪定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "矮小佝偻体态与牛仔帽西装拐杖三视图"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅱ》绯红密室蓝龙舌兰会晤“肯德基先生”宽银幕分镜"
+      }
+    ]
+  }
+}

@@ -13,12 +13,12 @@
 
 ## 二、AI 实拍电影绘图提示词
 
-### A. 角色定妆剧照：风间琉璃月下彼岸花广袖和服态（建议比例 `--ar 2:3`）
+### A. 角色定妆剧照：素颜双生弟弟源稚女和室月下态（建议比例 `--ar 2:3`）
 
-* **画面锚点**：清冷月光洒落的传统和室榻榻米与白纸障子门前，白面敷粉、艳绝众生的男性歌舞伎花魁风间琉璃将乌黑及腰长发高绾，斜簪一支未绽放的春桃花枝，身披满绣鲜血般曼珠沙华（彼岸花）的广袖丝绸和服；手执白纸折扇半遮朱唇回眸冷笑，身侧斜倚一柄樱红色刀鞘长刀。
+* **画面锚点**：清冷月光洒落的传统和室榻榻米与白纸障子门前，未施浓妆、容貌轮廓与孪生兄长源稚生几乎一模一样的素颜源稚女，换上柔顺碎发披肩长发，眼神温柔脆弱带着邻家清秀少年气，肩膀比兄长明显更加伶仃消瘦，身着暗炭绯红彼岸花纹真丝和服、轻执素白和纸折扇。
 
 ```text
-Prestige Japanese gothic-drama live-action film still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a moonlit traditional Japanese tatami chamber with white shoji paper screens. A breathtakingly delicate, slender 26-year-old 176cm Japanese male actor portraying the lethal Kabuki Onnagata Kazama Ruri (Minamoto Chime): porcelain white-powdered Kabuki makeup, vivid crimson lips, faint red-tinted eye corners, flowing jet-black hair pinned with an unopened spring peach-blossom branch. Wearing an opulent heavy silk furisode kimono richly embroidered with vivid blood-red spider lilies (Higanbana), holding a crisp white paper folding fan partially veiling a hauntingly enigmatic smile beside a cherry-red scabbard katana. Cool silver moonlight slicing across tatami mats contrasting against rich crimson silk, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1
+Prestige Japanese live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a moonlit traditional Japanese tatami chamber with shoji paper screens. A strikingly handsome yet delicate, boyishly refined 26-year-old 176cm Japanese male actor portraying barefaced twin brother Minamoto Chime: nearly identical facial bone structure, nose, and jawline to his twin Minamoto Chisei, yet possessing an utterly opposite gentle, approachable, fragile neighbor-boy tenderness and quiet wistful melancholy in his clear dark eyes, with noticeably narrower slender delicate sloping shoulders and willow-slim waist. No white stage powder—natural pale porcelain bare skin, silky long layered jet-black hair gently parted with soft airy bangs framing his temples, wearing an understated charcoal-and-deep-crimson silk kimono subtly woven with dark spider-lily patterns, slender pale fingers lightly holding a plain crisp white paper folding fan. Soft cool silver moonlight slicing gently across tatami mats, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1
 ```
 
 ### A2. 角色差分剧照：素颜源稚女安全屋少年态（建议比例 `--ar 2:3`）

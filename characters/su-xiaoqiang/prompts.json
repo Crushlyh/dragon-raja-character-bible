@@ -30,7 +30,8 @@
     "hair": "漆黑亮泽的长发",
     "eyes": "媚眼如丝，浅褐明眸配如飞起鸟翼般浓密长睫毛",
     "distinctive_marks": "脸蛋、手腕与小腿肌肤极尽素白光洁，微醺或激动时双颊透出明艳红霞",
-    "skin": "素白光洁（小腿与脸蛋极白皙）"
+    "skin": "素白光洁（小腿与脸蛋极白皙）",
+    "scale_note": "原著未明示具体厘米，漫剧选角建议参考：约 166–170cm 纤长明艳中葡混血少女"
   },
   "negative_anchors": [
     "no blonde hair or purely Western Caucasian features—must remain Chinese-Portuguese Eurasian with glossy jet-black hair",
@@ -43,25 +44,25 @@
   "storyboard_prompt": "Live-action Chinese youth drama film still, shot on ARRI Alexa 65 with anamorphic cinema prime lens, cinematic medium-wide shot inside a warmly lit early-2000s Chinese urban casual-dining pizza bistro at night. A dazzling, proud 18-year-old Chinese-Portuguese Eurasian girl with glossy jet-black long hair and chic unbranded designer boutique fashion stands up boldly at the booth raising a tall condensation-beaded glass of cold beer with rosy flushed cheeks and defiant sparkling hazel eyes, stunning her wide-eyed classmates around the table. Warm amber tungsten booth lamps contrasting with soft midnight-blue rain outside the glass window, nostalgic urban youth-cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "outfit_states": [
     {
-      "state_id": "youth_luxury_booth",
+      "state_id": "su-xiaoqiang@youth_luxury_booth",
       "label_zh": "高中轻奢千金装主定妆",
       "arc_scope": "S1 EP02",
       "prompt_snippet_en": "real-life 18yo Chinese-Portuguese Eurasian actress with glossy jet-black long hair and long sweeping lashes, wearing chic unbranded wine-magenta and cream silk designer fashion with a dark coat draped over one shoulder, holding a cold beer glass"
     },
     {
-      "state_id": "cinema_sobbing",
+      "state_id": "su-xiaoqiang@cinema_sobbing",
       "label_zh": "影院破防逃离态",
       "arc_scope": "S1 EP02",
       "prompt_snippet_en": "real-life 18yo Eurasian-Chinese actress in chic designer dress covering her tear-streaked flushed face and bolting into the cold dark theater aisle"
     },
     {
-      "state_id": "ceo_couture_armor",
+      "state_id": "su-xiaoqiang@ceo_couture_armor",
       "label_zh": "22岁“苏总”高定盔甲装",
       "arc_scope": "S4",
       "prompt_snippet_en": "real-life 22yo stunning Eurasian-Chinese heiress CEO with glossy jet-black hair, wearing an unbranded crimson couture dress, plaid tailored trench coat, and black patent stilettos with red soles"
     },
     {
-      "state_id": "rain_barefoot_monochrome",
+      "state_id": "su-xiaoqiang@rain_barefoot_monochrome",
       "label_zh": "夜雨黑裙赤足黑白对比态",
       "arc_scope": "S4",
       "prompt_snippet_en": "real-life 22yo Eurasian-Chinese woman with glossy jet-black hair, wearing a sleek pure black couture skirt suit, standing barefoot on tiptoes in a rainy pergola holding her black red-soled heels in one hand—pure black and porcelain-white contrast"

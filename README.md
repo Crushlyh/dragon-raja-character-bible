@@ -1,14 +1,15 @@
 # 《龙族》全系角色设定集与漫剧资产库（Dragon Raja Character Bible）
 
-> 基于官方全本《龙族Ⅰ·火之晨曦》《龙族Ⅱ·悼亡者之瞳》《龙族Ⅲ·黑月之潮（上/中/下 + 冰海王座）》《龙族Ⅳ·奥丁之渊》及《龙族前传·哀悼之翼》构建的**按部拆分原文 + 按角色模块化资产库 + 16:9 电影感漫剧生产管线**，现共收录 **7 册全本分部原文**、**49 个独立角色目录**、**全系世界观与言灵大典**及 **Pilot EP02 完整制片包**。
+> 基于江南《龙族Ⅰ–Ⅳ + 前传》原著考据构建的**按角色模块化设定集 + 16:9 电影感漫剧生产管线**，公开仓库收录 **61 个独立角色目录**、**全系世界观与言灵大典**、**Pilot EP02 完整制片包**及 **Python 自动化管线脚本**（`source/` 原著文本仅本地只读留存并已通过 `.gitignore` 排除出 Git；音频与 `.blend` 由 Git LFS 托管；H3/Veo 视频成片与中间抽卡素材归档至本地 Obsidian 知识库）。
 
 ## 项目目录框架
 
 ```text
 dragon-raja-character-bible/
 ├── README.md                              # 项目总览、架构说明与导航
-├── .gitignore                             # Git 忽略规则（支持追踪角色与剧集资产）
-├── source/                                # 原文归档与全本按部拆分目录
+├── .gitignore                             # Git 忽略规则（排除 source/、视频成片与抽卡素材）
+├── .gitattributes                         # Git LFS 追踪规则（.blend 与音频资产）
+├── source/                                # [仅本地 / 不入 Git] 原文归档与全本按部拆分目录
 │   ├── README.md                          # 原文版本与编码说明
 │   ├── dragon-raja-original.txt           # 早期《龙族Ⅰ》底本归档（只读）
 │   ├── chapters/                          # 早期《龙族Ⅰ》清洗底本（支撑 EP02）
@@ -19,7 +20,7 @@ dragon-raja-character-bible/
 │   └── 03-worldbuilding-and-lore-bible.md # 《龙族》全系世界观、言灵表、爆血、神器与编年史大典
 ├── prompts/                               # 全局画风与汇总提示词库
 │   ├── style-guide.md                     # 全局统一画风与色彩锚点规范
-│   └── characters-prompts.json            # 全 49 个角色结构化提示词总表（适配 MJ / Flux / SD）
+│   └── characters-prompts.json            # 全 61 个角色结构化提示词总表（适配 MJ / Flux / SD）
 ├── world/                                 # 跨集复用的场景卡、道具卡与 VFX 特效规范
 │   ├── locations/                         # 复用场景锚点与参考图目录
 │   ├── props/                             # 关键道具锚点与参考图目录
@@ -37,7 +38,7 @@ dragon-raja-character-bible/
 │   └── validate_episode.py                # 单集结构、引用、I2V 占比与就绪率校验
 ├── templates/                             # 新增角色标准模板
 │   └── character-template/                # 可直接复制扩展新角色的脚手架
-└── characters/                            # 按角色拆分的独立资产目录（共 49 个）
+└── characters/                            # 按角色拆分的独立资产目录（共 61 个）
     ├── README.md                          # 全角色目录总索引表
     └── <character-slug>/                  # 单个角色目录结构
         ├── README.md                      # 角色概览卡片（阵营 / 色板 / 意象 / 快捷导航）
@@ -51,7 +52,7 @@ dragon-raja-character-bible/
 
 * **全本分部原文（7 册）**：[source/books/README.md](source/books/README.md) — 覆盖《龙族Ⅰ·火之晨曦》至《龙族Ⅳ·奥丁之渊》及《前传·哀悼之翼》（已补齐此前缺失的《自由一日》与《第七幕·弟弟》）。
 * **全系世界观设定大典**：[docs/03-worldbuilding-and-lore-bible.md](docs/03-worldbuilding-and-lore-bible.md) — 详考黑王/白王与圣骸、四大君主双生子、爆血三阶、言灵周期表、七宗罪/昆古尼尔等神器及 1900–2012 编年史。
-* **全员设定总纲与关系图**：[docs/01-character-bible-overview.md](docs/01-character-bible-overview.md) ｜ **49 个角色目录总索引**：[characters/README.md](characters/README.md)
+* **全员设定总纲与关系图**：[docs/01-character-bible-overview.md](docs/01-character-bible-overview.md) ｜ **61 个角色目录总索引**：[characters/README.md](characters/README.md)
 
 ## 漫剧制作进度（16:9 电影感中视频）
 
@@ -97,7 +98,7 @@ flowchart LR
 
 ## 一梯队核心角色速览
 
-完整 49 个角色目录索引请查阅 [characters/README.md](characters/README.md)。
+完整 61 个角色目录索引请查阅 [characters/README.md](characters/README.md)。
 
 | 角色 | 所属卷次 | 目录入口 | 视觉主色调 | 核心意象符号 |
 | :--- | :--- | :--- | :--- | :--- |

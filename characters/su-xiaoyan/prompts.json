@@ -1,0 +1,140 @@
+{
+  "id": "su_xiaoyan",
+  "slug": "su-xiaoyan",
+  "name": "苏小妍（兼述继父鹿天铭）",
+  "alias": "楚妈妈 / Xiaoyan.Sue / 前《丝路花雨》台柱舞者",
+  "tier": 2,
+  "tier_label": "二梯队 · 核心母辈与《龙族Ⅳ》记忆锚点",
+  "faction": "日常人类世界（鹿氏豪门家庭 / 圣心仁爱医院）",
+  "palette": [
+    "柔白真丝",
+    "葡萄酒暗红",
+    "暖暮金"
+  ],
+  "symbols": [
+    "丝带捆扎的小枕头",
+    "《丝路花雨》壁画飞天舞姿",
+    "酒心巧克力与睡前热牛奶",
+    "镶水钻高跟拖鞋",
+    "落日河畔短发母子旧照"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "四十岁冻龄舞者美人 + 米白花边真丝睡裙 + 怀抱丝带捆扎小枕头 + 圣心仁爱医院水钻拖鞋与热泪",
+  "short_anchor_en": "Su Xiaoyan (real-life ageless 40yo Chinese woman actress looking remarkably youthful like a former classical dancer, delicate oval face, luminous fair skin, medium-length soft black hair, slender long legs, wearing a loose lace-trimmed ivory silk nightgown with a knit throw and rhinestone-studded heeled slippers while hugging a small tied pillow in a quiet private hospital room)",
+  "physical_profile": {
+    "age": "40岁出头（容貌声音保持二十余岁少妇质感）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "原著未明示具体厘米数；前市舞团《丝路花雨》台柱，拥有修长白腻的舞蹈演员大长腿（《龙族Ⅳ》L10105），选角视觉基准约 166–168 cm，赤足略低于 170 cm 诺诺，着水钻高跟拖鞋与之几近齐平。",
+    "build": "长期古典舞训练塑造的纤美修长体态，高龄仍具备极佳身体素质（持最高级别潜水资格证）",
+    "hair": "柔顺自然垂落肩头的中长黑发（地下室旧照中曾留清爽短发）",
+    "eyes": "清澈明亮带少女娇憨感的杏眼，悲伤破防时盈满流星般滑落的清泪",
+    "distinctive_marks": "清秀绝伦的古典鹅蛋脸（遗传予楚子航俊美轮廓）、纤白舞者长腿、每日捆在怀里充当孕肚的小枕头"
+  },
+  "negative_anchors": [
+    "aged wrinkled middle-aged matron or gloomy horror-movie psychiatric patient",
+    "combat gear, firearms, or glowing golden dragon eyes",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese urban-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A remarkably youthful, ageless 40-year-old Chinese actress portraying former classical dancer Su Xiaoyan, possessing a delicate classical oval face, luminous fair skin, soft medium-length dark hair framing her cheeks, and slender dancer limbs, wearing a relaxed lace-trimmed ivory silk nightgown with a thin wool blanket draped over her shoulders while cradling a small white pillow tied carefully with a ribbon against her lap inside a quiet, softly lit upscale private hospital bedroom. On the nightstand beside plush dolls sits an open unbranded box of gold-foil liqueur chocolates and a warm glass of milk; cool rain streaks down the dark glass window behind her contrasting with warm amber bedside lamp light. Authentic silk sheen, natural skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit, endlessly warping hospital corridor Nibelungen at night. Barefoot with blistered feet after abandoning her rhinestone slippers, Su Xiaoyan in her ivory silk nightgown and draped blanket sits breathless beside a corridor bench as Nono's hands kneel out of frame to slip tactical boots onto her feet. Practical invisible heat-shimmer waves rise off the scorching linoleum floor, evaporating rain puddles into swirling backlit white mist while distant amber-gold firelight from Odin's approaching presence flickers down the misty hallway. Tears glisten on Su Xiaoyan's delicate oval face and vanish in the dry heat as she sobs softly in desperate maternal clarity. High-contrast cinematic storm-and-fire lighting, authentic practical steam VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "su-xiaoyan@hospital-silk",
+      "label_zh": "圣心仁爱医院真丝睡裙抱枕常态（主定妆）",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "ageless 40-year-old Chinese actress in a lace-trimmed ivory silk nightgown and light draped blanket, wearing rhinestone-studded heeled slippers and clutching a small ribbon-tied pillow on a private hospital bed"
+    },
+    {
+      "state_id": "su-xiaoyan@corridor-barefoot",
+      "label_zh": "滚烫医院尼伯龙根赤足泪痕态",
+      "arc_scope": "龙族Ⅳ终局医院逃亡",
+      "prompt_snippet_en": "same ageless Chinese actress in damp ivory silk nightgown with blanket wrapped tightly around shoulders, bare blistered feet or borrowed tactical boots on steam-wreathed hot corridor floor, sweat-damp hair and tear-streaked face"
+    },
+    {
+      "state_id": "su-xiaoyan@sunset-river-photo",
+      "label_zh": "地下室旧照短发落日母亲态",
+      "arc_scope": "龙族Ⅳ地下室回忆",
+      "prompt_snippet_en": "younger-styled Chinese mother with neat short black bob hair in a soft casual autumn trench coat standing beside a calm river at golden sunset"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "sleepy_chocolate_smile",
+      "label_zh": "藏起巧克力娇憨少女笑态",
+      "prompt_snippet_en": "sheepish playful smile tucking half-eaten chocolate away like a caught schoolgirl"
+    },
+    {
+      "expression_id": "tipsy_pouting_tease",
+      "label_zh": "微醺翻画报皱鼻轻嗔态",
+      "prompt_snippet_en": "cute crinkled nose and relaxed pout flipping a magazine while quietly seeing through a white lie"
+    },
+    {
+      "expression_id": "blank_tears_staring",
+      "label_zh": "听闻失踪故事呆滞落泪态",
+      "prompt_snippet_en": "vacant stunned gaze as clear shimmering tears silently overflow down her delicate oval cheeks"
+    },
+    {
+      "expression_id": "sobbing_remembering_zihang",
+      "label_zh": "火海热浪哭唤楚子航觉醒态",
+      "prompt_snippet_en": "raw breathless maternal grief and trembling clarity, weeping softly as heat evaporates tears from her face"
+    }
+  ],
+  "signature_sfx": [
+    "rhinestone_slippers_echo",
+    "chocolate_foil_crinkle",
+    "scorching_floor_steam_hiss",
+    "distant_hoofbeats_approaching"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "名牌衣服包包鞋子与名牌酒心巧克力",
+      "safe_visual_substitute": "unbranded boutique lace-trimmed silk nightgown, unbranded luxury plush toys, and gold-foil artisanal liqueur chocolates in a plain cream box"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "su-xiaoyan",
+    "name": "苏小妍",
+    "role_type": "supporting",
+    "voice_profile_zh": "清脆娇嫩宛如二十余岁少女、带微醺甜润感与娇憨尾音的冻龄女声；平时天真轻快，忆起楚子航时陡然破碎为哑声啜泣却极具穿透力",
+    "emotion_modes": [
+      "sweet_naive_wife",
+      "tipsy_playful_tease",
+      "confused_tearful_daze",
+      "heartbroken_mother_awakening"
+    ],
+    "tts_guidance_en": "Clear, youthful, softly sweet 40-year-old Chinese woman voice retaining the innocent warmth of a 20-something dancer, playful and slightly tipsy in hospital chat, shattering into raw, breathless, heartbreaking maternal sobs when calling out her erased son's name.",
+    "minimax_voice_anchor_en": "Bright, delicately sweet Chinese soprano-alto sounding half her age with naive pampered warmth, breaking into raw trembling maternal sobs in high-heat terror.",
+    "audio_fx_filter": "warm_close_room_tone in hospital bedroom; subtle_heat_hiss_and_corridor_reverb in Nibelungen escape",
+    "language_notes": "Natural Mandarin Chinese with gentle urban warmth; light playful phrasing",
+    "sub_voices": []
+  },
+  "images": {
+    "directory": "characters/su-xiaoyan/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "圣心仁爱医院病房真丝睡裙抱枕定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "舞者体型与睡裙/水钻拖鞋全身三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅳ》炽热医院走廊尼伯龙根唤出楚子航宽银幕分镜"
+      }
+    ]
+  }
+}

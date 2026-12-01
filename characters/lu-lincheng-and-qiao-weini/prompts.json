@@ -1,0 +1,179 @@
+{
+  "id": "lu_lincheng_and_qiao_weini",
+  "slug": "lu-lincheng-and-qiao-weini",
+  "name": "路麟城 & 乔薇尼",
+  "alias": "路明非父母 / 神秘“S”级名誉校友夫妇",
+  "tier": 2,
+  "tier_label": "二梯队 · 秘党神秘“S”级血裔与主角父母",
+  "faction": "秘党 / 卡塞尔学院名誉校友（隐秘执行档案空白）",
+  "palette": [
+    "纯白亚麻",
+    "蔓墙墨绿",
+    "晚霞暖金",
+    "火漆暗红"
+  ],
+  "symbols": [
+    "卡塞尔夏日蔓墙合影",
+    "无邮戳红火漆白信封",
+    "营火烤野兔油手",
+    "玻璃产房与不透明产房捆炸药誓约"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "宽松白衬衣洒腿裤木板拖鞋潇洒路麟城 + 纯白居家棉裙端庄知性乔薇尼 + 卡塞尔夕阳深绿蔓墙携手凝望",
+  "short_anchor_en": "Poised late-30s Chinese S-rank hybrid couple in sunset light: easygoing handsome 179cm Lu Lincheng in a loose white shirt, wide-leg trousers, and wooden clogs holding hands with graceful 167cm scholarly beauty Qiao Weini in a simple pure white cotton summer dress beside deep green ivy walls.",
+  "physical_profile": {
+    "age": "约36–42岁（《龙族Ⅰ》合影至《龙族Ⅳ》提及阶段；原著未明示精确生年）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "双人复合档（原著未明示精确厘米数）：路麟城参照约 178–180cm 潇洒修长中年雅痞男子体态，乔薇尼参照约 166–168cm 端庄优雅知性美人体态（并肩约 12cm 身高差）",
+    "build": "路麟城修长随性俊朗；乔薇尼舒展端庄、书卷与精英气质兼备",
+    "hair": "路麟城随性微乱黑短发；乔薇尼顺滑深黑长发或优雅低挽发髻",
+    "eyes": "均具清亮温润黑眸（隐藏 S 级龙血共鸣之锋芒），互相凝望时含融融笑意",
+    "distinctive_marks": "路麟城常穿宽松大白衬衣、洒腿裤与木板拖鞋；乔薇尼着纯白居家棉裙与红色火漆密封书信"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, no text, no watermark",
+    "strictly exclude any Book V spoilers, non-canon sci-fi armor, or aging Lu Lincheng into a coarse middle-aged caricature",
+    "preserve Lu Lincheng's wooden clogs and loose white shirt beside Qiao Weini's pure white cotton dress in the ivy garden portrait"
+  ],
+  "portrait_aspect_ratio": "16:9",
+  "portrait_prompt": "Prestige Chinese live-action youth-fantasy drama still, cinematic dual medium portrait from shins up showing footwear, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens on a warm late-summer evening beside dense deep-green ivy-covered stone garden walls with distant European gothic college spires in golden sunset haze. Left: Lu Lincheng (late-30s 179cm handsome easygoing Chinese actor with slightly tousled dark hair and warm teasing smile), wearing a loose oversized white cotton shirt, relaxed wide-leg linen trousers, and traditional wooden clogs. Right: Qiao Weini (late-30s 167cm poised scholarly Chinese actress with radiant gentle features and soft low chignon), wearing a simple pure white cotton summer dress, holding hands with him and gazing into each other's eyes with serene affection. Dappled golden-hour sunlight, rich natural skin texture, subtle organic 35mm Kodak film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens at twilight in a windswept remote mountain expedition camp. Beneath a warm glowing canvas awning and flickering wood-fire sparks, Qiao Weini in an unbranded muted camel wool coat sits at a weathered wooden crate table, gently pressing a red wax seal onto an unstamped white paper envelope with tender maternal longing in her eyes. Beside the glowing charcoal pit, Lu Lincheng in a rolled-sleeve white shirt and rugged utility vest laughs casually while turning a roasting rabbit over the embers with glistening oily hands, dictating playful fatherly advice. Warm lantern amber clashing against deep cobalt mountain dusk, authentic sparks, smoke, and natural skin texture, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "lu-lincheng-and-qiao-weini@cassell_garden_summer",
+      "label_zh": "卡塞尔夏日蔓墙合影正装态（主定妆）",
+      "arc_scope": "龙族Ⅰ",
+      "prompt_snippet_en": "late-30s handsome Lu Lincheng in loose oversized white cotton shirt, wide-leg trousers, and wooden clogs walking hand-in-hand with graceful Qiao Weini in a simple pure white cotton summer dress beside deep green ivy walls"
+    },
+    {
+      "state_id": "lu-lincheng-and-qiao-weini@fieldwork_camp_evening",
+      "label_zh": "荒野秘密营地火漆书信与烤兔态",
+      "arc_scope": "龙族Ⅰ–Ⅳ",
+      "prompt_snippet_en": "Qiao Weini in an unbranded muted camel wool coat pressing a red wax seal onto an unstamped white envelope by lantern light beside Lu Lincheng in rolled-sleeve shirt and utility vest roasting a rabbit over charcoal embers"
+    },
+    {
+      "state_id": "lu-lincheng-and-qiao-weini@secret_party_hearing",
+      "label_zh": "秘党产前听证会护子对峙态",
+      "arc_scope": "龙族Ⅱ（回忆）",
+      "prompt_snippet_en": "expectant mother Qiao Weini standing tall in dignified dark maternity dress beside fierce protective Lu Lincheng in a tailored dark overcoat facing an austere Secret Party tribunal"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "garden_warm_gaze",
+      "label_zh": "蔓墙夕阳相视融融笑意",
+      "prompt_snippet_en": "tender unguarded mutual smiles as the couple gazes warmly into each other's eyes in late-summer sunset light"
+    },
+    {
+      "expression_id": "campfire_roast_humor",
+      "label_zh": "满手油烤兔唠叨打趣笑",
+      "prompt_snippet_en": "Lu Lincheng grinning playfully with greasy hands while roasting a rabbit, Qiao Weini rolling her eyes fondly at his nonsense"
+    },
+    {
+      "expression_id": "wax_seal_longing",
+      "label_zh": "火漆封信思念十八岁独子",
+      "prompt_snippet_en": "Qiao Weini's eyes glistening with quiet maternal ache and longing while sealing a white letter with crimson wax"
+    },
+    {
+      "expression_id": "glass_chamber_resolve",
+      "label_zh": "产前表决绝不退让圣洁凛然",
+      "prompt_snippet_en": "Qiao Weini's serene transcendent dignity beside Lu Lincheng's fierce jaw-set protectiveness before the tribunal"
+    }
+  ],
+  "signature_sfx": [
+    "wooden_clogs_gentle_stone_walk",
+    "fountain_pen_cotton_paper_and_wax_seal_drop",
+    "campfire_wood_crackle_and_roasting_sizzle",
+    "airtight_observation_chamber_latch_seal"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "纽约名牌高定想象及复古钢笔火漆",
+      "safe_visual_substitute": "unbranded minimalist ivory cotton summer dress, unbranded camel wool coat, and unbranded vintage fountain pen with original crimson wax seal"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "lu-lincheng-and-qiao-weini:lu-lincheng",
+      "name": "路麟城",
+      "short_anchor_en": "Lu Lincheng (late-30s 179cm handsome easygoing Chinese actor with slightly tousled dark hair and roguish warm smile, wearing a loose oversized white shirt, wide-leg linen trousers, and wooden clogs, or rolled-sleeve shirt with utility vest)."
+    },
+    {
+      "sub_id": "lu-lincheng-and-qiao-weini:qiao-weini",
+      "name": "乔薇尼",
+      "short_anchor_en": "Qiao Weini (late-30s 167cm graceful scholarly Chinese actress with radiant poised features and soft dark chignon, wearing a simple pure white cotton summer dress or unbranded camel wool coat sealing a red-wax white envelope)."
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "lu-lincheng-and-qiao-weini",
+    "name": "路麟城 & 乔薇尼",
+    "role_type": "composite_duo",
+    "voice_profile_zh": "温润知性、柔情催泪的母亲声线与潇洒松弛、关键时刻铁血护妻的父亲声线形成默契互补",
+    "emotion_modes": [
+      "casual_parental_banter",
+      "wax_letter_tenderness",
+      "solemn_sacrifice_vow"
+    ],
+    "tts_guidance_en": "Complementary charismatic Chinese parents duo in their late 30s: a warm, poised, scholarly mother with tender letter-reading intimacy and crystal dignity under threat; and an easygoing, roguishly charming father whose humor turns to unshakeable iron protectiveness.",
+    "minimax_voice_anchor_en": "Warm poised 38yo Chinese scholarly mother mezzo-soprano paired with easygoing magnetic 39yo Chinese roguish-gentleman baritone",
+    "audio_fx_filter": "warm_vintage_letter_monologue or council_chamber_reverb",
+    "language_notes": "Standard educated Mandarin Chinese; warm unhurried cadence with quiet emotional weight.",
+    "sub_voices": [
+      {
+        "character_slug": "lu-lincheng-and-qiao-weini:lu-lincheng",
+        "name": "路麟城",
+        "role_type": "duo_member",
+        "voice_profile_zh": "38–40岁潇洒磁性、带一点雅痞幽默与松弛烟火气的男中音；谈及护妻护子底线时声线瞬间沉稳如铁",
+        "emotion_modes": [
+          "roguish_campfire_humor",
+          "fierce_protective_vow"
+        ],
+        "tts_guidance_en": "Late-30s charming, slightly roguish Chinese baritone, relaxed and humorous when roasting a rabbit and teasing his son, instantly dropping into unshakeable iron conviction when defending his wife.",
+        "minimax_voice_anchor_en": "Late-30s magnetic easygoing Chinese male baritone shifting from playful paternal warmth to fierce iron resolve",
+        "audio_fx_filter": "warm_campfire_proximity or stern_chamber_presence",
+        "language_notes": "Natural relaxed Mandarin with dry humor and steady masculine chest resonance."
+      },
+      {
+        "character_slug": "lu-lincheng-and-qiao-weini:qiao-weini",
+        "name": "乔薇尼",
+        "role_type": "duo_member",
+        "voice_profile_zh": "36–39岁端庄清润、温情如水且极具学养气度的知性女中音；念家书时温柔催泪，产前听证表决时澄澈圣洁不容冒犯",
+        "emotion_modes": [
+          "tender_letter_narration",
+          "serene_tribunal_dignity"
+        ],
+        "tts_guidance_en": "Late-30s graceful, cultured Chinese mezzo-soprano, softly aching with maternal tenderness in her sealed letters and radiating serene, sacred authority during the Secret Party hearing.",
+        "minimax_voice_anchor_en": "Late-30s cultured warm Chinese female mezzo-soprano, tender heartfelt letter intimacy and serene unyielding dignity",
+        "audio_fx_filter": "soft_intimate_epistolary_presence or clean_hall_reverb",
+        "language_notes": "Crisp refined Mandarin Chinese, gentle breathing between heartfelt sentences."
+      }
+    ]
+  },
+  "images": {
+    "directory": "characters/lu-lincheng-and-qiao-weini/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "16:9",
+        "description": "卡塞尔夏日蔓墙双人定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "双人身高比例与服饰三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "黄昏营火火漆家书与烤兔夜话宽银幕分镜"
+      }
+    ]
+  }
+}

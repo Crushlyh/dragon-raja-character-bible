@@ -1,0 +1,133 @@
+{
+  "id": "wan_boqian",
+  "slug": "wan-boqian",
+  "name": "万博倩",
+  "alias": "05级力学系执行部专员 / 言灵·血系结罗",
+  "tier": 3,
+  "tier_label": "三梯队 · 卡塞尔学院执行部专员",
+  "faction": "卡塞尔学院执行部（北京地铁特勤搜寻组）",
+  "palette": [
+    "隧道水泥灰",
+    "短裙象牙白",
+    "筹码暗金",
+    "钨丝灯暖黄"
+  ],
+  "symbols": [
+    "1977年福寿岭站残破月台",
+    "白色短裙与黑丝袜",
+    "暗金筹码与“3、4”扑克暗牌",
+    "黑隧道奔跑如独角兽的白色裙角"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "23岁干瘦苍白却自带妩媚微光 + 白色短裙黑丝袜与超模般细腿 + 福寿岭站孤灯前盲推暗金筹码",
+  "short_anchor_en": "Wan Boqian (real-life 23yo 166cm Chinese female Executive Bureau specialist actress, gaunt and pale from half a month trapped underground yet retaining striking delicate charm, tousled shoulder-length black hair, wearing a dusty fitted dark jacket over a crisp white short skirt and sheer black stockings at a shadowy 1977 subway platform).",
+  "physical_profile": {
+    "age": "约23–24岁（卡塞尔学院05级力学系，《龙族Ⅱ》2010年任执行部专员）",
+    "height_cm": 166,
+    "height_with_shoes_cm": 170,
+    "scale_note": "原著未明示精确厘米数，参照约 166cm 高挑纤瘦体态（迷宫半月饥饿后小腿极细堪比巴黎秀场超模）",
+    "build": "高挑纤细，被困地下迷宫半月后暴瘦至锁骨微凸、面颊凹陷，唯留妩媚骨相",
+    "hair": "齐肩或微乱的深黑色自然长发",
+    "eyes": "疲惫红血丝中仍透亮聪慧的黑眸，离别含笑时眼波温柔妩媚",
+    "distinctive_marks": "白色短裙（white short skirt）配黑色透肉丝袜、数十枚暗金色筹码、扣着的扑克牌“3”和“4”"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, no text, no watermark",
+    "no heavy medieval fantasy armor, giant swords, or glowing magical runes",
+    "do not depict her as plump or heavily glamorous; preserve her gaunt two-week-starved subway survivor build in white short skirt and stockings"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese urban dark-fantasy live-action drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a derelict 1977 Beijing subway station platform with peeling whitewash walls and aged green ceramic tiles beneath a single dusty cobwebbed tungsten bulb. A 23-year-old 166cm Chinese actress portraying Wan Boqian, gaunt and pale from weeks trapped underground yet radiating sudden quiet poise and delicate charm, tousled shoulder-length dark hair framing hollow cheekbones and bright intelligent dark eyes curving into a serene faint smile. She wears a weathered fitted dark jacket over a crisp white short skirt and sheer black stockings, one slender hand resting over two face-down playing cards and a stack of dull-gold chips on a battered table. Moody low-key tungsten overhead light against cold concrete shadows, authentic fabric and skin pore texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy thriller blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a gritty 1977 abandoned underground subway platform lit by a single swaying cobwebbed tungsten lamp. At a weathered poker table, gaunt 23yo Wan Boqian in her dark jacket and white short skirt calmly pushes every last dull-gold chip forward without peeking at her two face-down cards, a soft glowing smile warming her hollow cheeks as she prepares to walk back into the endless pitch-black train tunnel behind her. Across the table in shadowy practical light, a terrifying nine-skulled skeletal dealer with faint golden ember eyes hovers hungrily over scattered vintage crimped orange-soda bottle caps and playing cards. Stark chiaroscuro shadows, swirling subway dust, authentic horror-meets-tenderness cinematography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "wan-boqian@subway_labyrinth_default",
+      "label_zh": "福寿岭站赌桌白短裙丝袜战损态（主定妆）",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "gaunt pale 23yo Chinese woman with tousled black hair in a dusty fitted dark jacket, crisp white short skirt, and sheer black stockings pushing dull-gold poker chips beneath a cobwebbed tungsten bulb"
+    },
+    {
+      "state_id": "wan-boqian@beijing_patrol_casual",
+      "label_zh": "北京地铁日常血系结罗巡线便装态",
+      "arc_scope": "龙族Ⅱ（前情）",
+      "prompt_snippet_en": "healthy poised 23yo Chinese female agent wearing a neat muted beige commuter trench over her white short skirt and stockings in a crowded Beijing subway car, alertly sensing bloodlines"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "exhausted_defiant_glare",
+      "label_zh": "被误认男鬼时恼怒护衣瞪眼",
+      "prompt_snippet_en": "feisty annoyed glare clutching her collar defensively to protect her dignity despite weeks of exhaustion"
+    },
+    {
+      "expression_id": "teary_poker_restraint",
+      "label_zh": "目送高幂孤注一掷含泪紧绷",
+      "prompt_snippet_en": "large glistening tears falling down pale hollow cheeks while forcing herself to stay composed at the card table"
+    },
+    {
+      "expression_id": "all_in_serene_smile",
+      "label_zh": "盲推全筹码后轻笑妩媚微光",
+      "prompt_snippet_en": "radiant serene faint smile softening her gaunt cheeks as she pushes every chip in without checking her hole cards"
+    },
+    {
+      "expression_id": "radiant_farewell_turn",
+      "label_zh": "隧道前温柔回眸嘱咐别在原地等",
+      "prompt_snippet_en": "gentle backward glance with quiet encouraging warmth before running fearlessly into the dark subway tunnel"
+    }
+  ],
+  "signature_sfx": [
+    "vintage_1977_subway_brake_metallic_screech",
+    "dull_gold_chips_and_tin_bottle_caps_all_in_slide",
+    "nine_skulled_dealer_bone_rattle_and_poker_flick",
+    "light_heels_running_faster_into_dark_tunnel_echo"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "北冰洋橘子汽水瓶盖",
+      "safe_visual_substitute": "vintage unbranded orange-soda crimped tin bottle caps used as poker chips"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "wan-boqian",
+    "name": "万博倩",
+    "role_type": "supporting",
+    "voice_profile_zh": "23岁清脆利落、带点北方女生务实爽朗与小脾气的年轻女声；极度疲惫时略显沙哑，盲推告别时转入温柔通透如微光般的轻笑",
+    "emotion_modes": [
+      "guarded_exhausted_specialist",
+      "teary_poker_restraint",
+      "radiant_farewell_whisper"
+    ],
+    "tts_guidance_en": "23-year-old crisp, sharp-witted Chinese female field specialist voice, carrying dry exhaustion and feisty stubborn pride in the dark subway maze before melting into warm, softly alluring tenderness at her selfless final farewell.",
+    "minimax_voice_anchor_en": "23yo crisp practical Chinese young woman voice, dry exhausted resilience and playful stubbornness warming into serene tender farewell",
+    "audio_fx_filter": "concrete_subway_tunnel_reverb or dry_table_intimacy",
+    "language_notes": "Natural conversational northern Mandarin Chinese with crisp everyday phrasing and warm encouraging softness at parting.",
+    "sub_voices": []
+  },
+  "images": {
+    "directory": "characters/wan-boqian/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "福寿岭站赌桌旁白短裙丝袜主定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "干瘦体态与短裙丝袜三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "盲推全筹码对峙九头荷官宽银幕分镜"
+      }
+    ]
+  }
+}

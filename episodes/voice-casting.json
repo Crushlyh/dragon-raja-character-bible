@@ -1,7 +1,7 @@
 {
   "project": "Dragon Raja Motion Comic Series (S1–S4)",
-  "scope": "Full 49-character bible casting + composite sub-entities + Pilot EP02 functional roles",
-  "total_voices": 67,
+  "scope": "Full 61-character bible casting + composite sub-entities + Pilot EP02 functional roles",
+  "total_voices": 89,
   "characters": [
     {
       "character_slug": "lu-mingfei",
@@ -12,7 +12,8 @@
         "self_deprecating_comic",
         "humiliated_numb",
         "quiet_vulnerable",
-        "resolving_calm"
+        "resolving_calm",
+        "anger_protective"
       ],
       "tts_guidance_en": "18-year-old slender Chinese male voice, slightly raspy and lazy everyday tone, fast self-mocking delivery for inner monologue, dropping into hushed restrained breathy calm during heartbreak and phone authorization",
       "minimax_voice_anchor_en": "18yo slender Chinese male lead voice, natural slightly raspy lazy teenage timbre, conversational Beijing-meets-southern relaxed cadence, snappy dry self-mocking wit shifting effortlessly to hushed breathy stillness and icy low-register command",
@@ -37,7 +38,7 @@
         "soft_lonely"
       ],
       "tts_guidance_en": "20-year-old bright crisp young woman voice, sharp teasing arrogance with playful cadence, commanding icy clarity when entering the theater, shifting unexpectedly gentle and faintly lonely while playing hopscotch",
-      "minimax_voice_anchor_en": "20yo crisp bright young Chinese woman lead voice, poised aristocratic articulation with razor-sharp playful edge, commanding icy projection on entrance lines dropping suddenly into quiet tender loneliness",
+      "minimax_voice_anchor_en": "A real-life 20-year-old Chinese young woman with a naturally warm, grounded, slightly low-mezzo relaxed alto voice—smooth chest warmth and effortless cool big-sister charm, zero shrillness, zero high-pitched nasal or duck-like squeakiness",
       "audio_fx_filter": "crisp_dry_close_mic for dialogue; hall_natural_reverb when shouting 'Ricardo' at cinema doors",
       "signature_sfx": [
         "10cm stiletto heels crisp rhythmic clicks on marble and wood floors",
@@ -211,10 +212,11 @@
       "emotion_modes": [
         "aristocratic_swagger",
         "battlefield_command_steel",
-        "restrained_solitude"
+        "restrained_solitude",
+        "anger_defiance"
       ],
       "tts_guidance_en": "Confident, bright, charismatic 20-year-old Italian aristocrat baritone voice, relaxed effortless swagger with clear projection; crisp commanding steel during battle, shifting to quiet, slightly hoarse restrained vulnerability when speaking of his late mother or staring at forgotten memories.",
-      "minimax_voice_anchor_en": "20-year-old resonant bright European baritone, rich chest resonance and effortless aristocratic cadence, razor-sharp commanding shouts in combat and quiet breathy restraint in solitary scenes",
+      "minimax_voice_anchor_en": "A proud, magnetic 20-year-old northern Italian aristocratic prince with a rich, sunlit, commanding baritone—effortless noble swagger on the surface backed by fearless classical heroism and steel dignity beneath knowing the world is cruel; speaks proud expressive Italian natively and fluent Mandarin Chinese with a natural noble Italian accent",
       "audio_fx_filter": "clean_cinematic_presence_or_deafened_muffled_subjective_fx_in_storm",
       "language_notes": "Fluent authoritative Mandarin Chinese or Italian-accented English with authentic Italian phrases (e.g. Gattuso family honor terms)",
       "signature_sfx": [
@@ -233,7 +235,8 @@
       "emotion_modes": [
         "stoic_flat_steel",
         "quiet_family_warmth",
-        "hoarse_blood_ignition"
+        "hoarse_blood_ignition",
+        "sadness_quiet"
       ],
       "tts_guidance_en": "Cool, stoic, deeply restrained 20-year-old Chinese young man baritone-tenor, flat emotionless cadence like cold steel; subtle quiet warmth when speaking to his family or junior brother, shifting to hoarse breathless intensity during bloodline ignition and final confrontation without theatrical yelling.",
       "minimax_voice_anchor_en": "20-year-old cool restrained Chinese baritone-tenor, clipped clean endings, calm deadpan delivery for everyday and comic lines, tight gravelly restraint during combat without screaming",
@@ -275,10 +278,11 @@
       "emotion_modes": [
         "shameless_comic_slacker",
         "tactical_hacker_authority",
-        "weary_flame_swagger"
+        "weary_flame_swagger",
+        "quiet_confession"
       ],
       "tts_guidance_en": "26-year-old rough-around-the-edges German-accented or slightly raspy baritone, slick shameless comic timing when begging for food or bragging; instantaneously stripping away all goofiness into razor-sharp, urgent, rock-solid tactical authority during hacking rescues and combat, finishing with weary swagger when igniting the black-flamed blade.",
-      "minimax_voice_anchor_en": "26-year-old raspy warm German-accented baritone, fast playful comic patter when slacking, dropping instantly into rock-solid crisp tactical urgency during crises and smoky weary bravado in battle",
+      "minimax_voice_anchor_en": "A warm, slightly smoky-raspy 26-year-old German college senior with an easygoing roguish baritone; speaks casual colloquial German natively and fluent clearly intelligible Mandarin Chinese with a light natural German accent, crisp consonant energy and lively humor",
       "audio_fx_filter": "clean_close_mic_or_tactical_headset_subtle_eq_in_newsroom",
       "language_notes": "Expressive humorous Mandarin Chinese with slight German inflection; crisp tactical English or fluent Berlin-style German during hacking & combat",
       "signature_sfx": [
@@ -301,7 +305,7 @@
         "quiet_mourner"
       ],
       "tts_guidance_en": "Refined, charismatic British gentleman baritone-bass carrying the poise of a century-old aristocrat yet the lethal tension of a young panther. Smooth conversational warmth when teasing or drinking tea, freezing into razor-sharp, soft-spoken menace during intimidation, and erupting with raw solemn fury only in life-or-death blood rage.",
-      "minimax_voice_anchor_en": "Distinguished British aristocratic male baritone-bass, late 60s velvet texture with lethal panther breath control, poised unhurried cadence, subtle warm humor flipping instantly into razor-sharp ice-cold authority.",
+      "minimax_voice_anchor_en": "A weathered, distinguished late-70s British aristocratic gentleman-warrior with a deeply aged, century-worn gravelly bass-baritone voice—rich dry old-man patina and seasoned gravitas paired with razor-sharp, coiled panther-like breath control and lethal poised energy; never frail or shaky, never sounding young or middle-aged; speaks cultured aged Received Pronunciation British English natively and fluent Mandarin Chinese with a refined elderly British accent",
       "audio_fx_filter": "warm_baritone_presence_eq",
       "language_notes": "英式英语腔调与带轻微英伦贵族韵律的字正腔圆中文，可偶带德语词（Erinnerungstag）或极生硬的日语短句反差。",
       "signature_sfx": [
@@ -387,7 +391,7 @@
         "dragon_wrath_grief"
       ],
       "tts_guidance_en": "Young adult Chinese-American male voice, cheerful energetic Brooklyn buddy tone with slightly accented Mandarin, shifting drastically into a resonant, ancient, grief-ravaged dragon sovereign baritone with metallic low-end reverb during awakening.",
-      "minimax_voice_anchor_en": "Friendly early-20s Chinese-American Brooklyn male voice with natural American-accented Mandarin cadence, capable of transforming into a deep bronze-resonating tragic dragon-king baritone.",
+      "minimax_voice_anchor_en": "A friendly, upbeat 24-year-old Brooklyn Chinese-American guy with a warm casual male voice; speaks natural New York American English natively and fluent clearly intelligible Mandarin Chinese carrying a subtle American English ABC accent and relaxed buddy cadence",
       "audio_fx_filter": "underwater_bronze_reverb",
       "language_notes": "日常美式英语与带纽约口音的俏皮汉语混说；觉醒龙王态仅使用深沉古奥的汉语或古龙文低吟。",
       "signature_sfx": [
@@ -935,7 +939,6 @@
       ]
     },
     {
-      "sub_id": "lionheart-1900-and-li-wuyue:li-wuyue",
       "name": "李雾月（嵬名雾月）",
       "voice_profile_zh": "清冷寂寞、不带世俗烟火气却令人脊背发寒的十六七岁古中国党项少年龙王嗓音，语速偏缓，仿佛隔着千年雨夜从黑棺深处飘来",
       "emotion_modes": [
@@ -948,7 +951,6 @@
       "character_slug": "lionheart-1900-and-li-wuyue:li-wuyue"
     },
     {
-      "sub_id": "lionheart-1900-and-li-wuyue:gambett",
       "name": "卡尔·冯·甘贝特侯爵",
       "voice_profile_zh": "儒雅温和、自带牛津学者风度与老银行家沉稳底气的欧洲老贵族男中低音，口叼烟斗却在撞向风暴时透出铁石决绝",
       "emotion_modes": [
@@ -961,7 +963,6 @@
       "character_slug": "lionheart-1900-and-li-wuyue:gambett"
     },
     {
-      "sub_id": "lionheart-1900-and-li-wuyue:charlotte",
       "name": "夏洛子爵（银翼）",
       "voice_profile_zh": "铿锵有力、像老雄狮般气场饱满又略带老顽童傲气的维多利亚英国贵族男高/中音，谈笑风生间暗藏“刹那”雷霆威仪",
       "emotion_modes": [
@@ -974,7 +975,6 @@
       "character_slug": "lionheart-1900-and-li-wuyue:charlotte"
     },
     {
-      "sub_id": "lionheart-1900-and-li-wuyue:gui",
       "name": "“鬼”（21岁印第安女战士）",
       "voice_profile_zh": "清冷微哑、带着荒原风沙寂寥感的21岁少女低音，平时惜字如金、吐字极稳；唯有回忆十八岁舞会向路山彦提问时显露清脆微颤的憧憬与心碎",
       "emotion_modes": [
@@ -1007,7 +1007,6 @@
       ]
     },
     {
-      "sub_id": "lu-family:uncle",
       "name": "叔叔（路谷城）",
       "voice_profile_zh": "略带油滑腔调、爱拉长音吹牛摆派头的中年普通中国父亲男声，妻管严时怂而压低嗓门，醉后带大舌头沙哑与真挚长辈温情",
       "emotion_modes": [
@@ -1020,7 +1019,6 @@
       "character_slug": "lu-family:uncle"
     },
     {
-      "sub_id": "lu-family:aunt",
       "name": "婶婶",
       "voice_profile_zh": "音色高亢、穿云裂石般穿透力极强、机关枪式连珠炮快节奏的精明家庭主妇声，崩盘破防时瞬间拔高破音甚至捂脸大哭",
       "emotion_modes": [
@@ -1033,7 +1031,6 @@
       "character_slug": "lu-family:aunt"
     },
     {
-      "sub_id": "lu-family:cousin",
       "name": "堂弟（路鸣泽）",
       "voice_profile_zh": "17岁略带鼻音、喘气感与肥厚感、爱装深沉忧郁才子却极易破功尖叫的胖少年声线",
       "emotion_modes": [
@@ -1068,7 +1065,6 @@
       ]
     },
     {
-      "sub_id": "mystery-faction-support:sanwu-girl",
       "name": "蒙面三无少女（Sanwu Girl）",
       "voice_profile_zh": "音色极度冷清平直、近乎机械却不失少女质感的单调嗓音，语速偏慢却字字清晰，即便与楚子航三度以“言灵·君焰”正面硬撼亦保持零喘息冷静",
       "emotion_modes": [
@@ -1079,7 +1075,6 @@
       "character_slug": "mystery-faction-support:sanwu-girl"
     },
     {
-      "sub_id": "mystery-faction-support:potato-chip-girl",
       "name": "薯片女（Potato Chip Girl）",
       "voice_profile_zh": "20余岁清亮慵懒、略带娇媚戏谑感的御姐音，日常夹杂咔嚓嚼薯片声与拖长尾音调侃；闻及失控龙王或三峡险情时薯片脆响戛然而止，秒切冷硬铁血指令腔",
       "emotion_modes": [
@@ -1250,7 +1245,6 @@
       ]
     },
     {
-      "sub_id": "zero-number-and-bondarev:zero-number",
       "name": "零号（Zero Number）",
       "voice_profile_zh": "十余岁东亚少年声线，受控时木讷沙哑、讨好雷娜塔时清亮狡黠如小海豹，撕裂拘束衣诵《启示录》唤醒黑蛇时瞬间降调为古奥冷酷带低频回响的魔王之声",
       "emotion_modes": [
@@ -1262,7 +1256,6 @@
       "character_slug": "zero-number-and-bondarev:zero-number"
     },
     {
-      "sub_id": "zero-number-and-bondarev:bondarev",
       "name": "邦达列夫（Bondarev）",
       "voice_profile_zh": "约30岁俄罗斯精英军官男中音，磁沉克制、礼貌温和如莫斯科贵族沙龙绅士，却在杀人背刺与践踏骸骨时毫无呼吸紊乱与情绪波澜",
       "emotion_modes": [
@@ -1272,6 +1265,408 @@
       ],
       "tts_guidance_en": "Icy, poised 30-year-old Russian-accented baritone KGB Major; polished aristocratic courtesy and velvet warmth masking ruthless predator chill, maintaining steady calm breathing even when pulling the trigger on an ally.",
       "character_slug": "zero-number-and-bondarev:bondarev"
+    },
+    {
+      "character_slug": "beowulf",
+      "name": "贝奥武夫",
+      "role_type": "supporting",
+      "voice_profile_zh": "冷硬沙哑、宛如两柄锯齿剑相互摩擦般极具压迫感的百三十岁北欧男低音；平时惜字如金如重石落地，暴怒问责时自带铁血统帅的滚雷震慑",
+      "emotion_modes": [
+        "limestone_cold_authority",
+        "blood_gold_furious_interrogation",
+        "grim_respect_acknowledgment",
+        "shuddering_hellgate_decree"
+      ],
+      "tts_guidance_en": "Grim, gravelly, metallic-rasping Nordic elder baritone sounding like two serrated steel blades grinding together; icy limestone stillness in council shadows erupting into thunderous battlefield command when enraged.",
+      "minimax_voice_anchor_en": "Deep rasping Nordic elder bass-baritone with metallic serrated-steel grit, icy slow cadence exploding into commanding iron-fisted roars.",
+      "audio_fx_filter": "gothic_valhalla_stone_reverb in council chamber",
+      "language_notes": "Grave formal Mandarin Chinese or Nordic-inflected authoritative English",
+      "signature_sfx": [
+        "scaled_palm_oak_press",
+        "council_table_fist_slam",
+        "lone_harmonica_battlefield_elegy",
+        "crimson_gold_pupil_low_resonance"
+      ]
+    },
+    {
+      "character_slug": "fuma-kotaro",
+      "name": "风魔小太郎",
+      "role_type": "main_supporting",
+      "voice_profile_zh": "70余岁沉郁威严、如精铁敲击石板般极具历史磨砂质感的老年男低音；平日语速平稳克制且中文流利，天台死守铁门诀别瞬间爆发出雄狮般的苍劲吼声",
+      "emotion_modes": [
+        "iron_elder_calm",
+        "rain_negotiation_candor",
+        "lion_roar_last_stand"
+      ],
+      "tts_guidance_en": "Authoritative 70s Japanese grandmaster ninja elder bass voice, razor-crisp and weathered like forged iron, calm measured cadence with subtle world-weary dry humor in negotiations, erupting into raw lion-like roaring command and tender gravelly urgency during his final stand.",
+      "minimax_voice_anchor_en": "70s weathered Japanese grandmaster male bass voice, iron-forged calm flipping into roaring lion-like rooftop farewell",
+      "audio_fx_filter": "warm_elder_gravitas_or_storm_rooftop_iron_door_reverb",
+      "language_notes": "日文及流利中文皆可驾驭，咬字沉凝无暮气颤音；临终呼唤“爱子”须带撕裂铁门的苍劲感。",
+      "signature_sfx": [
+        "Wooden tobacco pipe tapping softly on car armrest before spider-crest door shuts",
+        "Ancestral tanto dagger sliding cleanly from lacquered sheath amid heavy rain",
+        "Repeated brutal steel sword impacts punching through iron rooftop door followed by roaring gasoline explosion"
+      ]
+    },
+    {
+      "character_slug": "han-gao",
+      "name": "汉高",
+      "role_type": "supporting",
+      "voice_profile_zh": "低微略带苍老砂砾感、带有德州西部退休老警长闲适幽默与百年老枭雄冷冽穿透力的130岁男中低音；日常轻声慢语似老爷爷唠嗑，定夺生死大事时一字一钉",
+      "emotion_modes": [
+        "kindly_sheriff_charm",
+        "cold_revolver_warning",
+        "urgent_jet_command",
+        "nostalgic_pub_toast"
+      ],
+      "tts_guidance_en": "Wry, weathered, gently raspy 130-year-old retired Texas Ranger elder voice—soft-spoken and frail on the surface with dry cowboy humor, turning into ice-cold lethal certainty when touching his golden revolvers or declaring total war on dragons.",
+      "minimax_voice_anchor_en": "Frail, dryly humorous aged American baritone with quiet Texas Ranger drawl, hardening effortlessly into steel-edged patriarch command.",
+      "audio_fx_filter": "warm_crimson_salon_acoustics in opera vault; subtle cabin_drone_ambient in private jet",
+      "language_notes": "Measured Mandarin Chinese or weathered American Texas-inflected English",
+      "signature_sfx": [
+        "wooden_cane_tap",
+        "golden_revolver_cylinder_click",
+        "ice_bucket_champagne_clink",
+        "bavarian_beer_mug_clink"
+      ]
+    },
+    {
+      "character_slug": "lu-lincheng-and-qiao-weini",
+      "name": "路麟城 & 乔薇尼",
+      "role_type": "composite_duo",
+      "voice_profile_zh": "温润知性、柔情催泪的母亲声线与潇洒松弛、关键时刻铁血护妻的父亲声线形成默契互补",
+      "emotion_modes": [
+        "casual_parental_banter",
+        "wax_letter_tenderness",
+        "solemn_sacrifice_vow"
+      ],
+      "tts_guidance_en": "Complementary charismatic Chinese parents duo in their late 30s: a warm, poised, scholarly mother with tender letter-reading intimacy and crystal dignity under threat; and an easygoing, roguishly charming father whose humor turns to unshakeable iron protectiveness.",
+      "minimax_voice_anchor_en": "Warm poised 38yo Chinese scholarly mother mezzo-soprano paired with easygoing magnetic 39yo Chinese roguish-gentleman baritone",
+      "audio_fx_filter": "warm_vintage_letter_monologue or council_chamber_reverb",
+      "language_notes": "Standard educated Mandarin Chinese; warm unhurried cadence with quiet emotional weight.",
+      "signature_sfx": [
+        "wooden_clogs_gentle_stone_walk",
+        "fountain_pen_cotton_paper_and_wax_seal_drop",
+        "campfire_wood_crackle_and_roasting_sizzle",
+        "airtight_observation_chamber_latch_seal"
+      ]
+    },
+    {
+      "character_slug": "lu-lincheng-and-qiao-weini:lu-lincheng",
+      "name": "路麟城",
+      "role_type": "duo_member",
+      "voice_profile_zh": "38–40岁潇洒磁性、带一点雅痞幽默与松弛烟火气的男中音；谈及护妻护子底线时声线瞬间沉稳如铁",
+      "emotion_modes": [
+        "roguish_campfire_humor",
+        "fierce_protective_vow"
+      ],
+      "tts_guidance_en": "Late-30s charming, slightly roguish Chinese baritone, relaxed and humorous when roasting a rabbit and teasing his son, instantly dropping into unshakeable iron conviction when defending his wife.",
+      "minimax_voice_anchor_en": "Late-30s magnetic easygoing Chinese male baritone shifting from playful paternal warmth to fierce iron resolve",
+      "audio_fx_filter": "warm_campfire_proximity or stern_chamber_presence",
+      "language_notes": "Natural relaxed Mandarin with dry humor and steady masculine chest resonance."
+    },
+    {
+      "character_slug": "lu-lincheng-and-qiao-weini:qiao-weini",
+      "name": "乔薇尼",
+      "role_type": "duo_member",
+      "voice_profile_zh": "36–39岁端庄清润、温情如水且极具学养气度的知性女中音；念家书时温柔催泪，产前听证表决时澄澈圣洁不容冒犯",
+      "emotion_modes": [
+        "tender_letter_narration",
+        "serene_tribunal_dignity"
+      ],
+      "tts_guidance_en": "Late-30s graceful, cultured Chinese mezzo-soprano, softly aching with maternal tenderness in her sealed letters and radiating serene, sacred authority during the Secret Party hearing.",
+      "minimax_voice_anchor_en": "Late-30s cultured warm Chinese female mezzo-soprano, tender heartfelt letter intimacy and serene unyielding dignity",
+      "audio_fx_filter": "soft_intimate_epistolary_presence or clean_hall_reverb",
+      "language_notes": "Crisp refined Mandarin Chinese, gentle breathing between heartfelt sentences."
+    },
+    {
+      "character_slug": "miyamoto-shio",
+      "name": "宫本志雄",
+      "role_type": "main_supporting",
+      "voice_profile_zh": "不到30岁清朗斯文、条理分明如年轻大学教授的日式青年男中音；危局顿悟瞬间语速三倍提速并迸发张狂透亮的悍匪般大笑，临终鞠躬重归澄澈坦荡",
+      "emotion_modes": [
+        "scholarly_precision",
+        "crisis_command",
+        "maniac_epiphany",
+        "tunnel_farewell"
+      ],
+      "tts_guidance_en": "Refined late-20s Japanese scholar-alchemist tenor-baritone, gentle measured university-lecturer clarity in everyday dialogue, transforming into lightning-fast hyper-focused analytical cadence and defiant, unhinged maniacal laughter amid roaring tunnel machinery.",
+      "minimax_voice_anchor_en": "Late-20s refined Japanese scholar tenor-baritone flipping into hyper-fast analytical intensity and triumphant defiant tunnel laughter",
+      "audio_fx_filter": "clean_laboratory_presence_or_underground_tunnel_machinery_reverb",
+      "language_notes": "报工程数值干脆精确，红井最后三十分钟狂笑须听得出纯粹智谋逆转的痛快而非神经质崩溃。",
+      "signature_sfx": [
+        "12-meter underground flood tunnel tidal surge echoing against steel walls",
+        "Sonar ping countdown followed by underwater steel-ball depth-charge chain detonation",
+        "Deafening 170-decibel super tunnel boring machine grinding rock and roaring Red Well floodwaters"
+      ]
+    },
+    {
+      "character_slug": "su-xiaoyan",
+      "name": "苏小妍",
+      "role_type": "supporting",
+      "voice_profile_zh": "清脆娇嫩宛如二十余岁少女、带微醺甜润感与娇憨尾音的冻龄女声；平时天真轻快，忆起楚子航时陡然破碎为哑声啜泣却极具穿透力",
+      "emotion_modes": [
+        "sweet_naive_wife",
+        "tipsy_playful_tease",
+        "confused_tearful_daze",
+        "heartbroken_mother_awakening"
+      ],
+      "tts_guidance_en": "Clear, youthful, softly sweet 40-year-old Chinese woman voice retaining the innocent warmth of a 20-something dancer, playful and slightly tipsy in hospital chat, shattering into raw, breathless, heartbreaking maternal sobs when calling out her erased son's name.",
+      "minimax_voice_anchor_en": "Bright, delicately sweet Chinese soprano-alto sounding half her age with naive pampered warmth, breaking into raw trembling maternal sobs in high-heat terror.",
+      "audio_fx_filter": "warm_close_room_tone in hospital bedroom; subtle_heat_hiss_and_corridor_reverb in Nibelungen escape",
+      "language_notes": "Natural Mandarin Chinese with gentle urban warmth; light playful phrasing",
+      "signature_sfx": [
+        "rhinestone_slippers_echo",
+        "chocolate_foil_crinkle",
+        "scorching_floor_steam_hiss",
+        "distant_hoofbeats_approaching"
+      ]
+    },
+    {
+      "character_slug": "zatouji-fujiwara",
+      "name": "座头鲸 & 藤原勘助",
+      "role_type": "supporting_duo",
+      "voice_profile_zh": "双人搭档声线：座头鲸为40余岁浑厚饱满、歌剧男中低音般的舞台控场嗓音，危机独白转为沉稳沙哑退役军官音；藤原勘助为洪亮厚重、胸腔共鸣强烈的相扑国手级男低中音，礼貌严谨且英文流利",
+      "emotion_modes": [
+        "theatrical_host",
+        "cigar_mentor",
+        "cellar_guardian",
+        "hospital_recovery"
+      ],
+      "tts_guidance_en": "Takamagahara host-club duo: Zatouji, a 40s booming theatrical baritone with ex-naval officer gravitas capable of snapping from flamboyant stage hype into hushed, resolute, bloodied tenderness; paired with Fujiwara Kansuke, a deep resonant heavyweight sumo-veteran bass-baritone shifting between earnest senior mentorship and crisp club MC projection.",
+      "minimax_voice_anchor_en": "40s booming theatrical Japanese male baritone shifting to hushed naval grit, paired with deep heavyweight sumo-veteran bass-baritone",
+      "audio_fx_filter": "club_stage_pa_reverb_or_flooded_cellar_damp_reverb",
+      "language_notes": "座头鲸主持带日式英语感叹与咏叹调尾音，临终独白极轻极清；藤原勘助英语发音地道、日文稳重克制。",
+      "signature_sfx": [
+        "Champagne corks popping in rapid succession followed by cherry-blossom firecracker bursts",
+        "Heavy military pistol slide racking sharply amid waist-deep sloshing cellar floodwater",
+        "Heavy cellar door deadbolt clicking shut and bent steel pipe splashing against concrete stairs"
+      ]
+    },
+    {
+      "character_slug": "zatouji-fujiwara:zatouji",
+      "name": "座头鲸",
+      "role_type": "duo_lead",
+      "voice_profile_zh": "40余岁极具舞台张力与戏剧感的大气男中低音，平时分花拂柳念诗极富煽动力，独对死侍与临终独白收归沙哑沉着的军人低音",
+      "emotion_modes": [
+        "theatrical_host",
+        "cigar_mentor",
+        "cellar_guardian",
+        "unmasked_confession"
+      ],
+      "tts_guidance_en": "Booming 40s theatrical Japanese baritone capable of grand romantic stage rhetoric, snapping seamlessly into calm naval-officer steel and quiet, heartfelt dying tenderness.",
+      "minimax_voice_anchor_en": "40s booming theatrical Japanese baritone flipping cleanly into calm ex-naval officer grit and quiet dying tenderness",
+      "audio_fx_filter": "warm_club_reverb_or_flooded_cellar_echo",
+      "language_notes": "日常可带歌剧腔，酒窖与独白段落严禁浮夸。"
+    },
+    {
+      "character_slug": "zatouji-fujiwara:fujiwara-kansuke",
+      "name": "藤原勘助",
+      "role_type": "duo_support",
+      "voice_profile_zh": "20余至30余岁洪亮厚重、吐字工整稳重的男低中音，礼貌谦逊中透着相扑前国手的威严压迫感，兼备流利英语台词",
+      "emotion_modes": [
+        "calm_senior_mentor",
+        "stage_mc_projection",
+        "protective_enforcer"
+      ],
+      "tts_guidance_en": "Deep, grounded heavyweight Japanese bass-baritone with crisp formal politeness, fluent English capability, and quiet physical authority.",
+      "minimax_voice_anchor_en": "Heavyweight Japanese sumo-veteran bass-baritone with calm senior dignity and fluent English delivery",
+      "audio_fx_filter": "clean_chest_presence_eq",
+      "language_notes": "面试前叮嘱与舞台主持形成克制与洪亮对比。"
+    },
+    {
+      "character_slug": "andrew-gattuso",
+      "name": "安德鲁·加图索",
+      "role_type": "minor",
+      "voice_profile_zh": "字正腔圆却习惯性拿腔拿调带有一丝官僚鼻音的中年欧陆男中音；得意时重音庄严，破防发怒时瞬间音调拔高劈叉，富有轻喜剧受气反差感",
+      "emotion_modes": [
+        "pompous_legal_authority",
+        "hungover_bewildered",
+        "furious_desk_slam",
+        "humiliated_collapse"
+      ],
+      "tts_guidance_en": "Pompous, clipped, self-important middle-aged European aristocrat baritone with crisp legal diction; easily flustered into breathless, high-pitched outraged stammering when trolled by absurdity.",
+      "minimax_voice_anchor_en": "Stuffily pompous middle-aged Italian-European aristocrat baritone with crisp courtroom cadence, cracking into comical breathless outrage under ridicule.",
+      "audio_fx_filter": "valhalla_hearing_hall_reverb in courtroom; clean_outdoor_ambient at train station",
+      "language_notes": "Formal stiff Mandarin Chinese or aristocratic Italian-inflected English",
+      "signature_sfx": [
+        "dossier_slam_on_oak",
+        "station_welcome_fanfare",
+        "iced_liquor_glass_clink",
+        "mocking_hall_applause"
+      ]
+    },
+    {
+      "character_slug": "isabella-and-babulu",
+      "name": "伊莎贝拉 & 巴布鲁",
+      "role_type": "composite_duo",
+      "voice_profile_zh": "明媚周全、带拉丁微甜质感的学生会秘书女声，与礼貌沉稳、在导师面前尽显赤诚忠义的非洲裔狮心会长男中音形成校园双强对照",
+      "emotion_modes": [
+        "polished_campus_elite",
+        "concerned_disbelief_urgency"
+      ],
+      "tts_guidance_en": "Complementary Cassell sophomore officer duo: Isabella with a bright, poised, subtly warm Spanish-accented young woman voice balancing crisp secretarial efficiency and gentle concern; Babulu with a dignified, courteous African-heritage young baritone shifting from formal society poise to fervent disciple loyalty.",
+      "minimax_voice_anchor_en": "Poised 20yo Spanish-heritage young woman mezzo-soprano paired with courteous dignified 20yo African-heritage young male baritone",
+      "audio_fx_filter": "amber_hall_wood_presence or stone_corridor_reverb",
+      "language_notes": "Clean standard Mandarin Chinese with subtle aristocratic campus poise and clear articulation.",
+      "signature_sfx": [
+        "roman_sandal_heels_mahogany_hall_steps",
+        "unbranded_hypercar_garage_idle_and_door_open",
+        "porcelain_espresso_cup_and_briefcase_latch",
+        "corridor_sprint_footsteps_and_wooden_door_burst"
+      ]
+    },
+    {
+      "character_slug": "isabella-and-babulu:isabella",
+      "name": "伊莎贝拉",
+      "role_type": "duo_member",
+      "voice_profile_zh": "20岁清亮温柔、进退有度、语调自带阳光优雅感与秘书干练度；劝主席做体检时软语关切却步步笃定",
+      "emotion_modes": [
+        "secretarial_poise",
+        "gentle_medical_concern"
+      ],
+      "tts_guidance_en": "20-year-old graceful, bright young woman voice with polished secretarial efficiency, warm conversational ease, and soft genuine concern when urging a concussion checkup.",
+      "minimax_voice_anchor_en": "20yo poised bright Spanish-heritage female voice, crisp warm secretarial articulation shifting to tender worried persuasion",
+      "audio_fx_filter": "amber_hall_wood_presence",
+      "language_notes": "Smooth standard Mandarin with polite upward cadence and reassuring warmth."
+    },
+    {
+      "character_slug": "isabella-and-babulu:babulu",
+      "name": "巴布鲁",
+      "role_type": "duo_member",
+      "voice_profile_zh": "20岁洪亮沉稳、外交辞令得体的青年男中音；面对主席质疑时先茫然微恼后诚恳劝医，喊出阿巴斯“会长”时满怀赤子崇敬",
+      "emotion_modes": [
+        "diplomatic_president_poise",
+        "fervent_disciple_loyalty"
+      ],
+      "tts_guidance_en": "20-year-old dignified, resonant African-heritage baritone, courteous and composed in diplomatic greetings, earnest when defending Lionheart lineage, and deeply reverent when reporting to Abdul Abbas.",
+      "minimax_voice_anchor_en": "20yo dignified resonant African-heritage male baritone, poised diplomatic elegance shifting to fervent loyal reverence",
+      "audio_fx_filter": "amber_hall_wood_presence or valhalla_carpet_soft_reverb",
+      "language_notes": "Measured formal Mandarin Chinese with clear chest resonance and respectful cadence."
+    },
+    {
+      "character_slug": "sakurai-nanami-and-ryoma-genichiro",
+      "name": "樱井七海 & 龙马弦一郎",
+      "role_type": "composite_duo",
+      "voice_profile_zh": "双人成人写实声线：樱井七海为40余岁妩媚从容与铁腕凛冽切换自如的日式成熟女中音；龙马弦一郎为40余岁沉稳朴实、略带疲惫沙哑却方正可靠的男中音",
+      "emotion_modes": [
+        "executive_poise",
+        "weary_colonel_duty",
+        "widow_silent_grief",
+        "rooftop_commander"
+      ],
+      "tts_guidance_en": "Mature Japanese executive duo: Sakurai Nanami, a poised 40s seductive-yet-iron-willed alto shifting from velvet diplomatic charm to sharp kendo-drill commands; paired with Ryoma Genichiro, a weary, grounded, stone-steady 40s military colonel baritone whose quiet dignity outlasts his broken throat.",
+      "minimax_voice_anchor_en": "40s poised seductive-yet-iron-willed Japanese female alto paired with weary grounded 40s military colonel male baritone",
+      "audio_fx_filter": "clean_executive_dialogue_or_windy_helipad_and_radio_static",
+      "language_notes": "樱井七海斥责下属可夹带日语感叹词“ばかやろう”；龙马弦一郎通讯频道台词略带无线电高频滤波。",
+      "signature_sfx": [
+        "Sharp crisp martial-arts palm slap echoing across 21st-floor library bookshelves",
+        "Cigarette paper crackling in mountain night wind followed by screaming sports-car ceramic brake sparks",
+        "Crackling military radio static punctuated by weak bloodied knuckles tapping Morse rhythm on roadside rock"
+      ]
+    },
+    {
+      "character_slug": "sakurai-nanami-and-ryoma-genichiro:sakurai-nanami",
+      "name": "樱井七海",
+      "role_type": "duo_member",
+      "voice_profile_zh": "40余岁音色醇厚妩媚又不失铁血威仪的成熟御姐女中音，寒暄温柔如水、训斥如刀锋劈下，丧夫及战后继任时极度克制隐忍",
+      "emotion_modes": [
+        "diplomatic_velvet",
+        "kendo_drill_command",
+        "silent_widow_restraint",
+        "patriarch_resolve"
+      ],
+      "tts_guidance_en": "Poised 40s Japanese matriarch alto, warm velvet grace in diplomacy flipping cleanly into sharp commanding military authority and tight, tearless widow restraint.",
+      "minimax_voice_anchor_en": "40s poised Japanese female alto flipping from velvet diplomatic charm to crisp commanding authority and tight tearless grief",
+      "audio_fx_filter": "warm_clean_presence_or_helipad_wind",
+      "language_notes": "严禁娇媚轻浮；须突出前演艺明星出身的优雅咬字与多年监察官的干练底气。"
+    },
+    {
+      "character_slug": "sakurai-nanami-and-ryoma-genichiro:ryoma-genichiro",
+      "name": "龙马弦一郎",
+      "role_type": "duo_member",
+      "voice_profile_zh": "40余岁沉稳方正、微带中年疲惫与烟草砂砾感的低沉男中音，话不多却句句踏实有分量",
+      "emotion_modes": [
+        "weary_bureaucrat_calm",
+        "colonel_radio_briefing",
+        "stern_clan_rebuke"
+      ],
+      "tts_guidance_en": "Grounded, slightly weary 40s Japanese colonel baritone with unassuming salaryman cadence, crisp radio discipline, and rock-solid upright clan dignity.",
+      "minimax_voice_anchor_en": "Grounded slightly weary 40s Japanese male baritone with steady radio discipline and unyielding upright dignity",
+      "audio_fx_filter": "military_walkie_talkie_bandpass_or_clean_baritone",
+      "language_notes": "对讲机向宫本志雄通报时叠加轻度无线电窄带滤波。"
+    },
+    {
+      "character_slug": "wan-boqian",
+      "name": "万博倩",
+      "role_type": "supporting",
+      "voice_profile_zh": "23岁清脆利落、带点北方女生务实爽朗与小脾气的年轻女声；极度疲惫时略显沙哑，盲推告别时转入温柔通透如微光般的轻笑",
+      "emotion_modes": [
+        "guarded_exhausted_specialist",
+        "teary_poker_restraint",
+        "radiant_farewell_whisper"
+      ],
+      "tts_guidance_en": "23-year-old crisp, sharp-witted Chinese female field specialist voice, carrying dry exhaustion and feisty stubborn pride in the dark subway maze before melting into warm, softly alluring tenderness at her selfless final farewell.",
+      "minimax_voice_anchor_en": "23yo crisp practical Chinese young woman voice, dry exhausted resilience and playful stubbornness warming into serene tender farewell",
+      "audio_fx_filter": "concrete_subway_tunnel_reverb or dry_table_intimacy",
+      "language_notes": "Natural conversational northern Mandarin Chinese with crisp everyday phrasing and warm encouraging softness at parting.",
+      "signature_sfx": [
+        "vintage_1977_subway_brake_metallic_screech",
+        "dull_gold_chips_and_tin_bottle_caps_all_in_slide",
+        "nine_skulled_dealer_bone_rattle_and_poker_flick",
+        "light_heels_running_faster_into_dark_tunnel_echo"
+      ]
+    },
+    {
+      "character_slug": "xu-twins",
+      "name": "徐岩岩 & 徐淼淼",
+      "role_type": "composite_duo",
+      "voice_profile_zh": "憨直圆润又爱凑热闹的双胞胎青年喜剧搭档声线：兄长徐岩岩略显稳重察言观色，弟弟徐淼淼高半度爱插科打诨起哄",
+      "emotion_modes": [
+        "chubby_innocent_comic",
+        "nervous_diner_whisper",
+        "slim_alumni_gossip"
+      ],
+      "tts_guidance_en": "Identical Chinese twin brothers voices: elder brother Xu Yanyan slightly rounder, earnestly apologetic yet observant; younger brother Xu Miaomiao half a pitch brighter, loud and eager to gossip over free pizza and soda.",
+      "minimax_voice_anchor_en": "Comedic Chinese twin male duo: warm round-toned observant elder twin paired with slightly brighter fast-talking teasing younger twin",
+      "audio_fx_filter": "youth_ensemble_dry_room or pizza_diner_ambience",
+      "language_notes": "Natural lively southern-Chinese Mandarin teenage banter shifting to relaxed college-graduate conversational tone in Book IV.",
+      "signature_sfx": [
+        "snug_suit_hands_patting_round_bellies",
+        "theater_overhead_spotlight_heavy_clunk",
+        "ice_cubes_and_straw_slurping_unlimited_cola",
+        "twin_elbow_nudge_and_hushed_reunion_whisper"
+      ]
+    },
+    {
+      "character_slug": "xu-twins:xu-yanyan",
+      "name": "徐岩岩",
+      "role_type": "duo_member",
+      "voice_profile_zh": "18–22岁憨直无辜、略带察言观色与劝架圆滑感的大哥男声；台词常带小心翼翼试探与捅人咬耳朵节奏",
+      "emotion_modes": [
+        "innocent_matter_of_fact",
+        "cautious_diner_probe",
+        "reunion_brother_whisper"
+      ],
+      "tts_guidance_en": "18-to-22yo Chinese elder twin brother voice, earnest, slightly rounder comedic tone with innocent matter-of-fact delivery shifting to cautious hushed whispers.",
+      "minimax_voice_anchor_en": "18-22yo cheerful earnest Chinese elder twin male voice, innocent comic cadence and cautious whispered gossip",
+      "audio_fx_filter": "youth_ensemble_dry_room",
+      "language_notes": "Natural relaxed Mandarin with innocent shrugging cadence."
+    },
+    {
+      "character_slug": "xu-twins:xu-miaomiao",
+      "name": "徐淼淼",
+      "role_type": "duo_member",
+      "voice_profile_zh": "18–22岁略高半度、爽快大嗓门、爱吐槽起哄与传小道消息的弟弟男声；吃披萨喊无限续杯可乐时兴致勃勃",
+      "emotion_modes": [
+        "boisterous_freeload_cheer",
+        "snarky_diner_banter",
+        "reunion_gossip_chime"
+      ],
+      "tts_guidance_en": "18-to-22yo Chinese younger twin brother voice, half a pitch brighter and louder than his twin, enthusiastic about free pizza and eager to chime in with gossip.",
+      "minimax_voice_anchor_en": "18-22yo bright lively Chinese younger twin male voice, enthusiastic teasing banter and playful gossip chime-in",
+      "audio_fx_filter": "youth_ensemble_dry_room",
+      "language_notes": "Lively rapid Mandarin banter matching his brother's comedic timing."
     }
   ]
 }

@@ -19,9 +19,9 @@
     "布加迪威龙"
   ],
   "visual_anchor": "186cm 意大利贵族青年 + 璨金蓬松长发 + 冰蓝瞳孔 + 纯白高定礼服配水钻蕾丝领巾 / 双持银色沙漠之鹰与黑猎刀“狄克推多”",
-  "short_anchor_en": "Caesar Gattuso (real-life 20yo 186cm sculpted Italian aristocratic male actor, radiant flowing golden hair, piercing ice-blue eyes, bespoke white formal suit with crystal-embellished lace cravat, dual-wielding custom silver heavy pistols and matte black hunting knife Dictator)",
+  "short_anchor_en": "Caesar Gattuso (real-life 20yo 186cm handsome youthful Italian aristocratic male actor, smooth clean-shaven youthful jaw, radiant shoulder-length flowing golden blond hair, piercing ice-blue eyes, bespoke white formal suit with crystal-embellished ivory lace cravat)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A handsome, sculpted 20-year-old 186cm Italian aristocratic male lead actor portraying Caesar Gattuso, with radiant flowing golden blond hair, piercing ice-blue eyes, sharp Greco-Roman facial bone structure, and a composed proud half-smile with chin slightly raised. Wearing an immaculate tailored bespoke white formal wool suit with a crisp white shirt and crystal-embellished ivory lace cravat, dual-wielding two customized brushed-silver heavy pistols with ebony-and-ivory grips, and a matte black tactical alchemical hunting knife Dictator sheathed at his waist. Set inside a real European baroque gothic palace hall with warm golden crystal chandelier bokeh and velvet shadows, flattering directional cinema key light, authentic tailored wool and metal textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly handsome, youthful 20-year-old 186cm Italian aristocratic college student lead male actor portraying Caesar Gattuso: smooth youthful clean-shaven classical Greco-Roman jawline with zero aging creases, radiant shoulder-length flowing golden blond hair catching warm sunlight, piercing ice-blue eyes, chin slightly raised with a relaxed proud aristocratic knightly half-smile. Wearing an immaculate razor-tailored pure ivory-white bespoke three-piece formal wool suit, crisp white shirt, and crystal-embellished ivory silk lace cravat with a single small fresh crimson rose tucked cleanly in his left lapel buttonhole, both hands resting casually in his white trouser pockets with zero props or weapons. Set inside a grand European baroque marble hall with soft warm golden crystal chandelier bokeh and velvet shadows, flattering directional cinema key light, natural youthful skin pores and crisp tailored wool texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on the tilting wet steel deck of a burning vessel during a torrential midnight rainstorm on the Yangtze River. A sculpted 20-year-old Italian actor portraying Caesar Gattuso in a drenched black tactical combat suit, golden hair plastered wet to his forehead, a crisp white silk handkerchief tied tightly over his eyes as a blindfold with faint blood trickling near his ear. Standing fearlessly amidst howling wind, dense white steam, and practical pyrotechnic orange firelight behind him, he shoulders and aims a heavy matte-black Barrett anti-materiel sniper rifle toward the glowing boiling river waves. Subtle realistic atmospheric air-refraction ripples (Sickle Weasel wind currents) swirl rain droplets around him as blue-white muzzle tracers streak across the storm. Hollywood practical wet-down and pyrotechnic VFX, anamorphic lens flares, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a collapsing Beijing marble banquet hall filled with swirling high-pressure air-refraction shockwaves and shattered stone debris (Vampire Sickle). A 20-year-old golden-haired Italian actor in a tattered dust-and-blood-stained bespoke white suit stands defiantly with blazing molten-gold dragon pupils beside a sleek silver-haired male secretary in a dark suit, crossing two twin matte-black alchemical hunting knives (Dictator and Augustus) that erupt with crackling deep-violet high-voltage electric arc domes illuminating the dusty hall. High-contrast Hollywood practical stunt debris and electrical VFX lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
@@ -166,12 +166,88 @@
     "emotion_modes": [
       "aristocratic_swagger",
       "battlefield_command_steel",
-      "restrained_solitude"
+      "restrained_solitude",
+      "anger_defiance"
     ],
     "tts_guidance_en": "Confident, bright, charismatic 20-year-old Italian aristocrat baritone voice, relaxed effortless swagger with clear projection; crisp commanding steel during battle, shifting to quiet, slightly hoarse restrained vulnerability when speaking of his late mother or staring at forgotten memories.",
-    "minimax_voice_anchor_en": "20-year-old resonant bright European baritone, rich chest resonance and effortless aristocratic cadence, razor-sharp commanding shouts in combat and quiet breathy restraint in solitary scenes",
+    "minimax_voice_anchor_en": "A proud, magnetic 20-year-old northern Italian aristocratic prince with a rich, sunlit, commanding baritone—effortless noble swagger on the surface backed by fearless classical heroism and steel dignity beneath knowing the world is cruel; speaks proud expressive Italian natively and fluent Mandarin Chinese with a natural noble Italian accent",
     "audio_fx_filter": "clean_cinematic_presence_or_deafened_muffled_subjective_fx_in_storm",
     "language_notes": "Fluent authoritative Mandarin Chinese or Italian-accented English with authentic Italian phrases (e.g. Gattuso family honor terms)",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "20岁意大利豪门少主（186cm）",
+      "vocal_register": "磁性亮泽华丽男中音（resonant bright European baritone）",
+      "resonance_and_texture": "胸腔共鸣饱满敞亮，带轻微古典咏叹调般的松弛与贵族骄傲质感",
+      "accent": "字正腔圆而舒展的普通话，带有欧式骑士腔调的直爽重音与从容尾音"
+    },
+    "speech_habits_zh": "话风坦荡直球、充满古典荣耀感（“我是正义的朋友”“我的骄傲”）；绝不阴沉算计或小家子气；面对家族长辈时哪怕愤怒也依然保有骑士脊梁与洁癖。",
+    "breath_and_phrasing_zh": "日常与战前说话气息极其充沛敞亮、带一丝阳光笑意；战地指挥短促咬死如金属撞击；忆及亡母古尔薇格时音量突轻、气息略发哑。",
+    "negative_voice_anchors": [
+      "no sleazy playboy drawl or oily villainous chuckle",
+      "no timid hesitant mumble",
+      "no flat robotic newsreader cadence"
+    ],
+    "voice_master_file": "characters/caesar-gattuso/voice/voice-master.wav",
+    "voice_master_audition_zh": "既然决定了，就昂首大步走进阳光里，没什么值得退缩的。",
+    "voice_master": {
+      "master_file": "characters/caesar-gattuso/voice/voice-master.wav",
+      "audition_text_zh": "既然决定了，就昂首大步走进阳光里，没什么值得退缩的。",
+      "master_acting_en": "proud, radiant 20-year-old Italian young nobleman speaking fluent, clearly intelligible Mandarin Chinese with a subtle authentic Italian accent—effortless aristocratic pride and sunlit fearless heroism, warm open chest resonance, never flat",
+      "master_breath_en": "confident open chest breath, lifted proud cadence with natural European rhythmic lilt",
+      "base_seed": 409867,
+      "use_native_ref_for_zh_master": true
+    },
+    "emotion_profiles": {
+      "aristocratic_swagger": {
+        "label_zh": "喜/常 · 豪门骄傲与阳光坦荡",
+        "emotion_category": "joy",
+        "pace_cps": "3.2-3.9",
+        "breath_cue_en": "open chest breath carrying natural amused confidence and buoyant cadence",
+        "acting_en": "effortless aristocratic swagger, warm bright projection with relaxed humorous confidence",
+        "sample_text_zh": "在球场上的人绝不闪避，闪避的人，就已经输了。",
+        "target_peak": 0.82,
+        "slow": false
+      },
+      "battlefield_command_steel": {
+        "label_zh": "决/怒 · 骑士战场号令",
+        "emotion_category": "resolve",
+        "pace_cps": "3.0-3.7",
+        "breath_cue_en": "sharp decisive breath driving resonant high-conviction chest projection",
+        "acting_en": "fierce heroic certainty and steel-edged battlefield conviction, booming with noble defiance",
+        "sample_text_zh": "我不是组长，我是正义的朋友！从不丢下朋友就是我的正义！",
+        "target_peak": 0.88,
+        "slow": false
+      },
+      "anger_defiance": {
+        "label_zh": "怒 · 决裂家族冷喝",
+        "emotion_category": "anger",
+        "pace_cps": "3.1-3.8",
+        "breath_cue_en": "sharp contemptuous exhale before biting down on the final command",
+        "acting_en": "scathing aristocratic contempt snapping into a razor-sharp cold dismissal",
+        "sample_text_zh": "我的婚约和家族无关，现在带着你的慷慨，滚！",
+        "target_peak": 0.88,
+        "slow": false
+      },
+      "restrained_solitude": {
+        "label_zh": "哀 · 忆及亡母与失落记忆",
+        "emotion_category": "sadness",
+        "pace_cps": "2.4-2.9",
+        "breath_cue_en": "quiet uneven exhale, bright chest resonance dimming into hoarse private hush",
+        "acting_en": "quiet, slightly hoarse restrained vulnerability stripping away all bravado in private grief",
+        "sample_text_zh": "她看不见也听不见，没人握着她的手，她会觉得世上没人要她了。",
+        "target_peak": 0.6,
+        "slow": true
+      }
+    },
+    "voice_master_native": {
+      "language_code": "it",
+      "language_name_en": "Italian",
+      "language_name_zh": "意大利语",
+      "master_file": "characters/caesar-gattuso/voice/voice-master-it.wav",
+      "audition_text_native": "Il mondo è sporco e il sangue è crudele, lo so bene. Ma io cammino comunque a testa alta, sotto il sole.",
+      "master_acting_en": "proud, bold 20-year-old Italian young nobleman speaking everyday Italian unaccompanied inside a completely silent booth—charismatic noble swagger on the surface, fearless pride beneath acknowledging a cruel world, open baritone chest resonance, strictly zero music",
+      "master_breath_en": "confident chest breath, slight proud pause before lifting tone with fearless dignity",
+      "base_seed": 409823
+    }
   }
 }

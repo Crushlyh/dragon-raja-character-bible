@@ -1,0 +1,129 @@
+{
+  "id": "beowulf",
+  "slug": "beowulf",
+  "name": "贝奥武夫（嗜龙血者）",
+  "alias": "嗜龙血者 / 前行动队队长 / 贝奥武夫元老",
+  "tier": 2,
+  "tier_label": "二梯队 · 秘党百岁元老与旧日铁血屠龙统帅",
+  "faction": "秘党元老会 / 贝奥武夫家族",
+  "palette": [
+    "石灰岩苍白",
+    "深铁黑",
+    "血色熔金"
+  ],
+  "symbols": [
+    "布满细密白色龙鳞的苍老双手",
+    "血色黄金瞳",
+    "石灰岩墓碑般的苍白威仪",
+    "剧毒龙血烈酒",
+    "古战场悼亡口琴"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "苍白如石灰岩墓碑的百岁北欧元老 + 深黑古典礼服 + 手背细密白色龙鳞 + 血色黄金瞳",
+  "short_anchor_en": "Beowulf the Dragon-Blood Drinker (real-life gaunt imposing 80s-looking Nordic elder actor with deathly pale limestone-like skin, silver-white swept hair, burning crimson-gold eyes, wearing a heavy tailored charcoal-black heritage coat with aged hands subtly covered in fine interlocking white dragon scales)",
+  "physical_profile": {
+    "age": "超过130岁（外貌呈极度苍白威严的80岁上下北欧长者态）",
+    "height_cm": null,
+    "height_with_shoes_cm": null,
+    "scale_note": "原著未明示精确厘米数；明确纠正史诗传说中“血红壮汉”印象，实为苍白厚重如“石灰岩墓碑”的高大瘦削百岁老元老（《龙族Ⅳ》L3305），选角视觉基准约 182–186 cm。",
+    "build": "高大瘦削却如厚实石灰岩墓碑般沉重森严的北欧老战将体格",
+    "hair": "向后一丝不苟梳理的银白斑驳短发与浓密长眉",
+    "eyes": "深邃森冷的北欧眼眸，动怒或震慑时点燃熊熊如炬的血色黄金瞳（《龙族Ⅳ》L3327、L3595、L3677）",
+    "distinctive_marks": "异常苍白肌肤，苍老双手皮肤表面布满在微光下泛出冷光的细密白色鳞片（《龙族Ⅳ》L3305、L3349）"
+  },
+  "negative_anchors": [
+    "blood-red skinned muscular barbarian brute or shirtless berserker at council table",
+    "over-the-top monster claws or full-body grotesque reptilian transformation",
+    "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige international dark-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An imposing, gaunt Nordic elder actor portraying 130-year-old Secret Party patriarch Beowulf (appearing weathered 80s), sitting immovable like a thick pale limestone tombstone in the shadowy recess of a gothic council chamber. Deathly pale skin, sharp aristocratic weathered bones, swept-back silver-white hair, and fierce deep-set eyes igniting with a subtle burning crimson-gold glow. Wearing a heavy tailored dark charcoal-black wool heritage council coat over a dark high-collar shirt; resting on the black oak table, his aged pale hands reveal fine, realistic interlocking white reptilian scales catching faint cold rim light. Chiaroscuro shadow lighting with cool distant holographic cyan reflections, authentic skin pores and fine scale micro-texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy political thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the cavernous gothic Valhalla elder hall at night. Hovering above the curved black oak council table, massive translucent cyan optical holographic blueprints of human alchemical matrices glow from EVA, illuminating stunned white-haired elders. On the left foreground, gaunt pale Nordic elder Beowulf in his heavy charcoal-black coat leans fiercely forward, white-scaled hand planted on the oak table and eyes blazing with crimson-gold fury as he confronts the disheveled Hawaiian-shirted Vice Principal Flamel pinned back into his chair by two elders at the far end of the table. Dramatic icy cyan hologram light clashing with warm gothic candle shadows, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "beowulf@valhalla-elder",
+      "label_zh": "英灵殿阴影深黑古典元老礼服态（主定妆）",
+      "arc_scope": "龙族Ⅳ",
+      "prompt_snippet_en": "gaunt deathly pale Nordic elder actor with fine white reptilian scales across aged hands and burning crimson-gold eyes, wearing a heavy tailored charcoal-black heritage wool coat in a dark gothic council chamber"
+    },
+    {
+      "state_id": "beowulf@icefield-warlord",
+      "label_zh": "昔日北欧雪原“行动队”血战重装态",
+      "arc_scope": "龙族Ⅳ背景回忆",
+      "prompt_snippet_en": "same pale scarred Nordic warrior in fur-lined weathered black leather battle gear holding an ancient long-handled battleaxe and a blood-stained silver flask on a frozen snowfield"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "limestone_shadow_stare",
+      "label_zh": "阴影墓碑森寒审视态",
+      "prompt_snippet_en": "immovable deathly pale elder face half-buried in gothic shadow, eyes cold and unreadable like ancient stone"
+    },
+    {
+      "expression_id": "blood_gold_fury_glare",
+      "label_zh": "血色黄金瞳喷火问责态",
+      "prompt_snippet_en": "furrowed brow and blazing crimson-gold pupils radiating terrifying dragon-slayer fury"
+    },
+    {
+      "expression_id": "grim_respect_acknowledgment",
+      "label_zh": "对视恺撒微颔首认可态",
+      "prompt_snippet_en": "subtle tight-lipped nod of grudging warrior respect toward a worthy younger patriarch"
+    },
+    {
+      "expression_id": "ice_vault_shudder_vote",
+      "label_zh": "谈及冰下怪物微颤表决态",
+      "prompt_snippet_en": "brief suppressed chill passing over weathered features before raising a pale white-scaled hand in grim resolve"
+    }
+  ],
+  "signature_sfx": [
+    "scaled_palm_oak_press",
+    "council_table_fist_slam",
+    "lone_harmonica_battlefield_elegy",
+    "crimson_gold_pupil_low_resonance"
+  ],
+  "copyright_substitutions": [],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "beowulf",
+    "name": "贝奥武夫",
+    "role_type": "supporting",
+    "voice_profile_zh": "冷硬沙哑、宛如两柄锯齿剑相互摩擦般极具压迫感的百三十岁北欧男低音；平时惜字如金如重石落地，暴怒问责时自带铁血统帅的滚雷震慑",
+    "emotion_modes": [
+      "limestone_cold_authority",
+      "blood_gold_furious_interrogation",
+      "grim_respect_acknowledgment",
+      "shuddering_hellgate_decree"
+    ],
+    "tts_guidance_en": "Grim, gravelly, metallic-rasping Nordic elder baritone sounding like two serrated steel blades grinding together; icy limestone stillness in council shadows erupting into thunderous battlefield command when enraged.",
+    "minimax_voice_anchor_en": "Deep rasping Nordic elder bass-baritone with metallic serrated-steel grit, icy slow cadence exploding into commanding iron-fisted roars.",
+    "audio_fx_filter": "gothic_valhalla_stone_reverb in council chamber",
+    "language_notes": "Grave formal Mandarin Chinese or Nordic-inflected authoritative English",
+    "sub_voices": []
+  },
+  "images": {
+    "directory": "characters/beowulf/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "英灵殿阴影深色礼服与手背白鳞定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "演员全身三视图与白鳞手背材质参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四联核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "《龙族Ⅳ》英灵殿全息揭露尼伯龙根计划逼宫分镜"
+      }
+    ]
+  }
+}

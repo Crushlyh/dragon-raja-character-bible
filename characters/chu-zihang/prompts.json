@@ -20,7 +20,7 @@
   "visual_anchor": "183cm 清瘦剑客身形 + 黑发低眉微遮冷峻面庞 + 永不熄灭的熔金黄金瞳 + 墨绿校服 + 名刀“村雨”",
   "short_anchor_en": "Chu Zihang (real-life 20yo 183cm stoic lean Chinese actor, slightly long messy black hair partially shading his sharp cold face, intensely glowing eternal molten-gold eyes, tailored dark emerald-green Cassell academy uniform, holding Japanese katana Murasame at his side)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A stoic, lean 20-year-old 183cm Chinese lead male actor portraying Chu Zihang, slightly long wispy jet-black hair partially shading his sharp sculpted cold face, emotionless composed expression, intensely glowing eternal molten-gold dragon pupils catching the light. Wearing a tailored dark emerald-green wool Cassell academy blazer with crisp white shirt and dark tie, holding a sleek traditional Japanese katana Murasame vertically at his side with pale slender strong fingers, faint realistic embers and subtle heat-shimmer ripples rising near the blade. Standing beneath a real rain-streaked European gothic stone cathedral archway at dusk, cold steel-blue and slate-grey ambient shadows contrasting sharply with his warm golden eyes, authentic tailored wool and forged steel textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extraordinarily handsome, top-tier Chinese leading film actor in his prime at 20 years old (183cm tall, lean sword-straight noble posture) portraying Chu Zihang: flawlessly balanced symmetrical East Asian features, sculpted straight nose bridge, sharp clean chiseled jawline, smooth luminous cold-porcelain skin with healthy clear texture, natural airy layered silky black hair softly grazing his brows and temples, and calm refined phoenix eyes whose clear irises glow softly with rich molten amber-gold light. Wearing an immaculate razor-tailored dark emerald-green Cassell academy wool blazer, crisp white shirt, and dark silk tie, one clean slender hand holding a sleek matte-black lacquered Japanese katana Murasame cleanly enclosed inside its scabbard at his side. Standing beneath an atmospheric European gothic stone archway in gentle evening mist, flattering cinematic key light illuminating his handsome face, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a historic European stone gothic chapel at night. A solitary lean 20-year-old Chinese actor portraying Chu Zihang stands calmly in the center aisle wearing a dark green academy uniform and gripping katana Murasame, wet black hair whipping upward, blazing molten-gold dragon pupils piercing the gloom. Suddenly an apocalyptic, blinding welding-arc white-gold flame shockwave (Word Spirit Junyan) erupts radially around him, shattering towering stained-glass windows into flying crystal shards and charring oak pews into swirling ash. Extreme dynamic contrast between blinding white-orange core firelight and deep charcoal shadows, slow-motion practical pyrotechnic debris and flying embers, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens under shimmering emerald-green northern aurora lights on a surreal mirror-flat frozen island coast in the Greenland Sea (Avalon). A solitary stoic 20-year-old Chinese actor in a dark polar tactical combat suit, long black hair whipped by freezing wind, tears off his dark contact lenses to reveal blazing eternal crimson-gold eyes, dual-wielding two forged Japanese katanas (Onikiri and Doujikiri) as he leaps across the shallow dark mirror water toward an approaching wooden boat lit by an eerie lantern carrying a towering white-shrouded one-eyed Death figure on an eight-legged shadow steed. Freezing mist, flying water droplets, and faint glowing embers swirling in the aurora reflections, Hollywood practical optical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
@@ -165,12 +165,77 @@
     "emotion_modes": [
       "stoic_flat_steel",
       "quiet_family_warmth",
-      "hoarse_blood_ignition"
+      "hoarse_blood_ignition",
+      "sadness_quiet"
     ],
     "tts_guidance_en": "Cool, stoic, deeply restrained 20-year-old Chinese young man baritone-tenor, flat emotionless cadence like cold steel; subtle quiet warmth when speaking to his family or junior brother, shifting to hoarse breathless intensity during bloodline ignition and final confrontation without theatrical yelling.",
     "minimax_voice_anchor_en": "20-year-old cool restrained Chinese baritone-tenor, clipped clean endings, calm deadpan delivery for everyday and comic lines, tight gravelly restraint during combat without screaming",
     "audio_fx_filter": "clean_dry_close_mic_with_restrained_chest_compression_in_combat",
     "language_notes": "Crisp Mandarin Chinese with minimal filler particles; formal deadpan English or short practiced Japanese phrases for Tokyo arc",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "20岁学院三年级（高冷孤狼剑客）",
+      "vocal_register": "清冷低沉青年男中低音（cool restrained baritone-tenor）",
+      "resonance_and_texture": "质感像冷铁或深井静水，咬字极其精确干净，绝无油腻或夸张颤音",
+      "accent": "干脆利落的标准普通话，极少使用口语废词或语气助词"
+    },
+    "speech_habits_zh": "台词极简、字字落地、无多余感叹词；常以一本正经的平直语气讲出荒诞冷幽默或交代生活琐事（三元低脂奶配一方糖）；哪怕濒死爆血也绝不情绪失控哭闹。",
+    "breath_and_phrasing_zh": "日常对话气息浅而稳，句尾干脆收断不拖尾音；悲痛或压抑时只在停顿多留半拍；爆血决战时喉头压紧挤出沙哑，绝不变成无能狂怒嘶吼。",
+    "negative_voice_anchors": [
+      "no theatrical anime screaming or frantic yelling",
+      "no casual slangy banter or sloppy trailing endings",
+      "no bubbly cheerful inflection"
+    ],
+    "voice_master_file": "characters/chu-zihang/voice/voice-master.wav",
+    "voice_master_audition_zh": "雨下大了，先回车里等一会儿，剩下的事我来处理就好。",
+    "voice_master": {
+      "master_file": "characters/chu-zihang/voice/voice-master.wav",
+      "audition_text_zh": "雨下大了，先回车里等一会儿，剩下的事我来处理就好。",
+      "master_acting_en": "calm, stoic, deeply composed 20-year-old young man speaking steadily in everyday rain with quiet reliability and flat precision",
+      "master_breath_en": "steady shallow breath, clipped clean sentence endings with zero wasted motion",
+      "base_seed": 307200
+    },
+    "emotion_profiles": {
+      "stoic_flat_steel": {
+        "label_zh": "常 · 面瘫冷铁日常/冷幽默",
+        "emotion_category": "neutral",
+        "pace_cps": "3.0-3.5",
+        "breath_cue_en": "near-zero emotional rise, crisp unhurried breaks, deadpan precision",
+        "acting_en": "cool, stoic, deeply restrained flat steel cadence delivering serious lines with calm deadpan clarity",
+        "sample_text_zh": "没有希望，你什么都做不到。",
+        "target_peak": 0.8,
+        "slow": false
+      },
+      "quiet_family_warmth": {
+        "label_zh": "喜/暖 · 对家人师弟的克制温和",
+        "emotion_category": "joy",
+        "pace_cps": "2.9-3.4",
+        "breath_cue_en": "softened gentle inhale, subtle warm drop on domestic details",
+        "acting_en": "quiet, understated warmth beneath calm stoic restraint, gently attentive when caring for family",
+        "sample_text_zh": "记得提醒我妈每天喝低脂奶，加一块方糖，低火热五分钟。",
+        "target_peak": 0.74,
+        "slow": true
+      },
+      "sadness_quiet": {
+        "label_zh": "哀 · 雨夜独白与悼亡低问",
+        "emotion_category": "sadness",
+        "pace_cps": "2.5-3.0",
+        "breath_cue_en": "silent 0.4s pause before speaking, barely audible soft sigh without weeping",
+        "acting_en": "quiet, hollow, rain-soaked stillness carrying years of unspoken grief without tears or wavering",
+        "sample_text_zh": "爸爸，又下雨啊……你现在，真的是夏弥么？",
+        "target_peak": 0.62,
+        "slow": true
+      },
+      "hoarse_blood_ignition": {
+        "label_zh": "怒/决 · 爆血死战沙哑压迫",
+        "emotion_category": "anger",
+        "pace_cps": "2.7-3.3",
+        "breath_cue_en": "tight strained inhale through clenched jaw, intense gravelly chest restraint without screaming",
+        "acting_en": "hoarse, breathless, iron-willed intensity pushed through high bloodline strain without theatrical yelling",
+        "sample_text_zh": "那是我的宿敌，我已经找了他很多年。",
+        "target_peak": 0.86,
+        "slow": true
+      }
+    }
   }
 }

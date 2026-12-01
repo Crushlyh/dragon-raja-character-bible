@@ -1,7 +1,7 @@
 {
   "project": "Dragon Raja Character Bible (Books I-IV + Prequel)",
   "style_preset": "prestige Chinese youth-fantasy live-action drama still, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, photogenic youthful lead actors with natural harmonious human facial proportions and relaxed candid expressions, flattering soft directional cinema lighting, luminous natural skin, authentic tailored fabrics, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render",
-  "total_characters": 49,
+  "total_characters": 61,
   "characters": [
     {
       "id": "caesar_gattuso",
@@ -17,7 +17,7 @@
         "冰蓝"
       ],
       "style_mode": "live_action_35mm_cinema",
-      "short_anchor_en": "Caesar Gattuso (real-life 20yo 186cm sculpted Italian aristocratic male actor, radiant flowing golden hair, piercing ice-blue eyes, bespoke white formal suit with crystal-embellished lace cravat, dual-wielding custom silver heavy pistols and matte black hunting knife Dictator)",
+      "short_anchor_en": "Caesar Gattuso (real-life 20yo 186cm handsome youthful Italian aristocratic male actor, smooth clean-shaven youthful jaw, radiant shoulder-length flowing golden blond hair, piercing ice-blue eyes, bespoke white formal suit with crystal-embellished ivory lace cravat)",
       "negative_anchors": [
         "greasy sleazy playboy or exaggerated villain smirk",
         "short dark buzzcut hair",
@@ -105,7 +105,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A handsome, sculpted 20-year-old 186cm Italian aristocratic male lead actor portraying Caesar Gattuso, with radiant flowing golden blond hair, piercing ice-blue eyes, sharp Greco-Roman facial bone structure, and a composed proud half-smile with chin slightly raised. Wearing an immaculate tailored bespoke white formal wool suit with a crisp white shirt and crystal-embellished ivory lace cravat, dual-wielding two customized brushed-silver heavy pistols with ebony-and-ivory grips, and a matte black tactical alchemical hunting knife Dictator sheathed at his waist. Set inside a real European baroque gothic palace hall with warm golden crystal chandelier bokeh and velvet shadows, flattering directional cinema key light, authentic tailored wool and metal textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly handsome, youthful 20-year-old 186cm Italian aristocratic college student lead male actor portraying Caesar Gattuso: smooth youthful clean-shaven classical Greco-Roman jawline with zero aging creases, radiant shoulder-length flowing golden blond hair catching warm sunlight, piercing ice-blue eyes, chin slightly raised with a relaxed proud aristocratic knightly half-smile. Wearing an immaculate razor-tailored pure ivory-white bespoke three-piece formal wool suit, crisp white shirt, and crystal-embellished ivory silk lace cravat with a single small fresh crimson rose tucked cleanly in his left lapel buttonhole, both hands resting casually in his white trouser pockets with zero props or weapons. Set inside a grand European baroque marble hall with soft warm golden crystal chandelier bokeh and velvet shadows, flattering directional cinema key light, natural youthful skin pores and crisp tailored wool texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on the tilting wet steel deck of a burning vessel during a torrential midnight rainstorm on the Yangtze River. A sculpted 20-year-old Italian actor portraying Caesar Gattuso in a drenched black tactical combat suit, golden hair plastered wet to his forehead, a crisp white silk handkerchief tied tightly over his eyes as a blindfold with faint blood trickling near his ear. Standing fearlessly amidst howling wind, dense white steam, and practical pyrotechnic orange firelight behind him, he shoulders and aims a heavy matte-black Barrett anti-materiel sniper rifle toward the glowing boiling river waves. Subtle realistic atmospheric air-refraction ripples (Sickle Weasel wind currents) swirl rain droplets around him as blue-white muzzle tracers streak across the storm. Hollywood practical wet-down and pyrotechnic VFX, anamorphic lens flares, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a collapsing Beijing marble banquet hall filled with swirling high-pressure air-refraction shockwaves and shattered stone debris (Vampire Sickle). A 20-year-old golden-haired Italian actor in a tattered dust-and-blood-stained bespoke white suit stands defiantly with blazing molten-gold dragon pupils beside a sleek silver-haired male secretary in a dark suit, crossing two twin matte-black alchemical hunting knives (Dictator and Augustus) that erupt with crackling deep-violet high-voltage electric arc domes illuminating the dusty hall. High-contrast Hollywood practical stunt debris and electrical VFX lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
@@ -124,40 +124,43 @@
         "火焰红"
       ],
       "style_mode": "live_action_35mm_cinema",
-      "short_anchor_en": "Nono / Chen Motong (real-life 20yo 170cm 49kg slender Chinese actress, sleek straight deep burgundy wine-red long hair with subtle natural tips, slightly boyish crisp eyebrows, rare deep wine-red tinted sharp eyes, tailored dark purple wool skirt suit, gold-and-amethyst custom jewelry, silver clover earrings and 10cm purple-gold Mary Jane heels)",
+      "short_anchor_en": "Nono / Chen Motong (real-life breathtaking 19-to-20yo 170cm 49kg slender Chinese sophomore college lead actress photographed on unretouched 35mm cinema film, narrow three-dimensional Greek-sculpture oval-V face with razor-slim tapered jawline and high straight nose bridge, natural ivory-warm skin with visible fine pores and zero beauty filter, glossy pin-straight deep burgundy wine-red long hair, crisp slightly boyish eyebrows, striking fox-like upturned dark wine-red tinted eyes and cool teasing little-witch smirk, slim narrow-shouldered tailored dark purple wool skirt suit, moon-white silk blouse, gold-and-amethyst custom jewelry, silver clover earrings and 10cm purple-gold Mary Jane heels)",
       "negative_anchors": [
         "no big curls, no perm, and no wavy hair—must keep sleek straight dark burgundy wine-red hair",
+        "no wide face, no round pancake face, no broad jaw, and no puffy flat cheeks—must preserve sculpted narrow Greek-sculpture oval-V facial bone structure",
+        "no beauty filter, no airbrushed skin smoothing, no bleached porcelain skin, and no tired dark eye bags",
+        "no mature 26-30yo corporate executive face, no deep nasolabial smile lines, and no boxy broad shoulder pads on 19-20yo Nono",
         "no pure pitch-black eyes or neon glowing eyes—preserve subtle deep wine-red tinted dark eyes",
         "no heavy stocky build or bulky oversized garments hiding her 170cm 49kg slender frame",
         "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
       ],
       "outfit_states": [
         {
-          "state_id": "purple_skirt_suit",
+          "state_id": "chen-motong-nono@purple_skirt_suit",
           "label_zh": "天使降临深紫套裙主定妆",
           "arc_scope": "S1 EP02",
           "prompt_snippet_en": "real-life 20yo 170cm slender Chinese actress with sleek straight dark burgundy wine-red hair, tailored dark purple wool blazer and skirt over moon-white silk blouse, sheer purple tights, 10cm purple-gold Mary Jane heels, gold-and-amethyst jewelry, and silver clover earrings"
         },
         {
-          "state_id": "casual_baseball_cap",
+          "state_id": "chen-motong-nono@casual_baseball_cap",
           "label_zh": "初遇日常棒球帽运动装",
           "arc_scope": "S1",
           "prompt_snippet_en": "real-life 20yo 170cm slender Chinese actress with sleek straight dark burgundy hair under a dark baseball cap, white fitted tank top, unbuttoned blue vertical-striped short-sleeve shirt with sunglasses hooked at collar, slim blue jeans, and purple-patterned running shoes"
         },
         {
-          "state_id": "crimson_combat_scar",
+          "state_id": "chen-motong-nono@crimson_combat_scar",
           "label_zh": "自由一日深红作战服与温泉战损态",
           "arc_scope": "S1–S2",
           "prompt_snippet_en": "real-life 20yo slender Chinese actress with dark burgundy hair in a high taut ponytail, wearing a sleek crimson tactical bodysuit with waist pistol holster, or white off-shoulder swimsuit revealing a healed chest scar"
         },
         {
-          "state_id": "wedding_qipao_pipes",
+          "state_id": "chen-motong-nono@wedding_qipao_pipes",
           "label_zh": "婚庆大厦大红喜服双铁管战斗装",
           "arc_scope": "S2",
           "prompt_snippet_en": "real-life 21yo slender Chinese actress with dark burgundy hair bound in a crimson silk ribbon bun, wearing an embroidered bright crimson Chinese bridal gown and red patent ankle boots, dual-wielding two heavy galvanized steel demolition pipes"
         },
         {
-          "state_id": "malta_noble_escape",
+          "state_id": "chen-motong-nono@malta_noble_escape",
           "label_zh": "马耳他淑媛与高架雨夜全红机车装",
           "arc_scope": "S4",
           "prompt_snippet_en": "real-life 22yo slender Chinese actress with sleek burgundy hair tied up by a silver hairpin with C-shaped side locks in a white backless summer gown, or high ponytail in a cropped dark-red leather jacket, white turtleneck, slim crimson pants, rain boots, and dual short curved blades"
@@ -211,9 +214,9 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium three-quarter portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly gorgeous, effortlessly charismatic 20-year-old Chinese lead actress portraying Nono, campus-stopping beauty with natural harmonious delicate East Asian facial proportions, luminous clear porcelain skin, subtle fresh editorial makeup, crisp slightly boyish natural eyebrows, captivating bright dark eyes catching a subtle warm wine-red glint, and a relaxed, alluring, playfully confident half-smile as she turns gently three-quarters toward the camera. Neatly combed long silky straight dark burgundy wine-red hair falling smoothly past her shoulders with soft dusk breeze catching a few natural strands, completely straight with no big curls or waves. Wearing a sleek tailored dark purple wool blazer over a lustrous moon-white silk blouse and fitted dark purple skirt, a delicate custom gold-and-amethyst pendant necklace, sparkling sterling silver diamond four-leaf clover earrings, and a slim silver wristwatch, one hand resting naturally near her hip by a rooftop railing. Dreamy golden-violet twilight sky and soft glowing city skyline bokeh behind her, flattering soft golden-hour rim light and gentle cinematic fill on her face, relaxed natural pose, subtle organic 35mm film grain, creamy shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "portrait_prompt": "Authentic 35mm theatrical cinema film still, medium portrait from waist to mid-thigh, shot on Kodak Vision3 250D film with ARRI Alexa Mini LF and 85mm f/1.4 Cooke cinema prime lens, eye-level camera angle, prestige Chinese theatrical film cinematography. A breathtakingly beautiful, campus-stopping real-life 19-to-20-year-old Chinese sophomore college lead actress (170cm, 49kg, ultra-slender narrow frame, slender graceful neck) portraying Chen Motong / Nono with exquisite three-dimensional Greek-sculpture East Asian facial beauty. Narrow, slender, finely chiseled oval-V face with a razor-clean slim tapered jawline, refined delicate narrow chin, high straight slender nose bridge, subtly sculpted brow bone and defined refined cheekbones—strictly slim sculptural bone structure with zero wide cheeks, zero flat round pancake face, and zero chubby jaw. Crisp slightly boyish straight-angled dark eyebrows, striking large fox-like upturned almond eyes with narrow double eyelids, clean rested bright under-eyes with subtle natural aegyo-sal, individual dark lashes, and rare deep dark burgundy wine-red tinted irises catching sharp golden dusk catchlights. Natural fair ivory-warm real human skin (canon ivory complexion, not bleached white) with realistic fine pores, delicate vellus hair catching side rim light, subtle natural sheen on the nose bridge, completely unretouched raw 35mm cinema skin texture with zero beauty filter and zero airbrushing. Poised in a candid eye-level three-quarter turn with her head angled slightly so her slim sculpted jawline is crisply defined, looking toward the camera with cool, proud, haughty little-fox allure and a subtle teasing closed-lip half-smirk. Neatly combed glossy pin-straight dark burgundy wine-red long hair falling smoothly along both sides of her narrow face and past her chest with a few wind-caught strands, completely straight with zero big curls or waves. Wearing a youthful ultra-slim narrow-shouldered tailored dark-purple wool blazer (no boxy padded shoulders) over a slightly unbuttoned moon-white silk blouse showing her delicate collarbones, fitted dark-purple skirt, custom gold-and-amethyst pendant necklace, sparkling sterling silver diamond four-leaf clover earrings, and slim silver wristwatch, standing candidly near a rooftop railing. Clean directional golden-hour twilight key light from 45 degrees camera-left creating sculptural 1:2.5 natural shadow modeling along the far side of her slim jaw and neck, warm sunset rim light grazing her straight burgundy hair against softly blurred city dusk bokeh, authentic wool and silk fabric grain, organic 35mm Kodak film grain, raw theatrical movie frame, no wide face, no round pancake face, no broad jaw, no puffy cheeks, no beauty filter, no skin smoothing, no mature 28-year-old corporate look, no wavy or curly hair, no waxy plastic skin, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "storyboard_prompt": "Live-action urban-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, dramatic low-angle backlit entrance shot inside a dim early-2000s Chinese movie theater. Double doors swing wide open as blinding warm golden-white volumetric god rays flood the dark aisle through swirling airborne dust motes. A tall slender 20-year-old Chinese actress with sleek straight dark burgundy wine-red long hair, crisp slightly boyish eyebrows, and sharp wine-red tinted eyes in a tailored dark purple wool skirt suit and 10cm heels strides inward like a descending avenging angel with a fierce commanding gaze. Outside the glass doors in the rain-slicked night, the glowing silhouette of an unbadged flame-red Italian V12 supercar cuts through the mist. Shocked high school students freeze in cold blue foreground shadow, Hollywood practical atmospheric lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
-      "casual_portrait_prompt": "Keep the exact same breathtakingly gorgeous 20-year-old Chinese lead actress from <Picture 1>, preserving her exact harmonious face, luminous fair skin, crisp slightly boyish eyebrows, captivating eyes, playful magnetic charm, and sleek straight dark burgundy wine-red long hair (no big curls, no waves). Change her outfit, pose, and setting into a candid medium three-quarter youth-cinema portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke prime lens: fresh bare-faced youthful radiance, wearing a casual dark cotton baseball cap with her sleek straight dark burgundy hair flowing smoothly over her shoulders, a crisp white fitted cotton tank top layered under an unbuttoned light-blue vertical-striped short-sleeve shirt with dark sunglasses hooked casually on the neckline, fitted slim blue denim jeans, her sterling silver diamond four-leaf clover earrings, and slim silver wristwatch. Caught candidly in a lively relaxed three-quarter turn with a bright mischievous smile on a sun-dappled southern Chinese tree-lined riverside street with soft drifting white locust blossoms and dreamy warm late-afternoon golden sunlight bokeh behind her, flattering soft cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "casual_portrait_prompt": "Keep the exact same breathtaking real-life 19-to-20-year-old Chinese college lead actress identity from <Picture 1>, strictly preserving her exact narrow sculpted Greek-sculpture oval-V face, razor-slim tapered jawline, refined narrow chin, high straight nose bridge, crisp slightly boyish eyebrows, striking fox-like upturned dark burgundy-tinted eyes, glossy pin-straight dark burgundy wine-red long hair (completely straight with no curls or waves), and completely unretouched raw 35mm film ivory-warm skin texture (visible fine pores, zero beauty filter or skin smoothing). Change her outfit, pose, and setting into an unretouched candid 35mm theatrical cinema film still from waist to mid-thigh, shot on Kodak Vision3 250D film with ARRI Alexa Mini LF and 85mm f/1.4 Cooke cinema prime lens at eye level: fresh minimal-makeup 19-to-20-year-old college beauty wearing a casual dark cotton baseball cap with her sleek straight dark burgundy hair framing her narrow sculpted cheeks and flowing over her shoulders, a plain fitted white cotton tank top layered under an unbuttoned light-blue vertical-striped short-sleeve shirt with dark sunglasses hooked casually on the neckline, fitted slim blue denim jeans, sterling silver diamond four-leaf clover earrings, and slim silver wristwatch. Caught candidly turning three-quarters at eye level with a cool teasing little-fox closed-lip half-smirk along a sun-dappled southern Chinese tree-lined riverside walkway; real directional late-afternoon sunlight sculpting natural 1:2.5 shadows across one side of her slim jaw, shallow depth of field at f/1.4 with razor-sharp focus locked strictly onto her eyes, crisp eyelashes, eyebrows, and fine natural facial skin pores while keeping the striped shirt folds, distant sunlit trees, stone river railing, and white locust blossoms noticeably softer out of focus in creamy bokeh around her, authentic cotton and denim, organic 35mm Kodak film grain, raw theatrical movie frame, no wide face, no round pancake face, no beauty filter, no skin smoothing, no wavy or curly hair, no waxy plastic skin, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, tense wide action shot inside a dimly lit marble wedding hall corridor under swarming pale winged humanoid silhouettes. A striking 21-year-old Chinese actress portraying Nono, with sleek dark burgundy hair tied in a taut bun with a crimson silk ribbon and fierce wine-red tinted eyes, wears an embroidered crimson Chinese bridal dress and red patent ankle boots, standing in defiant combat stance dual-wielding two heavy galvanized steel demolition pipes like twin blades. Practical sparks, shattered glass, and drifting pale feathers erupt in moody high-contrast volumetric lighting, authentic fabric and wet marble reflections, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
     },
     {
@@ -317,7 +320,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A stoic, lean 20-year-old 183cm Chinese lead male actor portraying Chu Zihang, slightly long wispy jet-black hair partially shading his sharp sculpted cold face, emotionless composed expression, intensely glowing eternal molten-gold dragon pupils catching the light. Wearing a tailored dark emerald-green wool Cassell academy blazer with crisp white shirt and dark tie, holding a sleek traditional Japanese katana Murasame vertically at his side with pale slender strong fingers, faint realistic embers and subtle heat-shimmer ripples rising near the blade. Standing beneath a real rain-streaked European gothic stone cathedral archway at dusk, cold steel-blue and slate-grey ambient shadows contrasting sharply with his warm golden eyes, authentic tailored wool and forged steel textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige Chinese youth-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extraordinarily handsome, top-tier Chinese leading film actor in his prime at 20 years old (183cm tall, lean sword-straight noble posture) portraying Chu Zihang: flawlessly balanced symmetrical East Asian features, sculpted straight nose bridge, sharp clean chiseled jawline, smooth luminous cold-porcelain skin with healthy clear texture, natural airy layered silky black hair softly grazing his brows and temples, and calm refined phoenix eyes whose clear irises glow softly with rich molten amber-gold light. Wearing an immaculate razor-tailored dark emerald-green Cassell academy wool blazer, crisp white shirt, and dark silk tie, one clean slender hand holding a sleek matte-black lacquered Japanese katana Murasame cleanly enclosed inside its scabbard at his side. Standing beneath an atmospheric European gothic stone archway in gentle evening mist, flattering cinematic key light illuminating his handsome face, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a historic European stone gothic chapel at night. A solitary lean 20-year-old Chinese actor portraying Chu Zihang stands calmly in the center aisle wearing a dark green academy uniform and gripping katana Murasame, wet black hair whipping upward, blazing molten-gold dragon pupils piercing the gloom. Suddenly an apocalyptic, blinding welding-arc white-gold flame shockwave (Word Spirit Junyan) erupts radially around him, shattering towering stained-glass windows into flying crystal shards and charring oak pews into swirling ash. Extreme dynamic contrast between blinding white-orange core firelight and deep charcoal shadows, slow-motion practical pyrotechnic debris and flying embers, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens under shimmering emerald-green northern aurora lights on a surreal mirror-flat frozen island coast in the Greenland Sea (Avalon). A solitary stoic 20-year-old Chinese actor in a dark polar tactical combat suit, long black hair whipped by freezing wind, tears off his dark contact lenses to reveal blazing eternal crimson-gold eyes, dual-wielding two forged Japanese katanas (Onikiri and Doujikiri) as he leaps across the shallow dark mirror water toward an approaching wooden boat lit by an eerie lantern carrying a towering white-shrouded one-eyed Death figure on an eight-legged shadow steed. Freezing mist, flying water droplets, and faint glowing embers swirling in the aurora reflections, Hollywood practical optical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
@@ -397,7 +400,7 @@
       ],
       "copyright_substitutions": [],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A fragile, gaunt 16-year-old pale Chinese boy actor (160cm frail slender frame) with delicate sorrowful hollow dark eyes filled with childlike fear and longing, light eyebrows, and damp dark hair clinging to his temples. Wearing ancient tattered translucent white silk-linen robes over pale skin laced with subtle practical-SFX molten-orange embers glowing softly beneath the skin like an overheating furnace, while fragile dark leathery dragon wings behind his shoulders fray and dissolve into drifting glowing ash. A few white camellia petals with charred glowing edges float through dark drifting smoke, poignant low-key studio cinema lighting, realistic skin pores and woven fabric, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+      "portrait_prompt": "Prestige Chinese historical-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extremely slender, frail, delicate 16-year-old 160cm porcelain-pale Chinese teenage boy actor portraying Constantine: narrow fragile shoulders, damp sleek jet-black short hair clinging lightly to his pale forehead, very faint eyebrows, and large haunting hollow obsidian-black eyes filled with vulnerable fawn-like fear and lonely quiet devotion. Wearing an oversized ancient pale ivory-white coarse woven linen-silk wide-sleeved Chinese robe loosely draping his thin collarbones, standing completely human without wings and without chest markings inside a dim rain-chilled ancient dark timber and bronze pavilion. Softly blurred beside a timber column sits a rough antique ceramic vase holding a single real white camellia blossom, faint wisps of cold mist and subtle practical tiny floating embers drifting in shadowed slate light, shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a scorched dark university lawn at night. Thick practical gunsmoke and bright orange muzzle flashes from hundreds of rifles erupt across the misty background as glowing tracer rounds streak through the air. In the foreground, the gaunt pale 16-year-old Chinese boy in tattered white robes spreads his torn, bullet-riddled leathery dragon wings—crumbling and disintegrating into glowing incandescent ash and embers like burning parchment—standing tall like a martyred saint to shield the terrified young Chinese-American man in a leather jacket slumped on the grass behind him. Amidst flying sparks and drifting ash, the frail boy turns his head back with a faint, exhausted, tender smile. Heartbreaking tragic cinematography, high-contrast cold moonlight versus warm tracer sparks, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
     },
     {
@@ -496,7 +499,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A tall, lanky 26-year-old 192cm German male lead actor portraying Finger von Frings, with wildly messy shoulder-length dandelion-like unkempt sandy-brown hair, thick scruffy beard and stubble, sharp handsome Germanic bone structure underneath, and piercing silver-grey eyes gleaming with rogue wit. Wearing a wrinkled dark green plaid cotton shirt with rolled sleeves and baggy casual trousers, leaning lazily against a cluttered college dorm desk covered in glowing laptops, ceramic coffee mugs, and stacks of cash bound with torn book paper strips, holding a half-eaten crispy fried chicken leg with a shameless charming rogue grin. Warm cluttered tungsten dorm lamp light mixing with cool blue laptop screen glow, authentic cotton, skin, and dorm room textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige international youth-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A remarkably handsome, tall, athletic-lean 26-year-old 192cm German male film actor portraying Finger von Frings cleaned up: healthy, clear, smooth youthful European skin with subtle natural fine pores and zero harsh weathering or wrinkles, sculpted Germanic cheekbones, crisp neatly trimmed two-day designer stubble, bright sharp silver-grey eyes gleaming with clever charm, and lightly groomed effortlessly stylish sandy-blond wavy shoulder-length hair swept casually off his brow, flashing a dashing roguish movie-star half-smile. Wearing a slightly rumpled dark-green plaid flannel overshirt worn open over a clean fitted heather-grey crew-neck t-shirt and tailored dark jeans, leaning relaxed with one forearm on a warm-lit wooden college study desk with softly blurred glowing laptop, coffee mug, and paper-strapped bills behind him. Warm flattering golden-amber key light balancing cool monitor rim glow, crisp fabric and clean skin realism, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit, chaotic college newsroom packed with glowing CRT and LCD monitors and tangled black cables at midnight. A tall, scruffy 26-year-old bearded German actor with wild messy hair leaps onto a cluttered desk in his wrinkled plaid shirt, holding two overlapping transparent architectural blueprint slides of an ancient bronze labyrinth up against a harsh flickering overhead fluorescent light. All goofy demeanor is completely stripped away—his piercing silver-grey eyes are fiercely focused and his face glistens with cold sweat as he shouts urgent coordinates into a tactical headset mic. Cool cyan monitor glow clashing with harsh overhead fluorescent spill, high-stakes thriller cinematography, authentic practical office clutter, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a torrential rain-lashed urban concrete highway overpass at night. Standing beside a masked East Asian female ninja assassin, a tall, scruffy 26-year-old bearded German actor with drenched wild hair windswept across his brow lights a glowing cigar while gripping a transformed ancient Japanese katana whose elongated, twisted pitch-black blade erupts with dense raging black flames that instantly vaporize falling rain droplets into billowing white steam, slicing the concrete highway bridge cleanly in two. Wet asphalt neon reflections, fiery cigar ember glow, and intense billowing steam contrasting with pitch-black flame VFX, Hollywood practical wet-down and pyrotechnic cinema photography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
@@ -587,7 +590,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige international live-action fantasy thriller drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A distinguished British gentleman actor in his late 60s representing a century-old immortal principal (185cm slender athletic panther posture), impeccably combed silver-white hair, deeply weathered clean-shaven face with piercing silver-grey eyes and a poised faintly amused expression. Wearing a razor-sharp bespoke jet-black British three-piece wool suit, crisp white shirt, dark silver tie, and a single fresh crimson rose pinned in the left breast pocket. Holding an antique Damascus-steel folding knife with brass-inlaid wooden handle. Standing in a mahogany antique study lined with leather-bound books, warm amber directional window light, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+      "portrait_prompt": "Prestige international live-action thriller cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A dashing, dangerously charismatic 55-to-60-year-old 185cm British silver-fox gentleman lead actor portraying Principal Hilbert Jean Anjou: lean panther-like aristocratic posture, impeccably swept silver-white hair, razor-sharp calculating silver-grey predator eyes behind delicate thin-rimmed tortoiseshell non-prescription eyeglasses, wearing a poised polite yet lethally composed gentlemanly smile. Dressed in a razor-sharp bespoke jet-black British three-piece wool suit, crisp white shirt, slate-grey silk tie, and a single fresh crimson rose pinned cleanly in his left lapel buttonhole, one hand resting naturally near a polished black ebony umbrella handle at his side with zero knives. Standing inside a mahogany antique library study lined with leather-bound books, dramatic warm directional window chiaroscuro, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens. Epic wide shot on a torrential stormy night at the Three Gorges Dam lock. A colossal capsized steel ship hull floats in churning pitch-black river water. Standing completely alone and composed atop the slick wet hull is the slender silver-haired British gentleman in a soaked bespoke black three-piece suit holding a long black British umbrella, gently cradling a crying swaddled infant against his chest. Dozens of blinding cool-white searchlight beams from hovering helicopters and patrol boats cut through sheets of heavy practical rain to converge on him. Stark noir high contrast, anamorphic lens flares, authentic wet fabric and water spray, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
       "casual_portrait_prompt": "Prestige international live-action action thriller still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A lean, muscular silver-haired British gentleman actor turned three-quarters to show his bare back and shoulders covered in intricate traditional Japanese-style irezumi tattoos of vermilion yaksha demons and indigo tigers clashing amidst fire clouds, wearing tailored black wool trousers, holding a folded Damascus pocketknife in his right hand. Atmospheric warm wooden kendo dojo interior with rain mist outside sliding shoji doors, high-contrast directional rim lighting highlighting lean muscle scars and tattoo ink, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a grand traditional Japanese cedar kendo hall as night rain pours outside open veranda doors. The silver-haired British gentleman in a bespoke black three-piece suit with a crimson rose in his breast pocket steps forward inside a subtle optical air-refraction distortion of Time Zero, parrying a blistering katana strike from an elderly white-haired Japanese swordmaster with an antique Damascus folding knife. Thousands of rain droplets and shattered cedar wood splinters hang frozen midair as if captured on a 1000fps high-speed camera, dramatic warm lantern light clashing with cold steel moonlight, practical wirework stunt choreography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
@@ -607,46 +610,47 @@
         "赤金"
       ],
       "style_mode": "live_action_35mm_cinema",
-      "short_anchor_en": "Lu Mingfei (real-life 18yo 173cm very slender Chinese teenage actor, slightly relaxed shoulders, messy medium-short black hair, subtly downturned tired dark eyes, no glasses, wearing either a humble oversized white T-shirt/simple black suit or tailored dark emerald Cassell blazer with rose-red cravat)",
+      "short_anchor_en": "Lu Mingfei (real-life genuinely 18yo 173cm very slender Chinese high-school senior male lead actor with unretouched raw 35mm film skin texture and pores, lean slim jawline, slightly slouched narrow shoulders, unkempt half-long messy black hair, heavy-lidded subtly downturned dark eyes with faint late-night teenage shadows and deadpan slacker aura, zero beauty filter, strictly no glasses, wearing either a humble oversized white T-shirt/simple black suit or tailored dark emerald Cassell blazer with rose-red cravat)",
       "negative_anchors": [
         "no eyeglasses, no frames, and no spectacles in daily, school, or Cassell Academy scenes",
-        "no muscular bodybuilder physique or aged wrinkled skin on 18-year-old Lu Mingfei",
+        "no baby-faced childish round cheeks, no muscular bodybuilder physique, and no gaunt aged wrinkled skin on 18-year-old Lu Mingfei",
+        "no beauty filter, no airbrushed skin smoothing, no bleached porcelain skin, and no plastic studio look",
         "no bright neon superhero costume glow in normal human scenes",
         "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, not cartoon, no text, no watermark"
       ],
       "outfit_states": [
         {
-          "state_id": "casual_slouch",
+          "state_id": "lu-mingfei@casual_slouch",
           "label_zh": "日常衰仔宽白T装",
           "arc_scope": "S1–S2",
           "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor with messy black hair and no glasses, wearing a slightly oversized faded pure white crew-neck cotton T-shirt and loose shorts, slouched shoulders cradling an unbranded matte-black vintage laptop"
         },
         {
-          "state_id": "confession_suit",
+          "state_id": "lu-mingfei@confession_suit",
           "label_zh": "表白局廉价合身黑西装",
           "arc_scope": "S1 EP02",
           "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor with messy black hair and no glasses, wearing an inexpensive slim-cut two-button black Korean-style suit, crisp white shirt, and narrow black tie, holding a wilted dandelion or folded paper sheet"
         },
         {
-          "state_id": "cassell_uniform",
+          "state_id": "lu-mingfei@cassell_uniform",
           "label_zh": "卡塞尔墨绿银边校服主定妆",
           "arc_scope": "S1–S3",
           "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor with messy black hair and no glasses, wearing a tailored dark emerald-green wool academy blazer with silver lapel piping, brass buttons, silver World Tree crest, white shirt, deep rose-red silk cravat, and curved dark-gold antique dagger Greed at his side"
         },
         {
-          "state_id": "three_gorges_dive",
+          "state_id": "lu-mingfei@three_gorges_dive",
           "label_zh": "三峡深潜战损态",
           "arc_scope": "S1",
           "prompt_snippet_en": "real-life 18yo slender Chinese teenage actor in a tight black tactical wetsuit with torn wrist glove, wet messy black hair floating underwater, no glasses, faint molten-gold rings igniting in his dark pupils while gripping the curved dark-gold bronze dagger"
         },
         {
-          "state_id": "tokyo_host_date",
+          "state_id": "lu-mingfei@tokyo_host_date",
           "label_zh": "东京公关黑西装与赭色猎装",
           "arc_scope": "S3",
           "prompt_snippet_en": "real-life 19yo slender Chinese actor with messy black hair and no glasses, wearing either a sleek black host-club suit or an unbranded ochre safari hunting jacket with red contrast stitching and polished leather shoes"
         },
         {
-          "state_id": "chairman_trench_16x",
+          "state_id": "lu-mingfei@chairman_trench_16x",
           "label_zh": "学生会主席风衣与16倍融合终局态",
           "arc_scope": "S4",
           "prompt_snippet_en": "real-life 20yo lean athletic Chinese actor with neat layered short black hair and no glasses, wearing a tattered rain-soaked tailored charcoal-black suit and dark British trench coat, molten-gold dragon eyes and dark bronze-black scales erupting under 16x fusion"
@@ -704,9 +708,9 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A fresh-faced, genuinely 18-year-old slender Chinese teenage male lead actor portraying Lu Mingfei, authentic high-school boy youthfulness with soft boyish jawline, smooth clear teenage skin with zero wrinkles, natural harmonious East Asian facial proportions, soft slightly messy medium-short black hair with natural wispy bangs across his forehead, no glasses, expressive slightly downturned dark teenage eyes mixing quiet daydreaming melancholy with gentle hidden resolve, and a relaxed, endearing, slightly wry teenage half-smile as he turns three-quarters toward the camera with slim relaxed shoulders. Wearing a sharp tailored dark emerald-green wool academy blazer with fine silver lapel piping, brass buttons, and a small silver-embroidered World Tree crest on the left breast pocket, crisp white shirt, and deep rose-red silk cravat tie, left hand casually tucked in pocket, right hand resting naturally on the hilt of a weathered curved dark-gold antique dagger at his side. Soft cool afternoon window light and warm glowing brass desk lamps inside an atmospheric European gothic university library melting into creamy shallow bokeh behind him, flattering youth-cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "portrait_prompt": "Unretouched candid 35mm theatrical cinema film still, medium portrait from waist up, shot on Kodak Vision3 500T film with ARRI Alexa Mini LF and vintage 85mm f/1.8 Cooke cinema lens, raw realistic cinematography like a serious Chinese coming-of-age theatrical movie. A real-life 18-year-old slender Chinese high-school senior male lead actor (173cm, very thin narrow build) portraying Lu Mingfei with genuine 18-year-old bone structure and unmistakable slacker shuai-zai aura—neither a chubby 14-year-old baby-face nor a gaunt 23-year-old adult. Lean youthful 18-year-old oval face with a clean slim teenage jawline and natural youthful cheek fullness (not hollow or weathered), straight nose, natural untidy dark eyebrows, relaxed thin-medium lips settled into a candid deadpan, lazy, mildly self-deprecating crooked half-smirk (not a bright posed smile). Heavy-lidded, slightly downturned dark almond eyes with faint authentic late-night teenage shadows and natural window catchlight, glancing slightly sideways with weary slacker nonchalance hiding quiet leading-man depth. Strictly no glasses. Completely unretouched raw teenage boy skin with natural warm East Asian undertone, visible fine pores, faint natural skin-tone variation, slight natural sheen on the nose bridge, zero makeup and zero beauty filter. Unkempt half-long messy choppy black hair with uneven bangs falling naturally near his eyebrows. Noticeably slouched relaxed narrow shoulders in a candid un-posed three-quarter stance, wearing a slightly loose-draped tailored dark emerald-green wool Cassell academy blazer with fine silver lapel piping, matte brass buttons, small silver-embroidered World Tree crest on the left breast pocket, slightly eased white cotton shirt collar, and a loosely knotted deep rose-red silk cravat; left hand jammed lazily in pocket, right hand resting loosely on the straight etched antique dark-gold bronze hilt of a sheathed short dagger at his waist. Natural overcast afternoon window light from 45 degrees camera-left inside an old European gothic university library creating authentic 1:3 cinematic shadow modeling across the far side of his face and jaw, warm tungsten brass desk lamp softly glowing in the dark wood bokeh behind him, authentic wool fabric texture, organic 35mm Kodak film grain, raw unretouched movie frame, no beauty filter, no skin smoothing, no studio ring light, no eyeglasses, not baby-faced child, not gaunt 25-year-old, no waxy plastic skin, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, dramatic low-angle underwater shot 80 meters beneath a murky dark emerald-green river. A slender 18-year-old Chinese teenage male actor in a tight black tactical wetsuit (no glasses, wet messy black hair floating in the current), glowing molten-gold dragon rings igniting in his dark pupils, gripping an ancient curved dark-gold bronze dagger tightly with both hands. Above him, a faint silver rescue cable ascends toward distant surface light; below him in the pitch-black abyss, the colossal silhouetted bronze dragon head with burning molten-gold eyes and underwater thermal heat distortion lunges upward. Swirling practical silver air bubbles, intense high-contrast chiaroscuro underwater cinema lighting, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
-      "casual_portrait_prompt": "Keep the exact same genuinely 18-year-old slender Chinese teenage lead actor portraying Lu Mingfei from <Picture 1>, preserving his exact soft boyish jawline, smooth clear teenage skin, messy medium-short black hair with wispy bangs, subtly downturned dark eyes, and strictly no glasses. Change his outfit, pose, and setting into a candid medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens: wearing a slightly oversized faded pure white crew-neck cotton T-shirt with relaxed slouched shoulders, cradling a closed unbranded matte-black vintage boxy laptop on his lap inside a dimly lit early-2000s southern Chinese internet cafe corridor bathed in soft cool cyan fluorescent bounce and warm amber late-afternoon window light. Relaxed candid daydreaming expression with a subtle self-mocking half-smile, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "casual_portrait_prompt": "Keep the exact same real-life 18-year-old slender Chinese high-school senior lead actor identity portraying Lu Mingfei from <Picture 1>, preserving his exact lean youthful 18-year-old jawline, natural unretouched warm teenage skin with visible fine pores, faint late-night under-eye shadows, lazy self-mocking slacker aura, unkempt messy choppy black bangs, heavy-lidded downturned dark eyes, zero beauty filter, and strictly no glasses. Change his outfit, pose, and setting into an unretouched candid 35mm theatrical cinema film still from waist up, shot on Kodak Vision3 500T film with ARRI Alexa Mini LF and vintage 85mm f/1.8 Cooke cinema lens: wearing a slightly oversized faded pure white crew-neck cotton T-shirt with slouched narrow shoulders, cradling a closed unbranded matte-black vintage boxy laptop on his lap inside a dimly lit early-2000s southern Chinese internet cafe corridor lit by natural directional cyan fluorescent bounce and warm amber late-afternoon window light creating real shadow depth across his face. Candid lazy daydreaming deadpan gaze with a slight crooked self-mocking half-smirk, organic 35mm Kodak film grain, raw unretouched movie frame, no beauty filter, no airbrushed smoothing, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, rain-lashed hospital courtyard at night. A slender 20-year-old Chinese male lead actor with short layered wet black hair and no glasses, wearing a tattered rain-soaked tailored black wool trench coat over a dark suit, spreads both arms wide like a shield in front of a slender red-haired young woman with sleek straight dark burgundy hair. He takes a blazing cursed golden spear straight through his chest as dark bronze-black dragon scales and bruised crimson-gold bio-luminous veins erupt across his torn back under storm lightning, practical rain droplets, sparks, and flying debris backlit by cold blue moonlight and warm fiery gold reflections, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
     },
     {
@@ -796,7 +800,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A 13-to-14-year-old pale delicate Chinese boy actor with luminous porcelain skin, neatly combed jet-black hair, pale-gold irises catching warm light, and an enigmatic expression blending boyish innocence with ancient sorrowful mischief. Wearing an immaculate tailored jet-black miniature evening suit, crisp white stand-collar shirt, crisp white silk cravat, white handkerchief in the breast pocket, pristine white socks and vintage white square-toe leather shoes. Sitting gracefully on an ivy-covered gothic stone ledge bathed in warm late-afternoon golden sunlight casting soft long shadows, realistic wool tailoring and silk sheen, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+      "portrait_prompt": "Prestige Chinese dark-fantasy live-action drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extraordinarily delicate, porcelain-skinned 10-to-12-year-old Chinese boy actor portraying the little devil Lu Mingze: finely sculpted youthful round-cheeked aristocratic face, straight jet-black eyebrows, immaculately slick-combed glossy jet-black short hair, clear luminous pale-gold irises gazing straight into the camera lens with an angelic yet subtly mocking omniscient half-smile. Wearing an immaculate bespoke jet-black miniature evening suit, crisp white stand-collar shirt, neat crisp white silk bow tie, and a fine white lace-edged handkerchief neatly folded in the breast pocket, leaning gracefully against a weathered ivy-draped gothic stone balustrade while lightly holding one single pure white rose in one hand, clean framing above the knees with no shoes visible. Late afternoon golden sunlight slicing across cool gothic stone shadows, authentic wool and silk textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens. Surreal wide shot at the summit of a towering gothic stone clocktower backlit by an impossibly large blood-red setting sun hanging low on the horizon. The 13-to-14-year-old pale Chinese boy actor in his tailored jet-black miniature suit and white silk cravat stands poised on the weathered stone ledge, dark coat hem fluttering in high-altitude wind, waving goodbye calmly while two faint glistening tear tracks catch the crimson rim light on his cheeks. Far below stretches an endless abyss of jagged gothic rooftops and drifting storm mist. Anamorphic crimson lens flare, tactile weathered stone and wet windblown hair, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy sci-fi blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in the pitch-black upper stratosphere 30,000 meters above the curved horizon and glowing city grid of night Tokyo far below. The pale Chinese teenage boy in a 100-percent dragon fusion state—bone-white dorsal spines and translucent tattered jet-black dragon wings erupting from torn black formalwear, subtle dark-gold scale patterns across cheeks and pale-gold eyes blazing—locks in high-speed midair combat against a colossal pale-gold winged serpent dragon rendered with hyper-realistic practical-scale textures. Six blinding white-hot orbital kinetic tungsten rods streak downward from space like incandescent judgment spears lighting up ice clouds. High-altitude atmospheric scattering, IMAX practical explosion embers, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
     },
@@ -883,7 +887,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Japanese gothic-drama live-action film still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a moonlit traditional Japanese tatami chamber with white shoji paper screens. A breathtakingly delicate, slender 26-year-old 176cm Japanese male actor portraying the lethal Kabuki Onnagata Kazama Ruri (Minamoto Chime): porcelain white-powdered Kabuki makeup, vivid crimson lips, faint red-tinted eye corners, flowing jet-black hair pinned with an unopened spring peach-blossom branch. Wearing an opulent heavy silk furisode kimono richly embroidered with vivid blood-red spider lilies (Higanbana), holding a crisp white paper folding fan partially veiling a hauntingly enigmatic smile beside a cherry-red scabbard katana. Cool silver moonlight slicing across tatami mats contrasting against rich crimson silk, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige Japanese live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a moonlit traditional Japanese tatami chamber with shoji paper screens. A strikingly handsome yet delicate, boyishly refined 26-year-old 176cm Japanese male actor portraying barefaced twin brother Minamoto Chime: nearly identical facial bone structure, nose, and jawline to his twin Minamoto Chisei, yet possessing an utterly opposite gentle, approachable, fragile neighbor-boy tenderness and quiet wistful melancholy in his clear dark eyes, with noticeably narrower slender delicate sloping shoulders and willow-slim waist. No white stage powder—natural pale porcelain bare skin, silky long layered jet-black hair gently parted with soft airy bangs framing his temples, wearing an understated charcoal-and-deep-crimson silk kimono subtly woven with dark spider-lily patterns, slender pale fingers lightly holding a plain crisp white paper folding fan. Soft cool silver moonlight slicing gently across tatami mats, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy tragedy film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a collapsing surreal rain-swept Japanese wooden corridor dreamscape (Yanling Baku illusion). Torn, blood-soaked crimson spider-lily kimono sleeves billowing around his slender frame, Minamoto Chime—makeup streaked away by rain and tears into his barefaced fragile boyish self—kneels in dark blood-stained water cradling his dying twin brother Minamoto Chisei whose cracked pale bone armor weeps crimson blood tears. Shattered wooden shoji doors, drifting white paper lanterns, and swirling blood-red spider-lily petals collapse into mist and darkness. Devastating operatic backlighting through torrential rain, Hollywood practical set destruction VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
     {
@@ -981,7 +985,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Japanese crime-fantasy live-action cinema still, medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens on a rain-drenched Tokyo skyscraper rooftop at night. A strikingly handsome, stoic 26-year-old 181cm Japanese lead male actor portraying Minamoto Chisei with pale marble skin, sharp aristocratic cold features, and slightly calloused slender hands wearing a gentian-crest silver ring. He wears a tailored black wool long trench coat over a crisp black suit and white shirt; as wind parts the coat hem, its vivid silk Ukiyo-e lining depicting a golden-haired goddess holding the sun flashes briefly. Holding an unbranded cigarette gently in one hand while gripping the crimson-and-black scabbards of twin forged Japanese katanas (Onikiri and Doujikiri), distant Tokyo neon bokeh shimmering through real falling rain, authentic wool and forged steel textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige Japanese neo-noir live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A stunningly handsome, coldly aloof 26-year-old 181cm Japanese leading male film actor portraying Minamoto Chisei: pale marble complexion, refined slightly delicate aristocratic East Asian bone structure, razor-sharp cold dark eyes, damp neat layered jet-black hair swept back off his brow by midnight rain. Wearing a sharp tailored pitch-black long wool trench coat buttoned cleanly over a black suit and crisp white shirt with the hem falling naturally, his left hand wearing a carved gentian-crest silver ring resting steadily on the wrapped hilt of one single dark-crimson-lacquered Japanese katana sheathed cleanly at his hip, right arm resting naturally at his side with empty hand. Standing on a rain-drenched Tokyo high-rise rooftop at midnight with distant blurred neon bokeh and fine falling rain streaks, cold moody cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a vast subterranean ancient stone mural temple lit by flickering crimson-amber firelight. The stoic 26-year-old Japanese actor portraying Minamoto Chisei stands at the center with his black trench coat billowing open to reveal the Ukiyo-e golden goddess lining, blazing molten-gold royal pupils flaring and dark capillaries surfacing along his neck as he draws twin katanas Onikiri and Doujikiri. Unleashing Yanling 91 King's Authority, a massive invisible gravity pressure shockwave cracks and flattens the heavy stone floor tiles radially downward in realistic slow-motion fracture ripples, forcing dozens of monstrous subterranean creatures and flying debris violently onto their knees in swirling dust and ember sparks. Hollywood practical physical destruction VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
     {
@@ -1064,7 +1068,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A young Chinese-American male actor in his early 20s from Brooklyn (176cm agile build) with tousled casual black hair, a warm approachable face, and iconic slightly drooping comedic eyebrows giving a carefree big-brother grin. Wearing a worn-in dark brown leather bomber jacket over a faded heather-grey pullover hoodie, dark jeans, a plastic gaming headset resting around his neck, and holding a condensation-beaded soda can. Standing outside a Brooklyn corner deli at dusk with damp asphalt, warm tungsten storefront glow, and out-of-focus traffic lights behind him, authentic worn leather creases, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+      "portrait_prompt": "Prestige international live-action urban-fantasy cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An agile, street-smart 23-to-25-year-old 176cm Chinese-American male actor portraying Ronald Tang (Lao Tang): casual tousled black short hair, warm expressive comedic face with his signature slightly drooping eyebrows, lively dark-brown eyes and a relaxed carefree roguish big-brother smirk. Wearing a worn-in distressed dark-brown leather bomber jacket layered over a faded heather-grey pullover hoodie, an unbranded plastic gaming headset resting casually around his neck, and both hands tucked casually into his jacket pockets holding nothing. Leaning near damp Brooklyn red-brick corner storefront glass at dusk with warm tungsten streetlamp glow and soft traffic lights bokeh behind him, authentic worn leather creases, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens deep underwater in the dark Yangtze River abyss. A colossal ancient bronze-and-lava dragon sovereign (Norton fused with Samson) built with Hollywood practical-scale monster VFX erupts through churning boiling water, milk-white steam bubbles, and submerged corroded bronze temple ruins—an upper ash-grey humanoid torso retaining the young Chinese-American actor's recognizable facial features fractured by glowing molten-orange lava fissures, blazing molten-gold dragon eyes filled with grief and fury, seamlessly joined to a massive ten-meter bronze-armored serpent dragon body and fiery wings. Violent orange-gold underwater firelight clashes with deep murky emerald river depths and drifting silt, realistic heat distortion ripples underwater, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
       "cross_book_storyboard_prompt": "Live-action historical dark-fantasy epic film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside an ancient Han-dynasty wooden pavilion in Baidi City. Split warm-and-apocalyptic lighting: inside the quiet pavilion, soft afternoon sunbeams illuminate a low timber table holding a coarse porcelain vase with a single white camellia and fresh green grapes, where a serene young Chinese lord in flowing pure white silk robes watches gently over a fragile pale younger brother in white robes writing with an ink brush. Outside the half-open carved wooden doors rages an inferno of practical gasoline flames, thousands of whistling fire arrows, and a massive burning timber plaque crashing down in embers. Tactile silk fabric, drifting ash and smoke, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
     },
@@ -1147,7 +1151,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Live-action dark-fantasy blockbuster character portrait, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The terrifying mythic Dragon King Odin astride his colossal eight-legged golden-scaled stallion Sleipnir with authentic blue-white electrical arcs sparking from its nostrils on a rain-drenched concrete highway overpass at night, torrential rain instantly vaporizing into thick churning white steam fog around him. Odin wears a smooth cold forged silver mask whose eye and mouth slits pour blinding molten orange-gold lava light, draped in a heavy weathered deep royal-blue wool cape over tarnished dark-gold plate armor and blood-runed white linen mummy wrappings tightly bound around his hands and limbs, gripping the rough gnarled twig-like spear Gungnir pulsing with eerie golden energy. Dramatic low-angle moonlight and steam backlighting contrasting against the fiery lava slit glow, Hollywood practical wardrobe and forged metal textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige dark-fantasy epic live-action blockbuster film still, cinematic medium-full portrait from knees up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The towering 205cm mythic Dragon King Odin standing alone motionless in torrential midnight rain on a concrete highway overpass, the downpour flash-vaporizing around his figure into dense churning white steam fog with zero horse in frame. Wearing an austere, completely smooth, expressionless cold hammered sterling-silver full face mask with zero mouth opening and zero grin, from whose single right eye-slit beams a fierce blinding molten-gold solitary eye glow piercing the steam. Draped in a heavy rain-darkened deep royal-blue coarse wool cloak over tarnished dark-gold bronze plate armor, his forearms and hands tightly bound in aged white linen mummy shrouds marked with dried blood-red archaic runes, one wrapped hand holding upright the rough gnarled charred-black ancient ashwood spear Gungnir. Stark stormy moonlight and churning backlit steam clouds, Hollywood practical metalwork and linen textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a torrential rainstorm outside a historic stone hospital glass conservatory at night. Garden red-and-yellow tulips and evergreen pines instantaneously drain of color, blacken, wither, and shatter into swirling dead ash petals as the Dragon King Odin advances amid billowing superheated white steam fog astride his eight-legged golden-scaled warhorse Sleipnir. Odin hurls the rough glowing spear Gungnir, trailing a taut blinding crimson-gold causal thread straight toward a sleek dark-red-haired young woman, while a black-winged 18-year-old boy leaps arms-outstretched directly into the spear's path taking the catastrophic impact head-on. Blinding gold-crimson practical pyrotechnic flare, flying rain droplets frozen in storm light, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
     {
@@ -1262,7 +1266,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Japanese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A breathtakingly delicate, porcelain-skinned 19-year-old 168cm Japanese lead actress portraying Uesugi Erii standing beneath a rain-slicked ancient wooden Shinto shrine veranda at night, sleek straight ankle-length dark crimson hair, deep ruby-red glasslike eyes with an innocent haunting stillness, wearing authentic ornate crimson-and-white silk Miko priestess robes (hakama and kosode), gently hugging a small open handwritten notebook and a tiny unbranded bright-yellow rubber duck while a cherry-red scabbard katana leans against the pillar beside her. Warm paper-lantern key light contrasting with cool midnight rain shadows, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige Japanese live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An exquisitely breathtaking, porcelain-skinned 19-year-old 168cm Japanese top film actress portraying Uesugi Erii: graceful slender swan neck, pure ethereal features with delicately arched quiet eyebrows, innocent mirror-still expression, and deep rose-crimson glasslike eyes catching soft lantern light. Natural sleek waist-length straight dark-crimson hair parted softly with light wispy framing strands and zero heavy blunt wig bangs. Wearing museum-authentic pristine traditional Japanese Miko shrine maiden robes with unpatterned high-grade white silk kosode sleeves, red collar ties, and vibrant scarlet pleated hakama, both slender hands quietly hugging a clean off-white handwritten small notebook and slender pen against her chest with zero toys. Standing beneath a rain-misted ancient cedar Shinto shrine veranda at night with warm paper lantern glow and cool midnight rain bokeh, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action poetic youth-fantasy drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a wet open-air Tokyo observation deck at twilight just after rain. The delicate 19-year-old Japanese actress portraying Uesugi Erii, with layered light-brown angled bangs, white ribbon headband, and white off-shoulder taffeta dress, turns back softly smiling toward camera holding up her handwritten notebook and tiny unbranded yellow rubber duck. Behind her rises the iconic illuminated observation tower glowing in soft sakura-pink and amber against vast rain-washed purple-gold sunset clouds and shimmering city lights, faint cherry-blossom petals drifting in the wind. Nostalgic 35mm theatrical cinema look with warm halation and shallow focus, Hollywood practical production design, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
     {
@@ -1370,6 +1374,73 @@
       "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A dazzling, slender 18-year-old Chinese actress portraying Xia Mi (166cm, 49kg, delicate melon-seed face with a trace of youthful baby fat, luminous jade-fair skin, long distinct eyelashes, waist-length sleek dark-brown hair tied with a fluttering yellow butterfly ribbon and wispy forehead strand). Turning playfully over her shoulder with a bright, mischievous tsundere half-smile, a fleeting subtle pinpoint of molten-gold reflection glinting quietly in her dark eyes. Wearing a crisp white cotton collared shirt with delicate embroidered trim tucked into a high-waisted sky-blue pleated academy skirt. Standing on a weathered stone gothic clocktower terrace at golden sunset twilight as an invisible cool breeze lifts her hair strands and skirt hem, natural autumn leaves drifting past, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "storyboard_prompt": "Live-action dark-fantasy film still, shot on ARRI Alexa 65 with 50mm cinema prime lens, sweeping wide shot on a windswept gothic clocktower terrace at dusk. The 18-year-old Chinese actress Xia Mi in white shirt and sky-blue skirt glances back with an effortless bright girl-next-door smile, yet behind her swirling translucent cyan-gold storm currents of Eye of the Wind King whip autumn leaves and dust into a rising vortex, casting a subtle towering dragon-winged shadow across the aged stone wall. Moody poetic urban-fantasy cinema lighting, Hollywood practical wind-and-atmosphere VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, apocalyptic wide shot inside a collapsing subterranean 000 Nibelungen subway tunnel. A slender 18-year-old Chinese girl Xia Mi wearing a flowing tattered white lace bohemian maxi dress, barefoot with faint blood on pale ankles, hovers amidst raging translucent cyan-gold wind currents and faint dark skeletal dragon wings flaring behind her silhouette, gripping a colossal ten-meter jagged magnetic iron reaper scythe crackling with white-violet static lightning. Below her, twisted crimson-hot glowing steel subway rails rip upward through shattered concrete alongside drifting scarlet rose petals and incandescent sparks, facing a blood-drenched black-haired young man holding a shattered katana hilt. Dramatic chiaroscuro volcano-orange and storm-cyan rim lighting, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+    },
+    {
+      "id": "beowulf",
+      "slug": "beowulf",
+      "character_dir": "characters/beowulf",
+      "name": "贝奥武夫（嗜龙血者）",
+      "alias": "嗜龙血者 / 前行动队队长 / 贝奥武夫元老",
+      "tier": 2,
+      "faction": "秘党元老会 / 贝奥武夫家族",
+      "palette": [
+        "石灰岩苍白",
+        "深铁黑",
+        "血色熔金"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Beowulf the Dragon-Blood Drinker (real-life gaunt imposing 80s-looking Nordic elder actor with deathly pale limestone-like skin, silver-white swept hair, burning crimson-gold eyes, wearing a heavy tailored charcoal-black heritage coat with aged hands subtly covered in fine interlocking white dragon scales)",
+      "negative_anchors": [
+        "blood-red skinned muscular barbarian brute or shirtless berserker at council table",
+        "over-the-top monster claws or full-body grotesque reptilian transformation",
+        "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "beowulf@valhalla-elder",
+          "label_zh": "英灵殿阴影深黑古典元老礼服态（主定妆）",
+          "arc_scope": "龙族Ⅳ",
+          "prompt_snippet_en": "gaunt deathly pale Nordic elder actor with fine white reptilian scales across aged hands and burning crimson-gold eyes, wearing a heavy tailored charcoal-black heritage wool coat in a dark gothic council chamber"
+        },
+        {
+          "state_id": "beowulf@icefield-warlord",
+          "label_zh": "昔日北欧雪原“行动队”血战重装态",
+          "arc_scope": "龙族Ⅳ背景回忆",
+          "prompt_snippet_en": "same pale scarred Nordic warrior in fur-lined weathered black leather battle gear holding an ancient long-handled battleaxe and a blood-stained silver flask on a frozen snowfield"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "limestone_shadow_stare",
+          "label_zh": "阴影墓碑森寒审视态",
+          "prompt_snippet_en": "immovable deathly pale elder face half-buried in gothic shadow, eyes cold and unreadable like ancient stone"
+        },
+        {
+          "expression_id": "blood_gold_fury_glare",
+          "label_zh": "血色黄金瞳喷火问责态",
+          "prompt_snippet_en": "furrowed brow and blazing crimson-gold pupils radiating terrifying dragon-slayer fury"
+        },
+        {
+          "expression_id": "grim_respect_acknowledgment",
+          "label_zh": "对视恺撒微颔首认可态",
+          "prompt_snippet_en": "subtle tight-lipped nod of grudging warrior respect toward a worthy younger patriarch"
+        },
+        {
+          "expression_id": "ice_vault_shudder_vote",
+          "label_zh": "谈及冰下怪物微颤表决态",
+          "prompt_snippet_en": "brief suppressed chill passing over weathered features before raising a pale white-scaled hand in grim resolve"
+        }
+      ],
+      "signature_sfx": [
+        "scaled_palm_oak_press",
+        "council_table_fist_slam",
+        "lone_harmonica_battlefield_elegy",
+        "crimson_gold_pupil_low_resonance"
+      ],
+      "copyright_substitutions": [],
+      "sub_entities": [],
+      "portrait_prompt": "Prestige international dark-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An imposing, gaunt Nordic elder actor portraying 130-year-old Secret Party patriarch Beowulf (appearing weathered 80s), sitting immovable like a thick pale limestone tombstone in the shadowy recess of a gothic council chamber. Deathly pale skin, sharp aristocratic weathered bones, swept-back silver-white hair, and fierce deep-set eyes igniting with a subtle burning crimson-gold glow. Wearing a heavy tailored dark charcoal-black wool heritage council coat over a dark high-collar shirt; resting on the black oak table, his aged pale hands reveal fine, realistic interlocking white reptilian scales catching faint cold rim light. Chiaroscuro shadow lighting with cool distant holographic cyan reflections, authentic skin pores and fine scale micro-texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "storyboard_prompt": "Live-action dark-fantasy political thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the cavernous gothic Valhalla elder hall at night. Hovering above the curved black oak council table, massive translucent cyan optical holographic blueprints of human alchemical matrices glow from EVA, illuminating stunned white-haired elders. On the left foreground, gaunt pale Nordic elder Beowulf in his heavy charcoal-black coat leans fiercely forward, white-scaled hand planted on the oak table and eyes blazing with crimson-gold fury as he confronts the disheveled Hawaiian-shirted Vice Principal Flamel pinned back into his chair by two elders at the far end of the table. Dramatic icy cyan hologram light clashing with warm gothic candle shadows, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
     },
     {
       "id": "chu_tianjiao",
@@ -1731,6 +1802,83 @@
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a cavernous frost-rimmed subterranean limestone ice vault. Seated composedly on ancient frozen stone steps in his loud red Hawaiian floral shirt, ripped jeans, and cowboy boots, the scruffy older European alchemist Flamel is tightly coiled from chest to forearms in heavy ancient bronze Sumerian chains etched with faintly glowing amber-orange alchemical script (practical metal and subtle practical ember-light VFX), faint cold mist curling off his skin and the warm metal links. He calmly raises a half-empty unbranded bottle of 30-year amber single-malt whisky in an unbothered stoic toast toward the shadowed silhouette of stunned young board members in the doorway, plastic sunglasses dangling from his shirt collar as his clear piercing eyes shine with serene century-old gravitas. Icy cyan overhead shaft light clashing with the warm amber whisky bottle and faint bronze chain glow, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
     {
+      "id": "fuma_kotaro",
+      "slug": "fuma-kotaro",
+      "character_dir": "characters/fuma-kotaro",
+      "name": "风魔小太郎",
+      "alias": "风魔家主 / 蛇岐八家若头",
+      "tier": 2,
+      "faction": "蛇岐八家（五小姓·风魔家家主）",
+      "palette": [
+        "精铁灰",
+        "乌鸦黑",
+        "暮燃橘"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "70s Japanese grandmaster ninja elder Fuma Kotaro (173cm lean forged-iron build, neatly combed snow-white hair that flies like a lion's mane in combat, deeply etched stern features with razor-sharp knife-like eyes), wearing an austere traditional black kimono and dark haori over a heavy wool shawl, carrying an ancestral sheathed tanto dagger at his sash and a vintage wooden tobacco pipe.",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not 3D CGI render",
+        "严禁画成蒙面黑衣飞檐走壁的漫画忍者或驼背枯瘦老头；必须保持穿黑色传统和服、白发、精铁般冷厉写实宗师形象",
+        "严禁添加奇幻光剑或忍术光圈"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "fuma-kotaro@black_kimono_elder",
+          "label_zh": "黑色和服若头宗师主定妆",
+          "arc_scope": "龙族Ⅲ·上/中/下",
+          "prompt_snippet_en": "austere traditional black Japanese kimono and dark haori with neatly combed snow-white hair, obi-tucked ancestral tanto dagger, and vintage tobacco pipe"
+        },
+        {
+          "state_id": "fuma-kotaro@rain_negotiation_shawl",
+          "label_zh": "寒雨夜呢子披肩劳斯莱斯谈判态",
+          "arc_scope": "龙族Ⅲ·下",
+          "prompt_snippet_en": "black kimono draped with a heavy dark charcoal wool shawl in pouring rain beside a spider-crest black limousine, presenting an unsheathed ceremony tanto dagger in both hands"
+        },
+        {
+          "state_id": "fuma-kotaro@rooftop_fire_sacrifice",
+          "label_zh": "高天原天台白发狂舞汽油桶殉道态",
+          "arc_scope": "龙族Ⅲ·下（高天原终局）",
+          "prompt_snippet_en": "snow-white hair wildly flying like a lion's mane, soaked bloodied torn black kimono hoisting an ignited steel gasoline drum into roaring flames on a storm-lashed rooftop"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "forged_iron_glare",
+          "label_zh": "宗家会议如刀指眉心冷厉凝视",
+          "prompt_snippet_en": "unblinking forged-iron elder stare with deeply etched stone calm and razor-cold authority"
+        },
+        {
+          "expression_id": "self_deprecating_smirk",
+          "label_zh": "雨夜坦承普通人好色俗念自嘲浅笑",
+          "prompt_snippet_en": "wry self-deprecating corner-of-lip smirk admitting ordinary human follies beneath cold rain"
+        },
+        {
+          "expression_id": "fearless_hostage_calm",
+          "label_zh": "枪口抵胸纹丝不动死士静默态",
+          "prompt_snippet_en": "absolute deadpan stoic poise refusing intimidation even with a muzzle pressed to his chest"
+        },
+        {
+          "expression_id": "roaring_lion_farewell",
+          "label_zh": "天台铁门前金刚怒目呼唤爱子嘶吼",
+          "prompt_snippet_en": "fierce lion-maned roaring command mixed with heartbreaking paternal urgency as he locks the steel door"
+        }
+      ],
+      "signature_sfx": [
+        "Wooden tobacco pipe tapping softly on car armrest before spider-crest door shuts",
+        "Ancestral tanto dagger sliding cleanly from lacquered sheath amid heavy rain",
+        "Repeated brutal steel sword impacts punching through iron rooftop door followed by roaring gasoline explosion"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "劳斯莱斯轿车 / 三菱银行 / 《信长的野望》《战国无双》",
+          "safe_visual_substitute": "无商标饰有蜘蛛家纹的黑色古典奢华轿车及通用商业银行与战国历史典故"
+        }
+      ],
+      "sub_entities": [],
+      "portrait_prompt": "Prestige Japanese live-action neo-noir yakuza drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens on a rain-slicked Tokyo shrine courtyard at night beside an unbranded classic black luxury limousine. A 70s Japanese grandmaster elder actor (Fuma Kotaro, 173cm lean forged-iron physique) with neatly swept snow-white hair, deeply weathered granite features, and piercing knife-sharp eyes, wearing an austere traditional black kimono draped with a heavy dark charcoal wool shawl, holding a vintage tobacco pipe in one weathered hand while the other rests poised on an ancestral tanto dagger tucked at his obi sash. Subtle wet stone reflections, cold slate rain highlights against warm amber porch lantern bokeh, authentic raw silk weave and wool texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+      "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on the storm-lashed concrete rooftop of Takamagahara night club in Tokyo. Drenched in torrential rain and crimson blood, white-haired elder Fuma Kotaro—his snow-white hair flying wildly like a lion's mane and tattered black kimono soaked—charges forward hoisting a heavy steel gasoline drum ignited by a small flame lighter, hurling himself toward an eerie pale-haired golden-eyed supernatural swordsman silhouetted against a shattered steel doorway. Blinding practical orange-gold gasoline fireballs erupt violently into the pouring cold slate-blue night rain, authentic pyro blast sparks and water spray, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
+    },
+    {
       "id": "guderian",
       "slug": "guderian",
       "character_dir": "characters/guderian",
@@ -1805,6 +1953,82 @@
       "portrait_prompt": "Live-action movie production still, three-quarter portrait photograph shot on 35mm Kodak Vision3 500T film with a 50mm prime lens. A real-life late-50s burly 190cm tall German character actor portraying Professor Guderian, standing inside a real historic European gothic university library. Weathered warm expressive face with natural wrinkles, short untrimmed salt-and-pepper greying beard and mustache, thick-lens round metal-framed eyeglasses sitting slightly crooked on his nose, warm enthusiastic kindly eyes, and wild uncombed puffy salt-and-pepper white-grey hair that he nervously scratches with his right hand. Wearing a slightly rumpled, travel-worn brown herringbone tweed academic jacket, unbuttoned waistcoat, slightly askew dark tie over a crinkled off-white shirt, and loose baggy wool trousers, cradling two thick battered antique leather-bound reference volumes under his left arm. Towering real dark wooden library bookshelves receding into warm amber sconce light and cool shadow behind him. Authentic live-action cinema photography, rich realistic tweed wool, paper and skin textures, subtle 35mm film grain, shallow depth of field, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a real grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep slate-blue shadows. On the left, stepping out of shadow, a gaunt menacing 50-year-old German actor in a tailored black suit wearing a black medical breathing mask over dark scarred skin, pulling a small wheeled oxygen cylinder cart, razor-cold steel-grey eyes (Professor Schneider). Center, a bald stern professor actor with round glasses smoking a wooden pipe, straining to keep a poker face (Professor Manstein). On the right, a burly 190cm late-50s German actor with wild salt-and-pepper hair and thick round spectacles scratching his messy hair nervously while clutching antique books (Professor Guderian). Hitchcockian film-noir suspense lighting, rich authentic oak wood, tweed, and leather textures, Hollywood practical cinema photography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a cluttered wood-paneled gothic faculty office at night. A burly 190cm German professor wearing a bright red cotton sleeping nightcap over his wild salt-and-pepper hair and thick round spectacles anxiously stuffs a heavy smoldering dictionary into a smoking metal wastebasket while whistling awkwardly toward the door, warm amber desk lamp and drifting grey smoke catching the anamorphic lens flare, alongside a bald professor and a masked scar-faced colleague burning secret film negatives. Authentic period fabric and paper textures, rich chiaroscuro cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
+    },
+    {
+      "id": "han_gao",
+      "slug": "han-gao",
+      "character_dir": "characters/han-gao",
+      "name": "汉高（北美十三家族领袖）",
+      "alias": "快手汉高 / 汉高警长",
+      "tier": 2,
+      "faction": "北美十三家族联盟（游离于卡塞尔学院校董会之外）",
+      "palette": [
+        "古旧马鞍棕",
+        "沧桑尘灰",
+        "炼金哑金"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Han Gao (real-life frail, diminutive, hunched elderly North American actor in his 70s-80s appearance, thin weathered face with round wire-rimmed glasses, wearing a battered rolled-brim brown leather cowboy hat pinned with a tarnished sheriff badge, vintage earth-brown three-piece wool suit, leaning on a wooden cane beside two ornate matte-gold vintage alchemy revolvers)",
+      "negative_anchors": [
+        "tall muscular Hollywood cowboy action hero or broad-shouldered giant",
+        "modern corporate CEO sleek suit without western sheriff hat and cane",
+        "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "han-gao@texas-sheriff-suit",
+          "label_zh": "歌剧院密室退休德州骑警正装态（主定妆）",
+          "arc_scope": "龙族Ⅱ",
+          "prompt_snippet_en": "diminutive hunched elderly American man in round wire-rimmed glasses, battered brown leather cowboy hat with tarnished sheriff badge, vintage earth-brown wool three-piece suit, holding a wooden cane beside two matte-gold vintage alchemy revolvers"
+        },
+        {
+          "state_id": "han-gao@kempinski-beer-casual",
+          "label_zh": "凯宾斯基啤酒坊与湾流专机常服态",
+          "arc_scope": "龙族Ⅱ终战",
+          "prompt_snippet_en": "same diminutive frail elderly man without hat showing sparse white hair, wearing a dark brown cardigan over a muted plaid shirt, curled inside an oversized armchair sipping a golden beer mug and tearing bread"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "kindly_sheriff_smile",
+          "label_zh": "和蔼微笑老牛仔敬酒态",
+          "prompt_snippet_en": "warm disarming grandfatherly smile behind round wire spectacles, raising a champagne flute or beer glass"
+        },
+        {
+          "expression_id": "weary_forehead_rub",
+          "label_zh": "面对奇葩盟友扶额叹气态",
+          "prompt_snippet_en": "weary dry exasperation rubbing forehead with wrinkled fingers while muttering at an eccentric ally"
+        },
+        {
+          "expression_id": "cold_revolver_warning",
+          "label_zh": "摸出金色双枪冷峻训诫态",
+          "prompt_snippet_en": "stone-cold veteran gunslinger stare over round glasses, inspecting a 0.50-caliber engraved cartridge beside golden revolvers"
+        },
+        {
+          "expression_id": "nostalgic_beer_toast",
+          "label_zh": "深夜啤酒坊追忆往昔淡笑态",
+          "prompt_snippet_en": "quiet wistful chuckle staring down at a wooden pub table, remembering youth and lost allies"
+        }
+      ],
+      "signature_sfx": [
+        "wooden_cane_tap",
+        "golden_revolver_cylinder_click",
+        "ice_bucket_champagne_clink",
+        "bavarian_beer_mug_clink"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "肯德基外卖纸袋与肯德基全家桶（同框“肯德基先生”场景）",
+          "safe_visual_substitute": "unbranded red-and-white striped paper fried-chicken takeout bag or fried-chicken paper bucket with two eye holes and a mouth hole cut out"
+        },
+        {
+          "canon_item": "Prada西装 / Hermes皮鞋 / Zenith腕表 / 玛莎拉蒂 / 湾流公务机 / 凯宾斯基普拉那啤酒坊",
+          "safe_visual_substitute": "unbranded silver-grey Italian tailored suit, unbranded sleek black leather dress shoes, unbranded rose-gold dress watch, unbranded twin-engine white private executive jet, and vintage Bavarian-style wooden craft brewhouse"
+        }
+      ],
+      "sub_entities": [],
+      "portrait_prompt": "Prestige dark-fantasy neo-western live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A diminutive, frail, slightly hunched elderly American actor portraying 130-year-old North American patriarch Han Gao (weathered 80s appearance), looking like a retired Texas Ranger with round wire-rimmed spectacles, deep crow's-feet wrinkles, and a worn rolled-brim brown leather cowboy hat bearing a tarnished metal sheriff star badge. Dressed in a vintage earth-brown tweed three-piece suit with a subtle pocket watch chain, one gnarled hand resting on a polished walnut cane while the other rests near two heavy ornate matte-gold vintage single-action revolvers and an oversized engraved 0.50-caliber brass cartridge on a dark mahogany table beside a silver-rimmed ice bucket and champagne flute. Moody crimson opera-vault wall shadows lit by warm amber table lamp, authentic leather and wool textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "storyboard_prompt": "Live-action dark-fantasy espionage film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a hidden crimson-velvet-walled private salon behind an opera house at night. Seated small in a towering tufted brown leather armchair at the left, frail elderly patriarch Han Gao in his battered cowboy hat and round glasses pours amber blue-agave tequila containing a curled larva into a crystal glass beside a silver dish of sea salt and lime wedges, two matte-gold vintage revolvers gleaming softly beside his wooden cane. Across the dark mahogany table sits an athletic mysterious man in an unbranded tailored silver-grey luxury suit wearing an absurd unbranded red-and-white striped paper takeout bag with two rough eye holes and a mouth hole cut out over his head, holding a crispy french fry. Rich crimson and warm tungsten lighting, authentic leather, glass, and paper textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
     },
     {
       "id": "herzog_tachibana",
@@ -1890,6 +2114,96 @@
       "portrait_prompt": "Prestige international live-action dark-fantasy thriller drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An eerie, ageless silver-haired male villain actor (178cm lean aristocratic build) combining deeply weathered elderly eye sockets with sharply sculpted youthful facial contours, neatly slicked-back pure silver hair and cold pure-black eyes. Wearing an authentic crisp white linen Japanese kimono under a dark charcoal-black silk haori jacket inside a shadowy cedarwood tatami study. Holding a pale, subtly smiling antique Noh court-noble mask in his left hand and a carved wooden hypnotic clapper in his right hand. Faint cold electric-blue moonlight filtering through shoji paper screens behind him contrasts with warm flickering candle key light on his face, authentic linen weave and skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a cavernous subterranean volcanic shaft wrapped in monumental translucent white silk cocoons and wet black basalt rock. Dr. Herzog ascends mid-air above a cracked quartz blood-transfusion apparatus as the newly reborn White King, his porcelain-pale dragon-scaled body framed by colossal backlit pale bone-white membrane wings spanning across the cavern like a terrifying cross, gripping the ancient bronze-and-bone katana Ame-no-Murakumo crackling with practical pale-blue electrical arcs. Swirling volcanic mist, tangled clear transfusion tubes, and stark volumetric overhead shafts of cold white light, authentic practical wirework and wet stone textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
       "casual_portrait_prompt": "Prestige international live-action sci-fi thriller drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The same ageless silver-haired European actor (weathered hollow eyes over chiseled cheekbones) wearing a tailored vintage dark wool military coat with a deep purple silk ascot tucked into the collar, holding a crystal vodka glass as pale frost crystals cling to frosted steel bulkhead behind him, chillingly calm and narcissistic scientific gaze, cold Nordic arctic window light and subtle metallic rim reflections, realistic wool texture and skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3"
+    },
+    {
+      "id": "lu_lincheng_and_qiao_weini",
+      "slug": "lu-lincheng-and-qiao-weini",
+      "character_dir": "characters/lu-lincheng-and-qiao-weini",
+      "name": "路麟城 & 乔薇尼",
+      "alias": "路明非父母 / 神秘“S”级名誉校友夫妇",
+      "tier": 2,
+      "faction": "秘党 / 卡塞尔学院名誉校友（隐秘执行档案空白）",
+      "palette": [
+        "纯白亚麻",
+        "蔓墙墨绿",
+        "晚霞暖金",
+        "火漆暗红"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Poised late-30s Chinese S-rank hybrid couple in sunset light: easygoing handsome 179cm Lu Lincheng in a loose white shirt, wide-leg trousers, and wooden clogs holding hands with graceful 167cm scholarly beauty Qiao Weini in a simple pure white cotton summer dress beside deep green ivy walls.",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, no text, no watermark",
+        "strictly exclude any Book V spoilers, non-canon sci-fi armor, or aging Lu Lincheng into a coarse middle-aged caricature",
+        "preserve Lu Lincheng's wooden clogs and loose white shirt beside Qiao Weini's pure white cotton dress in the ivy garden portrait"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "lu-lincheng-and-qiao-weini@cassell_garden_summer",
+          "label_zh": "卡塞尔夏日蔓墙合影正装态（主定妆）",
+          "arc_scope": "龙族Ⅰ",
+          "prompt_snippet_en": "late-30s handsome Lu Lincheng in loose oversized white cotton shirt, wide-leg trousers, and wooden clogs walking hand-in-hand with graceful Qiao Weini in a simple pure white cotton summer dress beside deep green ivy walls"
+        },
+        {
+          "state_id": "lu-lincheng-and-qiao-weini@fieldwork_camp_evening",
+          "label_zh": "荒野秘密营地火漆书信与烤兔态",
+          "arc_scope": "龙族Ⅰ–Ⅳ",
+          "prompt_snippet_en": "Qiao Weini in an unbranded muted camel wool coat pressing a red wax seal onto an unstamped white envelope by lantern light beside Lu Lincheng in rolled-sleeve shirt and utility vest roasting a rabbit over charcoal embers"
+        },
+        {
+          "state_id": "lu-lincheng-and-qiao-weini@secret_party_hearing",
+          "label_zh": "秘党产前听证会护子对峙态",
+          "arc_scope": "龙族Ⅱ（回忆）",
+          "prompt_snippet_en": "expectant mother Qiao Weini standing tall in dignified dark maternity dress beside fierce protective Lu Lincheng in a tailored dark overcoat facing an austere Secret Party tribunal"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "garden_warm_gaze",
+          "label_zh": "蔓墙夕阳相视融融笑意",
+          "prompt_snippet_en": "tender unguarded mutual smiles as the couple gazes warmly into each other's eyes in late-summer sunset light"
+        },
+        {
+          "expression_id": "campfire_roast_humor",
+          "label_zh": "满手油烤兔唠叨打趣笑",
+          "prompt_snippet_en": "Lu Lincheng grinning playfully with greasy hands while roasting a rabbit, Qiao Weini rolling her eyes fondly at his nonsense"
+        },
+        {
+          "expression_id": "wax_seal_longing",
+          "label_zh": "火漆封信思念十八岁独子",
+          "prompt_snippet_en": "Qiao Weini's eyes glistening with quiet maternal ache and longing while sealing a white letter with crimson wax"
+        },
+        {
+          "expression_id": "glass_chamber_resolve",
+          "label_zh": "产前表决绝不退让圣洁凛然",
+          "prompt_snippet_en": "Qiao Weini's serene transcendent dignity beside Lu Lincheng's fierce jaw-set protectiveness before the tribunal"
+        }
+      ],
+      "signature_sfx": [
+        "wooden_clogs_gentle_stone_walk",
+        "fountain_pen_cotton_paper_and_wax_seal_drop",
+        "campfire_wood_crackle_and_roasting_sizzle",
+        "airtight_observation_chamber_latch_seal"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "纽约名牌高定想象及复古钢笔火漆",
+          "safe_visual_substitute": "unbranded minimalist ivory cotton summer dress, unbranded camel wool coat, and unbranded vintage fountain pen with original crimson wax seal"
+        }
+      ],
+      "sub_entities": [
+        {
+          "sub_id": "lu-lincheng-and-qiao-weini:lu-lincheng",
+          "name": "路麟城",
+          "short_anchor_en": "Lu Lincheng (late-30s 179cm handsome easygoing Chinese actor with slightly tousled dark hair and roguish warm smile, wearing a loose oversized white shirt, wide-leg linen trousers, and wooden clogs, or rolled-sleeve shirt with utility vest)."
+        },
+        {
+          "sub_id": "lu-lincheng-and-qiao-weini:qiao-weini",
+          "name": "乔薇尼",
+          "short_anchor_en": "Qiao Weini (late-30s 167cm graceful scholarly Chinese actress with radiant poised features and soft dark chignon, wearing a simple pure white cotton summer dress or unbranded camel wool coat sealing a red-wax white envelope)."
+        }
+      ],
+      "portrait_prompt": "Prestige Chinese live-action youth-fantasy drama still, cinematic dual medium portrait from shins up showing footwear, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens on a warm late-summer evening beside dense deep-green ivy-covered stone garden walls with distant European gothic college spires in golden sunset haze. Left: Lu Lincheng (late-30s 179cm handsome easygoing Chinese actor with slightly tousled dark hair and warm teasing smile), wearing a loose oversized white cotton shirt, relaxed wide-leg linen trousers, and traditional wooden clogs. Right: Qiao Weini (late-30s 167cm poised scholarly Chinese actress with radiant gentle features and soft low chignon), wearing a simple pure white cotton summer dress, holding hands with him and gazing into each other's eyes with serene affection. Dappled golden-hour sunlight, rich natural skin texture, subtle organic 35mm Kodak film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+      "storyboard_prompt": "Live-action dark-fantasy drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens at twilight in a windswept remote mountain expedition camp. Beneath a warm glowing canvas awning and flickering wood-fire sparks, Qiao Weini in an unbranded muted camel wool coat sits at a weathered wooden crate table, gently pressing a red wax seal onto an unstamped white paper envelope with tender maternal longing in her eyes. Beside the glowing charcoal pit, Lu Lincheng in a rolled-sleeve white shirt and rugged utility vest laughs casually while turning a roasting rabbit over the embers with glistening oily hands, dictating playful fatherly advice. Warm lantern amber clashing against deep cobalt mountain dusk, authentic sparks, smoke, and natural skin texture, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
     },
     {
       "id": "lu_shanyan",
@@ -2203,6 +2517,77 @@
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, apocalyptic low-angle wide shot in the burning, rain-drenched ruins of 1900 Cassell Manor in Hamburg. One-armed Menelik Cassell in a tattered blood-stained dark wool trench coat, broken amber spectacles gone to reveal blazing pure golden eyes, leaps midair as dark iron-blue leathery draconic membrane wings tear from his back under Blood Burst, gripping his patterned Damascus-steel Yataghan saber fiercely in his left hand against the airborne pale Tangut ancient dragon Li Wuyue. A blinding incandescent white shockwave combustion begins erupting across the manor courtyard like an airborne detonation, heavy practical rain, flying ash, fiery orange sparks clashing with stark overexposed white light, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
     },
     {
+      "id": "miyamoto_shio",
+      "slug": "miyamoto-shio",
+      "character_dir": "characters/miyamoto-shio",
+      "name": "宫本志雄",
+      "alias": "宫本家主 / 岩流研究所所长",
+      "tier": 2,
+      "faction": "蛇岐八家（五小姓·宫本家家主 / 岩流研究所所长）",
+      "palette": [
+        "实验服白",
+        "玳瑁褐",
+        "红井赤水橙"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Refined late-20s Japanese scholar-engineer Miyamoto Shio (175cm slender intellectual build, neat combed black hair, handsome gentle features, old-fashioned tortoiseshell-framed glasses), wearing a crisp white laboratory coat over a tidy dress shirt and tie, carrying an ancestral sheathed katana Kikuichimonji at his waist inside monumental industrial underground facilities.",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not 3D CGI render",
+        "严禁画成肌肉黑道硬汉、阴沉邪恶反派或白发老教授；必须严格保留不到30岁清秀端正青年、玳瑁框眼镜与白色实验服锚点",
+        "严禁添加魔法阵或奇幻发光特效"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "miyamoto-shio@white_lab_coat",
+          "label_zh": "白色实验服与玳瑁框眼镜学者主定妆",
+          "arc_scope": "龙族Ⅲ·上/中/下",
+          "prompt_snippet_en": "immaculate white laboratory coat over crisp dress shirt and dark tie, old-fashioned tortoiseshell-framed glasses, neatly combed black hair, holding technical tablet"
+        },
+        {
+          "state_id": "miyamoto-shio@red_well_tunnel_gear",
+          "label_zh": "红井隧道抗噪耳机佩菊一文字则宗战损态",
+          "arc_scope": "龙族Ⅲ·下（红井终局）",
+          "prompt_snippet_en": "white lab coat or protective work gear stained knee-high with crimson tunnel water, heavy industrial ear-protection headset around neck, ancestral katana Kikuichimonji at waist, tortoiseshell glasses gleaming in amber sodium light"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "polite_scholar_bow",
+          "label_zh": "铁穹神殿儒雅斯文讲解鞠躬态",
+          "prompt_snippet_en": "warm courteous university-lecturer composure behind tortoiseshell glasses with calm poised smile"
+        },
+        {
+          "expression_id": "analytical_stare",
+          "label_zh": "考场发呆式极速静算推演态",
+          "prompt_snippet_en": "intense still hyper-focused stare as fluttering eyelashes betray three-times-speed strategic calculation"
+        },
+        {
+          "expression_id": "epiphany_maniac_laugh",
+          "label_zh": "斧刃逃生后识破王将死穴仰天狂笑态",
+          "prompt_snippet_en": "wide triumphant maniacal laughter of an intellectual flipping the chessboard in the face of death"
+        },
+        {
+          "expression_id": "final_comrade_salute",
+          "label_zh": "掷出菊一文字则宗深鞠躬致敬态",
+          "prompt_snippet_en": "solemn, liberated, respectful final bow toward an unnamed ally in the dark tunnel"
+        }
+      ],
+      "signature_sfx": [
+        "12-meter underground flood tunnel tidal surge echoing against steel walls",
+        "Sonar ping countdown followed by underwater steel-ball depth-charge chain detonation",
+        "Deafening 170-decibel super tunnel boring machine grinding rock and roaring Red Well floodwaters"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "迪里雅斯特号（Trieste） / 英法海底隧道超级掘进机 / iPhone 4S",
+          "safe_visual_substitute": "白底红点涂装球舱深海原型潜水器、无商标巨型锥形金刚石合金隧道掘进机及去Logo智能手机"
+        }
+      ],
+      "sub_entities": [],
+      "portrait_prompt": "Prestige Japanese live-action sci-fi crime drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a colossal 12-meter-diameter steel underground flood-control tunnel beneath Tokyo. A handsome, refined late-20s Japanese actor (Miyamoto Shio, 175cm slender scholar build) with neatly combed black hair and old-fashioned tortoiseshell-framed glasses, wearing an immaculate white laboratory coat over a crisp dress shirt and dark tie, holding a sleek technical tablet with calm professorial poise. Behind him, dark rushing tunnel water, cool xenon ceiling lights, and distant high-altitude welding sparks around a suspended deep-sea bathyscaphe hull cast crisp industrial blue-and-amber reflections, authentic cotton lab-coat fabric and brushed steel texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+      "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens deep inside a subterranean 6-meter bored rock tunnel flooded knee-deep with steaming crimson-tinted Red Well water. Wearing a drenched, mud-stained white lab coat with industrial ear-protection around his neck and tortoiseshell glasses gleaming wildly, Miyamoto Shio leans from the control deck of a towering four-story conical diamond-studded tunnel boring machine, throwing his ancestral katana forward into the dark mist toward a distant petite girl silhouette while laughing with triumphant maniacal defiance as the massive rotating drill head shatters the final rock wall into blinding red water spray and silver mercury vapor. Dramatic practical amber sodium tunnel lamps clashing with violent red torrent mist, zero magic glow, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
+    },
+    {
       "id": "sakadoku_aki",
       "slug": "sakadoku-aki",
       "character_dir": "characters/sakadoku-aki",
@@ -2302,13 +2687,13 @@
         "紫电炽金"
       ],
       "style_mode": "live_action_35mm_cinema",
-      "short_anchor_en": "Sakadoku Mai (real-life glamorous athletic 176cm mid-20s Japanese kunoichi actress, jet-black hair in a high ponytail with two striking two-foot-long temple sidelocks tipped with ornate carved silver butterfly hairpins, vivid crimson-red eyeshadow, sharp mocking eyes, wearing a skin-tight matte-black tactical ninja bodysuit with dual straight black spirit blades and extended-barrel tactical pistols)",
+      "short_anchor_en": "Sakadoku Mai (real-life breathtaking glamorous 176cm 24yo Japanese supermodel actress, fraternal twin sister of Sakadoku Aki yet noticeably more dazzling, jet-black hair in a high ponytail with two slender long temple sidelocks tipped with tiny carved silver butterfly hairpins, radiant blooming peach-blossom smile, clean natural refined eye makeup with zero red eyeshadow, hourglass supermodel curves and remarkably long legs in sleek matte-black tailored tactical outfit)",
       "negative_anchors": [
         "NO missing two-foot-long temple sidelocks or silver butterfly hairpins",
-        "NO plain natural no-makeup eyes without vivid crimson-red eyeshadow",
         "NO cute short petite teenager frame",
         "NO cheap green wireframe or translucent horror-ghost invisibility for Meiying",
-        "NO anime, illustration, digital painting, concept art, 3D CGI render"
+        "NO anime, illustration, digital painting, concept art, 3D CGI render",
+        "NO red eyeshadow or smudged crimson eyelids"
       ],
       "outfit_states": [
         {
@@ -2399,7 +2784,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige international dark-fantasy action drama still, cinematic medium-full portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A glamorous athletic 176cm Japanese actress in her mid-20s with sharp oval jawline, mocking seductive eyes accented by vivid crimson-red eyeshadow, and jet-black hair pulled into a sleek high ponytail with two striking two-foot-long temple sidelocks framing her face, each tipped with an ornate carved silver butterfly hairpin. She wears a realistic skin-tight matte-black technical tactical ninja bodysuit with stitched Kevlar seams, thigh holsters carrying unbranded extended-magazine tactical pistols, and holds dual matte-black straight Japanese spirit blades. Softly blurred dark stone gothic hall background with faint subtle air-refraction optical shimmer along one shoulder, cool slate blue key light and dramatic crimson rim light, authentic fabric sheen, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige Japanese action-glamour live-action cinema still, cinematic three-quarter fashion portrait from mid-calf up shot from a flattering slightly low angle, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside a sleek softly backlit modern Tokyo dark stone-and-glass night gallery. An extraordinarily gorgeous, breathtakingly radiant 24-year-old 176cm Japanese top supermodel actress portraying Sakadoku Mai (sharing subtle natural sisterly features with fraternal twin Sakadoku Aki, yet unmistakably more dazzling, alluring, and glamorous): luminous smooth porcelain skin, clean refined editorial natural eye makeup with crisp fine black eyeliner and ZERO red eyeshadow, fresh petal-pink lips, and an enchanting radiant peach-blossom smile blooming warmly across her face. Glossy jet-black hair tied in a high ponytail with two long slender temple strands draping past her collarbones, each tipped with one tiny sterling-silver butterfly pin. Showcasing stunning hourglass supermodel curves and remarkably long toned legs in a bespoke sleek matte-black tailored zip jacket, ultra-fitted dark tactical trousers, and sleek black heeled boots, one hand poised effortlessly on her curvy hip with a matte-black ninja katana hilt angled cleanly behind her waist. Warm subtle amber and cool slate architectural lighting, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy action blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a pitch-black gothic cathedral hall. Ultra-high-contrast freeze-frame: a shower of bright practical orange steel sparks erupts where a matte-black hunting knife clashes against a straight Japanese tactical blade, illuminating the sharp smirking face, crimson eyeshadow, and flying two-foot black sidelocks of the tall Japanese kunoichi leaning inches away from a handsome blonde aristocratic young man. While her right hand locks his blade, her left hand presses the cold steel muzzle of an unbranded extended-barrel black pistol flush against his forehead. Eight carved silver butterfly hairpins glint faintly in the surrounding pitch darkness suspended on nearly invisible fine wires, subtle optical air-refraction distortion nearby. Hollywood practical pyrotechnics and neo-noir cinematography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a vast flooded subterranean chamber filled with 1,200 tons of shimmering liquid mercury. The tall Japanese kunoichi actress in her black tactical suit with flying two-foot-long sidelocks, silver butterfly hairpins, and blazing molten-gold dragon pupils leaps through splashed droplets of silver mercury, dual-wielding two radiant Japanese spirit swords—her left hand slashing a curved crimson-gold blazing blade (Ame-no-Habakiri) and her right hand sweeping a long straight blade (Futsunomitama) emitting crackling high-voltage violet lightning arcs—shattering a colossal ten-meter crimson bone scythe midair. Dramatic mercury reflections, practical sparks and electric plasma glow, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
@@ -2483,7 +2868,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige dark-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A real-life gaunt, intensely menacing 37-year-old German actor appearing weathered near 50 portraying Executive Director von Schneider. Wearing a razor-sharp pitch-black tailored three-piece wool suit and a full lower-face black tactical respirator gas mask with corrugated breathing hose tethered to a small wheeled brushed-steel oxygen tank cart gripped in one black-gloved or pale scarred hand. Razor-cold steel-blue eyes piercing out from dark frostbitten scar tissue around the upper cheeks, faint condensation mist puffing from the respirator valve. Standing inside a shadowy stone gothic academy corridor lit by cold steel-blue window light and dim slate shadows, authentic wool and matte-rubber textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige international dark-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A gaunt, fiercely disciplined 37-year-old German male lead actor weathered to appear mid-40s portraying Executive Director von Schneider: short neatly slicked dark slate-grey hair, restrained subtle dark healed arctic frostbite scarring strictly beneath his eyes and cheekbones, and razor-cold piercing steel-grey eyes locked onto the camera with austere commander authority. Over his nose and mouth he wears a sleek industrial low-profile matte-black carbon-and-steel tactical half-face respirator mask with a slim understated black braided micro-oxygen tube curving neatly from the mask side around his collar edge rather than hanging down his chest. Dressed in a razor-sharp immaculate pitch-black three-piece wool suit, black shirt, and black tie, his black-gloved hand resting steadily at the far right edge of the frame on the brushed chrome handle of a small wheeled oxygen tank cart tucked cleanly at his side. Standing inside a cold steel-blue shadowed gothic academy command corridor, crisp wool and matte-metal textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a real grand ten-meter-tall gothic library hall at midnight, lit by dim warm iron wall sconces and deep slate-blue shadows. On the left, stepping out of shadow, a gaunt menacing 37-year-old German actor appearing near 50 in a tailored black suit wearing a full lower-face black respirator gas mask tethered to a small wheeled steel oxygen tank cart, razor-cold steel-blue eyes (Professor Schneider). Center, a stern bald German professor actor with round wire spectacles smoking a wooden pipe, straining to keep an immaculate poker face (Professor Manstein). On the right, a burly 190cm late-50s German actor with wild salt-and-pepper hair and thick round spectacles nervously scratching his messy hair while clutching antique leather books (Professor Guderian). Hitchcockian film-noir suspense lighting, rich authentic oak wood, tweed, wool, and steel textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit high-tech gothic control room bathed in cold sapphire console glow and a harsh stark overhead lamp. Stepping directly into the bright light with his black respirator mask unclipped and dangling beside his wheeled oxygen tank cart, the gaunt scarred 37-year-old German director Schneider reveals his dark Greenland frostbite necrotic lower-face scars and withered jaw, steel-blue eyes burning with grim self-sacrificing resolve as he calmly grips a silver table knife embedded into his chest over his black suit shirt stained dark crimson (practical prosthetic scar makeup and practical blood VFX). Across the console, his bald bespectacled colleague Manstein stares in horrified shock. Stark chiaroscuro cinema lighting, anamorphic lens flare, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
@@ -2585,8 +2970,86 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Chinese urban-fantasy drama still, cinematic medium portrait from waist/mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A pretty, grounded Chinese woman in her late 20s with luminous natural skin, chestnut-brown long wavy hair shading half her face, and classic black horn-rimmed glasses. She wears a relaxed oversized white cotton button-down shirt, washed blue jeans, and flat flip-flops tucked casually onto a dark brown leather armchair inside a dimly lit cliffside mansion command study, wearing a sleek single-ear tactical comms headset and holding a plain unbranded foil potato chip bag in one hand while beside her glow dual Bloomberg-style financial candlestick monitors and maritime satellite tracking screens. Warm amber desk lamp contrasting with cool cyan monitor glow, authentic cotton and denim textures, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige Chinese urban-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A poised, charmingly bright 26-year-old Chinese leading actress portraying Su Enxi: smooth luminous porcelain skin, loose softly tousled chestnut-brown wavy long hair draping naturally past one cheek, chic classic black horn-rimmed glasses, a sleek discreet single-ear wireless comms earpiece, and a sly relaxed lazy-heiress half-smile blending homebody comfort with quiet billionaire command. Wearing an oversized crisp white cotton button-down shirt with rolled cuffs and faded washed-blue jeans, lounging comfortably half-turned in a dark brown leather armchair inside a dimly lit cliffside mansion command study, casually holding one plain unbranded matte-foil potato chip bag in one hand, strictly waist-up framing with no feet or slippers in frame. Softly blurred dual financial candlestick trading monitors and warm tungsten desk lamp behind her, rich film contrast, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy thriller blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dark glass-walled cliffside mansion overlooking a raging stormy night ocean. In the foreground, the pretty late-20s Chinese woman wearing black horn-rimmed glasses and a thin wind-blown silk bathrobe stands calmly beside the rain-lashed floor-to-ceiling glass, holding a warm ceramic teacup in one hand and an encrypted windproof phone in the other, chestnut hair framing her poised face. Outside across the lightning-lit dark sea horizon, dozens of real-scale tactical cruise missiles streak downward through storm clouds with blazing orange rocket plumes to detonate across the monster-infested beach below. Cyan dashboard glow contrasting with distant orange fireball flashes and wet glass reflections, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
+    },
+    {
+      "id": "su_xiaoyan",
+      "slug": "su-xiaoyan",
+      "character_dir": "characters/su-xiaoyan",
+      "name": "苏小妍（兼述继父鹿天铭）",
+      "alias": "楚妈妈 / Xiaoyan.Sue / 前《丝路花雨》台柱舞者",
+      "tier": 2,
+      "faction": "日常人类世界（鹿氏豪门家庭 / 圣心仁爱医院）",
+      "palette": [
+        "柔白真丝",
+        "葡萄酒暗红",
+        "暖暮金"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Su Xiaoyan (real-life ageless 40yo Chinese woman actress looking remarkably youthful like a former classical dancer, delicate oval face, luminous fair skin, medium-length soft black hair, slender long legs, wearing a loose lace-trimmed ivory silk nightgown with a knit throw and rhinestone-studded heeled slippers while hugging a small tied pillow in a quiet private hospital room)",
+      "negative_anchors": [
+        "aged wrinkled middle-aged matron or gloomy horror-movie psychiatric patient",
+        "combat gear, firearms, or glowing golden dragon eyes",
+        "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "su-xiaoyan@hospital-silk",
+          "label_zh": "圣心仁爱医院真丝睡裙抱枕常态（主定妆）",
+          "arc_scope": "龙族Ⅳ",
+          "prompt_snippet_en": "ageless 40-year-old Chinese actress in a lace-trimmed ivory silk nightgown and light draped blanket, wearing rhinestone-studded heeled slippers and clutching a small ribbon-tied pillow on a private hospital bed"
+        },
+        {
+          "state_id": "su-xiaoyan@corridor-barefoot",
+          "label_zh": "滚烫医院尼伯龙根赤足泪痕态",
+          "arc_scope": "龙族Ⅳ终局医院逃亡",
+          "prompt_snippet_en": "same ageless Chinese actress in damp ivory silk nightgown with blanket wrapped tightly around shoulders, bare blistered feet or borrowed tactical boots on steam-wreathed hot corridor floor, sweat-damp hair and tear-streaked face"
+        },
+        {
+          "state_id": "su-xiaoyan@sunset-river-photo",
+          "label_zh": "地下室旧照短发落日母亲态",
+          "arc_scope": "龙族Ⅳ地下室回忆",
+          "prompt_snippet_en": "younger-styled Chinese mother with neat short black bob hair in a soft casual autumn trench coat standing beside a calm river at golden sunset"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "sleepy_chocolate_smile",
+          "label_zh": "藏起巧克力娇憨少女笑态",
+          "prompt_snippet_en": "sheepish playful smile tucking half-eaten chocolate away like a caught schoolgirl"
+        },
+        {
+          "expression_id": "tipsy_pouting_tease",
+          "label_zh": "微醺翻画报皱鼻轻嗔态",
+          "prompt_snippet_en": "cute crinkled nose and relaxed pout flipping a magazine while quietly seeing through a white lie"
+        },
+        {
+          "expression_id": "blank_tears_staring",
+          "label_zh": "听闻失踪故事呆滞落泪态",
+          "prompt_snippet_en": "vacant stunned gaze as clear shimmering tears silently overflow down her delicate oval cheeks"
+        },
+        {
+          "expression_id": "sobbing_remembering_zihang",
+          "label_zh": "火海热浪哭唤楚子航觉醒态",
+          "prompt_snippet_en": "raw breathless maternal grief and trembling clarity, weeping softly as heat evaporates tears from her face"
+        }
+      ],
+      "signature_sfx": [
+        "rhinestone_slippers_echo",
+        "chocolate_foil_crinkle",
+        "scorching_floor_steam_hiss",
+        "distant_hoofbeats_approaching"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "名牌衣服包包鞋子与名牌酒心巧克力",
+          "safe_visual_substitute": "unbranded boutique lace-trimmed silk nightgown, unbranded luxury plush toys, and gold-foil artisanal liqueur chocolates in a plain cream box"
+        }
+      ],
+      "sub_entities": [],
+      "portrait_prompt": "Prestige Chinese urban-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A remarkably youthful, ageless 40-year-old Chinese actress portraying former classical dancer Su Xiaoyan, possessing a delicate classical oval face, luminous fair skin, soft medium-length dark hair framing her cheeks, and slender dancer limbs, wearing a relaxed lace-trimmed ivory silk nightgown with a thin wool blanket draped over her shoulders while cradling a small white pillow tied carefully with a ribbon against her lap inside a quiet, softly lit upscale private hospital bedroom. On the nightstand beside plush dolls sits an open unbranded box of gold-foil liqueur chocolates and a warm glass of milk; cool rain streaks down the dark glass window behind her contrasting with warm amber bedside lamp light. Authentic silk sheen, natural skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit, endlessly warping hospital corridor Nibelungen at night. Barefoot with blistered feet after abandoning her rhinestone slippers, Su Xiaoyan in her ivory silk nightgown and draped blanket sits breathless beside a corridor bench as Nono's hands kneel out of frame to slip tactical boots onto her feet. Practical invisible heat-shimmer waves rise off the scorching linoleum floor, evaporating rain puddles into swirling backlit white mist while distant amber-gold firelight from Odin's approaching presence flickers down the misty hallway. Tears glisten on Su Xiaoyan's delicate oval face and vanish in the dry heat as she sobs softly in desperate maternal clarity. High-contrast cinematic storm-and-fire lighting, authentic practical steam VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
     },
     {
       "id": "uesugi_etsu",
@@ -2850,6 +3313,99 @@
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, 50 meters underwater inside a collapsing ancient bronze subterranean palace. Towering corroded bronze walls and serpent-headed bas-relief pillars crack and crumble behind swirling river silt. Facing each other in sleek dark tactical wetsuits and clear pressurized helmets, a gentle tear-streaked Japanese female diver holds her xenon dive light up to illuminate her own wet face inside the visor, silently mouthing a final confession. Opposite her, her handsome Chinese partner Ye Sheng tilts his lips into a fierce, roguish, deeply reassuring half-smile, silently mouthing 'I love you too' before pulling her tight against his chest as fine silver air bubbles stream past. High-contrast volumetric dive-light beams, warm interior helmet face-glow against abyssal teal water, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
     },
     {
+      "id": "zatouji_fujiwara",
+      "slug": "zatouji-fujiwara",
+      "character_dir": "characters/zatouji-fujiwara",
+      "name": "座头鲸 & 藤原勘助",
+      "alias": "座头鲸（藤原勘助） / 高天原店长与镇店前辈",
+      "tier": 2,
+      "faction": "高天原夜总会 / 老板神秘阵营外围庇护线",
+      "palette": [
+        "海蓝",
+        "缎面金",
+        "黑樱红"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Takamagahara host-club duo: Zatouji, a 186cm bear-built 40s Japanese ex-naval manager with a glossy shaved bald head tattooed with a blue whale, steel-brush stubble, huge dark sunglasses, ocean-blue satin suit, aquamarine ring, red coral brooch, and thick cigar; beside Fujiwara Kansuke, a 196cm 120kg former Ozeki sumo giant with a samurai topknot, solemn diamond-king face, and muscular forearms in a striped kimono inscribed with Wind Forest Fire Mountain.",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not 3D CGI render",
+        "严禁将座头鲸与藤原勘助合并画成单人或瘦削美少年；严禁出现龙血黄金瞳或超自然光效",
+        "座头鲸须保留光头蓝鲸刺青、钢刷胡须、大墨镜与全套海蓝缎面西装；藤原勘助须保持近两米120kg巨汉体格"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "zatouji-fujiwara@takamagahara_blue_suit",
+          "label_zh": "高天原海蓝缎面西装与风林火山和服主定妆",
+          "arc_scope": "龙族Ⅲ·中/下",
+          "prompt_snippet_en": "Zatouji in immaculate ocean-blue satin suit, ocean-blue dress shoes, oversized sunglasses, aquamarine ring, red coral brooch, and blue-whale scalp tattoo; beside Fujiwara Kansuke in striped Wind Forest Fire Mountain kimono with samurai topknot"
+        },
+        {
+          "state_id": "zatouji-fujiwara@stage_show_and_kimono",
+          "label_zh": "高天原舞台黑羽吊翼与47码高跟鞋狂欢态",
+          "arc_scope": "龙族Ⅲ·中",
+          "prompt_snippet_en": "Zatouji suspended mid-air over the dancefloor on steel wires wearing artificial black-feather wings and ocean-blue suit holding a mic; Fujiwara Kansuke dancing in a tight stretched miniskirt and size-47 heels with a solemn diamond-king face"
+        },
+        {
+          "state_id": "zatouji-fujiwara@cellar_raincoat_injured",
+          "label_zh": "海啸酒窖披雨衣断臂浴血及终局支票大会态",
+          "arc_scope": "龙族Ⅲ·下",
+          "prompt_snippet_en": "Zatouji soaked under a hooded rain poncho gripping a steel pipe or slumped bleeding with one torn arm on a gold-embroidered blue Baroque leather sofa, later returning in a one-armed pinned-sleeve blue suit beside host Fujiwara holding the golden ticket box"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "theatrical_flower_way_hype",
+          "label_zh": "舞台张臂咏叹男派花道狂热态",
+          "prompt_snippet_en": "Zatouji throwing one arm wide in flamboyant opera-like host-club euphoria beneath confetti and champagne spray"
+        },
+        {
+          "expression_id": "cigar_calm_appraiser",
+          "label_zh": "水族馆叼雪茄锐利阅人常态",
+          "prompt_snippet_en": "Zatouji puffing a thick cigar behind dark sunglasses with serene philosophical authority while stroking a Himalayan cat"
+        },
+        {
+          "expression_id": "cellar_steadfast_bluff",
+          "label_zh": "海啸酒窖强装镇定安抚名媛态",
+          "prompt_snippet_en": "Zatouji flashing a reassuringly breezy smile while pouring iced brandy despite sweat and subtle jaw tension"
+        },
+        {
+          "expression_id": "unmasked_dying_confession",
+          "label_zh": "墨镜滑落露海军上尉面容临终告白态",
+          "prompt_snippet_en": "Zatouji with sunglasses gone revealing handsome ex-naval officer eyes gazing upward in bittersweet, childlike clarity"
+        },
+        {
+          "expression_id": "fujiwara_diamond_king_glare",
+          "label_zh": "藤原勘助金刚明王般不怒自威直视",
+          "prompt_snippet_en": "towering Fujiwara Kansuke staring forward with unblinking stone-faced sumo dignity and silent protective weight"
+        }
+      ],
+      "signature_sfx": [
+        "Champagne corks popping in rapid succession followed by cherry-blossom firecracker bursts",
+        "Heavy military pistol slide racking sharply amid waist-deep sloshing cellar floodwater",
+        "Heavy cellar door deadbolt clicking shut and bent steel pipe splashing against concrete stairs"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "丘吉尔雪茄 / McAllen与白州威士忌 / Burberry风衣 / Max Mara大衣 / 柯尔特左轮与伯莱塔军用手枪 / 路虎越野车",
+          "safe_visual_substitute": "无商标手工粗大雪茄、无品牌标识水晶瓶装单一麦芽威士忌、去Logo高定羊毛大衣与风衣、无厂商刻字黑色军用半自动手枪及无标英伦硬派越野车"
+        }
+      ],
+      "sub_entities": [
+        {
+          "sub_id": "zatouji-fujiwara:zatouji",
+          "name": "座头鲸",
+          "short_anchor_en": "186cm bear-built 40s Japanese ex-naval club manager with a shaved bald head tattooed with a blue whale, steel-brush stubble, oversized dark sunglasses hiding a handsome captain face, wearing an ocean-blue satin suit, aquamarine ring, red coral brooch, and holding a thick unbranded cigar."
+        },
+        {
+          "sub_id": "zatouji-fujiwara:fujiwara-kansuke",
+          "name": "藤原勘助",
+          "short_anchor_en": "196cm 120kg former Ozeki sumo giant Japanese senior host and MC with a samurai topknot, solemn stone-faced diamond-king expression, and thick muscular forearms in a traditional striped kimono bearing four bold ink characters."
+        }
+      ],
+      "portrait_prompt": "Prestige Japanese live-action yakuza drama still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside a lavish ocean-blue circular club lounge lined with a massive glowing floor-to-ceiling aquarium wall showing silhouettes of coral and a prowling tiger shark. Left: Zatouji, a 186cm bear-built 40s Japanese actor with a shaved bald head tattooed with a sleek blue whale, steel-brush stubble, oversized dark sunglasses, wearing an immaculate ocean-blue satin suit, large aquamarine ring, and red coral lapel brooch while holding a thick unbranded cigar and cradling a fluffy Himalayan cat. Right: Fujiwara Kansuke, a towering 196cm 120kg former Ozeki sumo giant with a samurai topknot, solemn stone-faced diamond-king expression, and thick muscular forearms resting folded inside a crisp striped traditional kimono inked with bold calligraphy. Rich underwater caustic blue reflections against warm tungsten crystal light, authentic silk satin and woven cotton texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+      "storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a waist-deep flooded luxury club corridor outside a locked heavy wine-cellar door during a catastrophic night tsunami. Soaked and bleeding beneath a hooded rain poncho worn over his tailored ocean-blue suit, bear-built bald Zatouji stands his ground with dark sunglasses reflecting flickering crimson emergency lights, gripping a bent steel pipe tightly in both hands as he steps defiantly forward toward a horrific reptilian Dead Servitor serpent-monster lunging from churning dark water. Broken floating wooden sake boxes and shimmering water spray, visceral practical lighting clashing deep flooded teal against urgent emergency red, zero supernatural magic glow, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
+    },
+    {
       "id": "zero",
       "slug": "zero",
       "character_dir": "characters/zero",
@@ -2953,7 +3509,7 @@
         }
       ],
       "sub_entities": [],
-      "portrait_prompt": "Prestige Chinese/international youth-fantasy live-action drama still, cinematic medium portrait from waist/mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A petite 150cm Russian-descent actress looking 14 years old with delicate porcelain Tsarina bone structure, translucent frost-pale skin, and almost pure ice-white platinum hair tightly braided into a neat classical bun exposing her slender pale neck, completely emotionless icy pale eyes. She wears a bespoke child-size tailored dark emerald green Cassell academy wool blazer with subtle silver piping, crisp white collar, and pleated skirt, effortlessly holding an unbranded black titanium-and-leather luxury bar phone. Softly blurred European gothic stone corridor behind her, cold silver-blue directional daylight, authentic wool fabric weave, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+      "portrait_prompt": "Prestige international youth-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A petite 150cm Russian-descent actress appearing 14 to 15 years old portraying Zero: flawless luminous frost-pale porcelain skin with zero freckles and zero redness, delicate classical ballerina features, natural fine light ash-blonde eyelashes, and crystal-clear emotionless pale ice-blue eyes with porcelain doll stillness. Almost pure ice-white platinum blonde hair intricately woven into a neat classical braided crown updo exposing her slender neck. Wearing a bespoke child-size tailored dark emerald-green Cassell academy wool blazer with crisp silver piping, neat white collar, and dark pleated skirt, standing gracefully empty-handed with arms naturally at her sides and zero smartphone. Softly blurred pale stone European gothic colonnade behind her, cold silver winter daylight, natural skin micro-texture and wool weave, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a tilting, fire-lit steel ship deck in pouring night rain. The petite pale ice-white-blonde Russian actress in a form-fitting torn black neoprene tactical diving suit leans against a scorched bulkhead, dark red blood soaking her abdomen from a real glass shard wound while her expression remains freezing calm. One gloved hand grips a taut wet black steel rescue cable with quiet stubbornness, while her other blood-stained hand gracefully forms sign language toward a wounded blonde aristocratic young man bleeding from his ear beside her. Real flames, practical amber sparks, cold rain droplets on the lens, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
       "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens 15,000 meters above burning sunset clouds. Inside the shattered canopy cockpit of an unbranded matte-black experimental twin-tail stealth prototype fighter jet spinning out of control, the petite pale Russian actress with waist-length flying platinum-white hair and glowing crimson-gold Mirrored Pupils reflecting faint jet schematics clutches a stitched cloth teddy bear and a tin box of Arctic poppy. Beside her, a slender young East Asian boy wrapped in luminous white-gold fiery winglight crashes through the fractured cockpit glass to fiercely pull her into his embrace and fasten her parachute harness. Intense high-altitude wind blast, practical pyrotechnic glow and golden sunset cloudscape, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
@@ -3037,6 +3593,82 @@
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a rain-slicked private airfield tarmac at night. Powerfully built emerald-eyed Arab warrior Abdul Abbas in a dark tailored tactical coat carrying a brushed-aluminum weapon case meets golden-haired Caesar Gattuso in a sharp dark formal suit at the illuminated boarding stairs of a sleek unbranded silver-white twin-engine private business jet. Swirling night rain droplets and jet exhaust mist catch cold cyan tarmac floodlights and warm cabin stair lights as the two former rivals exchange a sharp, chivalrous nod of mutual respect before flying into the storm. Hollywood practical wet-down rain and aircraft lighting, anamorphic lens flares, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1"
     },
     {
+      "id": "andrew_gattuso",
+      "slug": "andrew-gattuso",
+      "character_dir": "characters/andrew-gattuso",
+      "name": "安德鲁·加图索",
+      "alias": "调查团团长 / 中年怪叔叔（副校长戏称）",
+      "tier": 3,
+      "faction": "卡塞尔学院校董会 / 意大利加图索家族",
+      "palette": [
+        "象牙白",
+        "官僚炭灰",
+        "尴尬绯红"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Andrew Gattuso (real-life middle-aged European character actor, slightly chubby build, fair pale skin, neat swept-back brown-grey hair, pompous aristocratic legal demeanor, wearing a crisp tailored dark charcoal three-piece suit, white dress shirt, silk tie, clutching a leather-bound Abraham Bloodline Covenant book and thick investigation dossiers)",
+      "negative_anchors": [
+        "tall lean intimidating villain or handsome young action hero",
+        "battle armor, weapons, or glowing golden dragon eyes",
+        "not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "andrew-gattuso@council-suit",
+          "label_zh": "加图索调查团钦差炭灰三件套正装态（主定妆）",
+          "arc_scope": "龙族Ⅱ",
+          "prompt_snippet_en": "slightly chubby fair-skinned middle-aged European man in an immaculate charcoal-grey three-piece wool suit and silk tie, holding a leather-bound legal tome and thick dossiers"
+        },
+        {
+          "state_id": "andrew-gattuso@flower-car-pool",
+          "label_zh": "车站套夏威夷花环与泳池喝烈酒崩坏态",
+          "arc_scope": "龙族Ⅱ学院招待四日",
+          "prompt_snippet_en": "same chubby fair-skinned middle-aged European man wearing colorful tropical flower leis over his wrinkled suit or sitting in plain dark swim trunks on a poolside lounger holding an iced clear liquor glass with a dazed bewildered expression"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "pompous_collar_adjust",
+          "label_zh": "列车板脸整衣领自负态",
+          "prompt_snippet_en": "chin raised with pompous self-important aristocratic gravity while straightening shirt collar"
+        },
+        {
+          "expression_id": "drunk_confused_stare",
+          "label_zh": "二锅头花环三观崩塌呆滞态",
+          "prompt_snippet_en": "glazed woozy bewilderment after unexpectedly downing harsh clear liquor, mouth slightly open"
+        },
+        {
+          "expression_id": "cheek_twitching_rage",
+          "label_zh": "脸肉抽搐摔桌怒斥态",
+          "prompt_snippet_en": "chubby pale cheeks twitching violently in furious indignation while slamming palms onto oak table"
+        },
+        {
+          "expression_id": "humiliated_staring_collapse",
+          "label_zh": "遭全场嘲讽掌声淹没社死态",
+          "prompt_snippet_en": "face flushed deep red, eyes bulging in horrified disbelief as mocking applause shatters his dignity"
+        }
+      ],
+      "signature_sfx": [
+        "dossier_slam_on_oak",
+        "station_welcome_fanfare",
+        "iced_liquor_glass_clink",
+        "mocking_hall_applause"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "二锅头小酒壶与 Aspasia 餐馆名牌底单",
+          "safe_visual_substitute": "unbranded clear glass mini-decanter of strong white spirits, and unbranded gold-embossed fine-dining restaurant receipt"
+        },
+        {
+          "canon_item": "迈克尔·杰克逊挑衅动作与《超人》《蜘蛛侠》新闻配图",
+          "safe_visual_substitute": "generic theatrical retro pop-star hip-thrust taunt gesture, and original fictional caped/masked superhero comic parody slide"
+        }
+      ],
+      "sub_entities": [],
+      "portrait_prompt": "Prestige international dark-fantasy legal-comedy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A slightly chubby, fair-skinned middle-aged European character actor portraying Gattuso family legal envoy Andrew Gattuso, with neatly combed dark-grey hair, rounded aristocrat cheeks twitching slightly in suppressed indignation, adjusting his crisp white collar with one hand while pressing the other onto a thick leather-bound legal tome and stacked investigation dossiers on a gothic oak hearing desk. Wearing an immaculate tailored charcoal-grey three-piece wool suit and muted silk tie inside a dimly lit stone gothic assembly hall. Balanced warm tungsten overhead and cool stained-glass rim light, realistic fine wool weave and natural skin pores, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+      "storyboard_prompt": "Live-action dark-fantasy satirical courtroom film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the grand stone gothic Valhalla assembly hall. In the foreground right behind a polished oak council table strewn with scattered dossiers and an unbranded luxury restaurant receipt, slightly chubby fair-skinned middle-aged envoy Andrew Gattuso in his immaculate charcoal three-piece suit stands stiffly, his face flushed deep crimson with bulging eyes and trembling cheeks in utter humiliated outrage. Across the aisle, blurry out-of-focus rows of uniformed college students erupt into thunderous mocking applause while a scruffy red-Hawaiian-shirted vice principal winks outrageously from afar. Rich gothic stone architecture lit by warm theater chandeliers and projector screen glow, authentic fabric and wood reflections, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+    },
+    {
       "id": "chen_wenwen",
       "slug": "chen-wenwen",
       "character_dir": "characters/chen-wenwen",
@@ -3058,25 +3690,25 @@
       ],
       "outfit_states": [
         {
-          "state_id": "white_cotton_dress",
+          "state_id": "chen-wenwen@white_cotton_dress",
           "label_zh": "校园纯白棉布裙主定妆",
           "arc_scope": "S1 EP02",
           "prompt_snippet_en": "real-life 18yo 165cm delicate pale Chinese actress with fine straight jet-black hair and tiny white-and-pink bow hairpin, no baseball cap, wearing a breezy pure white cotton dress, white lace-trimmed ankle socks, and flat black leather shoes holding a vintage paperback"
         },
         {
-          "state_id": "interview_navy_suit",
+          "state_id": "chen-wenwen@interview_navy_suit",
           "label_zh": "卡塞尔面试学院风深蓝套裙",
           "arc_scope": "S1",
           "prompt_snippet_en": "real-life 18yo delicate Chinese actress with straight black hair pinned by a pearl-shell clip, wearing a tailored dark navy skirt suit, crisp white neck scarf, white lace-trimmed ankle socks, and flat black leather shoes"
         },
         {
-          "state_id": "rain_soaked_plea",
+          "state_id": "chen-wenwen@rain_soaked_plea",
           "label_zh": "雨夜湿透白裙泪肿求援态",
           "arc_scope": "S2",
           "prompt_snippet_en": "real-life 19yo pale Chinese actress with drenched straight black hair clinging to her cheeks, swollen tear-reddened eyes, wearing a rain-soaked semi-sheer white cotton dress shivering in cold night rain"
         },
         {
-          "state_id": "minimalist_reunion",
+          "state_id": "chen-wenwen@minimalist_reunion",
           "label_zh": "唱诗班白裙与校友重逢黑白极简装",
           "arc_scope": "S2–S4",
           "prompt_snippet_en": "real-life 22yo delicate Chinese actress with shoulder-length straight black hair, wearing either a wide-collar pure white choir gown or minimalist black-and-white casual attire with a colored alumni ribbon on her wrist"
@@ -3445,6 +4077,90 @@
       "portrait_prompt": "Prestige Japanese live-action yakuza dark-fantasy drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A formidable, bear-built 80-year-old white-haired Japanese yakuza swordmaster actor (Inuyama Ga, 180cm muscular vigorous build) with weathered facial scars, bushy brows, and a rugged charismatic half-smile masking lethal kendo authority. Wearing a tailored black silk kimono over dark indigo hakama trousers, collar slightly loosened to hint at traditional Japanese irezumi Enma demon tattoo ink across his shoulders and back, gripping the deep crimson-hilted legendary katana Onimaru Kunitsuna. Standing inside the opulent Tamamo-no-Mae club cedar gallery with seamless glass floor and blurred silhouettes of golden-painted female dancers glowing softly in warm amber bokeh behind him, authentic heavy silk weave and skin texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
       "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the shattered crystal-glass-roofed Tamamo-no-Mae club hall during a torrential night storm. Heavy twin anti-aircraft machine guns hidden along the crimson eaves pour blazing orange tracer rounds downward as golden-painted dancers scatter in blurred shadows behind. White-haired swordmaster Inuyama Ga triggers 9th-order Setsuna at 512x speed, leaving subtle optical motion-blur afterimages in midair as he dives across the rain-drenched glass floor with crimson-hilted katana Onimaru Kunitsuna pressed across his own heart to shield silver-haired Principal Anjou in a black suit beneath him. Hundreds of white-hot sparks explode off the steel blade amid heavy practical rain, splintered cedar wood, and shattering glass shards, high-contrast noir storm lighting, authentic stunt wirework, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
       "casual_portrait_prompt": "Prestige Japanese live-action action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The same scarred white-haired Japanese elder swordmaster turned three-quarters to show his broad muscular bare back and shoulders covered in an intricate traditional Japanese irezumi tattoo of the wrathful underworld king Enma amid dark flames, wearing dark indigo hakama trousers around his waist, holding the drawn katana Onimaru Kunitsuna with crimson wood hilt and an ivory paper fan tucked at his sash. Warm lantern light and drifting bamboo leaves inside a cedarwood hall, realistic muscle scars and tattoo ink texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3"
+    },
+    {
+      "id": "isabella_and_babulu",
+      "slug": "isabella-and-babulu",
+      "character_dir": "characters/isabella-and-babulu",
+      "name": "伊莎贝拉 & 巴布鲁",
+      "alias": "《龙族Ⅳ》学生会主席秘书 & 狮心会长",
+      "tier": 3,
+      "faction": "卡塞尔学院（学生会 / 狮心会）",
+      "palette": [
+        "象牙蕾丝白",
+        "威尼斯落日金棕",
+        "狮心猩红",
+        "炭黑西装"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Cassell sophomore officer duo: graceful 20yo Spanish-descent 168cm Isabella with glossy long hair curled at tips, tailored trench coat over white lace dress and 3-inch Roman sandals holding coffee; beside dignified 183cm African-heritage Lionheart President Babulu in a sharp charcoal suit with crimson lion crest.",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, no text, no watermark",
+        "NEVER confuse Isabella with European Board Baroness Elizabeth Laurent (no sheer black mourning veil, no silver Laurent crest, no ancient elder council gown)",
+        "do not depict Babulu as a scowling brute; maintain his courteous, poised sophomore Lionheart scholar-leader demeanor"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "isabella-and-babulu@amber_hall_default",
+          "label_zh": "安珀馆秘书白蕾丝罗马鞋与狮心会长正装态（主定妆）",
+          "arc_scope": "龙族Ⅳ",
+          "prompt_snippet_en": "20yo Spanish-descent Isabella in light-camel trench coat parted over a white lace dress and 3-inch Roman sandals holding sunset-warm espresso beside 183cm African-heritage Babulu in dark charcoal Lionheart suit with crimson lion-crest badge"
+        },
+        {
+          "state_id": "isabella-and-babulu@chauffeur_and_valhalla",
+          "label_zh": "专车接驾护卫与英灵殿走廊急报态",
+          "arc_scope": "龙族Ⅳ",
+          "prompt_snippet_en": "Isabella in sleek dark chauffeur blazer opening an unbranded blue-black hypercar door at night, paired with Babulu in a dark long coat sprinting down a stone corridor clutching a signed joint-mission dossier"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "secretarial_grace_coffee",
+          "label_zh": "微笑敬奉威尼斯落日手冲咖啡",
+          "prompt_snippet_en": "Isabella smiling warmly with poised secretarial grace while presenting a steaming cup of rich espresso"
+        },
+        {
+          "expression_id": "concerned_forehead_check",
+          "label_zh": "微蹙秀眉轻触额头柔声劝体检",
+          "prompt_snippet_en": "Isabella leaning close with furrowed brows and genuine worry while gently touching a forehead to check for concussion"
+        },
+        {
+          "expression_id": "diplomatic_lionheart_smile",
+          "label_zh": "礼貌优雅的狮心会长外交寒暄",
+          "prompt_snippet_en": "Babulu offering a polished, courteous Lionheart diplomatic smile before shifting into wounded earnestness"
+        },
+        {
+          "expression_id": "disciple_breath_relief",
+          "label_zh": "阿巴斯香雾前跪定平复心跳",
+          "prompt_snippet_en": "Babulu kneeling devoutly on a Persian carpet, exhaling slowly with loyal relief upon hearing his former mentor's calm voice"
+        }
+      ],
+      "signature_sfx": [
+        "roman_sandal_heels_mahogany_hall_steps",
+        "unbranded_hypercar_garage_idle_and_door_open",
+        "porcelain_espresso_cup_and_briefcase_latch",
+        "corridor_sprint_footsteps_and_wooden_door_burst"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "布加迪威龙（Bugatti Veyron）",
+          "safe_visual_substitute": "unbranded sleek blue-and-black W16 luxury hypercar"
+        }
+      ],
+      "sub_entities": [
+        {
+          "sub_id": "isabella-and-babulu:isabella",
+          "name": "伊莎贝拉",
+          "short_anchor_en": "Isabella (20yo 168cm graceful Spanish-descent sophomore actress with glossy long hair curled softly at the tips, wearing a light-camel trench coat over a white lace dress and 3-inch Roman heeled sandals, holding a porcelain coffee cup or chairman's briefcase)."
+        },
+        {
+          "sub_id": "isabella-and-babulu:babulu",
+          "name": "巴布鲁",
+          "short_anchor_en": "Babulu (20yo 183cm dignified, well-tailored African-heritage sophomore actor with poised athletic build, wearing a sharp dark charcoal Lionheart suit pinned with a crimson lion-crest badge and holding a society dossier or smartphone)."
+        }
+      ],
+      "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside the warm mahogany-paneled foyer of Cassell College's Amber Hall beneath tall arched leaded windows. Left: Isabella (20yo 168cm graceful Spanish-descent sophomore actress with warm radiant features and glossy dark hair curled softly at the tips), wearing a tailored light-camel trench coat parted over a white lace dress and 3-inch Roman heeled sandals, holding a delicate porcelain coffee cup radiating warm amber steam. Right: Babulu (20yo 183cm dignified, well-tailored African-heritage sophomore actor with poised aristocratic carriage), wearing a crisp dark charcoal Lionheart suit pinned with a subtle crimson lion-crest badge and holding a formal society folder. Warm golden afternoon window light, authentic wool and lace textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+      "storyboard_prompt": "Live-action dark-fantasy psychological thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside the grand wood-paneled Amber Hall conference room at dusk. Beside the long polished mahogany table, a poised 20yo Spanish-descent secretary Isabella in her camel trench and white lace dress leans forward with genuine gentle concern reaching toward an unseen off-camera chairman's forehead, a warm cup of sunset-amber coffee cooling beside an open brushed-aluminum briefcase holding twin silver pistols. Opposite her, dignified African-heritage Lionheart President Babulu in a dark tailored suit stands earnestly holding out a glowing smartphone screen displaying a formal handover photo beneath a crimson lion banner, his expression caught between wounded pride and genuine worry. Rich mahogany shadows colliding with cold smartphone screen glow, authentic fabric and glass reflections, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
     },
     {
       "id": "lionheart_1900_and_li_wuyue",
@@ -4010,6 +4726,99 @@
       "casual_portrait_prompt": "Prestige Japanese live-action neo-noir crime thriller still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. The same 24-year-old porcelain-pale Japanese actress with sleek high black updo and poised alluring gaze, wearing a severely conservative yet figure-hugging tailored jet-black business skirt suit and crisp ivory blouse, holding a dark rosewood box containing iridescent glass serum vials in a dimly lit luxury Osaka underground casino corridor lined with warm amber paper lanterns and dark lacquered wood, silky mysterious hostess smile, authentic wool suiting and natural skin texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3"
     },
     {
+      "id": "sakurai_nanami_and_ryoma_genichiro",
+      "slug": "sakurai-nanami-and-ryoma-genichiro",
+      "character_dir": "characters/sakurai-nanami-and-ryoma-genichiro",
+      "name": "樱井七海 & 龙马弦一郎",
+      "alias": "五小姓核心双壁 / 第七十五代大家长与一等空佐",
+      "tier": 3,
+      "faction": "蛇岐八家（五小姓·樱井家家主 & 龙马家家主）",
+      "palette": [
+        "深红镜框褐",
+        "留袖黑金",
+        "空佐军装橄榄灰"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Middle-aged Japanese Snake-Eight clan duo: Sakurai Nanami (168cm voluptuous yet poised 40s actress wearing signature thick dark-crimson framed glasses, youthful radiant smile, wearing conservative tailored skirt suit or luxurious Kurotomesode black kimono), beside Ryoma Genichiro (176cm sturdy weary-looking 40s Japanese officer with neatly combed hair in an immaculate dark suit or olive-grey air self-defense force colonel uniform holding a cigarette and radio).",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not 3D CGI render",
+        "樱井七海必须保留深红粗框眼镜（日常/职场定妆）与端庄成熟美艳质感，严禁画成低俗暴露风或青涩少女",
+        "龙马弦一郎严禁画成帅气偶像或张牙舞爪反派，须体现一丝不苟发丝下的中年上班族倦容与方正军人骨气"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "sakurai-nanami-and-ryoma-genichiro@executive_office_formal",
+          "label_zh": "分部监察官白裙套装与一丝不苟西装主定妆",
+          "arc_scope": "龙族Ⅲ·上/中",
+          "prompt_snippet_en": "Sakurai Nanami in conservative tailored executive skirt suit or white office uniform with signature dark-crimson framed glasses; Ryoma Genichiro in immaculate charcoal business suit with neatly combed hair and weary middle-aged composure"
+        },
+        {
+          "state_id": "sakurai-nanami-and-ryoma-genichiro@kurotomesode_and_jasdf",
+          "label_zh": "黑留袖和服提怀剑与一等空佐自卫队军装战时态",
+          "arc_scope": "龙族Ⅲ·下",
+          "prompt_snippet_en": "Sakurai Nanami in luxurious gold-phoenix Kurotomesode black kimono (later sleeves tied back gripping a tanto dagger with storm-blown hair bitten between bloodied teeth); Ryoma Genichiro in olive-grey air self-defense force colonel uniform smoking a cigarette with military radio"
+        },
+        {
+          "state_id": "sakurai-nanami-and-ryoma-genichiro@aftermath_mourning_and_chief",
+          "label_zh": "樱花树下跪别尸袋与战后第七十五代大家长态",
+          "arc_scope": "龙族Ⅲ·下（终章）",
+          "prompt_snippet_en": "Sakurai Nanami kneeling gracefully in black kimono beneath falling cherry blossoms beside an unzipped black body bag, later standing windswept on a rooftop helipad as the 75th Clan Patriarch"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "nanami_crimson_glasses_charm",
+          "label_zh": "樱井七海·深红镜框盈盈少女笑",
+          "prompt_snippet_en": "Sakurai Nanami wearing thick dark-crimson glasses flashing a remarkably youthful, charming yet guarded smile"
+        },
+        {
+          "expression_id": "nanami_kendo_slap_fury",
+          "label_zh": "樱井七海·21层怒斥右雉掌风肃杀",
+          "prompt_snippet_en": "Sakurai Nanami glaring with icy martial-arts fury mid-command at tardy subordinates"
+        },
+        {
+          "expression_id": "nanami_silent_widow_grief",
+          "label_zh": "樱井七海·樱花树下克制至极丧偶悲恸",
+          "prompt_snippet_en": "Sakurai Nanami maintaining an unreadable porcelain face hollowed out by quiet, devastating widow grief"
+        },
+        {
+          "expression_id": "ryoma_weary_salaryman_sigh",
+          "label_zh": "龙马弦一郎·加班中年危机倦容沉默",
+          "prompt_snippet_en": "Ryoma Genichiro looking like an exhausted middle-aged corporate bureaucrat quietly bearing heavy unspoken duty"
+        },
+        {
+          "expression_id": "ryoma_bloodied_morse_resolve",
+          "label_zh": "龙马弦一郎·碎喉濒死死盯对讲机敲石执念",
+          "prompt_snippet_en": "dying Ryoma Genichiro with clenched jaw and fierce unwavering eyes tapping out a final warning on stone"
+        }
+      ],
+      "signature_sfx": [
+        "Sharp crisp martial-arts palm slap echoing across 21st-floor library bookshelves",
+        "Cigarette paper crackling in mountain night wind followed by screaming sports-car ceramic brake sparks",
+        "Crackling military radio static punctuated by weak bloodied knuckles tapping Morse rhythm on roadside rock"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "爱马仕手提包 / 阿尔法·罗密欧跑车 / F-2战斗机",
+          "safe_visual_substitute": "无商标黑色高定奢华皮质手提包、无标绯红色意式双门跑车及无涂装编号现代喷气式战斗机"
+        }
+      ],
+      "sub_entities": [
+        {
+          "sub_id": "sakurai-nanami-and-ryoma-genichiro:sakurai-nanami",
+          "name": "樱井七海",
+          "short_anchor_en": "168cm poised captivating 40s Japanese clan matriarch with voluptuous figure, wearing signature thick dark-crimson framed glasses, radiant youthful smile, dressed in either a conservative white-and-charcoal tailored skirt suit or luxurious black Kurotomesode kimono with tanto dagger."
+        },
+        {
+          "sub_id": "sakurai-nanami-and-ryoma-genichiro:ryoma-genichiro",
+          "name": "龙马弦一郎",
+          "short_anchor_en": "176cm sturdy 40s Japanese clan head and air force reserve colonel with neatly combed hair and quiet weary salaryman face, wearing either an immaculate dark charcoal suit or olive-grey self-defense force military uniform with cigarette and radio."
+        }
+      ],
+      "portrait_prompt": "Prestige Japanese live-action yakuza political thriller still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens on an overcast high-rise rooftop Shinto shrine terrace overlooking Tokyo skyscrapers beside a vermilion torii gate and stone water basin. Left: Sakurai Nanami, a captivating 40s Japanese actress (168cm voluptuous yet dignified build) wearing signature thick dark-crimson framed glasses and an immaculate tailored white-and-charcoal conservative executive skirt suit with subtle restrained authority. Right: Ryoma Genichiro, a sturdy 176cm 40s Japanese actor with neatly combed hair and quiet weary middle-aged salaryman gravitas, wearing an immaculate tailored dark charcoal suit and tie with hands clasped respectfully. Cool overcast daylight, authentic wool tailoring, damp granite stone and distant steel cityscape, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 16:9",
+      "storyboard_prompt": "Live-action dark-fantasy crime thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a windswept mountain gravel road beside dark pine woods under storm clouds at night. Gravely wounded and bleeding at the throat in his dirtied olive-grey Japanese air self-defense force colonel uniform, sturdy middle-aged Ryoma Genichiro lies collapsed against dark roadside rocks, his trembling blood-stained hand clutching a rugged military walkie-talkie and tapping Morse signals desperately against a flat stone beside abandoned roadblocks and distant glowing car headlights. Visceral cold blue twilight clashing with faint amber warning flares, zero magic glow, authentic wet gravel and wool uniform texture, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
+    },
+    {
       "id": "su_xi",
       "slug": "su-xi",
       "character_dir": "characters/su-xi",
@@ -4123,25 +4932,25 @@
       ],
       "outfit_states": [
         {
-          "state_id": "youth_luxury_booth",
+          "state_id": "su-xiaoqiang@youth_luxury_booth",
           "label_zh": "高中轻奢千金装主定妆",
           "arc_scope": "S1 EP02",
           "prompt_snippet_en": "real-life 18yo Chinese-Portuguese Eurasian actress with glossy jet-black long hair and long sweeping lashes, wearing chic unbranded wine-magenta and cream silk designer fashion with a dark coat draped over one shoulder, holding a cold beer glass"
         },
         {
-          "state_id": "cinema_sobbing",
+          "state_id": "su-xiaoqiang@cinema_sobbing",
           "label_zh": "影院破防逃离态",
           "arc_scope": "S1 EP02",
           "prompt_snippet_en": "real-life 18yo Eurasian-Chinese actress in chic designer dress covering her tear-streaked flushed face and bolting into the cold dark theater aisle"
         },
         {
-          "state_id": "ceo_couture_armor",
+          "state_id": "su-xiaoqiang@ceo_couture_armor",
           "label_zh": "22岁“苏总”高定盔甲装",
           "arc_scope": "S4",
           "prompt_snippet_en": "real-life 22yo stunning Eurasian-Chinese heiress CEO with glossy jet-black hair, wearing an unbranded crimson couture dress, plaid tailored trench coat, and black patent stilettos with red soles"
         },
         {
-          "state_id": "rain_barefoot_monochrome",
+          "state_id": "su-xiaoqiang@rain_barefoot_monochrome",
           "label_zh": "夜雨黑裙赤足黑白对比态",
           "arc_scope": "S4",
           "prompt_snippet_en": "real-life 22yo Eurasian-Chinese woman with glossy jet-black hair, wearing a sleek pure black couture skirt suit, standing barefoot on tiptoes in a rainy pergola holding her black red-soled heels in one hand—pure black and porcelain-white contrast"
@@ -4192,6 +5001,169 @@
       "sub_entities": [],
       "portrait_prompt": "Prestige Chinese youth drama film still, candid medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke prime lens. A stunning, vivacious 18-year-old Chinese-Portuguese Eurasian lead actress portraying Su Xiaoqiang, breathtaking harmonious mixed Eurasian-Chinese beauty blending refined European facial contours with soft East Asian youthfulness, luminous clear fair skin with soft natural rosy blush on her cheeks, sparkling expressive hazel-brown eyes with long sweeping natural eyelashes, playful proud spirited smile with her head tilted naturally, and glossy jet-black long silky hair cascading naturally over her shoulders. Wearing chic youthful luxury boutique fashion (stylish fitted wine-magenta and cream silk designer top with a dark jacket draped effortlessly over one shoulder, delicate gold drop earrings and fine pendant necklace), leaning slightly forward in a warm glowing urban restaurant booth at night while raising a condensation-beaded glass of cold golden beer with carefree confidence. Flattering soft warm cinema key light illuminating her face (no harsh flash), dreamy rain-streaked glass window behind her glowing with soft midnight-blue and amber city neon bokeh, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
       "storyboard_prompt": "Live-action Chinese youth drama film still, shot on ARRI Alexa 65 with anamorphic cinema prime lens, cinematic medium-wide shot inside a warmly lit early-2000s Chinese urban casual-dining pizza bistro at night. A dazzling, proud 18-year-old Chinese-Portuguese Eurasian girl with glossy jet-black long hair and chic unbranded designer boutique fashion stands up boldly at the booth raising a tall condensation-beaded glass of cold beer with rosy flushed cheeks and defiant sparkling hazel eyes, stunning her wide-eyed classmates around the table. Warm amber tungsten booth lamps contrasting with soft midnight-blue rain outside the glass window, nostalgic urban youth-cinema lighting, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark"
+    },
+    {
+      "id": "wan_boqian",
+      "slug": "wan-boqian",
+      "character_dir": "characters/wan-boqian",
+      "name": "万博倩",
+      "alias": "05级力学系执行部专员 / 言灵·血系结罗",
+      "tier": 3,
+      "faction": "卡塞尔学院执行部（北京地铁特勤搜寻组）",
+      "palette": [
+        "隧道水泥灰",
+        "短裙象牙白",
+        "筹码暗金",
+        "钨丝灯暖黄"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Wan Boqian (real-life 23yo 166cm Chinese female Executive Bureau specialist actress, gaunt and pale from half a month trapped underground yet retaining striking delicate charm, tousled shoulder-length black hair, wearing a dusty fitted dark jacket over a crisp white short skirt and sheer black stockings at a shadowy 1977 subway platform).",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not 3D CGI render, not concept art, no text, no watermark",
+        "no heavy medieval fantasy armor, giant swords, or glowing magical runes",
+        "do not depict her as plump or heavily glamorous; preserve her gaunt two-week-starved subway survivor build in white short skirt and stockings"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "wan-boqian@subway_labyrinth_default",
+          "label_zh": "福寿岭站赌桌白短裙丝袜战损态（主定妆）",
+          "arc_scope": "龙族Ⅱ",
+          "prompt_snippet_en": "gaunt pale 23yo Chinese woman with tousled black hair in a dusty fitted dark jacket, crisp white short skirt, and sheer black stockings pushing dull-gold poker chips beneath a cobwebbed tungsten bulb"
+        },
+        {
+          "state_id": "wan-boqian@beijing_patrol_casual",
+          "label_zh": "北京地铁日常血系结罗巡线便装态",
+          "arc_scope": "龙族Ⅱ（前情）",
+          "prompt_snippet_en": "healthy poised 23yo Chinese female agent wearing a neat muted beige commuter trench over her white short skirt and stockings in a crowded Beijing subway car, alertly sensing bloodlines"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "exhausted_defiant_glare",
+          "label_zh": "被误认男鬼时恼怒护衣瞪眼",
+          "prompt_snippet_en": "feisty annoyed glare clutching her collar defensively to protect her dignity despite weeks of exhaustion"
+        },
+        {
+          "expression_id": "teary_poker_restraint",
+          "label_zh": "目送高幂孤注一掷含泪紧绷",
+          "prompt_snippet_en": "large glistening tears falling down pale hollow cheeks while forcing herself to stay composed at the card table"
+        },
+        {
+          "expression_id": "all_in_serene_smile",
+          "label_zh": "盲推全筹码后轻笑妩媚微光",
+          "prompt_snippet_en": "radiant serene faint smile softening her gaunt cheeks as she pushes every chip in without checking her hole cards"
+        },
+        {
+          "expression_id": "radiant_farewell_turn",
+          "label_zh": "隧道前温柔回眸嘱咐别在原地等",
+          "prompt_snippet_en": "gentle backward glance with quiet encouraging warmth before running fearlessly into the dark subway tunnel"
+        }
+      ],
+      "signature_sfx": [
+        "vintage_1977_subway_brake_metallic_screech",
+        "dull_gold_chips_and_tin_bottle_caps_all_in_slide",
+        "nine_skulled_dealer_bone_rattle_and_poker_flick",
+        "light_heels_running_faster_into_dark_tunnel_echo"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "北冰洋橘子汽水瓶盖",
+          "safe_visual_substitute": "vintage unbranded orange-soda crimped tin bottle caps used as poker chips"
+        }
+      ],
+      "sub_entities": [],
+      "portrait_prompt": "Prestige Chinese urban dark-fantasy live-action drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens inside a derelict 1977 Beijing subway station platform with peeling whitewash walls and aged green ceramic tiles beneath a single dusty cobwebbed tungsten bulb. A 23-year-old 166cm Chinese actress portraying Wan Boqian, gaunt and pale from weeks trapped underground yet radiating sudden quiet poise and delicate charm, tousled shoulder-length dark hair framing hollow cheekbones and bright intelligent dark eyes curving into a serene faint smile. She wears a weathered fitted dark jacket over a crisp white short skirt and sheer black stockings, one slender hand resting over two face-down playing cards and a stack of dull-gold chips on a battered table. Moody low-key tungsten overhead light against cold concrete shadows, authentic fabric and skin pore texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+      "storyboard_prompt": "Live-action dark-fantasy thriller blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a gritty 1977 abandoned underground subway platform lit by a single swaying cobwebbed tungsten lamp. At a weathered poker table, gaunt 23yo Wan Boqian in her dark jacket and white short skirt calmly pushes every last dull-gold chip forward without peeking at her two face-down cards, a soft glowing smile warming her hollow cheeks as she prepares to walk back into the endless pitch-black train tunnel behind her. Across the table in shadowy practical light, a terrifying nine-skulled skeletal dealer with faint golden ember eyes hovers hungrily over scattered vintage crimped orange-soda bottle caps and playing cards. Stark chiaroscuro shadows, swirling subway dust, authentic horror-meets-tenderness cinematography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9"
+    },
+    {
+      "id": "xu_twins",
+      "slug": "xu-twins",
+      "character_dir": "characters/xu-twins",
+      "name": "徐岩岩 & 徐淼淼",
+      "alias": "仕兰中学双胞胎 / “I Love You”两个“o”",
+      "tier": 3,
+      "faction": "中国高中日常世界 / 仕兰中学文学社",
+      "palette": [
+        "西装炭黑",
+        "条纹T恤蓝白",
+        "影院聚光白",
+        "披萨馆暖橙"
+      ],
+      "style_mode": "live_action_35mm_cinema",
+      "short_anchor_en": "Identical 18yo Chinese twin brothers Xu Yanyan and Xu Miaomiao (171cm round chubby teen build standing like twin bowling pins in Shilan High arcs, wearing slightly tight black graduation suits or identical blue-white striped T-shirts; slimming down years later in Book IV into lean long-faced neat alumni).",
+      "negative_anchors": [
+        "not anime, not illustration, not digital painting, not cartoon, not 3D CGI render, not concept art, no text, no watermark",
+        "in Book I-II high school arcs, NEVER make them lean or muscular—must preserve their round chubby bowling-pin silhouettes; in Book IV alumni arc, clearly reflect their slimmed-down long-faced change",
+        "no fantasy weapons, dragon scales, or glowing supernatural eyes"
+      ],
+      "outfit_states": [
+        {
+          "state_id": "xu-twins@shilan_chubby_suits",
+          "label_zh": "仕兰影院告白黑西装圆胖双子态（主定妆 / EP02）",
+          "arc_scope": "龙族Ⅰ",
+          "prompt_snippet_en": "identical 18yo round chubby 171cm Chinese twin brothers standing like twin bowling pins in slightly snug black formal suits over white shirts, holding a glowing white letter 'o' sign"
+        },
+        {
+          "state_id": "xu-twins@striped_twin_tees",
+          "label_zh": "同款蓝白条纹T恤必胜客聚会态",
+          "arc_scope": "龙族Ⅰ–Ⅱ",
+          "prompt_snippet_en": "chubby identical twin teen brothers wearing matching blue-white horizontal striped crew-neck T-shirts sitting nervously at a casual pizza booth"
+        },
+        {
+          "state_id": "xu-twins@book4_slim_alumni",
+          "label_zh": "《龙族Ⅳ》四年后瘦身长脸小帅哥校友态",
+          "arc_scope": "龙族Ⅳ",
+          "prompt_snippet_en": "22yo visibly slimmed-down twin brothers with lean long handsome faces in neat smart-casual college jackets and button-down shirts nudging each other at a reunion"
+        }
+      ],
+      "expression_sheet": [
+        {
+          "expression_id": "innocent_extra_shrug",
+          "label_zh": "无辜摊手笑称拿工资群众演员",
+          "prompt_snippet_en": "innocent matter-of-fact shrug explaining they are just paid background extras in the confession stunt"
+        },
+        {
+          "expression_id": "belly_pat_giggle",
+          "label_zh": "后台互相拍打圆滚肚皮憨笑",
+          "prompt_snippet_en": "identical round twin brothers giggling mischievously while patting each other's chubby stomachs outside the hall"
+        },
+        {
+          "expression_id": "toilet_seat_dread",
+          "label_zh": "餐桌偷瞄马桶圈神人冷汗惊恐",
+          "prompt_snippet_en": "wide-eyed sweaty panic nervously perched on the edge of a diner bench staring at a classmate clutching a toilet seat"
+        },
+        {
+          "expression_id": "slim_alumni_gossip_wink",
+          "label_zh": "《龙族Ⅳ》瘦身帅哥咬耳朵递八卦",
+          "prompt_snippet_en": "slimmed-down Book IV young alumni twins elbowing each other conspiratorially while whispering reunion gossip"
+        }
+      ],
+      "signature_sfx": [
+        "snug_suit_hands_patting_round_bellies",
+        "theater_overhead_spotlight_heavy_clunk",
+        "ice_cubes_and_straw_slurping_unlimited_cola",
+        "twin_elbow_nudge_and_hushed_reunion_whisper"
+      ],
+      "copyright_substitutions": [
+        {
+          "canon_item": "麦当劳 / 必胜客 / 可口可乐",
+          "safe_visual_substitute": "unbranded brown paper fast-food burger bag, cozy Western-style casual pizza diner booth, and unlimited dark cola pitcher"
+        }
+      ],
+      "sub_entities": [
+        {
+          "sub_id": "xu-twins:xu-yanyan",
+          "name": "徐岩岩",
+          "short_anchor_en": "Xu Yanyan (elder identical Chinese twin brother: 171cm chubby teen in snug black suit or blue-white striped tee in Books I-II, slimmed to 175cm lean long-faced young man in Book IV, slightly more observant and quick to elbow his brother)."
+        },
+        {
+          "sub_id": "xu-twins:xu-miaomiao",
+          "name": "徐淼淼",
+          "short_anchor_en": "Xu Miaomiao (younger identical Chinese twin brother: matching 171cm chubby teen build in Books I-II, slimmed to 175cm lean long-faced young man in Book IV, slightly more outspoken and eager to chime in with teasing remarks)."
+        }
+      ],
+      "portrait_prompt": "Prestige Chinese 2000s youth coming-of-age live-action drama still, cinematic dual portrait from knees up, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside a vintage warmly lit Chinese movie theater lobby hallway. Identical 18-year-old round, chubby 171cm Chinese twin brothers portraying Xu Yanyan and Xu Miaomiao, standing side by side like twin bowling pins with matching round cheerful faces and short dark hair, both wearing slightly snug tailored black formal suits over white dress shirts. Left twin Xu Yanyan holds a large glowing white letter 'o' placard with an innocent deadpan shrug; right twin Xu Miaomiao grins playfully holding an unbranded brown paper fast-food takeout bag while tapping his brother's round belly. Warm tungsten lobby sconce lighting, natural teenage skin texture, authentic wool suit creases, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not cartoon, not 3D CGI render, no text, no watermark --ar 16:9",
+      "storyboard_prompt": "Live-action Chinese youth comedy-drama film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a bright cozy 2010s Western-style casual pizza diner booth bathed in warm overhead pendant lighting. On the near side of the table laden with steaming seafood-and-meat pizza and tall unlimited dark cola pitchers, identical round chubby 19yo twin brothers Xu Yanyan and Xu Miaomiao in matching blue-white striped T-shirts perch nervously on the very edge of the vinyl bench, sweating slightly as they exchange horrified sidelong glances toward the boy across from them (seen over-the-shoulder in an oversized white T-shirt holding a white ceramic toilet seat while practicing a stiff eerie smile). Rich nostalgic 2010s color grading, authentic glass condensation and diner details, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not cartoon, not 3D CGI render, no text, no watermark --ar 21:9"
     },
     {
       "id": "yasha_and_karasu",
@@ -4420,25 +5392,25 @@
       ],
       "outfit_states": [
         {
-          "state_id": "spotlight_suit",
+          "state_id": "zhao-menghua@spotlight_suit",
           "label_zh": "影院表白聚光灯西装主定妆",
           "arc_scope": "S1 EP02",
           "prompt_snippet_en": "real-life 18yo tall athletic Chinese actor with neat short black hair, wearing a slim-tailored dark navy suit, white dress shirt, dark silk tie, and polished black leather shoes, cradling a lush bouquet of deep crimson roses under a theater spotlight"
         },
         {
-          "state_id": "pizza_luxury_smug",
+          "state_id": "zhao-menghua@pizza_luxury_smug",
           "label_zh": "苏菲拉德名流阔少装",
           "arc_scope": "S2",
           "prompt_snippet_en": "real-life 19yo handsome Chinese actor in smart-casual tailored blazer and crisp shirt, flashing an unbranded gold-and-blue steel mechanical watch and holding a robin's-egg blue velvet ring box"
         },
         {
-          "state_id": "nibelungen_panic",
+          "state_id": "zhao-menghua@nibelungen_panic",
           "label_zh": "地铁000号惊恐战损态",
           "arc_scope": "S2",
           "prompt_snippet_en": "real-life 19yo pale terrified Chinese actor with sweat-matted bangs and smudged rumpled suit, loosened tie, clutching an aluminum pocket compass and dark-gold coin in freezing subway darkness"
         },
         {
-          "state_id": "church_penitent",
+          "state_id": "zhao-menghua@church_penitent",
           "label_zh": "东四教堂福音礼服",
           "arc_scope": "S2–S4",
           "prompt_snippet_en": "real-life 20yo-22yo neat Chinese young man in clean dark formal suit and white shirt with red-rimmed earnest eyes under warm Christmas candlelight"

@@ -22,7 +22,7 @@
   "visual_anchor": "192cm 高大精瘦德国青年 + 蒲公英乱发 + 浓密胡茬 + 银灰精明眼眸 + 皱巴墨绿格子衬衫",
   "short_anchor_en": "Finger von Frings (real-life 26yo tall 192cm lanky German actor, wildly messy dandelion-like unkempt hair, thick scruffy beard over sharp handsome features, piercing silver-grey eyes, wrinkled dark green plaid shirt and baggy trousers)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A tall, lanky 26-year-old 192cm German male lead actor portraying Finger von Frings, with wildly messy shoulder-length dandelion-like unkempt sandy-brown hair, thick scruffy beard and stubble, sharp handsome Germanic bone structure underneath, and piercing silver-grey eyes gleaming with rogue wit. Wearing a wrinkled dark green plaid cotton shirt with rolled sleeves and baggy casual trousers, leaning lazily against a cluttered college dorm desk covered in glowing laptops, ceramic coffee mugs, and stacks of cash bound with torn book paper strips, holding a half-eaten crispy fried chicken leg with a shameless charming rogue grin. Warm cluttered tungsten dorm lamp light mixing with cool blue laptop screen glow, authentic cotton, skin, and dorm room textures, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige international youth-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A remarkably handsome, tall, athletic-lean 26-year-old 192cm German male film actor portraying Finger von Frings cleaned up: healthy, clear, smooth youthful European skin with subtle natural fine pores and zero harsh weathering or wrinkles, sculpted Germanic cheekbones, crisp neatly trimmed two-day designer stubble, bright sharp silver-grey eyes gleaming with clever charm, and lightly groomed effortlessly stylish sandy-blond wavy shoulder-length hair swept casually off his brow, flashing a dashing roguish movie-star half-smile. Wearing a slightly rumpled dark-green plaid flannel overshirt worn open over a clean fitted heather-grey crew-neck t-shirt and tailored dark jeans, leaning relaxed with one forearm on a warm-lit wooden college study desk with softly blurred glowing laptop, coffee mug, and paper-strapped bills behind him. Warm flattering golden-amber key light balancing cool monitor rim glow, crisp fabric and clean skin realism, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy thriller film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a dimly lit, chaotic college newsroom packed with glowing CRT and LCD monitors and tangled black cables at midnight. A tall, scruffy 26-year-old bearded German actor with wild messy hair leaps onto a cluttered desk in his wrinkled plaid shirt, holding two overlapping transparent architectural blueprint slides of an ancient bronze labyrinth up against a harsh flickering overhead fluorescent light. All goofy demeanor is completely stripped away—his piercing silver-grey eyes are fiercely focused and his face glistens with cold sweat as he shouts urgent coordinates into a tactical headset mic. Cool cyan monitor glow clashing with harsh overhead fluorescent spill, high-stakes thriller cinematography, authentic practical office clutter, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a torrential rain-lashed urban concrete highway overpass at night. Standing beside a masked East Asian female ninja assassin, a tall, scruffy 26-year-old bearded German actor with drenched wild hair windswept across his brow lights a glowing cigar while gripping a transformed ancient Japanese katana whose elongated, twisted pitch-black blade erupts with dense raging black flames that instantly vaporize falling rain droplets into billowing white steam, slicing the concrete highway bridge cleanly in two. Wet asphalt neon reflections, fiery cigar ember glow, and intense billowing steam contrasting with pitch-black flame VFX, Hollywood practical wet-down and pyrotechnic cinema photography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
@@ -160,12 +160,87 @@
     "emotion_modes": [
       "shameless_comic_slacker",
       "tactical_hacker_authority",
-      "weary_flame_swagger"
+      "weary_flame_swagger",
+      "quiet_confession"
     ],
     "tts_guidance_en": "26-year-old rough-around-the-edges German-accented or slightly raspy baritone, slick shameless comic timing when begging for food or bragging; instantaneously stripping away all goofiness into razor-sharp, urgent, rock-solid tactical authority during hacking rescues and combat, finishing with weary swagger when igniting the black-flamed blade.",
-    "minimax_voice_anchor_en": "26-year-old raspy warm German-accented baritone, fast playful comic patter when slacking, dropping instantly into rock-solid crisp tactical urgency during crises and smoky weary bravado in battle",
+    "minimax_voice_anchor_en": "A warm, slightly smoky-raspy 26-year-old German college senior with an easygoing roguish baritone; speaks casual colloquial German natively and fluent clearly intelligible Mandarin Chinese with a light natural German accent, crisp consonant energy and lively humor",
     "audio_fx_filter": "clean_close_mic_or_tactical_headset_subtle_eq_in_newsroom",
     "language_notes": "Expressive humorous Mandarin Chinese with slight German inflection; crisp tactical English or fluent Berlin-style German during hacking & combat",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "26岁留级八年的高大德国青年（192cm）",
+      "vocal_register": "略带烟酒沙哑质感的厚实青年男中低音（raspy warm baritone）",
+      "resonance_and_texture": "日常满是嬉皮笑脸和油滑腔调，一旦认真则如重型军用无线电般浑厚稳重",
+      "accent": "极富喜剧表现力的市井活宝普通话，危机中英文战术指令干脆标准"
+    },
+    "speech_habits_zh": "满嘴“废柴师弟”“负三米底线”“妹子”“暝杀炎魔刀”等混账网文油嘴；极擅长装穷蹭饭、讨价还价；但真正出事一秒清零搞笑滤镜，吐字精确如特种兵。",
+    "breath_and_phrasing_zh": "日常插科打诨语速快、常带夸张叹气和贱笑；黑客接管或拔刀战斗时呼吸稳如磐石，句间无多余油腔滑调。",
+    "negative_voice_anchors": [
+      "no high-pitched squeaky teen voice",
+      "no stiff emotionless formal lecture tone during comedy"
+    ],
+    "voice_master_file": "characters/finger-von-frings/voice/voice-master.wav",
+    "voice_master_audition_zh": "嘿，师弟，别苦着一张脸了，先吃顿好的，天塌下来有师兄顶着。",
+    "voice_master": {
+      "master_file": "characters/finger-von-frings/voice/voice-master.wav",
+      "audition_text_zh": "嘿，师弟，别苦着一张脸了，先吃顿好的，天塌下来有师兄顶着。",
+      "master_acting_en": "warm, slightly raspy 26-year-old German senior speaking fluent, clearly intelligible Mandarin Chinese with a light natural German accent, crisp consonant energy and friendly roguish humor",
+      "master_breath_en": "easygoing chuckle breath before speaking, candid foreign-tinted colloquial rhythm",
+      "base_seed": 716955,
+      "use_native_ref_for_zh_master": true
+    },
+    "emotion_profiles": {
+      "shameless_comic_slacker": {
+        "label_zh": "喜/常 · 油滑废柴师兄嘴炮",
+        "emotion_category": "joy",
+        "pace_cps": "3.6-4.4",
+        "breath_cue_en": "slick amused inhale with exaggerated theatrical sighs and lively slang patter",
+        "acting_en": "slick, shameless, hilarious slacker comic patter, fast wheedling exaggeration and roguish grin",
+        "sample_text_zh": "在这个疯子多如牛毛的地方，底线要有，但不能高于负三米，不然一定完蛋！",
+        "target_peak": 0.8,
+        "slow": false
+      },
+      "tactical_hacker_authority": {
+        "label_zh": "惊/决 · 深夜救命王牌指令",
+        "emotion_category": "resolve",
+        "pace_cps": "3.4-4.1",
+        "breath_cue_en": "zero goofiness, crisp taut tactical breath, urgent iron-clad precision",
+        "acting_en": "razor-sharp, urgent, dead-serious tactical commander stripping away every trace of comedy",
+        "sample_text_zh": "收到！听着，废柴！你现在所在的位置是直径两米的圆形通道，别回头！",
+        "target_peak": 0.84,
+        "slow": false
+      },
+      "weary_flame_swagger": {
+        "label_zh": "怒/傲 · 暴雨黑炎断桥挑衅",
+        "emotion_category": "anger",
+        "pace_cps": "3.1-3.8",
+        "breath_cue_en": "smoky gruff exhale followed by fierce swaggering laughter",
+        "acting_en": "smoky, weary yet fiercely triumphant bravado mocking overwhelming odds with black-flamed swagger",
+        "sample_text_zh": "老子当年也是从 A 级降下来的好么！暝杀炎魔刀没听说过呀，妹子！",
+        "target_peak": 0.88,
+        "slow": false
+      },
+      "quiet_confession": {
+        "label_zh": "哀 · 留级生深夜孤独坦白",
+        "emotion_category": "sadness",
+        "pace_cps": "2.6-3.1",
+        "breath_cue_en": "long quiet sigh dropping the clown mask, soft dry honesty",
+        "acting_en": "quiet, unguarded late-night honesty beneath lazy humor, faintly lonely and sincere",
+        "sample_text_zh": "留级八年了，也不出宿舍，我总得找个人说说话吧，就当仗义援手了。",
+        "target_peak": 0.64,
+        "slow": true
+      }
+    },
+    "voice_master_native": {
+      "language_code": "de",
+      "language_name_en": "German",
+      "language_name_zh": "德语",
+      "master_file": "characters/finger-von-frings/voice/voice-master-de.wav",
+      "audition_text_native": "Hey Kleiner, mach doch nicht so ein langes Gesicht. Erstmal was Gutes essen, der Rest regelt sich schon.",
+      "master_acting_en": "warm, slightly smoky-raspy 26-year-old German college senior speaking casual colloquial German with playful big-brother humor and relaxed camaraderie",
+      "master_breath_en": "easygoing chuckle breath before speaking, lively candid German conversational flow",
+      "base_seed": 716911
+    }
   }
 }

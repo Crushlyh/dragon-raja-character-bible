@@ -7,9 +7,34 @@ desktop.ini
 .vscode/
 .idea/
 
-# Local drafts / temporary outputs (character assets live in characters/*/images/)
+# Copyrighted novel source texts (local-only reference, excluded from public Git repo)
+source/
+
+# H3 / Veo rendered video finals & intermediate gacha / rolling assets
+# (Managed in local Obsidian vault: D:\Obsidian_Kng\dragon-raja-vault)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.prores
 output/
 generated_images/
+renders/
+dailies/
+gacha/
+takes/
+episodes/*/final/*
+!episodes/*/final/.gitkeep
+episodes/*/clips/*
+!episodes/*/clips/.gitkeep
+episodes/*/frames/*
+!episodes/*/frames/.gitkeep
+episodes/*/renders/
+episodes/*/takes/
+episodes/*/gacha/
+episodes/*/raw/
 *.tmp
 *.bak
 

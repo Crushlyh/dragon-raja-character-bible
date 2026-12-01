@@ -91,7 +91,7 @@
   "copyright_substitutions": [],
   "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A fragile, gaunt 16-year-old pale Chinese boy actor (160cm frail slender frame) with delicate sorrowful hollow dark eyes filled with childlike fear and longing, light eyebrows, and damp dark hair clinging to his temples. Wearing ancient tattered translucent white silk-linen robes over pale skin laced with subtle practical-SFX molten-orange embers glowing softly beneath the skin like an overheating furnace, while fragile dark leathery dragon wings behind his shoulders fray and dissolve into drifting glowing ash. A few white camellia petals with charred glowing edges float through dark drifting smoke, poignant low-key studio cinema lighting, realistic skin pores and woven fabric, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "portrait_prompt": "Prestige Chinese historical-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extremely slender, frail, delicate 16-year-old 160cm porcelain-pale Chinese teenage boy actor portraying Constantine: narrow fragile shoulders, damp sleek jet-black short hair clinging lightly to his pale forehead, very faint eyebrows, and large haunting hollow obsidian-black eyes filled with vulnerable fawn-like fear and lonely quiet devotion. Wearing an oversized ancient pale ivory-white coarse woven linen-silk wide-sleeved Chinese robe loosely draping his thin collarbones, standing completely human without wings and without chest markings inside a dim rain-chilled ancient dark timber and bronze pavilion. Softly blurred beside a timber column sits a rough antique ceramic vase holding a single real white camellia blossom, faint wisps of cold mist and subtle practical tiny floating embers drifting in shadowed slate light, shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on a scorched dark university lawn at night. Thick practical gunsmoke and bright orange muzzle flashes from hundreds of rifles erupt across the misty background as glowing tracer rounds streak through the air. In the foreground, the gaunt pale 16-year-old Chinese boy in tattered white robes spreads his torn, bullet-riddled leathery dragon wings—crumbling and disintegrating into glowing incandescent ash and embers like burning parchment—standing tall like a martyred saint to shield the terrified young Chinese-American man in a leather jacket slumped on the grass behind him. Amidst flying sparks and drifting ash, the frail boy turns his head back with a faint, exhausted, tender smile. Heartbreaking tragic cinematography, high-contrast cold moonlight versus warm tracer sparks, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "images": {
@@ -134,6 +134,70 @@
     "minimax_voice_anchor_en": "Delicate frail 16-year-old boy tenor, soft breathy hollow clarity, innocent lost-child gentleness even when frightened.",
     "audio_fx_filter": "hollow_vapor_reverb",
     "language_notes": "轻缓纯粹的普通话，偶有年幼怯懦颤音；古龙文仅于被逼至绝境时低吟。",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "外观约16岁瘦削脆弱少年（回忆期呈更小幼弟软音）",
+      "vocal_register": "清澈纤细、带轻度气声与雾气空灵感的少年男高音（delicate frail boy tenor）",
+      "resonance_and_texture": "缺乏一切攻击性与锋芒，像站在雾里的迷路孩子，轻飘却无比真挚催泪",
+      "accent": "轻缓纯粹的标准普通话，极有礼貌"
+    },
+    "speech_habits_zh": "语速偏慢、音量轻飘且对路人都格外礼貌（“那我去找他了，再见”）；绝不说任何霸气或威胁的话，全部执念只围绕“哥哥”“黑盒子”“太黑太孤单”“不害怕”。",
+    "breath_and_phrasing_zh": "气感比重实声多，句与句之间像迷茫孩子呼吸偏浅；恐惧时声音微微发抖；临终挡枪告别必须洗掉所有痛哼，仅余一口温柔安定的轻气声。",
+    "negative_voice_anchors": [
+      "no arrogant deep villain boss voice",
+      "no loud aggressive shouting except desperate rooftop pain",
+      "no crisp robotic corporate diction"
+    ],
+    "voice_master_file": "characters/constantine/voice/voice-master.wav",
+    "voice_master_audition_zh": "外面的天快黑了，我们早点回去吧，这里一个人待着有点冷。",
+    "voice_master": {
+      "master_file": "characters/constantine/voice/voice-master.wav",
+      "audition_text_zh": "外面的天快黑了，我们早点回去吧，这里一个人待着有点冷。",
+      "master_acting_en": "soft, gentle, slightly frail 16-year-old boy speaking quietly with innocent loneliness and unforced delicate clarity",
+      "master_breath_en": "soft airy intake, slow gentle phrasing trailing softly at sentence end",
+      "base_seed": 921600
+    },
+    "emotion_profiles": {
+      "baidi_dependent_child": {
+        "label_zh": "惧 · 白帝城黑盒子依恋",
+        "emotion_category": "fear_surprise",
+        "pace_cps": "2.4-2.9",
+        "breath_cue_en": "frightened little-brother tremble, clinging softly to the word brother",
+        "acting_en": "frail childlike fear of the dark clinging tenderly to his elder brother for safety",
+        "sample_text_zh": "可是死真的让人很难过，像是被封在一个黑盒子里，永远漆黑漆黑。",
+        "target_peak": 0.62,
+        "slow": true
+      },
+      "hollow_pool_search": {
+        "label_zh": "常/惊 · 泳池迷路寻兄空灵态",
+        "emotion_category": "neutral",
+        "pace_cps": "2.5-3.0",
+        "breath_cue_en": "ethereal hollow calm breath, polite lost-child clarity floating softly",
+        "acting_en": "ethereal, hollow calm like a lost child in fog asking gently with innocent courtesy",
+        "sample_text_zh": "我不是来找你的，我来找我哥哥，你看见他了么？那再见。",
+        "target_peak": 0.66,
+        "slow": true
+      },
+      "rooftop_desperate_cry": {
+        "label_zh": "哀/怒 · 血雾屋顶嘶哑呼救",
+        "emotion_category": "sadness",
+        "pace_cps": "2.8-3.4",
+        "breath_cue_en": "gasp of shock and crying hoarse plea pushing weakly through pain",
+        "acting_en": "desperate hoarse pleading cries breaking through tears under gunfire and panic",
+        "sample_text_zh": "哥哥！为什么不吃掉我呢？吃掉我，什么样的牢笼哥哥都能冲破！",
+        "target_peak": 0.84,
+        "slow": false
+      },
+      "martyr_tender_whisper": {
+        "label_zh": "决/哀 · 残翼挡枪临终轻唤",
+        "emotion_category": "resolve",
+        "pace_cps": "2.0-2.6",
+        "breath_cue_en": "last faint peaceful exhale stripping away all pain, pure gentle warmth",
+        "acting_en": "exhausted, serene, unimaginably tender fading whisper full of relief and love",
+        "sample_text_zh": "不害怕……和哥哥在一起，不害怕……哥哥，再见。",
+        "target_peak": 0.46,
+        "slow": true
+      }
+    }
   }
 }

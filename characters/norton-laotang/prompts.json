@@ -95,7 +95,7 @@
   ],
   "sub_entities": [],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige international youth-fantasy live-action drama still, cinematic medium portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A young Chinese-American male actor in his early 20s from Brooklyn (176cm agile build) with tousled casual black hair, a warm approachable face, and iconic slightly drooping comedic eyebrows giving a carefree big-brother grin. Wearing a worn-in dark brown leather bomber jacket over a faded heather-grey pullover hoodie, dark jeans, a plastic gaming headset resting around his neck, and holding a condensation-beaded soda can. Standing outside a Brooklyn corner deli at dusk with damp asphalt, warm tungsten storefront glow, and out-of-focus traffic lights behind him, authentic worn leather creases, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "portrait_prompt": "Prestige international live-action urban-fantasy cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An agile, street-smart 23-to-25-year-old 176cm Chinese-American male actor portraying Ronald Tang (Lao Tang): casual tousled black short hair, warm expressive comedic face with his signature slightly drooping eyebrows, lively dark-brown eyes and a relaxed carefree roguish big-brother smirk. Wearing a worn-in distressed dark-brown leather bomber jacket layered over a faded heather-grey pullover hoodie, an unbranded plastic gaming headset resting casually around his neck, and both hands tucked casually into his jacket pockets holding nothing. Leaning near damp Brooklyn red-brick corner storefront glass at dusk with warm tungsten streetlamp glow and soft traffic lights bokeh behind him, authentic worn leather creases, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens deep underwater in the dark Yangtze River abyss. A colossal ancient bronze-and-lava dragon sovereign (Norton fused with Samson) built with Hollywood practical-scale monster VFX erupts through churning boiling water, milk-white steam bubbles, and submerged corroded bronze temple ruins—an upper ash-grey humanoid torso retaining the young Chinese-American actor's recognizable facial features fractured by glowing molten-orange lava fissures, blazing molten-gold dragon eyes filled with grief and fury, seamlessly joined to a massive ten-meter bronze-armored serpent dragon body and fiery wings. Violent orange-gold underwater firelight clashes with deep murky emerald river depths and drifting silt, realistic heat distortion ripples underwater, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
   "cross_book_storyboard_prompt": "Live-action historical dark-fantasy epic film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside an ancient Han-dynasty wooden pavilion in Baidi City. Split warm-and-apocalyptic lighting: inside the quiet pavilion, soft afternoon sunbeams illuminate a low timber table holding a coarse porcelain vase with a single white camellia and fresh green grapes, where a serene young Chinese lord in flowing pure white silk robes watches gently over a fragile pale younger brother in white robes writing with an ink brush. Outside the half-open carved wooden doors rages an inferno of practical gasoline flames, thousands of whistling fire arrows, and a massive burning timber plaque crashing down in embers. Tactile silk fabric, drifting ash and smoke, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
@@ -141,9 +141,83 @@
       "dragon_wrath_grief"
     ],
     "tts_guidance_en": "Young adult Chinese-American male voice, cheerful energetic Brooklyn buddy tone with slightly accented Mandarin, shifting drastically into a resonant, ancient, grief-ravaged dragon sovereign baritone with metallic low-end reverb during awakening.",
-    "minimax_voice_anchor_en": "Friendly early-20s Chinese-American Brooklyn male voice with natural American-accented Mandarin cadence, capable of transforming into a deep bronze-resonating tragic dragon-king baritone.",
+    "minimax_voice_anchor_en": "A friendly, upbeat 24-year-old Brooklyn Chinese-American guy with a warm casual male voice; speaks natural New York American English natively and fluent clearly intelligible Mandarin Chinese carrying a subtle American English ABC accent and relaxed buddy cadence",
     "audio_fx_filter": "underwater_bronze_reverb",
     "language_notes": "日常美式英语与带纽约口音的俏皮汉语混说；觉醒龙王态仅使用深沉古奥的汉语或古龙文低吟。",
-    "sub_voices": []
+    "sub_voices": [],
+    "vocal_anatomy": {
+      "apparent_age": "人类态24岁美籍华裔青年 / 觉醒为两千年青铜与火之王",
+      "vocal_register": "人类态爽朗阳光美式青年男声，觉醒后沉降为青铜钟鸣般厚重低频男中低音",
+      "resonance_and_texture": "人类态温暖市井、大笑爽朗；龙王态胸腔金属泛音震颤、含撕裂悲痛感",
+      "accent": "人类态带自然纽约华裔美式调调的幽默中文；龙王态变为古奥凝重纯正语音"
+    },
+    "speech_habits_zh": "人类态满口“兄弟”“哥们够义气”“我当大哥”，爱吹牛又讲义气；绝境时用跑调顺口溜壮胆；龙王记忆苏醒后只剩对弟弟与参孙两千年的孤独悲恸。",
+    "breath_and_phrasing_zh": "老唐态说话气口敞亮随性、常带“哈哈”尾音；诺顿态则每个短句前先有沉重龙息回响，痛苦愤怒里夹着压不住的哽咽嘶哑。",
+    "negative_voice_anchors": [
+      "no overly refined posh aristocratic Beijing accent for human Laotang",
+      "no robotic monotone for Dragon King Norton"
+    ],
+    "voice_master_file": "characters/norton-laotang/voice/voice-master.wav",
+    "voice_master_audition_zh": "嘿兄弟，今天天气不错，忙完这单咱们找个地方喝两杯。",
+    "voice_master": {
+      "master_file": "characters/norton-laotang/voice/voice-master.wav",
+      "audition_text_zh": "嘿兄弟，今天天气不错，忙完这单咱们找个地方喝两杯。",
+      "master_acting_en": "friendly, upbeat 24-year-old Brooklyn Chinese-American guy speaking fluent, clearly intelligible Mandarin Chinese with a subtle natural American English ABC accent and relaxed New York buddy cadence",
+      "master_breath_en": "open easygoing chuckle-tinged breath, natural American rhythmic inflection on Mandarin",
+      "base_seed": 819355,
+      "use_native_ref_for_zh_master": true
+    },
+    "emotion_profiles": {
+      "brooklyn_buddy": {
+        "label_zh": "喜/常 · 纽约网友老唐讲义气",
+        "emotion_category": "joy",
+        "pace_cps": "3.4-4.2",
+        "breath_cue_en": "warm chuckling inhale, cheerful buddy camaraderie and generous bravado",
+        "acting_en": "cheerful energetic Brooklyn buddy tone with slightly American-accented Mandarin and hearty warmth",
+        "sample_text_zh": "作为频道里星际第一名，对第二名不够意思，不是显得大哥白当了么！",
+        "target_peak": 0.82,
+        "slow": false
+      },
+      "nervous_bluff": {
+        "label_zh": "惧/惊 · 吓破胆强装镇定嘴硬",
+        "emotion_category": "fear_surprise",
+        "pace_cps": "3.6-4.5",
+        "breath_cue_en": "flustered quick breath, rushed superstitious bluffing tremor",
+        "acting_en": "panicked yet comic bluffing bravado, trembling nerves thinly masked by loud chanting",
+        "sample_text_zh": "临兵斗者皆阵列在前！不……不要找我，我不认识你！",
+        "target_peak": 0.84,
+        "slow": false
+      },
+      "ancient_resonance": {
+        "label_zh": "决 · 诺顿苏醒回白帝城",
+        "emotion_category": "resolve",
+        "pace_cps": "2.5-3.0",
+        "breath_cue_en": "deep resonant bronze-bell chest breath, solemn ancient gravity",
+        "acting_en": "deep, resonant, ancient dragon sovereign baritone stripped of all human slang in solemn grief",
+        "sample_text_zh": "参孙，经过了两千年，终于又见面了……现在我们，回家吧。",
+        "target_peak": 0.82,
+        "slow": true
+      },
+      "dragon_wrath_grief": {
+        "label_zh": "怒/哀 · 丧弟狂怒到松手释怀",
+        "emotion_category": "anger",
+        "pace_cps": "2.6-3.3",
+        "breath_cue_en": "heavy grief-stricken roar breaking at the end into bitter exhausted silence",
+        "acting_en": "tragic fury-drenched dragon king roar laced with choking heartbreak over losing his twin",
+        "sample_text_zh": "你是很好的食物，可那样就太孤单了……只有你和我在一起。",
+        "target_peak": 0.88,
+        "slow": true
+      }
+    },
+    "voice_master_native": {
+      "language_code": "en-us",
+      "language_name_en": "American English",
+      "language_name_zh": "美式英语",
+      "master_file": "characters/norton-laotang/voice/voice-master-en-us.wav",
+      "audition_text_native": "Hey man, weather's pretty nice today. Once we wrap this job up, let's grab a couple of drinks.",
+      "master_acting_en": "friendly, upbeat 24-year-old Brooklyn Chinese-American guy speaking natural casual New York American English with relaxed streetwise warmth",
+      "master_breath_en": "easygoing casual inhale, unforced friendly American conversational cadence",
+      "base_seed": 819311
+    }
   }
 }

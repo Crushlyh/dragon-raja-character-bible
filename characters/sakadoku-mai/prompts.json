@@ -16,27 +16,27 @@
   "symbols": [
     "高马尾与两尺长鬓",
     "雕花银蝶发箍",
-    "绯红眼影",
+    "桃花般璀璨笑靥",
     "加长弹匣战术双枪",
     "天羽羽斩与布都御魂"
   ],
-  "visual_anchor": "高马尾 + 两尺长黑鬓银蝶发箍 + 血色绯红眼影 + 黑色紧身战术服 + 双直刃短刀与加长双枪",
-  "short_anchor_en": "Sakadoku Mai (real-life glamorous athletic 176cm mid-20s Japanese kunoichi actress, jet-black hair in a high ponytail with two striking two-foot-long temple sidelocks tipped with ornate carved silver butterfly hairpins, vivid crimson-red eyeshadow, sharp mocking eyes, wearing a skin-tight matte-black tactical ninja bodysuit with dual straight black spirit blades and extended-barrel tactical pistols)",
+  "visual_anchor": "高马尾 + 两尺长黑鬓银蝶发箍 + 干净清透自然眼妆（无红眼影） + 笑如桃花盛开 + 超模曲线与修长美腿 + 黑色紧身战术服",
+  "short_anchor_en": "Sakadoku Mai (real-life breathtaking glamorous 176cm 24yo Japanese supermodel actress, fraternal twin sister of Sakadoku Aki yet noticeably more dazzling, jet-black hair in a high ponytail with two slender long temple sidelocks tipped with tiny carved silver butterfly hairpins, radiant blooming peach-blossom smile, clean natural refined eye makeup with zero red eyeshadow, hourglass supermodel curves and remarkably long legs in sleek matte-black tailored tactical outfit)",
   "physical_profile": {
     "age": "24岁（东京大学音乐系毕业两年）",
     "height_cm": 176,
     "height_with_shoes_cm": 184,
     "build": "高挑火辣沙漏型超模身材，极度修长紧致的武打女忍者长腿线条",
     "hair": "漆黑长发束成高马尾，脸侧刻意蓄留两尺长漆黑发鬓垂落胸前，鬓梢扣雕花银蝶发箍",
-    "eyes": "魅惑锐利狭长眼眸，扫浓艳血色绯红眼影；获老板赐血时燃起炽烈黄金瞳",
+    "eyes": "魅惑锐利而明亮的狭长眼眸，配干净精致的清透自然黑细眼线妆（无大块红眼影），笑起来如桃花盛开；获老板赐血时燃起炽烈黄金瞳",
     "distinctive_marks": "两尺长鬓梢各一枚雕花银蝶发箍；《龙族Ⅲ·中》深海超限曾全身生青鳞并留胸腹撕裂旧伤"
   },
   "negative_anchors": [
     "NO missing two-foot-long temple sidelocks or silver butterfly hairpins",
-    "NO plain natural no-makeup eyes without vivid crimson-red eyeshadow",
     "NO cute short petite teenager frame",
     "NO cheap green wireframe or translucent horror-ghost invisibility for Meiying",
-    "NO anime, illustration, digital painting, concept art, 3D CGI render"
+    "NO anime, illustration, digital painting, concept art, 3D CGI render",
+    "NO red eyeshadow or smudged crimson eyelids"
   ],
   "outfit_states": [
     {
@@ -98,7 +98,7 @@
     }
   ],
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige international dark-fantasy action drama still, cinematic medium-full portrait from mid-thigh up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A glamorous athletic 176cm Japanese actress in her mid-20s with sharp oval jawline, mocking seductive eyes accented by vivid crimson-red eyeshadow, and jet-black hair pulled into a sleek high ponytail with two striking two-foot-long temple sidelocks framing her face, each tipped with an ornate carved silver butterfly hairpin. She wears a realistic skin-tight matte-black technical tactical ninja bodysuit with stitched Kevlar seams, thigh holsters carrying unbranded extended-magazine tactical pistols, and holds dual matte-black straight Japanese spirit blades. Softly blurred dark stone gothic hall background with faint subtle air-refraction optical shimmer along one shoulder, cool slate blue key light and dramatic crimson rim light, authentic fabric sheen, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Japanese action-glamour live-action cinema still, cinematic three-quarter fashion portrait from mid-calf up shot from a flattering slightly low angle, shot on ARRI Alexa Mini LF with 50mm Cooke cinema prime lens inside a sleek softly backlit modern Tokyo dark stone-and-glass night gallery. An extraordinarily gorgeous, breathtakingly radiant 24-year-old 176cm Japanese top supermodel actress portraying Sakadoku Mai (sharing subtle natural sisterly features with fraternal twin Sakadoku Aki, yet unmistakably more dazzling, alluring, and glamorous): luminous smooth porcelain skin, clean refined editorial natural eye makeup with crisp fine black eyeliner and ZERO red eyeshadow, fresh petal-pink lips, and an enchanting radiant peach-blossom smile blooming warmly across her face. Glossy jet-black hair tied in a high ponytail with two long slender temple strands draping past her collarbones, each tipped with one tiny sterling-silver butterfly pin. Showcasing stunning hourglass supermodel curves and remarkably long toned legs in a bespoke sleek matte-black tailored zip jacket, ultra-fitted dark tactical trousers, and sleek black heeled boots, one hand poised effortlessly on her curvy hip with a matte-black ninja katana hilt angled cleanly behind her waist. Warm subtle amber and cool slate architectural lighting, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy action blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens in a pitch-black gothic cathedral hall. Ultra-high-contrast freeze-frame: a shower of bright practical orange steel sparks erupts where a matte-black hunting knife clashes against a straight Japanese tactical blade, illuminating the sharp smirking face, crimson eyeshadow, and flying two-foot black sidelocks of the tall Japanese kunoichi leaning inches away from a handsome blonde aristocratic young man. While her right hand locks his blade, her left hand presses the cold steel muzzle of an unbranded extended-barrel black pistol flush against his forehead. Eight carved silver butterfly hairpins glint faintly in the surrounding pitch darkness suspended on nearly invisible fine wires, subtle optical air-refraction distortion nearby. Hollywood practical pyrotechnics and neo-noir cinematography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a vast flooded subterranean chamber filled with 1,200 tons of shimmering liquid mercury. The tall Japanese kunoichi actress in her black tactical suit with flying two-foot-long sidelocks, silver butterfly hairpins, and blazing molten-gold dragon pupils leaps through splashed droplets of silver mercury, dual-wielding two radiant Japanese spirit swords—her left hand slashing a curved crimson-gold blazing blade (Ame-no-Habakiri) and her right hand sweeping a long straight blade (Futsunomitama) emitting crackling high-voltage violet lightning arcs—shattering a colossal ten-meter crimson bone scythe midair. Dramatic mercury reflections, practical sparks and electric plasma glow, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",

@@ -1,0 +1,136 @@
+{
+  "id": "fuma_kotaro",
+  "slug": "fuma-kotaro",
+  "name": "风魔小太郎",
+  "alias": "风魔家主 / 蛇岐八家若头",
+  "tier": 2,
+  "tier_label": "二梯队 · 蛇岐八家老牌宗师",
+  "faction": "蛇岐八家（五小姓·风魔家家主）",
+  "palette": [
+    "精铁灰",
+    "乌鸦黑",
+    "暮燃橘"
+  ],
+  "symbols": [
+    "黑色传统和服与呢子披肩",
+    "切腹短柄怀剑",
+    "蜘蛛家纹与天台燃烧汽油桶"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "173cm精铁如刀70余岁白发黑和服老人 + 呢子披肩烟斗怀剑 + 天台披发狮吼火柱殉道",
+  "short_anchor_en": "70s Japanese grandmaster ninja elder Fuma Kotaro (173cm lean forged-iron build, neatly combed snow-white hair that flies like a lion's mane in combat, deeply etched stern features with razor-sharp knife-like eyes), wearing an austere traditional black kimono and dark haori over a heavy wool shawl, carrying an ancestral sheathed tanto dagger at his sash and a vintage wooden tobacco pipe.",
+  "physical_profile": {
+    "age": "约70余岁（蛇岐八家现存最年长活跃忍者宗师，牺牲于《龙族Ⅲ·下》高天原天台）",
+    "height_cm": 173,
+    "height_with_shoes_cm": 175,
+    "scale_note": "原著未明示具体厘米身高；依70余岁精瘦干练如精铁锻打之日本老派忍者宗师定标约173cm（穿木屐/便履约175cm），略矮于180cm源稚生却气压极强",
+    "build": "年逾古稀却毫无佝偻老态，全身筋骨精瘦紧实如精铁锻造",
+    "hair": "满头雪白长发日常梳理得一丝不苟，天台冲杀时披散飞扬如雄狮长鬃",
+    "eyes": "深邃锐利如刀锋般的黑色眼瞳，站于其前仿佛被刀指眉心",
+    "distinctive_marks": "腰间常佩代表切腹觉悟的短柄怀剑，手握烟斗，全身透出百战忍者的肃杀铁气"
+  },
+  "negative_anchors": [
+    "not anime, not illustration, not digital painting, not 3D CGI render",
+    "严禁画成蒙面黑衣飞檐走壁的漫画忍者或驼背枯瘦老头；必须保持穿黑色传统和服、白发、精铁般冷厉写实宗师形象",
+    "严禁添加奇幻光剑或忍术光圈"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Japanese live-action neo-noir yakuza drama still, cinematic medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens on a rain-slicked Tokyo shrine courtyard at night beside an unbranded classic black luxury limousine. A 70s Japanese grandmaster elder actor (Fuma Kotaro, 173cm lean forged-iron physique) with neatly swept snow-white hair, deeply weathered granite features, and piercing knife-sharp eyes, wearing an austere traditional black kimono draped with a heavy dark charcoal wool shawl, holding a vintage tobacco pipe in one weathered hand while the other rests poised on an ancestral tanto dagger tucked at his obi sash. Subtle wet stone reflections, cold slate rain highlights against warm amber porch lantern bokeh, authentic raw silk weave and wool texture, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens on the storm-lashed concrete rooftop of Takamagahara night club in Tokyo. Drenched in torrential rain and crimson blood, white-haired elder Fuma Kotaro—his snow-white hair flying wildly like a lion's mane and tattered black kimono soaked—charges forward hoisting a heavy steel gasoline drum ignited by a small flame lighter, hurling himself toward an eerie pale-haired golden-eyed supernatural swordsman silhouetted against a shattered steel doorway. Blinding practical orange-gold gasoline fireballs erupt violently into the pouring cold slate-blue night rain, authentic pyro blast sparks and water spray, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9",
+  "outfit_states": [
+    {
+      "state_id": "fuma-kotaro@black_kimono_elder",
+      "label_zh": "黑色和服若头宗师主定妆",
+      "arc_scope": "龙族Ⅲ·上/中/下",
+      "prompt_snippet_en": "austere traditional black Japanese kimono and dark haori with neatly combed snow-white hair, obi-tucked ancestral tanto dagger, and vintage tobacco pipe"
+    },
+    {
+      "state_id": "fuma-kotaro@rain_negotiation_shawl",
+      "label_zh": "寒雨夜呢子披肩劳斯莱斯谈判态",
+      "arc_scope": "龙族Ⅲ·下",
+      "prompt_snippet_en": "black kimono draped with a heavy dark charcoal wool shawl in pouring rain beside a spider-crest black limousine, presenting an unsheathed ceremony tanto dagger in both hands"
+    },
+    {
+      "state_id": "fuma-kotaro@rooftop_fire_sacrifice",
+      "label_zh": "高天原天台白发狂舞汽油桶殉道态",
+      "arc_scope": "龙族Ⅲ·下（高天原终局）",
+      "prompt_snippet_en": "snow-white hair wildly flying like a lion's mane, soaked bloodied torn black kimono hoisting an ignited steel gasoline drum into roaring flames on a storm-lashed rooftop"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "forged_iron_glare",
+      "label_zh": "宗家会议如刀指眉心冷厉凝视",
+      "prompt_snippet_en": "unblinking forged-iron elder stare with deeply etched stone calm and razor-cold authority"
+    },
+    {
+      "expression_id": "self_deprecating_smirk",
+      "label_zh": "雨夜坦承普通人好色俗念自嘲浅笑",
+      "prompt_snippet_en": "wry self-deprecating corner-of-lip smirk admitting ordinary human follies beneath cold rain"
+    },
+    {
+      "expression_id": "fearless_hostage_calm",
+      "label_zh": "枪口抵胸纹丝不动死士静默态",
+      "prompt_snippet_en": "absolute deadpan stoic poise refusing intimidation even with a muzzle pressed to his chest"
+    },
+    {
+      "expression_id": "roaring_lion_farewell",
+      "label_zh": "天台铁门前金刚怒目呼唤爱子嘶吼",
+      "prompt_snippet_en": "fierce lion-maned roaring command mixed with heartbreaking paternal urgency as he locks the steel door"
+    }
+  ],
+  "signature_sfx": [
+    "Wooden tobacco pipe tapping softly on car armrest before spider-crest door shuts",
+    "Ancestral tanto dagger sliding cleanly from lacquered sheath amid heavy rain",
+    "Repeated brutal steel sword impacts punching through iron rooftop door followed by roaring gasoline explosion"
+  ],
+  "copyright_substitutions": [
+    {
+      "canon_item": "劳斯莱斯轿车 / 三菱银行 / 《信长的野望》《战国无双》",
+      "safe_visual_substitute": "无商标饰有蜘蛛家纹的黑色古典奢华轿车及通用商业银行与战国历史典故"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "fuma-kotaro",
+    "name": "风魔小太郎",
+    "role_type": "main_supporting",
+    "voice_profile_zh": "70余岁沉郁威严、如精铁敲击石板般极具历史磨砂质感的老年男低音；平日语速平稳克制且中文流利，天台死守铁门诀别瞬间爆发出雄狮般的苍劲吼声",
+    "emotion_modes": [
+      "iron_elder_calm",
+      "rain_negotiation_candor",
+      "lion_roar_last_stand"
+    ],
+    "tts_guidance_en": "Authoritative 70s Japanese grandmaster ninja elder bass voice, razor-crisp and weathered like forged iron, calm measured cadence with subtle world-weary dry humor in negotiations, erupting into raw lion-like roaring command and tender gravelly urgency during his final stand.",
+    "minimax_voice_anchor_en": "70s weathered Japanese grandmaster male bass voice, iron-forged calm flipping into roaring lion-like rooftop farewell",
+    "audio_fx_filter": "warm_elder_gravitas_or_storm_rooftop_iron_door_reverb",
+    "language_notes": "日文及流利中文皆可驾驭，咬字沉凝无暮气颤音；临终呼唤“爱子”须带撕裂铁门的苍劲感。",
+    "sub_voices": []
+  },
+  "images": {
+    "directory": "characters/fuma-kotaro/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "黑和服呢子披肩握怀剑雨夜定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "黑色和服、呢子披肩与战损态三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "四态核心情绪表情表实拍参考"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "高天原天台举汽油桶冲向风间琉璃火柱殉道宽银幕分镜"
+      }
+    ]
+  }
+}

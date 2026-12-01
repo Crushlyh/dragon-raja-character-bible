@@ -41,25 +41,25 @@
   "storyboard_prompt": "Live-action Chinese youth romance film still, shot on ARRI Alexa 65 with anamorphic cinema prime lens, nostalgic wide composition along a sunlit early-2000s southern Chinese high school corridor in late afternoon. Sheer billowing white cotton bedsheets drying in the breeze softly veil and frame a delicate 18-year-old Chinese girl with fine straight jet-black hair in a pure white cotton dress reading quietly on a wooden bench, while in the shadowed foreground far down the corridor, a slim shy teenage boy watches her silently from behind a concrete pillar. Floating golden dust motes, luminous golden-cyan natural window bloom, bittersweet coming-of-age cinema cinematography, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
   "outfit_states": [
     {
-      "state_id": "white_cotton_dress",
+      "state_id": "chen-wenwen@white_cotton_dress",
       "label_zh": "校园纯白棉布裙主定妆",
       "arc_scope": "S1 EP02",
       "prompt_snippet_en": "real-life 18yo 165cm delicate pale Chinese actress with fine straight jet-black hair and tiny white-and-pink bow hairpin, no baseball cap, wearing a breezy pure white cotton dress, white lace-trimmed ankle socks, and flat black leather shoes holding a vintage paperback"
     },
     {
-      "state_id": "interview_navy_suit",
+      "state_id": "chen-wenwen@interview_navy_suit",
       "label_zh": "卡塞尔面试学院风深蓝套裙",
       "arc_scope": "S1",
       "prompt_snippet_en": "real-life 18yo delicate Chinese actress with straight black hair pinned by a pearl-shell clip, wearing a tailored dark navy skirt suit, crisp white neck scarf, white lace-trimmed ankle socks, and flat black leather shoes"
     },
     {
-      "state_id": "rain_soaked_plea",
+      "state_id": "chen-wenwen@rain_soaked_plea",
       "label_zh": "雨夜湿透白裙泪肿求援态",
       "arc_scope": "S2",
       "prompt_snippet_en": "real-life 19yo pale Chinese actress with drenched straight black hair clinging to her cheeks, swollen tear-reddened eyes, wearing a rain-soaked semi-sheer white cotton dress shivering in cold night rain"
     },
     {
-      "state_id": "minimalist_reunion",
+      "state_id": "chen-wenwen@minimalist_reunion",
       "label_zh": "唱诗班白裙与校友重逢黑白极简装",
       "arc_scope": "S2–S4",
       "prompt_snippet_en": "real-life 22yo delicate Chinese actress with shoulder-length straight black hair, wearing either a wide-collar pure white choir gown or minimalist black-and-white casual attire with a colored alumni ribbon on her wrist"
