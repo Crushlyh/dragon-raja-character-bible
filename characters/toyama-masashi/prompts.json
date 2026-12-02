@@ -1,0 +1,184 @@
+{
+  "id": "toyama_masashi",
+  "slug": "toyama-masashi",
+  "name": "富山雅史",
+  "alias": "富山教员 / 心理辅导教员",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院、龙侍与日常世界群像",
+  "faction": "卡塞尔学院（心理辅导部 / 脑科学导论教员 / 执行部善后专员）",
+  "palette": [
+    "炭灰西装 (#33373D)",
+    "福尔马林淡黄 (#D4BD78)",
+    "银白金属箱边 (#C6CCD4)"
+  ],
+  "symbols": [
+    "两只银边黑色密码手提箱",
+    "1900年楼兰盾形黑龙鳞",
+    "福尔马林玻璃罐沉睡红龙幼崽",
+    "二天一流双剑竹刀"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "45岁精瘦端正的日本中年心理教员，短黑发微带两鬓霜白、眉眼温润克制，穿炭灰单排扣西装配白衬衫与素色领带，双手提着银色金属包边黑皮手提箱",
+  "short_anchor_en": "Toyama Masashi (real-life polite 45yo Japanese male psychological counselor, 173cm lean upright posture with neat short black hair lightly greyed at temples, tailored charcoal suit, white dress shirt, carrying two black hard briefcases with brushed silver metal corners)",
+  "physical_profile": {
+    "age": "40-48岁（全系列）",
+    "height_cm": 173,
+    "height_with_shoes_cm": 176,
+    "build": "清瘦精干、长年剑道修习保持的笔直肩背",
+    "hair": "利落微短乌黑发，两鬓微带自然银霜",
+    "eyes": "东亚中年男性温和黑眸，细微藏着心理医生与善后专员的审慎疲惫",
+    "distinctive_marks": "习惯性深鞠躬仪态与随身携带的两只银边密码手提箱"
+  },
+  "negative_anchors": [
+    "anime, illustration, digital painting, 3D CGI render",
+    "cartoon villain grin, glowing hypnosis magic rings, thick round glasses, unkempt beard, long silver hair"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, a real-life polite 45-year-old Japanese male academy psychological counselor with lean upright posture, neat short dark hair slightly greyed at the temples, gentle observant eyes with quiet weariness, dressed in a tailored charcoal wool single-breasted suit, crisp white dress shirt and muted slate tie, standing in an ivy-league wood-paneled study holding two sleek black hard cases reinforced with brushed silver metal corners, warm tungsten desk lamp mixing with cool overcast window light, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, moody mahogany-paneled European academy study at dusk, the polite 45-year-old Japanese male counselor in a charcoal suit leaning calmly beside two opened black silver-edged specimen cases on a heavy oak desk; one case cradles a palm-sized matte-steel shield-shaped black dragon scale in dark foam beside an unbranded compact vintage pocket pistol, while a thick cylindrical glass jar glows pale amber with preserved liquid holding a tiny sleeping crimson winged reptile specimen catching subtle optical refraction inside the glass, warm practical library lamp glow vs cool evening window haze, authentic natural skin texture, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "toyama-masashi@default",
+      "label_zh": "心理教员正装与双箱态",
+      "arc_scope": "龙族Ⅰ–Ⅳ",
+      "prompt_snippet_en": "tailored charcoal single-breasted wool suit, crisp white shirt, muted slate tie, carrying two black hard specimen briefcases with brushed silver metal corners"
+    },
+    {
+      "state_id": "toyama-masashi@free-day-hit",
+      "label_zh": "自由一日护卫中弹态",
+      "arc_scope": "龙族Ⅰ 第二幕",
+      "prompt_snippet_en": "disheveled soot-smudged charcoal suit with torn fabric and red ink-stain splatter near the shoulder blade after diving to shield a colleague under crossfire"
+    },
+    {
+      "state_id": "toyama-masashi@kendo-instructor",
+      "label_zh": "剑道黑带道场师父态",
+      "arc_scope": "龙族Ⅱ 提及",
+      "prompt_snippet_en": "traditional dark indigo cotton kendo gi and pleated hakama holding two matched wooden practice swords in a sunlit wooden dojo"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "neutral_counselor",
+      "label_zh": "常态温和倾听",
+      "prompt_snippet_en": "calm attentive expression with soft lowered shoulders and polite listening eyes"
+    },
+    {
+      "expression_id": "polite_bow_smile",
+      "label_zh": "日式躬身致意",
+      "prompt_snippet_en": "respectful subtle bow posture with warm courteous slight smile"
+    },
+    {
+      "expression_id": "specimen_pride",
+      "label_zh": "揭开龙鳞试探微扬",
+      "prompt_snippet_en": "quiet scholarly assurance while unveiling rare dragon fossils to a skeptical freshman"
+    },
+    {
+      "expression_id": "shocked_dragon_eye",
+      "label_zh": "惊见血统共鸣一瞬",
+      "prompt_snippet_en": "widened startled gaze stepping back half a pace as if suddenly measuring an anomaly"
+    },
+    {
+      "expression_id": "alert_shout",
+      "label_zh": "警报声中急吼掩护",
+      "prompt_snippet_en": "tense urgent shout warning colleagues to drop for cover as sirens wail"
+    },
+    {
+      "expression_id": "conflicted_empathy",
+      "label_zh": "触及删忆创伤的愧痛沉凝",
+      "prompt_snippet_en": "heavy sorrowful stillness recalling past memory-erasure tears, unable to force the final trigger"
+    }
+  ],
+  "signature_sfx": [
+    "twin_metal_briefcase_latches_click",
+    "heavy_glass_formalin_jar_set_on_oak",
+    "counseling_pen_scratching_clinical_notes",
+    "compressed_air_frigg_dart_and_campus_siren"
+  ],
+  "copyright_substitutions": [
+    {
+      "original_term": "瓦尔特PPK手枪（007经典手枪）",
+      "safe_prompt_replacement": "unbranded compact cold-war European semi-automatic pocket pistol"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "toyama-masashi",
+    "name": "富山雅史",
+    "role_type": "supporting",
+    "voice_profile_zh": "40–48岁温和守礼、微带日语敬语断句节奏与学者疲劳感的男中音；讲课娓娓道来、催眠时舒缓低沉、枪战突发时瞬间紧绷短促",
+    "emotion_modes": [
+      "neutral_counselor",
+      "clinical_probe",
+      "alert_crisis",
+      "reluctant_empathy"
+    ],
+    "tts_guidance_en": "40-to-48yo polite, gentle Japanese-heritage male academic baritone speaking fluent Mandarin with measured respectful pauses; soothing clinical warmth turning suddenly taut under crisis fire, and quiet sorrowful restraint when hesitating to erase someone's core memory.",
+    "minimax_voice_anchor_en": "45yo polite gentle East Asian male psychologist baritone, fluent Mandarin with subtle Japanese formal courtesy and quiet clinical fatigue",
+    "audio_fx_filter": "warm_counseling_room_mid",
+    "language_notes": "极流利但端正有礼的中文，偶夹严谨专业学术词汇（如“脑科学”、“自我保护机制”）；不可带滑稽口音。",
+    "sub_voices": [],
+    "speech_habits_zh": "每段对话多先致意确认，讲心理概念爱用贴近现代生活的技术比喻；极少失态提高音量。",
+    "breath_and_phrasing_zh": "开口前有半拍礼貌轻吸气（伴随鞠躬抬头节拍）；询问核心心结前会故意留 0.4 秒温和空白。",
+    "negative_voice_anchors": [
+      "exaggerated comedy Japanese accent, sinister cartoon hypnotist hiss, loud booming drill-sergeant shout"
+    ],
+    "voice_master_file": "characters/toyama-masashi/voice/voice-master.wav",
+    "voice_master_audition_zh": "我是心理辅导教员富山雅史，请不用紧张，把你看到的真实情况告诉我。",
+    "emotion_profiles": {
+      "neutral_counselor": {
+        "label_zh": "常态心理辅导",
+        "pace_cps": "3.4-3.9",
+        "breath_cue_en": "soft polite inhalation before measured reassurance",
+        "acting_en": "warm, courteous, unhurried academic cadence",
+        "target_peak": 0.78
+      },
+      "clinical_probe": {
+        "label_zh": "催眠诱导与哲学思辨",
+        "pace_cps": "2.9-3.4",
+        "breath_cue_en": "calm low exhale lowering vocal resonance into gentle hypnotic calm",
+        "acting_en": "soothing deliberate questioning cadence probing buried grief",
+        "target_peak": 0.74
+      },
+      "alert_crisis": {
+        "label_zh": "自由一日警报急吼",
+        "pace_cps": "4.5-5.2",
+        "breath_cue_en": "sharp gasping intake under sudden campus siren alarm",
+        "acting_en": "clipped tense warning shout while diving to shield a colleague",
+        "target_peak": 0.88
+      },
+      "reluctant_empathy": {
+        "label_zh": "触及删忆痛楚与承认悖论",
+        "pace_cps": "2.7-3.2",
+        "breath_cue_en": "quiet troubled sigh carrying lingering remorse",
+        "acting_en": "hushed, shaken honesty admitting reality itself feels tampered with",
+        "target_peak": 0.75
+      }
+    }
+  },
+  "images": {
+    "directory": "characters/toyama-masashi/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "真人主定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人角色三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心情绪表情表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "高光宽银幕实拍分镜"
+      }
+    ]
+  }
+}

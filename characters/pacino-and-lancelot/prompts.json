@@ -1,0 +1,228 @@
+{
+  "id": "pacino_and_lancelot",
+  "slug": "pacino-and-lancelot",
+  "name": "帕西诺 & 兰斯洛特",
+  "alias": "卡塞尔学生会干部与狮心会副会长",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院、龙侍与日常世界群像",
+  "faction": "卡塞尔学院（学生会干部 & 狮心会副会长）",
+  "palette": [
+    "学生会暗红黑西装 (#231C20)",
+    "狮心会战术黑 (#1B1D22)",
+    "郁金香明黄与绯红玫瑰 (#E8C547)"
+  ],
+  "symbols": [
+    "学生会预印会员证白色信封与摩尼亚赫号鱼雷舱仪表",
+    "黑色模块化突击卡宾枪与40mm下挂榴弹交叉火力网",
+    "包圆学院温室的黄白郁金香与床头红玫瑰",
+    "狮心会应急资金本票与代理会长交接协议"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "卡塞尔两大顶尖社团实务中坚双人档：帕西诺（学生会礼貌黑西装干部兼二期三副，短褐发正常双眸，严禁混淆为帕西·加图索）与兰斯洛特（法国籍三年级狮心会副会长，黑战术服或大衣，能指挥900发/分钟交叉火力亦会扫光花店郁金香配红玫瑰探病）",
+  "short_anchor_en": "Pacino & Lancelot (two real-life handsome 21yo European male senior elite academy officers: Pacino 181cm neat short brown hair with normal warm eyes in a sharp charcoal Student Union suit holding a crisp white membership envelope; Lancelot 182cm refined French jawline in a dark tailored Lionheart coat or black tactical vest holding either a modular assault carbine or a huge bouquet of yellow-white tulips and red roses)",
+  "physical_profile": {
+    "age": "20-22岁（龙族Ⅰ–Ⅲ）",
+    "height_cm": 182,
+    "height_with_shoes_cm": 185,
+    "build": "修长挺拔的欧陆名校高年级精英体态（两人分别为 181cm 与 182cm）",
+    "hair": "帕西诺：利落偏分浅褐短发不遮眼；兰斯洛特：后梳法式深栗色短发",
+    "eyes": "帕西诺为正常温暖浅褐眸；兰斯洛特为锐利沉稳深棕眸（均无异色瞳）",
+    "distinctive_marks": "帕西诺严禁与《龙族Ⅱ–Ⅳ》帕西·加图索（遮眼刘海+异色瞳）混淆；兰斯洛特兼备战地指令锐气与法兰西挑剔审美"
+  },
+  "negative_anchors": [
+    "anime, illustration, digital painting, 3D CGI render",
+    "heterochromia eyes, long bangs covering eyes, Pacy Gattuso blindfold look, carbine manufacturer logos"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic dual-character medium portrait from thighs up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, two real-life 21-year-old European male elite college officers standing inside an ivy-league stone colonnade: on the left, Pacino (181cm, neatly parted light-brown hair clearly showing both normal friendly hazel eyes, crisp black tailored suit with muted crimson tie, extending a thick white membership envelope with a courteous smile); on the right, Lancelot (182cm, refined French features, swept dark chestnut hair, sharp tailored black Lionheart wool overcoat over white collared shirt holding a dark leather society ledger with calm poised authority), soft overcast afternoon sidelight, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no heterochromia, no hair covering eyes, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, tense rainy midnight ambush across a sprawling gothic academy lawn; behind a low mossy stone parapet in the left foreground, 21-year-old French Lionheart vice-president Lancelot in matte black tactical vest and headset crouches holding an unbranded matte-black modular tactical assault carbine with an under-barrel 40mm launcher, turning his head to shout an urgent withdrawal warning as hot orange-white explosive firelight erupts across the distant chapel yard, illuminating flying shell casings, damp grass, and sharp determination across his face while teammate tactical silhouettes break for cover, gritty practical pyrotechnic glow, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "pacino-and-lancelot@default",
+      "label_zh": "学院两大社团精英干部正装双人态",
+      "arc_scope": "龙族Ⅰ–Ⅲ",
+      "prompt_snippet_en": "Pacino in crisp tailored black Student Union suit with muted crimson tie holding a white envelope; Lancelot in sleek black Lionheart wool coat holding a society ledger"
+    },
+    {
+      "state_id": "pacino-and-lancelot:pacino@moniakh",
+      "label_zh": "帕西诺·摩尼亚赫号二期三副舰服态",
+      "arc_scope": "龙族Ⅰ 第九–十幕",
+      "prompt_snippet_en": "Pacino wearing dark navy waterproof shipboard deck jacket and harness checking torpedo bay gauges inside steel river vessel hull"
+    },
+    {
+      "state_id": "pacino-and-lancelot:lancelot@night-assault",
+      "label_zh": "兰斯洛特·夜袭交叉火力战术态",
+      "arc_scope": "龙族Ⅰ 第八幕",
+      "prompt_snippet_en": "Lancelot in matte black tactical assault vest and headset crouching behind a campus stone wall with an unbranded modular assault carbine and 40mm launcher"
+    },
+    {
+      "state_id": "pacino-and-lancelot:lancelot@tulips-roses",
+      "label_zh": "兰斯洛特·温室郁金香与红玫瑰探病态",
+      "arc_scope": "龙族Ⅱ",
+      "prompt_snippet_en": "Lancelot in smart French tailored coat carrying overflowing armfuls of yellow and white tulips accented with crimson roses in a hospital corridor"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "pacino_courteous_welcome",
+      "label_zh": "帕西诺：热情礼貌发卡握手",
+      "prompt_snippet_en": "Pacino greeting a freshman warmly at the dorm door with a bright friendly handshake smile"
+    },
+    {
+      "expression_id": "pacino_sonar_shock",
+      "label_zh": "帕西诺：声呐失踪震惊瞪眼",
+      "prompt_snippet_en": "Pacino wide-eyed in alarmed disbelief shouting about dismantled ship sonar"
+    },
+    {
+      "expression_id": "lancelot_tactical_shout",
+      "label_zh": "兰斯洛特：火光中怒吼全员避险",
+      "prompt_snippet_en": "Lancelot shouting urgent withdrawal orders as sudden firelight hits his cheekbone"
+    },
+    {
+      "expression_id": "lancelot_junyan_awe",
+      "label_zh": "兰斯洛特：目睹君焰震撼喃喃",
+      "prompt_snippet_en": "Lancelot staring in stunned breathless awe whispering the name of blazing dragon fire"
+    },
+    {
+      "expression_id": "lancelot_french_flowers",
+      "label_zh": "兰斯洛特：补买红玫瑰满意挑眉",
+      "prompt_snippet_en": "Lancelot nodding with dry satisfied French taste over tulips and red roses in ICU"
+    }
+  ],
+  "signature_sfx": [
+    "crisp_white_membership_envelope_and_dorm_handshake",
+    "two_squad_900rpm_crossfire_and_spent_brass_clatter",
+    "torpedo_bay_steel_hatch_clamp_and_sonar_silence",
+    "greenhouse_floral_wrapping_rustle_and_ledger_pen_sign"
+  ],
+  "copyright_substitutions": [
+    {
+      "original_term": "M4 枪族与 40mm 榴弹枪",
+      "safe_prompt_replacement": "unbranded matte-black modular tactical assault carbine with under-barrel 40mm grenade launcher"
+    }
+  ],
+  "sub_entities": [
+    {
+      "sub_id": "pacino-and-lancelot:pacino",
+      "name": "帕西诺（Pacino）",
+      "short_anchor_en": "Pacino (real-life 20yo European Student Union officer & Moniakh 3rd Mate, 181cm neat short brown hair with normal warm eyes — strictly NOT Pacy Gattuso — in sharp charcoal suit extending pre-printed membership envelope or navy ship deck jacket)"
+    },
+    {
+      "sub_id": "pacino-and-lancelot:lancelot",
+      "name": "兰斯洛特（Lancelot）",
+      "short_anchor_en": "Lancelot (real-life 21yo French Lionheart Society Vice President, 182cm poised European jawline and dark chestnut hair, leading two assault-carbine crossfire teams in matte black tactical vest or managing society protocol & greenhouse flowers in tailored dark coat)"
+    }
+  ],
+  "voice_casting": {
+    "character_slug": "pacino-and-lancelot",
+    "name": "帕西诺 & 兰斯洛特",
+    "role_type": "composite_duo",
+    "voice_profile_zh": "卡塞尔两大社团实务中坚复合声线：帕西诺为20岁清爽热情带欧美社交礼仪感的男中音；兰斯洛特为21岁沉稳磁性、战时果决咆哮、日常透出法式优雅调度风度的狮心会副会长低男中音",
+    "emotion_modes": [
+      "courteous_welcome",
+      "deck_report_urgent",
+      "tactical_command",
+      "dry_french_sophistication"
+    ],
+    "tts_guidance_en": "Composite elite student officer duo: Pacino (courteous, crisp 20yo Student Union diplomat baritone turning urgent on ship deck) paired with Lancelot (commanding 21yo French Lionheart vice-president lower baritone blending razor-sharp crossfire battle shouts with dry, flower-curating French poise).",
+    "minimax_voice_anchor_en": "Elite European academy officer duo: bright courteous Student Union diplomat paired with authoritative French Lionheart tactical vice-president baritone",
+    "audio_fx_filter": "academy_hallway_clean or night_combat_comms",
+    "language_notes": "标准流利偏译制片名校礼仪风中文；帕西诺偏热情爽朗，兰斯洛特偏老练从容、下指令铿锵干脆。",
+    "sub_voices": [
+      {
+        "character_slug": "pacino-and-lancelot:pacino",
+        "name": "帕西诺（Pacino）",
+        "role_type": "duo_member",
+        "voice_profile_zh": "20岁清爽干练、热忱守礼的欧美青年男中音；递交会员卡时充满学生会公关春风感，在摩尼亚赫号鱼雷舱遇袭时语速加快流露紧张震惊",
+        "emotion_modes": [
+          "courteous_welcome",
+          "deck_report_urgent"
+        ],
+        "tts_guidance_en": "20yo crisp, courteous European college officer baritone; warm upbeat club welcome greeting shifting into startled urgent alarm inside the ship's torpedo bay.",
+        "minimax_voice_anchor_en": "20yo courteous crisp Student Union male baritone, warm welcoming polish turning urgent during naval crisis",
+        "audio_fx_filter": "academy_hallway_clean",
+        "language_notes": "爽朗有礼的大学社团精英语调（切勿与阴冷寡言的帕西·加图索混淆）。",
+        "voice_master_audition_zh": "欢迎加入学生会，这是提前为您印好的会员卡，我是帕西诺。"
+      },
+      {
+        "character_slug": "pacino-and-lancelot:lancelot",
+        "name": "兰斯洛特（Lancelot）",
+        "role_type": "duo_member",
+        "voice_profile_zh": "21岁法籍狮心会大管家低男中音：日常带着法兰西老派绅士的优雅与冷幽默挑剔，夜袭战场指挥时切换为嘶哑锐利、毫不含糊的军官嘶吼",
+        "emotion_modes": [
+          "tactical_command",
+          "junyan_awe_whisper",
+          "dry_french_sophistication"
+        ],
+        "tts_guidance_en": "21yo poised French Lionheart Vice-President lower baritone; dry refined European composure when managing society protocol or choosing hospital flowers, erupting into razor-sharp tactical shout under sudden dragonfire ambush.",
+        "minimax_voice_anchor_en": "21yo refined French elite male lower baritone, poised aristocratic calm flipping effortlessly into gritty battlefield command",
+        "audio_fx_filter": "night_combat_comms",
+        "language_notes": "语调沉着老练，讲究分寸；念及鲜花配色与公关形象时微带几分法式幽默底色。",
+        "voice_master_audition_zh": "狮心会的工作交给我来打点就好，至于鲜花配色，还是再加几枝红玫瑰吧。"
+      }
+    ],
+    "speech_habits_zh": "帕西诺习惯先亮出指令来源与身份再热情握手；兰斯洛特讲话抓重点且重实务细节（几周失联代理、何种花配床头）。",
+    "breath_and_phrasing_zh": "帕西诺气口轻快明朗；兰斯洛特日常收尾从容略停，战时指令短促爆破无多余拖泥带水。",
+    "negative_voice_anchors": [
+      "icy emotionless butler whisper (do not copy Pacy Gattuso for Pacino), squeaky immature teen whine"
+    ],
+    "voice_master_file": "characters/pacino-and-lancelot/voice/voice-master.wav",
+    "voice_master_audition_zh": "欢迎加入学生会，狮心会与安珀馆的后续工作已经全部安排妥当。",
+    "emotion_profiles": {
+      "courteous_welcome": {
+        "label_zh": "帕西诺礼貌迎新",
+        "pace_cps": "3.9-4.5",
+        "breath_cue_en": "bright cordial intake accompanying a crisp dorm-door handshake",
+        "acting_en": "upbeat polished collegiate welcome representative",
+        "target_peak": 0.80
+      },
+      "deck_report_urgent": {
+        "label_zh": "帕西诺鱼雷舱急报",
+        "pace_cps": "4.5-5.2",
+        "breath_cue_en": "sharp startled gasp noticing the missing sonar array",
+        "acting_en": "alarmed third mate reporting unprecedented underwater sabotage",
+        "target_peak": 0.86
+      },
+      "tactical_command": {
+        "label_zh": "兰斯洛特夜战吼令",
+        "pace_cps": "4.6-5.4",
+        "breath_cue_en": "forceful diaphragmatic breath roaring over 900rpm gunfire",
+        "acting_en": "decisive combat squad commander ordering immediate cover",
+        "target_peak": 0.90
+      },
+      "dry_french_sophistication": {
+        "label_zh": "兰斯洛特大管家日常与插花",
+        "pace_cps": "3.4-3.9",
+        "breath_cue_en": "measured composed sigh reviewing flowers and succession papers",
+        "acting_en": "cultured pragmatic French society vice-president balancing budget and taste",
+        "target_peak": 0.78
+      }
+    }
+  },
+  "images": {
+    "directory": "characters/pacino-and-lancelot/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "双人真人主定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "双人服饰与造型三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "双人核心情绪表情对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "夜袭交叉火力与君焰照亮宽银幕分镜"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # 《龙族Ⅰ–Ⅳ + 前传》全员角色资产目录（Characters Index）
 
-本项目覆盖《龙族Ⅰ·火之晨曦》至《龙族Ⅳ·奥丁之渊》及《龙族前传·哀悼之翼》，按**单个角色（或极紧密搭档/群像单元）**拆分为独立资产目录，现共收录 **61 个角色目录**。每个目录统一包含：
+本项目覆盖《龙族Ⅰ·火之晨曦》至《龙族Ⅳ·奥丁之渊》及《龙族前传·哀悼之翼》，按**单个角色（或极紧密搭档/群像单元）**拆分为独立资产目录，现共收录 **67 个角色目录**。每个目录统一包含：
 
 * `README.md` — 角色概览卡片与目录索引
 * `bio.md` — 全维度人物档案与制片执行卡（9大模块：基础轨迹、形象造型、能力装备、行为与心理实证、多维性格、精神内核、关系张力、台词与声线锚点、漫剧制片与导演执行卡）
@@ -85,3 +85,9 @@
 | **樱井七海 & 龙马弦一郎** | `sakurai-nanami-and-ryoma-genichiro/` | 深红镜框褐 / 留袖黑金 / 空佐军装橄榄灰 | 深红粗框眼镜与黑留袖和服（樱井七海）、一等空佐军装与对讲机（龙马弦一郎） | [概览](sakurai-nanami-and-ryoma-genichiro/README.md) · [小传](sakurai-nanami-and-ryoma-genichiro/bio.md) · [视觉](sakurai-nanami-and-ryoma-genichiro/visual.md) · [图片](sakurai-nanami-and-ryoma-genichiro/images/README.md) |
 | **万博倩** | `wan-boqian/` | 隧道水泥灰 / 短裙象牙白 / 筹码暗金 | 1977年福寿岭残破月台、白色短裙与黑丝袜、暗金筹码与“3、4”暗牌 | [概览](wan-boqian/README.md) · [小传](wan-boqian/bio.md) · [视觉](wan-boqian/visual.md) · [图片](wan-boqian/images/README.md) |
 | **徐岩岩 & 徐淼淼** | `xu-twins/` | 西装炭黑 / 条纹T恤蓝白 / 影院聚光白 | 并排两只保龄球瓶般黑西装、白色“o”字灯牌、无限续杯可乐 | [概览](xu-twins/README.md) · [小传](xu-twins/bio.md) · [视觉](xu-twins/visual.md) · [图片](xu-twins/images/README.md) |
+| **富山雅史** | `toyama-masashi/` | 炭灰西装 / 福尔马林淡黄 / 银白箱边 | 两只银边黑色密码手提箱、1900年楼兰黑龙鳞、福尔马林红龙幼崽、二天一流竹剑 | [概览](toyama-masashi/README.md) · [小传](toyama-masashi/bio.md) · [视觉](toyama-masashi/visual.md) · [图片](toyama-masashi/images/README.md) |
+| **塞尔玛** | `selma/` | 海军灰蓝 / 荧光心电绿 / 江雾暗青 | 生命体征心电监护屏、单耳船载耳麦、沉重狙击弹匣箱、未写下的实习满分 | [概览](selma/README.md) · [小传](selma/bio.md) · [视觉](selma/visual.md) · [图片](selma/images/README.md) |
+| **奇兰** | `qilan/` | 黑金校服 / 石榴暗红 / 炭铅灰白 | 3E试卷炭笔扭曲暗林速写、外婆屋后未熟石榴树、新生联谊会记录本、祝贺鲜花 | [概览](qilan/README.md) · [小传](qilan/bio.md) · [视觉](qilan/visual.md) · [图片](qilan/images/README.md) |
+| **柳淼淼** | `liu-miaomiao/` | 象牙白纱 / 钢琴黑漆 / 细雨银灰 | 黑白琴键与玉色蝴蝶般翻飞的十指、长柄黑伞与天使眼黑豪车、铂金单钻戒 | [概览](liu-miaomiao/README.md) · [小传](liu-miaomiao/bio.md) · [视觉](liu-miaomiao/visual.md) · [图片](liu-miaomiao/images/README.md) |
+| **参孙（Samson）** | `samson/` | 玄铁黑鳞 / 浑浊江青 / 幽暗锈铜 | 15米流线玄铁黑鳞巨龙躯、铁面龙首与一米弧形黄毒牙、两千吨三峡船闸 | [概览](samson/README.md) · [小传](samson/bio.md) · [视觉](samson/visual.md) · [图片](samson/images/README.md) |
+| **帕西诺 & 兰斯洛特** | `pacino-and-lancelot/` | 学生会暗红黑西装 / 狮心会战术黑 / 郁金香明黄与绯红玫瑰 | 学生会预印会员证与二期鱼雷舱仪表（帕西诺）、黑色卡宾枪交叉火力与整温室郁金香配红玫瑰（兰斯洛特） | [概览](pacino-and-lancelot/README.md) · [小传](pacino-and-lancelot/bio.md) · [视觉](pacino-and-lancelot/visual.md) · [图片](pacino-and-lancelot/images/README.md) |

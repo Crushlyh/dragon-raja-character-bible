@@ -1,0 +1,173 @@
+{
+  "id": "samson",
+  "slug": "samson",
+  "name": "参孙",
+  "alias": "Samson / 青铜城守墓龙侍",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院、龙侍与日常世界群像",
+  "faction": "龙族阵营（青铜与火之王诺顿麾下 · 次代种龙侍）",
+  "palette": [
+    "玄铁黑鳞 (#181B1F)",
+    "浑浊江青 (#2B3E3F)",
+    "幽暗锈铜 (#6B4E35)"
+  ],
+  "symbols": [
+    "十五米流线玄铁黑鳞巨龙躯与锯齿暗礁背脊",
+    "铁面具般森严骨甲龙首与一米弧形泛黄毒牙",
+    "两千吨三峡人字钢铁船闸",
+    "君主诺顿手掌下的顺服长嘶"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "好莱坞实拍大片级15米纯血次代种水生黑龙，湿润反光玄铁黑鳞与暗礁锯齿背脊、铁面骨甲龙首、一米长弯月黄毒牙，能在暴雨江面跃起二十米击毁重型直升机",
+  "short_anchor_en": "Samson (photorealistic 15-meter streamlined amphibious black dragon retainer, wet obsidian iron-like crocodilian scales, jagged reef-like dorsal spine ridges, iron-mask armored dragon skull with meter-long curved yellowed venomous fangs, cold amber-gold dragon pupils)",
+  "physical_profile": {
+    "age": "两千岁以上（自东汉白帝城沉江守护至今）",
+    "height_cm": 1500,
+    "height_with_shoes_cm": 1500,
+    "build": "全长约15米、极适合江河五十节高速冲刺的流线型修长水生恶龙躯干，兼具巨蟒爆发与重锤撞击重量",
+    "hair": "无毛发，背脊延伸锯齿状黑色暗礁骨刺",
+    "eyes": "冷酷暗金色爬虫类纵向龙瞳",
+    "distinctive_marks": "铁面具般森严的骨甲头颅轮廓与一米多长弧形泛黄毒牙；第九幕腰尾留有被三峡钢铁船闸碾断的惨烈伤痕并少了一枚毒牙"
+  },
+  "negative_anchors": [
+    "anime, illustration, digital painting, 3D CGI render",
+    "cute cartoon dragon, fat western fire-drake belly, glowing neon magic aura, anthropomorphic clothes"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Photorealistic Hollywood dark-fantasy blockbuster VFX creature still, vertical close-up study shot on ARRI Alexa 65 with 50mm Panavision lens, a colossal 15-meter ancient amphibious black dragon emerging half-submerged from dark churning Yangtze river rapids during a torrential rainstorm, iron-mask-like armored obsidian skull, jagged reef-like dorsal spine plates glistening wet, meter-long curved yellowed venomous fangs protruding beneath flared nostrils, cold piercing amber-gold reptilian pupils reflecting harsh ship tungsten floodlights, thick mist and heavy rain droplets clinging to scarred metallic-black scales with subtle silt traces, practical wet physics and atmospheric depth, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not cartoon dragon, not plastic toy render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Photorealistic Hollywood monster-disaster blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, catastrophic stormy night inside the steep misty cliffs of the Yangtze Three Gorges; erupting from a 20-meter wall of churned muddy river spray, the colossal 15-meter streamlined obsidian-black dragon launches bodily through torrential rain and whips its massive jagged-spine tail straight into a heavy twin-rotor maritime search-and-rescue helicopter in mid-air (no markings), shattering metal hull panels with realistic sparks and wind-torn rotor spray while tungsten searchlights from the pitching ship below cut violently across wet black dragon scales, breathtaking practical scale and water physics, subtle organic 35mm film grain, not anime, not illustration, not digital painting, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "samson@default",
+      "label_zh": "完整十五米次代种守墓巨龙态",
+      "arc_scope": "龙族Ⅰ 第五幕",
+      "prompt_snippet_en": "intact 15-meter streamlined wet obsidian-black dragon with razor-jagged reef spine, armored iron-mask skull and twin meter-long yellowed fangs stalking through river squall"
+    },
+    {
+      "state_id": "samson@maimed",
+      "label_zh": "三峡船闸腰斩重创与待主残躯态",
+      "arc_scope": "龙族Ⅰ 第九幕",
+      "prompt_snippet_en": "severely maimed battle-scarred lower body severed at the tail base by colossal steel lock gates, one broken fang, lying submissively in dark underwater ruins beneath Norton's soothing touch"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "abyssal_glare",
+      "label_zh": "浊水暗礁间冷酷窥伺",
+      "prompt_snippet_en": "narrowed cold amber dragon slits emerging silently just above black river ripples"
+    },
+    {
+      "expression_id": "predatory_jaw_open",
+      "label_zh": "张口露出一米弯月黄牙猎杀",
+      "prompt_snippet_en": "widely hinged armored jaws flashing meter-long curved yellowed venomous fangs through storm spray"
+    },
+    {
+      "expression_id": "aerial_tail_strike",
+      "label_zh": "跃江二十米一尾破空",
+      "prompt_snippet_en": "coiled muscular neck and snapping obsidian tail cresting twenty meters above river swells"
+    },
+    {
+      "expression_id": "lock_gate_agony",
+      "label_zh": "钢闸合拢断躯惨啸",
+      "prompt_snippet_en": "contorted agony as colossal iron lock gates crush across wet black scales and shatter a fang"
+    },
+    {
+      "expression_id": "submissive_loyal_hiss",
+      "label_zh": "君主轻抚铁面时悲鸣长嘶",
+      "prompt_snippet_en": "unexpectedly calm lowered iron skull leaning gently beneath the master's palm in ancient loyalty"
+    }
+  ],
+  "signature_sfx": [
+    "subaquatic_sonar_panic_ping_massive_target",
+    "twenty_meter_river_breach_and_rotor_shatter",
+    "two_thousand_ton_steel_lock_gate_crush_and_fang_snap",
+    "deep_abysmal_creature_hiss_underwater_echo"
+  ],
+  "copyright_substitutions": [
+    {
+      "original_term": "海事局重型救援直升机",
+      "safe_prompt_replacement": "heavy twin-rotor maritime search-and-rescue helicopter (no agency markings)"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "samson",
+    "name": "参孙（Samson）",
+    "role_type": "creature_nonverbal",
+    "voice_profile_zh": "非人类语言纯生物音效角色：15米水生玄铁黑龙的深喉次声震鸣（35–80Hz）、狂风暴雨中排山倒海的破水龙啸、遭遇船闸截断时的骨甲惨嚎，以及面对旧主诺顿时低沉委屈如悲鸣的长嘶",
+    "emotion_modes": [
+      "abyssal_stalk_rumble",
+      "breach_lethal_roar",
+      "maimed_agony_shriek",
+      "loyal_mournful_hiss"
+    ],
+    "tts_guidance_en": "Non-verbal monstrous creature vocalization: massive 15-meter amphibious black dragon retainer producing chest-rattling sub-bass hydro-acoustic rumbles, crocodile-like wet predatory hisses, bone-cracking steel lock-gate agony shrieks, and a surprisingly tender, low mournful groan beneath its master's hand.",
+    "minimax_voice_anchor_en": "Non-verbal colossal underwater black dragon creature vocalization: deep sub-bass crocodile-whale throat rumble, violent storm-water roar, and mournful low faithful hiss",
+    "audio_fx_filter": "subaquatic_creature_subbass",
+    "language_notes": "原著无人类言语台词（《龙族Ⅰ》L9326 仅发出低沉的长嘶），切勿生成人声说话，仅用作纯生物低频嘶吼音效参考。",
+    "sub_voices": [],
+    "speech_habits_zh": "纯生物压迫发声与鼻息嘶鸣；水下偷袭前静默无声，重逢旧主时以深喉低鸣应答。",
+    "breath_and_phrasing_zh": "沉重潮湿的双腔肺部水下吸气拉长至 2–3 秒，随后爆发出带江水共振的低频长嘶。",
+    "negative_voice_anchors": [
+      "human spoken Mandarin words, cute cartoon dinosaur squeak, cheap metallic synth laser screech"
+    ],
+    "voice_master_file": "characters/samson/voice/voice-master.wav",
+    "voice_master_audition_zh": "［纯生物长嘶音效母版］水下深喉低沉震鸣后缓缓拉出悲怆克制的龙侍长嘶（无人类语言）。",
+    "emotion_profiles": {
+      "abyssal_stalk_rumble": {
+        "label_zh": "江底潜行喉震",
+        "pace_cps": "1.0-1.5",
+        "breath_cue_en": "slow heavy sub-aquatic throat vibration rattling steel hulls",
+        "acting_en": "unseen underwater apex predator closing in on prey",
+        "target_peak": 0.78
+      },
+      "breach_lethal_roar": {
+        "label_zh": "跃江二十米狂啸",
+        "pace_cps": "1.2-2.0",
+        "breath_cue_en": "explosive surface breach gasp followed by thunderous river-shaking roar",
+        "acting_en": "terrifying primordial fury smashing aerial rescuers into storm spray",
+        "target_peak": 0.94
+      },
+      "maimed_agony_shriek": {
+        "label_zh": "船闸截伤惨嚎",
+        "pace_cps": "1.5-2.2",
+        "breath_cue_en": "shuddering jagged inhale torn through crushing steel jaws",
+        "acting_en": "primal agony as two-thousand-ton lock gates sever the dragon's body",
+        "target_peak": 0.92
+      },
+      "loyal_mournful_hiss": {
+        "label_zh": "重逢诺顿悲鸣长嘶",
+        "pace_cps": "1.0-1.4",
+        "breath_cue_en": "long ragged deep-chest sigh softening into mournful reverence",
+        "acting_en": "two-thousand-year-old faithful retainer grieving and yielding itself to its king",
+        "target_peak": 0.76
+      }
+    }
+  },
+  "images": {
+    "directory": "characters/samson/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "龙侍实拍级 VFX 主定妆图"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "15米龙躯比例与神态三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "生物状态与战损神态对照表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "跃江二十米击落直升机宽银幕分镜"
+      }
+    ]
+  }
+}

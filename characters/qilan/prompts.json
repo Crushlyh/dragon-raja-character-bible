@@ -1,0 +1,182 @@
+{
+  "id": "qilan",
+  "slug": "qilan",
+  "name": "奇兰",
+  "alias": "新生联谊会代主席",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院、龙侍与日常世界群像",
+  "faction": "卡塞尔学院（新生联谊会 / A级以上新生骨干）",
+  "palette": [
+    "黑金校服 (#1C1D21)",
+    "石榴暗红 (#8A2932)",
+    "炭铅灰白 (#C9C6BE)"
+  ],
+  "symbols": [
+    "3E试卷纸上如密林生长的扭曲炭笔素描",
+    "澳大利亚贫民区外婆未熟的石榴树回忆",
+    "皮面新生联谊会记录本",
+    "迎接最高分新生的祝贺鲜花"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "19岁印度裔英俊新生，漆黑微卷短发与黑白分明的清澈双眸、暖小麦肤色；穿卡塞尔黑底银边西装校服，左手执皮面笔记本、灵视时垂泪微笑执炭笔飞绘扭曲暗林",
+  "short_anchor_en": "Qilan (real-life handsome 19yo Indian-heritage male college freshman, 178cm lean graceful build, jet-black wavy curls, striking clear black-and-white expressive eyes, warm tan skin, tailored dark academy wool blazer with silver piping over white shirt, holding a notebook or charcoal drawing pencil)",
+  "physical_profile": {
+    "age": "18-20岁（龙族Ⅰ–Ⅱ）",
+    "height_cm": 178,
+    "height_with_shoes_cm": 180,
+    "build": "修长清秀的年轻学院派大学生身形，绘师手指修长",
+    "hair": "浓密乌黑微卷短发",
+    "eyes": "极其黑白分明的深邃明亮双眼，平日热情有礼，灵视时涌满穿透时间的沉重悲哀",
+    "distinctive_marks": "指尖偶带微淡石墨铅粉，极具南亚影星般的立体五官"
+  },
+  "negative_anchors": [
+    "anime, illustration, digital painting, 3D CGI render",
+    "middle-aged turbaned stereotype, heavy rough beard, glowing magical runes, cartoon tears"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, a real-life handsome 19-year-old Indian-heritage male university freshman with classic South Asian cinema leading-man features, 178cm lean graceful build, thick jet-black curls, striking clear black-and-white eyes with warm polite charisma, wearing a tailored dark obsidian academy blazer with silver collar piping, crisp white dress shirt and dark tie, gently extending a leather-bound student notebook and fountain pen inside a sunlit wood-paneled European lecture hall, soft overcast gothic window sidelight, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, moody classical tiered wooden examination hall bathed in cold blue-grey skylight from tall arched windows, the 19-year-old Indian-heritage freshman seated at a dark oak desk in his academy blazer, silent crystalline tears rolling down his warm tan cheeks while his mouth holds a quiet heartbreaking smile and ancient sorrow fills his clear eyes; his ink-and-graphite stained fingers frantically sketch twisted forest-like dark charcoal lines across white exam paper as if writing a farewell testament, subtle shallow depth of field across neighboring seated freshmen, realistic 35mm optical melancholy without fantasy glow, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "qilan@default",
+      "label_zh": "黑金校服与新生代主席态",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "tailored dark obsidian academy blazer with silver collar piping, white dress shirt, dark tie, carrying a leather student notebook"
+    },
+    {
+      "state_id": "qilan@spirit-vision",
+      "label_zh": "3E考场灵视垂泪作画态",
+      "arc_scope": "龙族Ⅰ 第四幕",
+      "prompt_snippet_en": "slightly loosened collar over white exam paper covered in frantic twisted forest-like graphite sketch lines, tear tracks gleaming on warm tan cheeks while holding a charcoal pencil"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "charming_diplomat",
+      "label_zh": "热情礼貌社交微笑",
+      "prompt_snippet_en": "warm charming student-leader smile greeting a fellow freshman with open polite gaze"
+    },
+    {
+      "expression_id": "earnest_plea",
+      "label_zh": "诚恳恳托领导新生",
+      "prompt_snippet_en": "earnest persuasive leaning-in look sincerely entrusting freshman unity"
+    },
+    {
+      "expression_id": "spirit_vision_weeping",
+      "label_zh": "灵视骤至无声落泪",
+      "prompt_snippet_en": "suddenly vacant ancient-sorrow eyes brimming with silent crystalline tears"
+    },
+    {
+      "expression_id": "hollow_tragic_smile",
+      "label_zh": "垂泪浅笑喃喃旧事",
+      "prompt_snippet_en": "heartbreaking faint smile through tears recalling a childhood pomegranate tree"
+    },
+    {
+      "expression_id": "intense_briefing_focus",
+      "label_zh": "复试抱额凝视屏画",
+      "prompt_snippet_en": "hands cradling forehead in deep grim meditation during the thirteen-elite briefing"
+    },
+    {
+      "expression_id": "warm_congrats",
+      "label_zh": "捧花相拥真诚祝贺",
+      "prompt_snippet_en": "bright joyful smile stepping forward with celebration flowers after 3E triumph"
+    }
+  ],
+  "signature_sfx": [
+    "graphite_pencil_frantically_scratching_exam_paper",
+    "leather_notebook_flap_and_pen_click",
+    "wooden_lecture_hall_low_bass_resonance",
+    "soft_muffled_sobs_under_exam_silence"
+  ],
+  "copyright_substitutions": [
+    {
+      "original_term": "宝莱坞歌舞片男星",
+      "safe_prompt_replacement": "classic South Asian cinema leading-man features"
+    },
+    {
+      "original_term": "《Beat It》考场音频",
+      "safe_prompt_replacement": "classic 1980s rock-pop rhythmic test audio track"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "qilan",
+    "name": "奇兰",
+    "role_type": "supporting",
+    "voice_profile_zh": "18–20岁温和磁润、有国际青年社交魅力的清亮男声；拉拢托付时真挚沉稳，灵视爆发瞬间转为失神空灵、轻声抽泣着讲童年石榴树的破碎气音",
+    "emotion_modes": [
+      "charming_diplomat",
+      "earnest_plea",
+      "spirit_vision_weeping",
+      "warm_congrats"
+    ],
+    "tts_guidance_en": "18-to-20yo warm, charismatic South Asian young male tenor speaking smooth articulate Mandarin with refined international collegiate poise; sincere diplomatic persuasiveness shifting abruptly into quiet, tear-choked desolation during Spirit Vision trance.",
+    "minimax_voice_anchor_en": "19yo charismatic warm South Asian college male tenor, articulate international poise shifting smoothly from friendly student-leader confidence to tear-choked haunted trance",
+    "audio_fx_filter": "lecture_hall_natural_reverb",
+    "language_notes": "自然流畅、富有修养的学院青年男声，兼顾礼貌条理与艺术生的感性细腻。",
+    "sub_voices": [],
+    "speech_habits_zh": "习惯先礼貌自报姓名职务再切入请求；讲至灵视回忆时语气脱离现实对话，变成轻缓喃喃自语。",
+    "breath_and_phrasing_zh": "外交辞令时气口平顺优雅；灵视哭腔中伴随压抑的鼻音微吸与“原来是……这样的”长停顿。",
+    "negative_voice_anchors": [
+      "parody foreign accent, slick cartoonish salesman patter, harsh gruff gang voice"
+    ],
+    "voice_master_file": "characters/qilan/voice/voice-master.wav",
+    "voice_master_audition_zh": "我叫奇兰，新生联谊会代主席，很高兴能在这里认识你。",
+    "emotion_profiles": {
+      "charming_diplomat": {
+        "label_zh": "外交破冰",
+        "pace_cps": "3.7-4.3",
+        "breath_cue_en": "relaxed polite breath welcoming an elite freshman",
+        "acting_en": "warm, poised, genuine collegiate charm",
+        "target_peak": 0.78
+      },
+      "earnest_plea": {
+        "label_zh": "恳托统领新生",
+        "pace_cps": "3.5-4.1",
+        "breath_cue_en": "grounded steady inhalation leaning into honest persuasion",
+        "acting_en": "sincere, humble, quietly determined appeal for freshman solidarity",
+        "target_peak": 0.80
+      },
+      "spirit_vision_weeping": {
+        "label_zh": "灵视垂泪叙往",
+        "pace_cps": "2.6-3.2",
+        "breath_cue_en": "soft trembling sniffle between hushed trance-like phrases",
+        "acting_en": "haunted, tear-stained melancholy murmuring childhood trauma through Spirit Vision",
+        "target_peak": 0.72
+      },
+      "warm_congrats": {
+        "label_zh": "献花祝贺重逢",
+        "pace_cps": "3.9-4.5",
+        "breath_cue_en": "bright happy inhale celebrating a friend's victory",
+        "acting_en": "openhearted warm greeting free of jealousy",
+        "target_peak": 0.82
+      }
+    }
+  },
+  "images": {
+    "directory": "characters/qilan/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "真人主定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人角色三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心情绪表情表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "高光宽银幕实拍分镜"
+      }
+    ]
+  }
+}

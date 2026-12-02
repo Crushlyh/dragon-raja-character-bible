@@ -7,18 +7,18 @@
 
 * **视觉主色调**：`墨黑` / `熔金` / `炽白`
 * **核心意象符号**：永不熄灭的黄金瞳、日本玉钢名刀“村雨”、电焊弧光般的“君焰”火风暴、黑伞雨夜
-* **身高比例与演员选角锚点**：真实 **183cm**（鞋高约 186cm）的 20 岁东亚青年男演员，肩背如剑鞘般笔直凝练，肤色冷白、五官轮廓如刀削冷峻，略长的碎黑发微遮眉眼；平时隐忍低眉，抬眼时露出永不熄灭的炽烈**熔金黄金瞳**（脱力熄灭时还原为浅栗色）。
-* **英文短视觉锁（`short_anchor_en`）**：`Chu Zihang (real-life 20yo 183cm stoic lean Chinese actor, slightly long messy black hair partially shading his sharp cold face, intensely glowing eternal molten-gold eyes, tailored dark emerald-green Cassell academy uniform, holding Japanese katana Murasame at his side)`
-* **视觉红线**：严禁画成浮夸邪魅反派或夸张美型失真画风；黑发与面部比例必须符合 20 岁真人影视男主角骨相；黄金瞳仅做真实的虹膜微光光学质感，绝不变成廉价的超能力发光眼罩。
+* **身高比例与演员选角锚点**：真实 **183cm**（鞋高约 186cm）的 20 岁顶级东亚清贵电影男主选角，肩背如剑鞘般笔直凝练，肤色冷白无瑕、五官如古雕刻般对称清冷（刀削清晰下颌线与高挺直鼻）；发型改为**轻盈微层次乌黑短碎发（微垂额角太阳穴却清晰露出剑眉与眉骨，告别阴郁厚刘海盖脸）**；瞳色采用**克制暗金微光**（深邃黑瞳仅在受光虹膜边缘流转一圈锐利熔融暗金微光，既忠于永燃黄金瞳又彻底杜绝廉价美瞳感）。
+* **英文短视觉锁（`short_anchor_en`）**：`Chu Zihang (real-life 20yo 183cm top-tier Chinese cinema lead male actor, chiseled sharp jawline, cold pale porcelain skin, light layered jet-black hair revealing sharp eyebrows with wispy strands brushing temples, deep obsidian eyes with a subtle razor-thin molten dark-gold iris rim glow, tailored dark emerald-green Cassell academy suit)`
+* **视觉红线**：严禁画成苦情阴郁呆板脸、厚刘海盖眼或夸张全黄美瞳发光眼罩；主定妆采用 3/4 侧颜强明暗雨夜伦勃朗布光并**暂不拿武器横挡身前**，100% 聚焦顶级高岭之花骨相与宿命氛围；黑发与面部比例严格锁定 20 岁顶级真人院线男主骨相。
 
 ## 二、AI 实拍电影绘图提示词
 
 ### A. 角色定妆剧照（建议比例 `--ar 2:3`）
 
-* **画面锚点**：20岁中国青年男演员中景人像实拍，略长的碎黑发微遮眉眼，面无表情、气质冷硬清冽，眼神中透出永不熄灭的炽烈熔金黄金瞳；身着剪裁笔挺的卡塞尔学院墨绿色校服西装与白色衬衫领带，右手垂直持着狭长典雅的日本玉钢名刀“村雨”立于身侧，微弱余烬与热浪空气微光在周围缓缓升起，置身雨夜哥特教堂石拱门冷青灰实景光影前。
+* **画面锚点**：20 岁顶级中国电影男主腰上 3/4 侧颜中近景实拍。冷白清透肤质、刀削般立体清晰下颌线、剑眉微压，轻盈黑碎发微拂额角却完整露出锐利眉骨，深邃冷冽漆黑双眸仅在受光虹膜边泛起一圈克制而锋利的暗金微光；身着剪裁如刀锋贴合的卡塞尔学院深墨绿色高定羊毛西装校服配挺括白衬衫与深色窄领带，**无任何多余道具武器遮挡**，置身微雨暮色欧式哥特石柱回廊中，强明暗伦勃朗侧逆光勾勒肩颈线条与雨夜宿命感。
 
 ```text
-Prestige Chinese youth-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extraordinarily handsome, top-tier Chinese leading film actor in his prime at 20 years old (183cm tall, lean sword-straight noble posture) portraying Chu Zihang: flawlessly balanced symmetrical East Asian features, sculpted straight nose bridge, sharp clean chiseled jawline, smooth luminous cold-porcelain skin with healthy clear texture, natural airy layered silky black hair softly grazing his brows and temples, and calm refined phoenix eyes whose clear irises glow softly with rich molten amber-gold light. Wearing an immaculate razor-tailored dark emerald-green Cassell academy wool blazer, crisp white shirt, and dark silk tie, one clean slender hand holding a sleek matte-black lacquered Japanese katana Murasame cleanly enclosed inside its scabbard at his side. Standing beneath an atmospheric European gothic stone archway in gentle evening mist, flattering cinematic key light illuminating his handsome face, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1
+Prestige Chinese dark-fantasy cinema film still, dramatic three-quarter angle waist-up close-medium portrait, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A strikingly handsome, top-tier 20-year-old 183cm Chinese leading film actor portraying Chu Zihang with aristocratic aloof cold-prince beauty: razor-clean chiseled jawline, sculpted straight nose bridge, smooth luminous pale porcelain skin, natural airy layered jet-black hair clearly revealing sharp straight eyebrows while a few light rain-kissed wisps brush his temples. Deep, hauntingly aloof obsidian-black phoenix eyes featuring only a subtle, razor-sharp ring of molten dark-gold luminescence catching the light along the outer iris rim (no glowing yellow eye lenses). Dressed in an immaculate slim-tailored dark emerald-green Cassell academy wool suit blazer, crisp white shirt, and dark silk necktie with clean uninterrupted posture and no weapons held in frame. Standing beside rain-misted European gothic stone colonnade pillars at dusk, sculptural high-contrast Rembrandt side-rim lighting with tiny glistening raindrops on his dark wool shoulders, cold slate-blue shadow atmosphere, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1
 ```
 
 ### B. 核心情绪表情表与三视图参考（建议比例 `--ar 16:9`）
@@ -49,7 +49,7 @@ Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anam
 
 生成定妆立绘、三视图与电影分镜后，请归档至本目录的 [images/](images/) 文件夹：
 
-* `images/portrait-main.png`（`2:3`）— 卡塞尔校服持刀“村雨”+ 黄金瞳定妆剧照
+* `images/portrait-main.png`（`2:3`）— 卡塞尔高定墨绿校服 3/4 侧颜 + 克制暗金微光眼眸定妆剧照
 * `images/turnaround.png`（`16:9`）— 演员三视图与剑客体态定妆参考
 * `images/expression-sheet.png`（`16:9`）— 四联核心情绪与瞳色变化表情表
 * `images/storyboard-01.png`（`21:9`）— 哥特小教堂释放言灵·君焰电影宽银幕分镜

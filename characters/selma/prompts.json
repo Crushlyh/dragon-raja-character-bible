@@ -1,0 +1,178 @@
+{
+  "id": "selma",
+  "slug": "selma",
+  "name": "塞尔玛",
+  "alias": "摩尼亚赫号实习生",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院、龙侍与日常世界群像",
+  "faction": "卡塞尔学院（执行部实习生 / 摩尼亚赫号一期舰员）",
+  "palette": [
+    "海军灰蓝 (#253B52)",
+    "荧光心电绿 (#3CD087)",
+    "江雾暗青 (#1B2C33)"
+  ],
+  "symbols": [
+    "生命体征心电监护屏",
+    "单耳船载有线通讯耳麦",
+    "沉重的高危狙击弹匣",
+    "未能写下的实习满分"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "约20岁拉丁裔年轻女实习生，浅橄榄肤色、深棕微卷马尾、清澈大眼；穿海军蓝防水船员风衣配单耳通讯耳麦，在狂风暴雨的摩尼亚赫号舱内与甲板间奔忙",
+  "short_anchor_en": "Selma (real-life 20yo Latin-heritage young female academy intern, 165cm slim athletic build, warm olive skin, dark brown wavy hair in a practical ponytail, wearing a dark navy waterproof expedition jacket over grey knit top with a single-ear wired ship comms headset)",
+  "physical_profile": {
+    "age": "19-22岁（龙族Ⅰ）",
+    "height_cm": 165,
+    "height_with_shoes_cm": 168,
+    "build": "匀称轻盈的大学低年级女生体态",
+    "hair": "深棕色微卷中长发，日常扎成利落马尾，暴雨后湿缕贴在面颊",
+    "eyes": "明亮温暖的深棕色大眼，情感波动毫无掩饰",
+    "distinctive_marks": "总佩戴单耳监听耳麦，面容尚带几分学生气的纯稚"
+  },
+  "negative_anchors": [
+    "anime, illustration, digital painting, 3D CGI render",
+    "heavy glamour makeup, evening dress, tactical bikini, overly hardened veteran scars"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, a real-life 20-year-old Latin-heritage female research vessel intern, 165cm slim build, warm olive skin with subtle freckles, dark brown wavy hair tied back in a neat ponytail with loose wispy strands, big expressive dark brown eyes filled with earnest rookie concentration, wearing a dark navy weatherproof shipboard utility jacket over a grey crewneck knit sweater and a single-ear wired communications headset, soft eerie green glow from off-screen sonar and vital-signs monitors against cool steel ship cabin shadows, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, rain-lashed steel deck of a river research vessel at stormy night in the Three Gorges canyon, the rain-soaked 20-year-old Latin female intern in a dark navy waterproof jacket and utility harness bracing against rolling waves while tightly clutching a heavy matte-green metal sniper ammunition case and large magazines toward an older bearded captain with a long-range bolt-action rifle, harsh tungsten ship floodlights slicing through torrential rain spray and mist, churning dark river swells lurking ominously right behind the stern rail, intense practical weather atmosphere, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "selma@default",
+      "label_zh": "前舱生命监控值守态",
+      "arc_scope": "龙族Ⅰ 第四幕",
+      "prompt_snippet_en": "dry dark navy expedition utility jacket over grey knit top, cargo trousers, single-ear ship comms headset seated before glowing telemetry monitors"
+    },
+    {
+      "state_id": "selma@deck-storm",
+      "label_zh": "暴雨甲板抱弹补给态",
+      "arc_scope": "龙族Ⅰ 第五幕",
+      "prompt_snippet_en": "drenched rain-flattened wavy brown hair, soaked navy jacket and life harness clutching heavy metallic sniper magazines on a pitching storm-swept deck"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "earnest_intern",
+      "label_zh": "认真听令值守",
+      "prompt_snippet_en": "attentive eager rookie posture watching heartbeat screens and nodding cleanly to captain orders"
+    },
+    {
+      "expression_id": "excited_wonder",
+      "label_zh": "听闻青铜城奇迹欣喜",
+      "prompt_snippet_en": "wide bright eyes and breathless animated excitement relaying underwater discovery"
+    },
+    {
+      "expression_id": "pale_alarm",
+      "label_zh": "救生索断裂失色惊惶",
+      "prompt_snippet_en": "suddenly drained pale face gripping console edge as underwater lifeline snaps"
+    },
+    {
+      "expression_id": "terrified_shock",
+      "label_zh": "目睹巨龙跃江坠机呆滞",
+      "prompt_snippet_en": "frozen disbelief and trembling jaw watching a dragon smash a heavy helicopter mid-air"
+    },
+    {
+      "expression_id": "gritted_courage",
+      "label_zh": "强忍腿软抱弹冲锋",
+      "prompt_snippet_en": "teeth clenched through terror rushing heavy ammunition boxes across storm deck"
+    },
+    {
+      "expression_id": "bittersweet_farewell",
+      "label_zh": "强颜点头愿换队友归来",
+      "prompt_snippet_en": "soft tear-brightened gentle nod preferring fallen seniors back over a perfect grade"
+    }
+  ],
+  "signature_sfx": [
+    "ecg_heartbeat_monitor_urgent_beep",
+    "ship_headset_static_hiss",
+    "heavy_steel_ammo_box_thud_on_wet_deck",
+    "torrential_river_squall_and_sudden_tail_splash"
+  ],
+  "copyright_substitutions": [
+    {
+      "original_term": "L115A3高威狙击弹匣",
+      "safe_prompt_replacement": "heavy matte-green sniper ammunition case and large unbranded long-range bolt-action rifle magazines"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "selma",
+    "name": "塞尔玛",
+    "role_type": "supporting",
+    "voice_profile_zh": "19–22岁清亮真挚、略带低年级女学生青涩好奇与直率温度的年轻女声；汇报清晰干脆，遇险时嗓音发颤仍咬紧牙关，临终那句轻柔得令人心碎",
+    "emotion_modes": [
+      "earnest_intern",
+      "excited_wonder",
+      "terrified_urgency",
+      "bittersweet_farewell"
+    ],
+    "tts_guidance_en": "19-to-22yo bright, earnest Latin-heritage young female voice; crisp clear cabin telemetry callouts and rookie wonder flipping into breathless trembling bravery under storm attack, ending on a quiet bittersweet sigh of longing for fallen crewmates.",
+    "minimax_voice_anchor_en": "20yo earnest bright Latin-heritage young female voice, crisp eager intern delivery shifting from excited curiosity to trembling brave resolve",
+    "audio_fx_filter": "cabin_comm_headset",
+    "language_notes": "自然清晰的青年女声中文配音，偶带简短急促船舱应答节奏，情感直接透明。",
+    "sub_voices": [],
+    "speech_habits_zh": "对曼斯习惯喊教授又马上改口“船长”，通报数字清晰短促；惊叹和害怕都在话音里藏不住。",
+    "breath_and_phrasing_zh": "报紧急状况时气口偏浅偏快；最后一句前呼出极轻的叹息，语速放慢、尾音近乎气声。",
+    "negative_voice_anchors": [
+      "icy emotionless femme fatale, childish toddler squeak, shrill melodramatic horror scream"
+    ],
+    "voice_master_file": "characters/selma/voice/voice-master.wav",
+    "voice_master_audition_zh": "生命参数正常，信号通畅，船长，水下深度已经接近四十五米。",
+    "emotion_profiles": {
+      "earnest_intern": {
+        "label_zh": "值守应答",
+        "pace_cps": "3.8-4.4",
+        "breath_cue_en": "quick crisp intake before clean shipboard status report",
+        "acting_en": "eager, dutiful, clear-voiced young student crew member",
+        "target_peak": 0.78
+      },
+      "excited_wonder": {
+        "label_zh": "水下奇观惊叹",
+        "pace_cps": "4.2-4.9",
+        "breath_cue_en": "sparkling short gasp of genuine rookie amazement",
+        "acting_en": "bright animated breathless wonder relaying ancient bronze ruins",
+        "target_peak": 0.82
+      },
+      "terrified_urgency": {
+        "label_zh": "断索与巨龙突袭急切态",
+        "pace_cps": "4.5-5.3",
+        "breath_cue_en": "ragged shallow breathing over pounding rain and warning alarms",
+        "acting_en": "shaken trembling urgency forcing courage while hauling ammo boxes",
+        "target_peak": 0.88
+      },
+      "bittersweet_farewell": {
+        "label_zh": "宁愿换回叶胜亚纪",
+        "pace_cps": "2.9-3.4",
+        "breath_cue_en": "soft exhausted exhale with quiet unshed tears",
+        "acting_en": "tender sad gratitude seconds before unseen disaster strikes",
+        "target_peak": 0.74
+      }
+    }
+  },
+  "images": {
+    "directory": "characters/selma/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "真人主定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人角色三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心情绪表情表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "高光宽银幕实拍分镜"
+      }
+    ]
+  }
+}

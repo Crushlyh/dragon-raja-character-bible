@@ -7,7 +7,7 @@
 基于江南《龙族Ⅰ–Ⅳ + 前传》原著的**角色设定集 + 16:9 电影感漫剧生产管线**：
 
 - `source/`：本地原著原文（仅本地考据使用，已通过 `.gitignore` 移出 Git 历史且不上传 GitHub）
-- `characters/`：61 个角色目录（档案、视觉、提示词、定妆图、声线母版）
+- `characters/`：67 个角色目录（档案、视觉、提示词、定妆图、声线母版）
 - `docs/`：人物总纲、漫剧总规划、世界观与言灵大典
 - `world/`：跨集复用的场景、道具、VFX 规范
 - `episodes/`：分集制片包（当前只有 Pilot `ep02-angel-descent`）
@@ -45,7 +45,7 @@
 1. 复制 `templates/character-template/` 到 `characters/<slug>/`，按模板标题逐节填写。
 2. 把条目同步加入 [characters/README.md](characters/README.md) 与 [prompts/characters-prompts.json](prompts/characters-prompts.json)，并更新 `total_characters`。
 3. 有配音需求时，同步加入 [episodes/voice-casting.json](episodes/voice-casting.json)。
-4. 更新 [README.md](README.md) 与 `docs/` 中出现的角色总数（当前为 61）。
+4. 更新 [README.md](README.md) 与 `docs/` 中出现的角色总数（当前为 67）。
 
 `build_shot_prompts.py` 会优先读取 `prompts.json` 中的 `short_anchor_en` 做多人同框的一致性锚点。改角色外貌时，记得同步改这个字段。
 

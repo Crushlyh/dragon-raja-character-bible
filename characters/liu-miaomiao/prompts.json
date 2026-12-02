@@ -1,0 +1,192 @@
+{
+  "id": "liu_miaomiao",
+  "slug": "liu-miaomiao",
+  "name": "柳淼淼",
+  "alias": "钢琴十级小美女",
+  "tier": 3,
+  "tier_label": "三梯队 · 学院、龙侍与日常世界群像",
+  "faction": "中国日常世界（仕兰中学 / 复旦大学）",
+  "palette": [
+    "象牙白纱 (#F4EFE6)",
+    "钢琴黑漆 (#16171A)",
+    "细雨银灰 (#8D98A4)"
+  ],
+  "symbols": [
+    "三角钢琴黑白琴键与玉色蝴蝶般翻飞的双手",
+    "暴雨夜巨大黑伞与亮着双圆光晕的黑色轿车",
+    "低调奢华铂金单钻订婚戒",
+    "88层城市霓虹夜景酒吧钢琴"
+  ],
+  "style_mode": "live_action_35mm_cinema",
+  "visual_anchor": "18岁清秀恬静的中国富家钢琴少女，乌黑柔顺长直发、象牙白丝质连衣裙、一双极纤美灵动的弹琴双手；温柔乖巧中藏着雨夜暗恋的羞怯与微醺洒脱",
+  "short_anchor_en": "Liu Miaomiao (real-life graceful 18yo Chinese young woman pianist, 165cm slender build, fair porcelain skin, sleek long straight black hair, gentle classic East Asian features, exceptionally slender graceful piano-playing hands, wearing an understated ivory knee-length silk dress)",
+  "physical_profile": {
+    "age": "17-22岁（龙族Ⅰ–Ⅳ）",
+    "height_cm": 165,
+    "height_with_shoes_cm": 169,
+    "build": "纤细匀称、亭亭玉立的名门淑女体态",
+    "hair": "乌黑柔顺长直发",
+    "eyes": "清澈温婉的东方杏眼，羞怯时低垂避让，弹琴时微含水光",
+    "distinctive_marks": "《龙族Ⅳ》特别盛赞一双弹琴美手“翻转间似乎有玉色的蝴蝶在指间飞舞”"
+  },
+  "negative_anchors": [
+    "anime, illustration, digital painting, 3D CGI render",
+    "garish nightclub makeup, exaggerated influencer plastic surgery face, aggressive punk styling, car brand logos"
+  ],
+  "portrait_aspect_ratio": "2:3",
+  "portrait_prompt": "Prestige Chinese youth-fantasy live-action drama still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens, a real-life graceful 18-year-old Chinese young woman pianist, 165cm slender build, fair porcelain skin, long straight jet-black hair tucked softly behind one ear, delicate refined East Asian features with quiet gentle eyes, wearing an understated tailored ivory silk midi dress, seated beside a glossy black grand piano with her exceptionally slender graceful fingers resting lightly on the ivory keys, soft warm afternoon window rays drifting through subtle dust motes in a moody rehearsal hall, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "storyboard_aspect_ratio": "21:9",
+  "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens, torrential rainy evening outside a Chinese high school gate reflecting warm amber streetlights and cool cobalt rain puddles; under a large matte black umbrella held by a chauffeur, the delicate 18-year-old Chinese girl in an ivory dress gazes hesitantly with shy hopeful eyes toward a solitary silhouette waiting in the downpour, while behind her a glossy black luxury German sedan idles in the mist with glowing twin circular halo headlights (no logos or badges), wet asphalt sheen, atmospheric falling rain streaks, romantic urban melancholy, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark",
+  "outfit_states": [
+    {
+      "state_id": "liu-miaomiao@default",
+      "label_zh": "仕兰白裙琴房与雨夜伞下态",
+      "arc_scope": "龙族Ⅰ–Ⅱ",
+      "prompt_snippet_en": "understated ivory silk midi dress, sleek straight black hair, delicate strapped sandals or sleek rain boots beneath a large black umbrella"
+    },
+    {
+      "state_id": "liu-miaomiao@reunion",
+      "label_zh": "复旦聚会订婚钻戒态",
+      "arc_scope": "龙族Ⅱ 披萨店",
+      "prompt_snippet_en": "chic light pastel knit dress with an understated platinum solitaire diamond ring glowing softly on her slender finger in a warm booth"
+    },
+    {
+      "state_id": "liu-miaomiao@book4-lounge",
+      "label_zh": "医院救友与88层醉琴名媛态",
+      "arc_scope": "龙族Ⅳ 归来",
+      "prompt_snippet_en": "refined soft cream spring coat and silk blouse in a glass-walled 88th-floor skyline bar with graceful slender hands flying across piano keys"
+    }
+  ],
+  "expression_sheet": [
+    {
+      "expression_id": "poised_gentle",
+      "label_zh": "恬静端庄浅笑",
+      "prompt_snippet_en": "graceful calm smile of a well-bred conservatory pianist"
+    },
+    {
+      "expression_id": "shy_crush_whisper",
+      "label_zh": "雨夜怯声搭讪羞涩",
+      "prompt_snippet_en": "timid hopeful glance from beneath a black umbrella, lips parted gently"
+    },
+    {
+      "expression_id": "disappointed_red_eyes",
+      "label_zh": "面试落榜红眼强撑礼貌",
+      "prompt_snippet_en": "slightly reddened eyes holding back disappointment with a polite thank-you"
+    },
+    {
+      "expression_id": "frozen_encounter",
+      "label_zh": "订婚席骤见旧爱定格",
+      "prompt_snippet_en": "suddenly frozen breath and stiffened poise as an old crush walks past"
+    },
+    {
+      "expression_id": "urgent_hospital_plea",
+      "label_zh": "精神病院外急求助阵",
+      "prompt_snippet_en": "anxious earnest hurry pulling friends together outside hospital gates"
+    },
+    {
+      "expression_id": "tipsy_piano_play",
+      "label_zh": "仰饮伏特加后洒脱弹琴",
+      "prompt_snippet_en": "rosy-cheeked liberated smile with slender fingers dancing like jade butterflies over keys"
+    }
+  ],
+  "signature_sfx": [
+    "concert_grand_piano_fluid_arpeggio",
+    "heavy_rain_pattering_on_large_black_umbrella",
+    "luxury_sedan_soft_door_thud_and_wipers",
+    "cocktail_glass_clink_and_upbeat_bar_keys"
+  ],
+  "copyright_substitutions": [
+    {
+      "original_term": "黑色宝马（天使眼大灯）",
+      "safe_prompt_replacement": "glossy black luxury German sedan with signature twin circular halo headlights (no logos)"
+    },
+    {
+      "original_term": "蒂凡尼铂金丝戒",
+      "safe_prompt_replacement": "understated luxury platinum solitaire diamond ring in a small velvet box (no logos)"
+    },
+    {
+      "original_term": "Tom Ford 西装 / FOX 酒吧",
+      "safe_prompt_replacement": "tailored luxury charcoal designer suit / upscale 88th-floor city skyline glass lounge bar"
+    }
+  ],
+  "sub_entities": [],
+  "voice_casting": {
+    "character_slug": "liu-miaomiao",
+    "name": "柳淼淼",
+    "role_type": "supporting",
+    "voice_profile_zh": "17–22岁清甜细腻、极有大家闺秀教养感的中国青年女高音；平时温顺优雅，面对暗恋之人会轻怯得像蚊子哼，龙四夜里救友喝伏特加后流露难得的直率娇爽",
+    "emotion_modes": [
+      "poised_gentle",
+      "shy_crush_whisper",
+      "urgent_hospital_plea",
+      "tipsy_piano_release"
+    ],
+    "tts_guidance_en": "17-to-22yo clear, delicate, well-bred Chinese young female soprano voice; refined conservative sweetness and shy stammering hesitation near a secret crush shifting in Book IV to urgent genuine rescue pleas and liberated tipsy candor.",
+    "minimax_voice_anchor_en": "18-22yo gentle refined Chinese young woman soprano, well-bred sweet grace shifting from shy crushed murmur to urgent loyal concern and tipsy warmth",
+    "audio_fx_filter": "clean_acoustic_piano_hall",
+    "language_notes": "标准温柔细腻的中国南方/都会青年女声，讲究教养分寸，无粗俗字眼。",
+    "sub_voices": [],
+    "speech_habits_zh": "日常多用轻柔和气尾音；紧张搭话前容易小声确认对方“你不认识我？”；不习惯高声争吵。",
+    "breath_and_phrasing_zh": "羞怯时声量渐弱并带极细小呼吸停顿；急于救路明非时语速突然加快、音高提亮。",
+    "negative_voice_anchors": [
+      "shrill spoiled brat screech, crude tough-girl rasp, cold robotic monotone"
+    ],
+    "voice_master_file": "characters/liu-miaomiao/voice/voice-master.wav",
+    "voice_master_audition_zh": "谢谢，如果今天刚好顺路的话，我可以让我家司机先送你回去。",
+    "emotion_profiles": {
+      "poised_gentle": {
+        "label_zh": "名门闺秀日常",
+        "pace_cps": "3.6-4.1",
+        "breath_cue_en": "soft graceful breath keeping poised polite warmth",
+        "acting_en": "sweet, composed, musically cultured young Chinese lady",
+        "target_peak": 0.76
+      },
+      "shy_crush_whisper": {
+        "label_zh": "雨夜羞怯搭讪",
+        "pace_cps": "2.9-3.4",
+        "breath_cue_en": "tiny hesitant intake fading softer with every syllable",
+        "acting_en": "timid, butterflies-in-stomach hush whispering in the rain",
+        "target_peak": 0.70
+      },
+      "urgent_hospital_plea": {
+        "label_zh": "医院救友求助",
+        "pace_cps": "4.3-5.0",
+        "breath_cue_en": "quick breathless rush calling an old friend to act fast",
+        "acting_en": "flustered urgent loyalty setting aside past rivalry",
+        "target_peak": 0.84
+      },
+      "tipsy_piano_release": {
+        "label_zh": "微醺重逢弹琴",
+        "pace_cps": "3.8-4.4",
+        "breath_cue_en": "light warm tipsy chuckle relaxing stiff etiquette",
+        "acting_en": "wistful, liberated camaraderie sharing school memories over drinks",
+        "target_peak": 0.80
+      }
+    }
+  },
+  "images": {
+    "directory": "characters/liu-miaomiao/images",
+    "planned_assets": [
+      {
+        "filename": "portrait-main.png",
+        "aspect_ratio": "2:3",
+        "description": "真人主定妆剧照"
+      },
+      {
+        "filename": "turnaround.png",
+        "aspect_ratio": "16:9",
+        "description": "真人角色三视图参考"
+      },
+      {
+        "filename": "expression-sheet.png",
+        "aspect_ratio": "16:9",
+        "description": "核心情绪表情表"
+      },
+      {
+        "filename": "storyboard-01.png",
+        "aspect_ratio": "21:9",
+        "description": "高光宽银幕实拍分镜"
+      }
+    ]
+  }
+}
