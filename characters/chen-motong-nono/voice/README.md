@@ -19,7 +19,7 @@
 
 | 情绪键 | 戏剧类别 | 中文标签 | Stage D 峰值 | 试音台词 | 音频文件 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `playful_teasing` | `joy` | 喜/乐 · 小巫婆狡黠戏谑 | `0.80` | 你以为我对谁都像对你这么够兄弟？来，叫姐姐！ | 待生成 |
-| `icy_commanding` | `anger` | 怒/决 · 破门女王压迫 | `0.88` | 李嘉图，我们的时间不够了，还要继续参加活动吗？ | 待生成 |
-| `cool_butler_polite` | `neutral` | 常 · 豪门疏离礼宾假面 | `0.80` | 各位同学好，李嘉图晚上还有活动，我们就先走了，大家慢慢玩。 | 待生成 |
-| `soft_lonely` | `sadness` | 哀 · 独处微弱孤单与终悟 | `0.60` | 我以前老是自己玩跳格子，没人陪我玩，规则都不熟悉。 | 待生成 |
+| `playful_teasing` | `joy` | 喜/乐 · 小巫婆狡黠戏谑 | `0.80` | 你以为我对谁都像对你这么够兄弟？来，叫姐姐！ | [`playful_teasing.wav`](samples/playful_teasing.wav) (`4.72s`) |
+| `icy_commanding` | `anger` | 怒/决 · 破门女王压迫 | `0.88` | 李嘉图，我们的时间不够了，还要继续参加活动吗？ | [`icy_commanding.wav`](samples/icy_commanding.wav) (`4.54s`) |
+| `cool_butler_polite` | `neutral` | 常 · 豪门疏离礼宾假面 | `0.80` | 各位同学好，李嘉图晚上还有活动，我们就先走了，大家慢慢玩。 | [`cool_butler_polite.wav`](samples/cool_butler_polite.wav) (`5.67s`) |
+| `soft_lonely` | `sadness` | 哀 · 独处微弱孤单与终悟 | `0.60` | 我以前老是自己玩跳格子，没人陪我玩，规则都不熟悉。 | [`soft_lonely.wav`](samples/soft_lonely.wav) (`5.62s`) |

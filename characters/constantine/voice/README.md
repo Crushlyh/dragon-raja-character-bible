@@ -12,14 +12,14 @@
 
 ## 二、中性声线母版（`voice-master.wav`）
 
-- **母版文件**：[`voice-master.wav`](voice-master.wav) — `5.99s` (24kHz mono 16-bit PCM)
-- **中性试音文本**：`外面的天快黑了，我们早点回去吧，这里一个人待着有点冷。`
+- **中文母版文件**：[`voice-master.wav`](voice-master.wav) — `5.99s` (24kHz mono 16-bit PCM)
+- **中文中性试音文本**：`外面的天快黑了，我们早点回去吧，这里一个人待着有点冷。`
 
 ## 三、情绪与气口试音矩阵（`samples/`）
 
 | 情绪键 | 戏剧类别 | 中文标签 | Stage D 峰值 | 试音台词 | 音频文件 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `baidi_dependent_child` | `fear_surprise` | 惧 · 白帝城黑盒子依恋 | `0.62` | 可是死真的让人很难过，像是被封在一个黑盒子里，永远漆黑漆黑。 | 待生成 |
-| `hollow_pool_search` | `neutral` | 常/惊 · 泳池迷路寻兄空灵态 | `0.66` | 我不是来找你的，我来找我哥哥，你看见他了么？那再见。 | 待生成 |
-| `rooftop_desperate_cry` | `sadness` | 哀/怒 · 血雾屋顶嘶哑呼救 | `0.84` | 哥哥！为什么不吃掉我呢？吃掉我，什么样的牢笼哥哥都能冲破！ | 待生成 |
-| `martyr_tender_whisper` | `resolve` | 决/哀 · 残翼挡枪临终轻唤 | `0.46` | 不害怕……和哥哥在一起，不害怕……哥哥，再见。 | 待生成 |
+| `baidi_dependent_child` | `fear_surprise` | 惧 · 白帝城黑盒子依恋 | `0.62` | 可是死真的让人很难过，像是被封在一个黑盒子里，永远漆黑漆黑。 | [`baidi_dependent_child.wav`](samples/baidi_dependent_child.wav) (`9.44s`) |
+| `hollow_pool_search` | `neutral` | 常/惊 · 泳池迷路寻兄空灵态 | `0.66` | 我不是来找你的，我来找我哥哥，你看见他了么？那再见。 | [`hollow_pool_search.wav`](samples/hollow_pool_search.wav) (`7.83s`) |
+| `rooftop_desperate_cry` | `sadness` | 哀/怒 · 血雾屋顶嘶哑呼救 | `0.84` | 哥哥！为什么不吃掉我呢？吃掉我，什么样的牢笼哥哥都能冲破！ | [`rooftop_desperate_cry.wav`](samples/rooftop_desperate_cry.wav) (`7.54s`) |
+| `martyr_tender_whisper` | `resolve` | 决/哀 · 残翼挡枪临终轻唤 | `0.46` | 不害怕……和哥哥在一起，不害怕……哥哥，再见。 | [`martyr_tender_whisper.wav`](samples/martyr_tender_whisper.wav) (`6.05s`) |

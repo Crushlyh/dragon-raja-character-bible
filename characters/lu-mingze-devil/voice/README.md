@@ -12,14 +12,14 @@
 
 ## 二、中性声线母版（`voice-master.wav`）
 
-- **母版文件**：[`voice-master.wav`](voice-master.wav) — `5.47s` (24kHz mono 16-bit PCM)
-- **中性试音文本**：`晚风还不错，哥哥，先坐下来喝杯热茶，我们慢慢聊。`
+- **中文母版文件**：[`voice-master.wav`](voice-master.wav) — `5.47s` (24kHz mono 16-bit PCM)
+- **中文中性试音文本**：`晚风还不错，哥哥，先坐下来喝杯热茶，我们慢慢聊。`
 
 ## 三、情绪与气口试音矩阵（`samples/`）
 
 | 情绪键 | 戏剧类别 | 中文标签 | Stage D 峰值 | 试音台词 | 音频文件 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `playful_seductive` | `joy` | 喜/诡 · 奸商魔鬼优雅诱契 | `0.78` | 这个交易很划算的，哥哥，这一次我只收你四分之一条命哦。 | 待生成 |
-| `melancholic_ancient` | `sadness` | 哀 · 跨越千年孤独与陪淋雨 | `0.64` | 我会永远跟你在一起，哥哥，你淋雨，我就不会打伞。 | 待生成 |
-| `tyrannical_dragon` | `anger` | 怒/决 · 太古暴君融合敕令 | `0.88` | 去吧，路明非！既然哥哥难过，那我们就把他们全都杀光！ | 待生成 |
-| `soft_vulnerable` | `sadness` | 惧/哀 · 昆古尼尔前褪去神通告别 | `0.50` | 哥哥……这一次，我真的尽力了。 | 待生成 |
+| `playful_seductive` | `joy` | 喜/诡 · 奸商魔鬼优雅诱契 | `0.78` | 这个交易很划算的，哥哥，这一次我只收你四分之一条命哦。 | [`playful_seductive.wav`](samples/playful_seductive.wav) (`6.03s`) |
+| `melancholic_ancient` | `sadness` | 哀 · 跨越千年孤独与陪淋雨 | `0.64` | 我会永远跟你在一起，哥哥，你淋雨，我就不会打伞。 | [`melancholic_ancient.wav`](samples/melancholic_ancient.wav) (`6.26s`) |
+| `tyrannical_dragon` | `anger` | 怒/决 · 太古暴君融合敕令 | `0.88` | 去吧，路明非！既然哥哥难过，那我们就把他们全都杀光！ | [`tyrannical_dragon.wav`](samples/tyrannical_dragon.wav) (`6.97s`) |
+| `soft_vulnerable` | `sadness` | 惧/哀 · 昆古尼尔前褪去神通告别 | `0.50` | 哥哥……这一次，我真的尽力了。 | [`soft_vulnerable.wav`](samples/soft_vulnerable.wav) (`4.89s`) |

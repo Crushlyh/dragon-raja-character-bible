@@ -172,8 +172,8 @@
         "label_zh": "喜/常 · 纽约网友老唐讲义气",
         "emotion_category": "joy",
         "pace_cps": "3.4-4.2",
-        "breath_cue_en": "warm chuckling inhale, cheerful buddy camaraderie and generous bravado",
-        "acting_en": "cheerful energetic Brooklyn buddy tone with slightly American-accented Mandarin and hearty warmth",
+        "breath_cue_en": "light chuckling inhale, brisk lively everyday conversational rhythm",
+        "acting_en": "cheerful, upbeat, joking male voice chatting with warm energetic brotherly friendliness",
         "sample_text_zh": "作为频道里星际第一名，对第二名不够意思，不是显得大哥白当了么！",
         "target_peak": 0.82,
         "slow": false
@@ -192,8 +192,8 @@
         "label_zh": "决 · 诺顿苏醒回白帝城",
         "emotion_category": "resolve",
         "pace_cps": "2.5-3.0",
-        "breath_cue_en": "deep resonant bronze-bell chest breath, solemn ancient gravity",
-        "acting_en": "deep, resonant, ancient dragon sovereign baritone stripped of all human slang in solemn grief",
+        "breath_cue_en": "deep slow breath, deliberate measured pauses between clauses",
+        "acting_en": "low, steady, hushed baritone speaking slowly with deep quiet gravity and restrained emotion",
         "sample_text_zh": "参孙，经过了两千年，终于又见面了……现在我们，回家吧。",
         "target_peak": 0.82,
         "slow": true
@@ -202,8 +202,8 @@
         "label_zh": "怒/哀 · 丧弟狂怒到松手释怀",
         "emotion_category": "anger",
         "pace_cps": "2.6-3.3",
-        "breath_cue_en": "heavy grief-stricken roar breaking at the end into bitter exhausted silence",
-        "acting_en": "tragic fury-drenched dragon king roar laced with choking heartbreak over losing his twin",
+        "breath_cue_en": "slow quiet exhale, plain steady lowered voice with brief natural pauses",
+        "acting_en": "low, quiet, slightly hoarse male baritone speaking slowly with tired resignation and dry unhurried pauses",
         "sample_text_zh": "你是很好的食物，可那样就太孤单了……只有你和我在一起。",
         "target_peak": 0.88,
         "slow": true
@@ -218,6 +218,7 @@
       "master_acting_en": "friendly, upbeat 24-year-old Brooklyn Chinese-American guy speaking natural casual New York American English with relaxed streetwise warmth",
       "master_breath_en": "easygoing casual inhale, unforced friendly American conversational cadence",
       "base_seed": 819311
-    }
+    },
+    "sample_anchor_en": "Warm 24-year-old male casual baritone-tenor with natural relaxed Mandarin delivery and slight American-Chinese lilt"
   }
 }

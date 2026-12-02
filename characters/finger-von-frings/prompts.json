@@ -195,8 +195,8 @@
         "label_zh": "喜/常 · 油滑废柴师兄嘴炮",
         "emotion_category": "joy",
         "pace_cps": "3.6-4.4",
-        "breath_cue_en": "slick amused inhale with exaggerated theatrical sighs and lively slang patter",
-        "acting_en": "slick, shameless, hilarious slacker comic patter, fast wheedling exaggeration and roguish grin",
+        "breath_cue_en": "quick amused scoff-inhale, lively bouncy colloquial Mandarin pacing",
+        "acting_en": "cheeky, fast-talking, shamelessly teasing male baritone with sly playful exaggeration and roguish grin",
         "sample_text_zh": "在这个疯子多如牛毛的地方，底线要有，但不能高于负三米，不然一定完蛋！",
         "target_peak": 0.8,
         "slow": false
@@ -215,8 +215,8 @@
         "label_zh": "怒/傲 · 暴雨黑炎断桥挑衅",
         "emotion_category": "anger",
         "pace_cps": "3.1-3.8",
-        "breath_cue_en": "smoky gruff exhale followed by fierce swaggering laughter",
-        "acting_en": "smoky, weary yet fiercely triumphant bravado mocking overwhelming odds with black-flamed swagger",
+        "breath_cue_en": "gruff smoky exhale followed by sharp amused scoffing emphasis",
+        "acting_en": "loud, raspy, cocky male baritone mocking an opponent with fierce laughing bravado",
         "sample_text_zh": "老子当年也是从 A 级降下来的好么！暝杀炎魔刀没听说过呀，妹子！",
         "target_peak": 0.88,
         "slow": false
@@ -225,8 +225,8 @@
         "label_zh": "哀 · 留级生深夜孤独坦白",
         "emotion_category": "sadness",
         "pace_cps": "2.6-3.1",
-        "breath_cue_en": "long quiet sigh dropping the clown mask, soft dry honesty",
-        "acting_en": "quiet, unguarded late-night honesty beneath lazy humor, faintly lonely and sincere",
+        "breath_cue_en": "long plain sigh, slow relaxed unforced conversational cadence",
+        "acting_en": "quiet, flat, unguarded raspy male baritone dropping the joking tone into dry honest tiredness",
         "sample_text_zh": "留级八年了，也不出宿舍，我总得找个人说说话吧，就当仗义援手了。",
         "target_peak": 0.64,
         "slow": true
@@ -241,6 +241,7 @@
       "master_acting_en": "warm, slightly smoky-raspy 26-year-old German college senior speaking casual colloquial German with playful big-brother humor and relaxed camaraderie",
       "master_breath_en": "easygoing chuckle breath before speaking, lively candid German conversational flow",
       "base_seed": 716911
-    }
+    },
+    "sample_anchor_en": "Smoky slightly raspy 26-year-old male baritone with cheeky teasing colloquial Mandarin delivery"
   }
 }

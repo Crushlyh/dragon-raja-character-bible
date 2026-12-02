@@ -21,7 +21,7 @@
 
 | 情绪键 | 戏剧类别 | 中文标签 | Stage D 峰值 | 试音台词 | 音频文件 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `brooklyn_buddy` | `joy` | 喜/常 · 纽约网友老唐讲义气 | `0.82` | 作为频道里星际第一名，对第二名不够意思，不是显得大哥白当了么！ | 待生成 |
-| `nervous_bluff` | `fear_surprise` | 惧/惊 · 吓破胆强装镇定嘴硬 | `0.84` | 临兵斗者皆阵列在前！不……不要找我，我不认识你！ | 待生成 |
-| `ancient_resonance` | `resolve` | 决 · 诺顿苏醒回白帝城 | `0.82` | 参孙，经过了两千年，终于又见面了……现在我们，回家吧。 | 待生成 |
-| `dragon_wrath_grief` | `anger` | 怒/哀 · 丧弟狂怒到松手释怀 | `0.88` | 你是很好的食物，可那样就太孤单了……只有你和我在一起。 | 待生成 |
+| `brooklyn_buddy` | `joy` | 喜/常 · 纽约网友老唐讲义气 | `0.82` | 作为频道里星际第一名，对第二名不够意思，不是显得大哥白当了么！ | [`brooklyn_buddy.wav`](samples/brooklyn_buddy.wav) (`8.44s`) |
+| `nervous_bluff` | `fear_surprise` | 惧/惊 · 吓破胆强装镇定嘴硬 | `0.84` | 临兵斗者皆阵列在前！不……不要找我，我不认识你！ | [`nervous_bluff.wav`](samples/nervous_bluff.wav) (`6.36s`) |
+| `ancient_resonance` | `resolve` | 决 · 诺顿苏醒回白帝城 | `0.82` | 参孙，经过了两千年，终于又见面了……现在我们，回家吧。 | [`ancient_resonance.wav`](samples/ancient_resonance.wav) (`8.01s`) |
+| `dragon_wrath_grief` | `anger` | 怒/哀 · 丧弟狂怒到松手释怀 | `0.88` | 你是很好的食物，可那样就太孤单了……只有你和我在一起。 | [`dragon_wrath_grief.wav`](samples/dragon_wrath_grief.wav) (`8.94s`) |

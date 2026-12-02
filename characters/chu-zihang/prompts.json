@@ -17,10 +17,10 @@
     "日本名刀“村雨”",
     "君焰火风暴"
   ],
-  "visual_anchor": "183cm 清瘦剑客身形 + 黑发低眉微遮冷峻面庞 + 永不熄灭的熔金黄金瞳 + 墨绿校服 + 名刀“村雨”",
-  "short_anchor_en": "Chu Zihang (real-life 20yo 183cm stoic lean Chinese actor, slightly long messy black hair partially shading his sharp cold face, intensely glowing eternal molten-gold eyes, tailored dark emerald-green Cassell academy uniform, holding Japanese katana Murasame at his side)",
+  "visual_anchor": "183cm 清瘦剑客身形 + 露眉骨轻盈黑碎发与3/4刀削侧颜 + 深黑克制暗金微光眼眸 + 墨绿高定校服（持村雨留待战斗形态）",
+  "short_anchor_en": "Chu Zihang (real-life 20yo 183cm top-tier Chinese cinema lead male actor, chiseled sharp jawline, cold pale porcelain skin, light layered jet-black hair revealing sharp eyebrows with wispy strands brushing temples, deep obsidian eyes with a subtle razor-thin molten dark-gold iris rim glow, tailored dark emerald-green Cassell academy suit)",
   "portrait_aspect_ratio": "2:3",
-  "portrait_prompt": "Prestige Chinese youth-fantasy live-action cinema still, cinematic medium portrait from waist up, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. An extraordinarily handsome, top-tier Chinese leading film actor in his prime at 20 years old (183cm tall, lean sword-straight noble posture) portraying Chu Zihang: flawlessly balanced symmetrical East Asian features, sculpted straight nose bridge, sharp clean chiseled jawline, smooth luminous cold-porcelain skin with healthy clear texture, natural airy layered silky black hair softly grazing his brows and temples, and calm refined phoenix eyes whose clear irises glow softly with rich molten amber-gold light. Wearing an immaculate razor-tailored dark emerald-green Cassell academy wool blazer, crisp white shirt, and dark silk tie, one clean slender hand holding a sleek matte-black lacquered Japanese katana Murasame cleanly enclosed inside its scabbard at his side. Standing beneath an atmospheric European gothic stone archway in gentle evening mist, flattering cinematic key light illuminating his handsome face, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
+  "portrait_prompt": "Prestige Chinese dark-fantasy cinema film still, dramatic three-quarter angle waist-up close-medium portrait, shot on ARRI Alexa Mini LF with 85mm f/1.4 Cooke cinema prime lens. A strikingly handsome, top-tier 20-year-old 183cm Chinese leading film actor portraying Chu Zihang with aristocratic aloof cold-prince beauty: razor-clean chiseled jawline, sculpted straight nose bridge, smooth luminous pale porcelain skin, natural airy layered jet-black hair clearly revealing sharp straight eyebrows while a few light rain-kissed wisps brush his temples. Deep, hauntingly aloof obsidian-black phoenix eyes featuring only a subtle, razor-sharp ring of molten dark-gold luminescence catching the light along the outer iris rim (no glowing yellow eye lenses). Dressed in an immaculate slim-tailored dark emerald-green Cassell academy wool suit blazer, crisp white shirt, and dark silk necktie with clean uninterrupted posture and no weapons held in frame. Standing beside rain-misted European gothic stone colonnade pillars at dusk, sculptural high-contrast Rembrandt side-rim lighting with tiny glistening raindrops on his dark wool shoulders, cold slate-blue shadow atmosphere, creamy shallow depth of field, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 2:3 --v 6.1",
   "storyboard_aspect_ratio": "21:9",
   "storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens inside a historic European stone gothic chapel at night. A solitary lean 20-year-old Chinese actor portraying Chu Zihang stands calmly in the center aisle wearing a dark green academy uniform and gripping katana Murasame, wet black hair whipping upward, blazing molten-gold dragon pupils piercing the gloom. Suddenly an apocalyptic, blinding welding-arc white-gold flame shockwave (Word Spirit Junyan) erupts radially around him, shattering towering stained-glass windows into flying crystal shards and charring oak pews into swirling ash. Extreme dynamic contrast between blinding white-orange core firelight and deep charcoal shadows, slow-motion practical pyrotechnic debris and flying embers, Hollywood practical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
   "cross_book_storyboard_prompt": "Live-action dark-fantasy blockbuster film still, shot on ARRI Alexa 65 with anamorphic 2.39:1 cinema lens under shimmering emerald-green northern aurora lights on a surreal mirror-flat frozen island coast in the Greenland Sea (Avalon). A solitary stoic 20-year-old Chinese actor in a dark polar tactical combat suit, long black hair whipped by freezing wind, tears off his dark contact lenses to reveal blazing eternal crimson-gold eyes, dual-wielding two forged Japanese katanas (Onikiri and Doujikiri) as he leaps across the shallow dark mirror water toward an approaching wooden boat lit by an eerie lantern carrying a towering white-shrouded one-eyed Death figure on an eight-legged shadow steed. Freezing mist, flying water droplets, and faint glowing embers swirling in the aurora reflections, Hollywood practical optical VFX, subtle organic 35mm film grain, not anime, not illustration, not digital painting, not 3D CGI render, no text, no watermark --ar 21:9 --v 6.1",
@@ -30,7 +30,7 @@
       {
         "filename": "portrait-main.png",
         "aspect_ratio": "2:3",
-        "description": "卡塞尔校服持刀“村雨”+黄金瞳定妆剧照"
+        "description": "卡塞尔高定墨绿校服 3/4 侧颜 + 克制暗金微光眼眸定妆剧照"
       },
       {
         "filename": "turnaround.png",
@@ -59,23 +59,23 @@
     "height_cm": 183,
     "height_with_shoes_cm": 186,
     "build": "修长挺拔、肩背如剑鞘般笔直凝练，掌骨修长有力、皮肤冷白",
-    "hair": "略长的乌黑碎发，常微遮额角与眉眼，发梢带淡淡檀香",
-    "eyes": "原瞳为较浅柔弱的淡栗色，因永燃血统常年化作无法主动关闭的炽烈黄金瞳（日常以“蝴蝶黑”美瞳或墨镜遮掩）",
-    "distinctive_marks": "肩胛骨处奥丁长枪擦出的“半朽的世界之树”伤痕、永不熄灭的黄金瞳、右臂持刀指节常紧绷发白"
+    "hair": "轻盈微层次乌黑短碎发（仅额角太阳穴微垂几缕发丝，完整露出剑眉与凌厉眉骨）",
+    "eyes": "深黑底色凤眼，受光虹膜边缘流转一圈极其克制锐利的熔融暗金微光（熄灭态为浅栗色）",
+    "distinctive_marks": "肩胛骨处奥丁长枪擦出的“半朽的世界之树”伤痕、克制暗金微光眼眸、右臂持刀指节常紧绷发白"
   },
   "negative_anchors": [
     "boisterous cocky grin or talkative flamboyance",
     "bulky bodybuilder physique",
-    "short spiky colored hair",
-    "over-the-top glowing laser eyes",
+    "heavy messy bangs covering eyebrows or blank front passport pose",
+    "bright yellow neon contact-lens eyes",
     "anime, illustration, digital painting, 3D CGI render"
   ],
   "outfit_states": [
     {
       "state_id": "chu-zihang@cassell_uniform_default",
-      "label_zh": "卡塞尔墨绿校服持村雨态（主定妆）",
+      "label_zh": "卡塞尔墨绿高定校服 3/4 侧颜态（主定妆）",
       "arc_scope": "龙族Ⅰ–Ⅱ",
-      "prompt_snippet_en": "wearing a tailored dark emerald-green Cassell academy blazer with white shirt and dark tie, holding Japanese katana Murasame vertically at his side, glowing molten-gold pupils"
+      "prompt_snippet_en": "wearing a razor-tailored dark emerald-green Cassell academy blazer with crisp white shirt and dark silk tie, light layered jet-black hair revealing sharp brows, obsidian eyes with subtle molten dark-gold iris rim glow"
     },
     {
       "state_id": "chu-zihang@lionheart_crimson",

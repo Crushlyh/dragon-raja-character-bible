@@ -206,7 +206,7 @@
         "emotion_category": "anger",
         "pace_cps": "2.9-3.5",
         "breath_cue_en": "full poised chest breath, sharp commanding pause after the opening name",
-        "acting_en": "icy, crystal-clear commanding authority projecting effortlessly across a hall with sharp poised pauses",
+        "acting_en": "icy, firm, grounded lower-mezzo commanding authority projecting effortlessly with sharp pauses, zero shrillness or announcer polish",
         "sample_text_zh": "李嘉图，我们的时间不够了，还要继续参加活动吗？",
         "target_peak": 0.88,
         "slow": false
@@ -215,8 +215,8 @@
         "label_zh": "常 · 豪门疏离礼宾假面",
         "emotion_category": "neutral",
         "pace_cps": "3.0-3.6",
-        "breath_cue_en": "even unruffled breathing, polished courteous boundaries with icy emotional distance",
-        "acting_en": "impeccably polite, aristocratic, detached courtesy hiding icy aloofness",
+        "breath_cue_en": "even unruffled breathing, natural calm courteous boundaries with icy emotional distance",
+        "acting_en": "calmly polite, cool, detached everyday courtesy in a grounded lower-mezzo voice hiding quiet aloofness",
         "sample_text_zh": "各位同学好，李嘉图晚上还有活动，我们就先走了，大家慢慢玩。",
         "target_peak": 0.8,
         "slow": false

@@ -83,7 +83,7 @@ Strictly silent. No background music, no score, no musical instruments, and no s
    - **必须人工或模型实听确认**：音龄感、性别质感、咬字清晰度、口音与零底噪均贴合人物档案，再定稿；不贴合则调 `vocal_anatomy_en` 或换种子重抽，**不要硬着头皮拿歪掉的母版跑全集**。
    - **去人机味防坑（真人口语锚点）**：编写日常角色中性母版时，**严禁使用 `crisp`、`poised aristocratic articulation`、`broadcast polish` 等播音/无瑕咬字词汇**（AI 会把这类词理解为新闻播报员或高冷客服，产生浓重“人机味”）。日常角色应改用 `candid, unpolished colloquial rhythm, natural human imperfections, soft breathiness` 并搭配带口语叹词（如 `喂/啦/外头`）的生活化试音句。
    - **外籍角色双语分轨与无口音中文规范**：对拥有明确外籍设定的角色（如意大利、英国、德国、美籍华裔等），依然需要生成独立的本土母语中性母版 `voice-master-<lang>.wav`（如 `voice-master-it.wav` / `voice-master-en-gb.wav` / `voice-master-de.wav` / `voice-master-en-us.wav`）；**但中文主母版 `voice-master.wav` 默认生成纯粹标准、流畅且无外籍口音的普通话（`use_native_ref_for_zh_master: false`），直接从声学骨相与性格出发贴合演员声线**，避免跨语种 `<Audio 1>` 把欧洲腔生硬扭曲到汉语四声上（仅美籍华裔等确有口音需求的角色可酌情开启）。
-   - **防钢琴/配乐渗漏警告**：提示词中尽量避开 `film`、`cinematic`、`sunlit`、`musicality`、`declaration` 等带有电影原声/配乐暗示的诗意词汇（这类词极易诱发 MiniMax-H3 FL2VA 在干声底下脑补钢琴或弦乐）；同时在 `non_diegetic_music` 中显式写明 `no piano, no strings, no synth pad`。
+   - **防钢琴/配乐渗漏警告**：提示词中禁用 `dark` 影棚镜头（改用 `plain, brightly lit acoustic voice-recording booth`），`<Audio 1>` 情绪试音统一采用短小精炼的纯声学锚点 `sample_anchor_en`（去掉长篇跨语种/电影感人设），并把 `tragic`、`heroic`、`mourning`、`bronze-bell`、`swagger` 等易诱发原声配乐的戏剧词汇替换为纯物理声带与呼吸动作描述，`non_diegetic_music` 直接写 `None. Completely silent room, unaccompanied dry human speech only.`。
 3. **从母版展开到「人物情绪试音表」**：
    - 带着 `voice-master.wav` 挂载 `<Audio 1>`，按角色各自的核心情绪矩阵依次试跑 1 条短句（存入 `characters/<slug>/voice/samples/<emotion_mode>.wav`），验证喜/怒/哀/决切换时声带仍是“同一个人”。
 

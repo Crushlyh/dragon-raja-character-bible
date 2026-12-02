@@ -170,7 +170,7 @@
       "anger_defiance"
     ],
     "tts_guidance_en": "Confident, bright, charismatic 20-year-old Italian aristocrat baritone voice, relaxed effortless swagger with clear projection; crisp commanding steel during battle, shifting to quiet, slightly hoarse restrained vulnerability when speaking of his late mother or staring at forgotten memories.",
-    "minimax_voice_anchor_en": "A proud, haughty, commanding 20-year-old northern Italian aristocratic prince with a bold, resonant, slightly sharp-edged baritone—unmistakable noble arrogance and fearless swagger on the surface backed by unyielding classical heroism beneath knowing the world is cruel; never soft, never gentle, never timid; speaks bold assertive Italian natively and pure, completely standard fluent Mandarin Chinese with no foreign accent",
+    "minimax_voice_anchor_en": "A proud, haughty, commanding 20-year-old northern Italian aristocratic young man with a bold, resonant, slightly sharp-edged baritone—unmistakable noble arrogance and fearless swagger on the surface backed by unyielding dignity beneath; never soft, never gentle, never timid; speaks bold assertive Italian natively and pure, completely standard fluent Mandarin Chinese with no foreign accent",
     "audio_fx_filter": "clean_cinematic_presence_or_deafened_muffled_subjective_fx_in_storm",
     "language_notes": "标准流畅的普通话（无外籍口音）；本土语素材为纯粹意大利语",
     "sub_voices": [],
@@ -203,8 +203,8 @@
         "label_zh": "喜/常 · 豪门骄傲与阳光坦荡",
         "emotion_category": "joy",
         "pace_cps": "3.2-3.9",
-        "breath_cue_en": "open chest breath carrying natural amused confidence and buoyant cadence",
-        "acting_en": "effortless aristocratic swagger, warm bright projection with relaxed humorous confidence",
+        "breath_cue_en": "steady chest inhale, crisp assertive cadence with slight confident smirk",
+        "acting_en": "proud, bold, amused male baritone speaking with firm confident edge and easy superiority",
         "sample_text_zh": "在球场上的人绝不闪避，闪避的人，就已经输了。",
         "target_peak": 0.82,
         "slow": false
@@ -213,8 +213,8 @@
         "label_zh": "决/怒 · 骑士战场号令",
         "emotion_category": "resolve",
         "pace_cps": "3.0-3.7",
-        "breath_cue_en": "sharp decisive breath driving resonant high-conviction chest projection",
-        "acting_en": "fierce heroic certainty and steel-edged battlefield conviction, booming with noble defiance",
+        "breath_cue_en": "fast strong chest breath, clipped emphatic consonants, zero softness",
+        "acting_en": "loud, sharp, uncompromising male baritone barking an urgent resolute declaration with steel edge",
         "sample_text_zh": "我不是组长，我是正义的朋友！从不丢下朋友就是我的正义！",
         "target_peak": 0.88,
         "slow": false
@@ -233,8 +233,8 @@
         "label_zh": "哀 · 忆及亡母与失落记忆",
         "emotion_category": "sadness",
         "pace_cps": "2.4-2.9",
-        "breath_cue_en": "quiet uneven exhale, bright chest resonance dimming into hoarse private hush",
-        "acting_en": "quiet, slightly hoarse restrained vulnerability stripping away all bravado in private grief",
+        "breath_cue_en": "soft uneven exhale, lowered dry vocal tone fading quietly at the end",
+        "acting_en": "quiet, slightly hoarse, restrained male baritone speaking low and softly in raw private vulnerability",
         "sample_text_zh": "她看不见也听不见，没人握着她的手，她会觉得世上没人要她了。",
         "target_peak": 0.6,
         "slow": true
@@ -245,10 +245,11 @@
       "language_name_en": "Italian",
       "language_name_zh": "意大利语",
       "master_file": "characters/caesar-gattuso/voice/voice-master-it.wav",
-      "audition_text_native": "Io sono Caesar Gattuso. Lo so bene che questo mondo è sporco, ma io cammino a testa alta e non mi piego a nessuno.",
-      "master_acting_en": "proud, haughty, commanding 20-year-old Italian aristocratic heir speaking bold, assertive everyday Italian unaccompanied in a dead-silent dry recording booth—unmistakable arrogant swagger, bold resonant chest projection, fearless defiance, NEVER gentle or soft, strictly zero music",
-      "master_breath_en": "assertive strong chest breath, sharp confident pause after his name, rising bold aristocratic conviction with zero softness",
-      "base_seed": 409931
-    }
+      "audition_text_native": "Ascoltami bene. Non ho bisogno del permesso di nessuno, e non ho mai abbassato la testa in vita mia.",
+      "master_acting_en": "proud, haughty, sharp-tongued 20-year-old Italian young aristocrat speaking bold, impatient everyday Italian into a dry podcast mic check in a quiet bright office—cocky noble arrogance, firm resonant baritone, commanding authority, NEVER gentle, NEVER soft, completely dry unaccompanied human speech only",
+      "master_breath_en": "brisk assertive chest breath, sharp pause after the first command, firm decisive projection right to the end",
+      "base_seed": 410113
+    },
+    "sample_anchor_en": "20-year-old proud, commanding young male baritone with firm chest resonance and crisp assertive Mandarin diction"
   }
 }

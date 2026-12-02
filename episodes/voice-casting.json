@@ -1,7 +1,7 @@
 {
   "project": "Dragon Raja Motion Comic Series (S1–S4)",
-  "scope": "Full 61-character bible casting + composite sub-entities + Pilot EP02 functional roles",
-  "total_voices": 89,
+  "scope": "Full 67-character bible casting + composite sub-entities + Pilot EP02 functional roles",
+  "total_voices": 97,
   "characters": [
     {
       "character_slug": "lu-mingfei",
@@ -1667,6 +1667,167 @@
       "minimax_voice_anchor_en": "18-22yo bright lively Chinese younger twin male voice, enthusiastic teasing banter and playful gossip chime-in",
       "audio_fx_filter": "youth_ensemble_dry_room",
       "language_notes": "Lively rapid Mandarin banter matching his brother's comedic timing."
+    },
+    {
+      "character_slug": "toyama-masashi",
+      "name": "富山雅史",
+      "role_type": "supporting",
+      "voice_profile_zh": "40–48岁温和守礼、微带日语敬语断句节奏与学者疲劳感的男中音；讲课娓娓道来、催眠时舒缓低沉、枪战突发时瞬间紧绷短促",
+      "emotion_modes": [
+        "neutral_counselor",
+        "clinical_probe",
+        "alert_crisis",
+        "reluctant_empathy"
+      ],
+      "tts_guidance_en": "40-to-48yo polite, gentle Japanese-heritage male academic baritone speaking fluent Mandarin with measured respectful pauses; soothing clinical warmth turning suddenly taut under crisis fire, and quiet sorrowful restraint when hesitating to erase someone's core memory.",
+      "minimax_voice_anchor_en": "45yo polite gentle East Asian male psychologist baritone, fluent Mandarin with subtle Japanese formal courtesy and quiet clinical fatigue",
+      "audio_fx_filter": "warm_counseling_room_mid",
+      "language_notes": "极流利但端正有礼的中文，偶夹严谨专业学术词汇（如“脑科学”、“自我保护机制”）；不可带滑稽口音。",
+      "signature_sfx": [
+        "twin_metal_briefcase_latches_click",
+        "heavy_glass_formalin_jar_set_on_oak",
+        "counseling_pen_scratching_clinical_notes",
+        "compressed_air_frigg_dart_and_campus_siren"
+      ]
+    },
+    {
+      "character_slug": "selma",
+      "name": "塞尔玛",
+      "role_type": "supporting",
+      "voice_profile_zh": "19–22岁清亮真挚、略带低年级女学生青涩好奇与直率温度的年轻女声；汇报清晰干脆，遇险时嗓音发颤仍咬紧牙关，临终那句轻柔得令人心碎",
+      "emotion_modes": [
+        "earnest_intern",
+        "excited_wonder",
+        "terrified_urgency",
+        "bittersweet_farewell"
+      ],
+      "tts_guidance_en": "19-to-22yo bright, earnest Latin-heritage young female voice; crisp clear cabin telemetry callouts and rookie wonder flipping into breathless trembling bravery under storm attack, ending on a quiet bittersweet sigh of longing for fallen crewmates.",
+      "minimax_voice_anchor_en": "20yo earnest bright Latin-heritage young female voice, crisp eager intern delivery shifting from excited curiosity to trembling brave resolve",
+      "audio_fx_filter": "cabin_comm_headset",
+      "language_notes": "自然清晰的青年女声中文配音，偶带简短急促船舱应答节奏，情感直接透明。",
+      "signature_sfx": [
+        "ecg_heartbeat_monitor_urgent_beep",
+        "ship_headset_static_hiss",
+        "heavy_steel_ammo_box_thud_on_wet_deck",
+        "torrential_river_squall_and_sudden_tail_splash"
+      ]
+    },
+    {
+      "character_slug": "qilan",
+      "name": "奇兰",
+      "role_type": "supporting",
+      "voice_profile_zh": "18–20岁温和磁润、有国际青年社交魅力的清亮男声；拉拢托付时真挚沉稳，灵视爆发瞬间转为失神空灵、轻声抽泣着讲童年石榴树的破碎气音",
+      "emotion_modes": [
+        "charming_diplomat",
+        "earnest_plea",
+        "spirit_vision_weeping",
+        "warm_congrats"
+      ],
+      "tts_guidance_en": "18-to-20yo warm, charismatic South Asian young male tenor speaking smooth articulate Mandarin with refined international collegiate poise; sincere diplomatic persuasiveness shifting abruptly into quiet, tear-choked desolation during Spirit Vision trance.",
+      "minimax_voice_anchor_en": "19yo charismatic warm South Asian college male tenor, articulate international poise shifting smoothly from friendly student-leader confidence to tear-choked haunted trance",
+      "audio_fx_filter": "lecture_hall_natural_reverb",
+      "language_notes": "自然流畅、富有修养的学院青年男声，兼顾礼貌条理与艺术生的感性细腻。",
+      "signature_sfx": [
+        "graphite_pencil_frantically_scratching_exam_paper",
+        "leather_notebook_flap_and_pen_click",
+        "wooden_lecture_hall_low_bass_resonance",
+        "soft_muffled_sobs_under_exam_silence"
+      ]
+    },
+    {
+      "character_slug": "liu-miaomiao",
+      "name": "柳淼淼",
+      "role_type": "supporting",
+      "voice_profile_zh": "17–22岁清甜细腻、极有大家闺秀教养感的中国青年女高音；平时温顺优雅，面对暗恋之人会轻怯得像蚊子哼，龙四夜里救友喝伏特加后流露难得的直率娇爽",
+      "emotion_modes": [
+        "poised_gentle",
+        "shy_crush_whisper",
+        "urgent_hospital_plea",
+        "tipsy_piano_release"
+      ],
+      "tts_guidance_en": "17-to-22yo clear, delicate, well-bred Chinese young female soprano voice; refined conservative sweetness and shy stammering hesitation near a secret crush shifting in Book IV to urgent genuine rescue pleas and liberated tipsy candor.",
+      "minimax_voice_anchor_en": "18-22yo gentle refined Chinese young woman soprano, well-bred sweet grace shifting from shy crushed murmur to urgent loyal concern and tipsy warmth",
+      "audio_fx_filter": "clean_acoustic_piano_hall",
+      "language_notes": "标准温柔细腻的中国南方/都会青年女声，讲究教养分寸，无粗俗字眼。",
+      "signature_sfx": [
+        "concert_grand_piano_fluid_arpeggio",
+        "heavy_rain_pattering_on_large_black_umbrella",
+        "luxury_sedan_soft_door_thud_and_wipers",
+        "cocktail_glass_clink_and_upbeat_bar_keys"
+      ]
+    },
+    {
+      "character_slug": "samson",
+      "name": "参孙（Samson）",
+      "role_type": "creature_nonverbal",
+      "voice_profile_zh": "非人类语言纯生物音效角色：15米水生玄铁黑龙的深喉次声震鸣（35–80Hz）、狂风暴雨中排山倒海的破水龙啸、遭遇船闸截断时的骨甲惨嚎，以及面对旧主诺顿时低沉委屈如悲鸣的长嘶",
+      "emotion_modes": [
+        "abyssal_stalk_rumble",
+        "breach_lethal_roar",
+        "maimed_agony_shriek",
+        "loyal_mournful_hiss"
+      ],
+      "tts_guidance_en": "Non-verbal monstrous creature vocalization: massive 15-meter amphibious black dragon retainer producing chest-rattling sub-bass hydro-acoustic rumbles, crocodile-like wet predatory hisses, bone-cracking steel lock-gate agony shrieks, and a surprisingly tender, low mournful groan beneath its master's hand.",
+      "minimax_voice_anchor_en": "Non-verbal colossal underwater black dragon creature vocalization: deep sub-bass crocodile-whale throat rumble, violent storm-water roar, and mournful low faithful hiss",
+      "audio_fx_filter": "subaquatic_creature_subbass",
+      "language_notes": "原著无人类言语台词（《龙族Ⅰ》L9326 仅发出低沉的长嘶），切勿生成人声说话，仅用作纯生物低频嘶吼音效参考。",
+      "signature_sfx": [
+        "subaquatic_sonar_panic_ping_massive_target",
+        "twenty_meter_river_breach_and_rotor_shatter",
+        "two_thousand_ton_steel_lock_gate_crush_and_fang_snap",
+        "deep_abysmal_creature_hiss_underwater_echo"
+      ]
+    },
+    {
+      "character_slug": "pacino-and-lancelot",
+      "name": "帕西诺 & 兰斯洛特",
+      "role_type": "composite_duo",
+      "voice_profile_zh": "卡塞尔两大社团实务中坚复合声线：帕西诺为20岁清爽热情带欧美社交礼仪感的男中音；兰斯洛特为21岁沉稳磁性、战时果决咆哮、日常透出法式优雅调度风度的狮心会副会长低男中音",
+      "emotion_modes": [
+        "courteous_welcome",
+        "deck_report_urgent",
+        "tactical_command",
+        "dry_french_sophistication"
+      ],
+      "tts_guidance_en": "Composite elite student officer duo: Pacino (courteous, crisp 20yo Student Union diplomat baritone turning urgent on ship deck) paired with Lancelot (commanding 21yo French Lionheart vice-president lower baritone blending razor-sharp crossfire battle shouts with dry, flower-curating French poise).",
+      "minimax_voice_anchor_en": "Elite European academy officer duo: bright courteous Student Union diplomat paired with authoritative French Lionheart tactical vice-president baritone",
+      "audio_fx_filter": "academy_hallway_clean or night_combat_comms",
+      "language_notes": "标准流利偏译制片名校礼仪风中文；帕西诺偏热情爽朗，兰斯洛特偏老练从容、下指令铿锵干脆。",
+      "signature_sfx": [
+        "crisp_white_membership_envelope_and_dorm_handshake",
+        "two_squad_900rpm_crossfire_and_spent_brass_clatter",
+        "torpedo_bay_steel_hatch_clamp_and_sonar_silence",
+        "greenhouse_floral_wrapping_rustle_and_ledger_pen_sign"
+      ]
+    },
+    {
+      "character_slug": "pacino-and-lancelot:pacino",
+      "name": "帕西诺（Pacino）",
+      "role_type": "duo_member",
+      "voice_profile_zh": "20岁清爽干练、热忱守礼的欧美青年男中音；递交会员卡时充满学生会公关春风感，在摩尼亚赫号鱼雷舱遇袭时语速加快流露紧张震惊",
+      "emotion_modes": [
+        "courteous_welcome",
+        "deck_report_urgent"
+      ],
+      "tts_guidance_en": "20yo crisp, courteous European college officer baritone; warm upbeat club welcome greeting shifting into startled urgent alarm inside the ship's torpedo bay.",
+      "minimax_voice_anchor_en": "20yo courteous crisp Student Union male baritone, warm welcoming polish turning urgent during naval crisis",
+      "audio_fx_filter": "academy_hallway_clean",
+      "language_notes": "爽朗有礼的大学社团精英语调（切勿与阴冷寡言的帕西·加图索混淆）。"
+    },
+    {
+      "character_slug": "pacino-and-lancelot:lancelot",
+      "name": "兰斯洛特（Lancelot）",
+      "role_type": "duo_member",
+      "voice_profile_zh": "21岁法籍狮心会大管家低男中音：日常带着法兰西老派绅士的优雅与冷幽默挑剔，夜袭战场指挥时切换为嘶哑锐利、毫不含糊的军官嘶吼",
+      "emotion_modes": [
+        "tactical_command",
+        "junyan_awe_whisper",
+        "dry_french_sophistication"
+      ],
+      "tts_guidance_en": "21yo poised French Lionheart Vice-President lower baritone; dry refined European composure when managing society protocol or choosing hospital flowers, erupting into razor-sharp tactical shout under sudden dragonfire ambush.",
+      "minimax_voice_anchor_en": "21yo refined French elite male lower baritone, poised aristocratic calm flipping effortlessly into gritty battlefield command",
+      "audio_fx_filter": "night_combat_comms",
+      "language_notes": "语调沉着老练，讲究分寸；念及鲜花配色与公关形象时微带几分法式幽默底色。"
     }
   ]
 }

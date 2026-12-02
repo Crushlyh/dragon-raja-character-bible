@@ -12,14 +12,14 @@
 
 ## 二、中性声线母版（`voice-master.wav`）
 
-- **母版文件**：[`voice-master.wav`](voice-master.wav) — `5.24s` (24kHz mono 16-bit PCM)
-- **中性试音文本**：`雨下大了，先回车里等一会儿，剩下的事我来处理就好。`
+- **中文母版文件**：[`voice-master.wav`](voice-master.wav) — `5.24s` (24kHz mono 16-bit PCM)
+- **中文中性试音文本**：`雨下大了，先回车里等一会儿，剩下的事我来处理就好。`
 
 ## 三、情绪与气口试音矩阵（`samples/`）
 
 | 情绪键 | 戏剧类别 | 中文标签 | Stage D 峰值 | 试音台词 | 音频文件 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `stoic_flat_steel` | `neutral` | 常 · 面瘫冷铁日常/冷幽默 | `0.80` | 没有希望，你什么都做不到。 | 待生成 |
-| `quiet_family_warmth` | `joy` | 喜/暖 · 对家人师弟的克制温和 | `0.74` | 记得提醒我妈每天喝低脂奶，加一块方糖，低火热五分钟。 | 待生成 |
-| `sadness_quiet` | `sadness` | 哀 · 雨夜独白与悼亡低问 | `0.62` | 爸爸，又下雨啊……你现在，真的是夏弥么？ | 待生成 |
-| `hoarse_blood_ignition` | `anger` | 怒/决 · 爆血死战沙哑压迫 | `0.86` | 那是我的宿敌，我已经找了他很多年。 | 待生成 |
+| `stoic_flat_steel` | `neutral` | 常 · 面瘫冷铁日常/冷幽默 | `0.80` | 没有希望，你什么都做不到。 | [`stoic_flat_steel.wav`](samples/stoic_flat_steel.wav) (`3.61s`) |
+| `quiet_family_warmth` | `joy` | 喜/暖 · 对家人师弟的克制温和 | `0.74` | 记得提醒我妈每天喝低脂奶，加一块方糖，低火热五分钟。 | [`quiet_family_warmth.wav`](samples/quiet_family_warmth.wav) (`5.54s`) |
+| `sadness_quiet` | `sadness` | 哀 · 雨夜独白与悼亡低问 | `0.62` | 爸爸，又下雨啊……你现在，真的是夏弥么？ | [`sadness_quiet.wav`](samples/sadness_quiet.wav) (`5.81s`) |
+| `hoarse_blood_ignition` | `anger` | 怒/决 · 爆血死战沙哑压迫 | `0.86` | 那是我的宿敌，我已经找了他很多年。 | [`hoarse_blood_ignition.wav`](samples/hoarse_blood_ignition.wav) (`4.66s`) |

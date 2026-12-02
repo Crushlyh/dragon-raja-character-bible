@@ -240,7 +240,7 @@ def build_studio_prompt(
     cue_part = f"{acting_en}; {breath_en}" if breath_en else acting_en
     prompt = (
         "integrated_multimodal_description:\n"
-        f"[Shot 1] Static close-up inside a dark, completely silent soundproof studio voice-acting booth. "
+        f"[Shot 1] Static close-up inside a plain, brightly lit, completely silent acoustic voice-recording booth (raw dry studio vocal mic check, unaccompanied voice only). "
         f"{anchor_en.rstrip('.')}{ref_clause} speaks directly into a condenser studio microphone with pop filter, "
         f"delivering one {language_name_en} line with candid, natural, real-human unaccompanied studio voiceover acting ({cue_part}): "
         f"<d>{spoken_text.strip()}</d> Speak strictly in {language_name_en} and speak only the words inside the dialogue tags and nothing else. "
@@ -250,8 +250,7 @@ def build_studio_prompt(
         "preserving organic breathiness, subtle natural cadence imperfections, emotional inflection, and vocal micro-dynamics, "
         "with zero room echo, zero footsteps, zero crowd noise, and zero background ambient noise.\n\n"
         "non_diegetic_music:\n"
-        "Strictly silent. Absolutely no background music, no piano, no strings, no synth pad, no score, no musical instruments, and no sound effects of any kind. "
-        "Isolated pure dry human vocal recording only."
+        "None. Completely silent room, unaccompanied dry human speech only."
     )
     stripped = re.sub(r"<d>.*?</d>", "", prompt, flags=re.DOTALL)
     leaks = CJK_RE.findall(stripped)
@@ -478,10 +477,15 @@ def is_anomalous(text: str, dur: float) -> tuple[bool, str]:
 
 
 def ensure_master_upload_mp3(ffmpeg_exe: str, master_wav: Path, raw_master_mp3: Path, temp_dir: Path) -> Path:
-    if raw_master_mp3.is_file() and raw_master_mp3.stat().st_size > 4096:
-        return raw_master_mp3
+    del raw_master_mp3
     temp_dir.mkdir(parents=True, exist_ok=True)
     mp3_path = temp_dir / f"{master_wav.parent.parent.name}_master_ref.mp3"
+    if (
+        mp3_path.is_file()
+        and mp3_path.stat().st_size > 4096
+        and mp3_path.stat().st_mtime >= master_wav.stat().st_mtime
+    ):
+        return mp3_path
     cmd = [
         ffmpeg_exe,
         "-y",
@@ -809,10 +813,11 @@ def main() -> None:
                     ref_mp3 = ensure_master_upload_mp3(ffmpeg_exe, master_wav, raw_master_mp3, raw_dir)
                     uploaded_ref_name = upload_audio_to_comfy(base_url, ref_mp3)
 
+                sample_anchor_en = str(vc.get("sample_anchor_en") or anchor_en)
                 for attempt in range(2):
                     seed = base_seed + e_idx * 41 + (1009 if attempt == 1 else 0)
                     prompt = build_studio_prompt(
-                        anchor_en=anchor_en,
+                        anchor_en=sample_anchor_en,
                         acting_en=acting_en,
                         breath_en=breath_en,
                         spoken_text=sample_zh,

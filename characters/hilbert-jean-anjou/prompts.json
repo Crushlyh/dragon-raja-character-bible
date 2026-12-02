@@ -194,8 +194,8 @@
         "label_zh": "怒 · 冰锋轻声威慑",
         "emotion_category": "anger",
         "pace_cps": "2.5-3.0",
-        "breath_cue_en": "quiet cold stillness before each phrase, soft razor-sharp consonants",
-        "acting_en": "soft-spoken razor-sharp menace, unhurried icy aristocratic intimidation far scarier than shouting",
+        "breath_cue_en": "quiet cold stillness before each phrase, crisp unhurried dry consonants",
+        "acting_en": "soft-spoken, cold, razor-sharp elderly male bass-baritone delivering quiet unhurried menace",
         "sample_text_zh": "就让老师成为你人生里最大的恶吧，你会把命豁出去的。",
         "target_peak": 0.78,
         "slow": true
@@ -214,8 +214,8 @@
         "label_zh": "哀 · 百年送葬人低叹",
         "emotion_category": "sadness",
         "pace_cps": "2.3-2.8",
-        "breath_cue_en": "heavy sorrowful exhale, lowered warm rasp carrying quiet exhaustion",
-        "acting_en": "weary, tender, deeply sorrowful mourning tone of an old soldier holding a dying student",
+        "breath_cue_en": "heavy quiet exhale, hushed gravelly drop on the final phrase",
+        "acting_en": "low, weary, raspy elderly male bass-baritone speaking slowly with quiet dry fatigue and regret",
         "sample_text_zh": "对家族尽忠，对老师守义……真是愚蠢啊。",
         "target_peak": 0.6,
         "slow": true
@@ -230,6 +230,7 @@
       "master_acting_en": "weathered, unmistakably elderly late-70s British aristocratic headmaster speaking cultured Received Pronunciation British English with dry gravelly century-old gravitas, subtle dangerous wit, and taut predatory panther poise—aged and seasoned yet razor-sharp and strong",
       "master_breath_en": "deep gravelly unhurried elderly breath, slight dark amused pause before mentioning the sharp blade, rock-solid lethal breath support",
       "base_seed": 614823
-    }
+    },
+    "sample_anchor_en": "Weathered late-70s elderly male gravelly bass-baritone with dry aged patina, calm poise, and standard Mandarin diction"
   }
 }
