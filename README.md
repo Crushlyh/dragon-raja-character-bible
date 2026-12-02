@@ -22,7 +22,7 @@ dragon-raja-character-bible/
 │   ├── style-guide.md                     # 全局统一画风与色彩锚点规范
 │   └── characters-prompts.json            # 全 61 个角色结构化提示词总表（适配 MJ / Flux / SD）
 ├── world/                                 # 跨集复用的场景卡、道具卡与 VFX 特效规范
-│   ├── locations/                         # 复用场景锚点与参考图目录
+│   ├── locations/                         # 复用场景锚点、建筑蓝图、Blender 白模与参考图目录
 │   ├── props/                             # 关键道具锚点与参考图目录
 │   └── vfx/                               # 特效与转场视觉规范
 ├── episodes/                              # 按集拆分的漫剧制片工作区

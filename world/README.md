@@ -10,6 +10,9 @@ world/
 ├── locations/
 │   ├── README.md                          # 场景卡说明与命名规范
 │   ├── pilot-ep02-locations.json          # EP02 核心场景结构化锚点
+│   ├── book1-locations.json               # 《龙族Ⅰ》全系核心 15 场景结构化锚点
+│   ├── blueprints/                        # 建筑平剖面蓝图文档、CAD 提示词与设计图（11 文档 + 12 图）
+│   ├── blender/                           # Blender 一体化建筑白模脚本（4 份）
 │   └── images/.gitkeep                    # 场景参考空镜存放目录
 ├── props/
 │   ├── README.md                          # 道具卡说明与命名规范

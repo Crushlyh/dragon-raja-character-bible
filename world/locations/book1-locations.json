@@ -1,0 +1,174 @@
+{
+  "scope": "book1-fire-of-dawn",
+  "locations": [
+    {
+      "id": "cassell-campus-overview",
+      "name": "卡塞尔学院校园全景（红杉山腰古堡与妖精海长桥）",
+      "category": "cassell-campus",
+      "mood_palette": ["红杉墨绿", "绯红鹅卵石", "晨雾银蓝", "古堡石灰"],
+      "lighting": "千年红杉林冠缝隙漏下的斑驳日影与大湖晨雾漫射天光，夕阳下蔓墙呈暖琥珀色",
+      "prompt_anchor_en": "isolated medieval stone castle campus perched on a forested mountainside overlooking a vast misty northern Great Lakes basin surrounded by towering thousand-year-old redwoods, straight causeway bridge crossing the shimmering lake, crimson cobblestone avenues, ivy-draped stone walls and manicured green lawns, realistic 35mm cinema aerial and exterior location photography",
+      "blueprint_doc": "world/locations/blueprints/cassell-campus-overview.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-campus-master-plan.png",
+      "reference_image": "world/locations/images/cassell-campus-overview.png"
+    },
+    {
+      "id": "cc1000-express-cabin",
+      "name": "CC1000 次特别快车车厢与进山铁路",
+      "category": "cassell-transport",
+      "mood_palette": ["漆黑银蔓", "维多利亚墨绿", "橡木暖棕", "鎏金织纹"],
+      "lighting": "车厢实木舷窗外掠过红杉林阴翳或大湖反光，室内壁灯呈温暖复古琥珀钨丝光",
+      "prompt_anchor_en": "inside an opulent European vintage luxury express train compartment speeding through dark redwood forests, Victorian patterned wallpaper, polished hardwood-framed porthole windows, deep emerald leather sofas with subtle gold-thread embroidery, solid oak narrow table, large dramatic oil painting on the cabin wall, warm tungsten sconce lighting on 35mm film",
+      "blueprint_doc": "world/locations/blueprints/cassell-campus-overview.md",
+      "reference_image": "world/locations/images/cc1000-express-cabin.png"
+    },
+    {
+      "id": "cassell-valhalla",
+      "name": "英灵殿（Valhalla）与奥丁广场",
+      "category": "cassell-campus",
+      "mood_palette": ["印度血丝花岗岩暗红", "深柚木褐", "玄黑天鹅绒", "彩窗冷光"],
+      "lighting": "圆形穹顶高窗与八扇拼花落地窗射入庄严束光，水晶吊灯微光点亮奥丁巨像与黑色天鹅绒帷幔",
+      "prompt_anchor_en": "grand Byzantine-style stone sanctuary hall centered on an octagonal crimson granite plaza, outer walls carved with ancient world-tree reliefs and an old stone fountain well in front, dark teak wood floor, iron-hard antique oak pews, eight tall stained-glass arched windows under a second-floor stone gallery and high circular dome with crystal chandelier, towering armored eight-legged horseman statue holding a spear in front of heavy black velvet drapes",
+      "blueprint_doc": "world/locations/blueprints/cassell-valhalla.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-valhalla-blueprint.png",
+      "blender_script": "world/locations/blender/cassell-valhalla.py",
+      "reference_image": "world/locations/images/cassell-valhalla.png"
+    },
+    {
+      "id": "cassell-headmaster-office",
+      "name": "校长办公室（书架鸟笼天井与落叶天窗）",
+      "category": "cassell-campus",
+      "mood_palette": ["包浆老木棕", "秋叶琥珀金", "磨砂柔光白", "骨瓷暖白"],
+      "lighting": "顶部 11 米磨砂玻璃天窗覆满陈年秋叶，过滤出带斑驳叶影的暖金色午后柔光光柱",
+      "prompt_anchor_en": "deceptively modest garage-like exterior opening into a breathtaking two-story vaulted old-wood atrium office resembling a giant wooden birdcage and library, floor-to-ceiling antique wooden bookshelves packed with leather-bound volumes, crisscrossing split-level wooden staircases and suspended catwalks, carved nineteenth-century Venetian hardwood desk with porcelain tea service beneath an enormous frosted glass skylight covered in uncleaned autumn leaves filtering warm dappled golden sunlight",
+      "blueprint_doc": "world/locations/blueprints/cassell-headmaster-office.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-headmaster-office-blueprint.png",
+      "blender_script": "world/locations/blender/cassell-headmaster-office.py",
+      "reference_image": "world/locations/images/cassell-headmaster-office.png"
+    },
+    {
+      "id": "cassell-library-hall",
+      "name": "卡塞尔图书馆一层大堂与东翼巴洛克走廊",
+      "category": "cassell-campus",
+      "mood_palette": ["水磨花岗岩灰", "樱桃木红棕", "复古绿罩台灯暖绿", "巴洛克白纱"],
+      "lighting": "夜晚主水晶吊灯熄灭时仅靠沿墙暖黄铁壁灯与成排绿罩银行台灯局部照明，东翼走廊长白纱帘在夜风月色中微摆",
+      "prompt_anchor_en": "imposing ten-meter-high classical library nave reminiscent of a Renaissance chapel with polished terrazzo granite floors, marble colonnades supporting vaulted arches beneath a starry stained-glass ceiling, rows of carved cherrywood bookshelves with brass plaques and long reading tables lit by vintage green-glass banker lamps, leading into an east Baroque marble corridor with tall arched windows, swaying sheer white curtains, and classical oil paintings",
+      "blueprint_doc": "world/locations/blueprints/cassell-library-norma.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-library-norma-blueprint.png",
+      "blender_script": "world/locations/blender/cassell-library-norma.py",
+      "reference_image": "world/locations/images/cassell-library-hall.png"
+    },
+    {
+      "id": "cassell-norma-mainframe",
+      "name": "图书馆地下诺玛九道门与中央主机室",
+      "category": "cassell-underground",
+      "mood_palette": ["冷钢黑", "警戒猩红", "红外激光线红", "冰蓝数据光"],
+      "lighting": "全金属高压甬道内长明暗红警示灯与交叉红外激光束，八边形主机室内亮起冷冽冰蓝数据光柱",
+      "prompt_anchor_en": "deep subterranean high-security corridor lined with conductive dark steel plates, nine sequential twenty-centimeter-thick alloy blast doors with heavy mechanical locking bolts, dense criss-crossing red infrared laser grid and crimson warning beacons leading into a multi-story octagonal armored server vault housing a towering black blade-server monolith glowing with cool cyan status strips",
+      "blueprint_doc": "world/locations/blueprints/cassell-library-norma.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-library-norma-blueprint.png",
+      "blender_script": "world/locations/blender/cassell-library-norma.py",
+      "reference_image": "world/locations/images/cassell-norma-mainframe.png"
+    },
+    {
+      "id": "cassell-three-norns-ice-cellar",
+      "name": "“三女神”地下通道网、海洋基因库与“冰窖”诺顿低温舱",
+      "category": "cassell-underground",
+      "mood_palette": ["深海幽蓝", "液氮冷白", "青铜生青", "防爆钢灰"],
+      "lighting": "海洋基因库水箱透出深海碧蓝水波光影；诺顿低温舱顶部闪烁荧蓝冷光并弥漫浓重液氮白汽",
+      "prompt_anchor_en": "massive deep-bedrock subterranean complex beneath a fortress campus, featuring a transparent glass elevator gliding horizontally through a vast cobalt-blue underwater marine tank filled with sharks and schooling fish, a narrow concrete one-way corridor leading to an all-glass metal-free white cryogenic laboratory filled with rolling liquid-nitrogen mist, an elliptical quartz glass chamber with twelve sealing valves suspending an ancient brass Gandhara urn, and a cavernous bronze-floored well below etched with glowing verdigris vine-tree channels",
+      "blueprint_doc": "world/locations/blueprints/cassell-three-norns-ice-cellar.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-three-norns-ice-cellar-blueprint.png",
+      "blender_script": "world/locations/blender/cassell-three-norns-ice-cellar.py",
+      "reference_image": "world/locations/images/cassell-three-norns-ice-cellar.png"
+    },
+    {
+      "id": "cassell-amber-hall",
+      "name": "安珀馆（学生会舞会行宫别墅）",
+      "category": "cassell-campus",
+      "mood_palette": ["哥特深红瓦", "水晶璀璨金", "暖金大理石", "午夜礼服黑"],
+      "lighting": "通透挑高主厅中央巨型水晶吊灯璀璨倾泻暖金华光，照亮双侧弧形楼梯与中央舞池",
+      "prompt_anchor_en": "lavish Gothic-spired campus mansion with deep red roof tiles and granite facade converted into a palatial banquet hall, grand luminous two-story ballroom with gleaming marble floor, central dance floor framed by symmetrical sweeping curved staircases, dazzling crystal chandelier overhead, banquet buffet tables, and velvet lounge alcoves",
+      "blueprint_doc": "world/locations/blueprints/cassell-amber-norton-dorms.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-amber-norton-dorm-blueprint.png",
+      "reference_image": "world/locations/images/cassell-amber-hall.png"
+    },
+    {
+      "id": "cassell-norton-hall",
+      "name": "诺顿馆（“自由一日”胜者别墅）",
+      "category": "cassell-campus",
+      "mood_palette": ["厚重橡木棕", "壁炉炭火橘", "灰石墙面", "暗金徽记"],
+      "lighting": "传统石砌壁炉火光与古典落地灯交织出沉稳庄重的室内暖暗色调",
+      "prompt_anchor_en": "stately aristocratic campus stone villa beside a formal courtyard, heavy timbered meeting salon with a roaring stone fireplace, plush dark leather Chesterfield sofas, and tall panelled walls bearing an empty mount where a golden phoenix crest once hung",
+      "blueprint_doc": "world/locations/blueprints/cassell-amber-norton-dorms.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-amber-norton-dorm-blueprint.png",
+      "reference_image": "world/locations/images/cassell-norton-hall.png"
+    },
+    {
+      "id": "cassell-dorm-room-303",
+      "name": "学生宿舍 1 区 303（路明非与芬格尔双人间）",
+      "category": "cassell-campus",
+      "mood_palette": ["宿舍暖黄台灯", "杂乱灰蓝", "过道警报红", "夜窗深蓝"],
+      "lighting": "夜晚书桌台灯投出局促暖黄光晕，窗外为校园星夜；过道天花板在警报时闪烁刺眼红灯",
+      "prompt_anchor_en": "lived-in compact college twin dormitory room in a stone-and-brick co-ed residence hall, messy wooden bunk bed stacked with rumpled bedding and stray snacks, cluttered study desk with glowing desktop monitor and warm desk lamp, window overlooking the dark starry campus lawn, adjacent private kitchenette corner, opening onto a long hallway fitted with ceiling emergency red beacons",
+      "blueprint_doc": "world/locations/blueprints/cassell-amber-norton-dorms.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-dormitory-room303-blueprint.png",
+      "reference_image": "world/locations/images/cassell-dorm-room-303.png"
+    },
+    {
+      "id": "cassell-church-bell-tower",
+      "name": "中世纪教堂与钟楼（忏悔室与白鸽群）",
+      "category": "cassell-campus",
+      "mood_palette": ["古石冷灰", "雕花木棕", "鸽羽纯白", "阴雨青灰"],
+      "lighting": "教堂彩色高窗透入冷清天光，雕花屏风忏悔室内半明半暗；室外阴雨或晴朗天色下白鸽盘旋",
+      "prompt_anchor_en": "weathered medieval stone chapel and towering spire bell tower bordered by lush campus lawns and dark trees, interior nave lined with wooden pews and an intricately carved wooden screen confessional booth in shadow, hundreds of white doves roosting at the belfry top and bursting into flight across the sky when the heavy bronze bell tolls",
+      "blueprint_doc": "world/locations/blueprints/cassell-church-bell-tower.md",
+      "blueprint_image": "world/locations/blueprints/images/cassell-church-bell-tower-blueprint.png",
+      "reference_image": "world/locations/images/cassell-church-bell-tower.png"
+    },
+    {
+      "id": "three-gorges-bronze-city",
+      "name": "三峡水库与白帝城水下青铜城遗迹",
+      "category": "three-gorges",
+      "mood_palette": ["幽暗深江青", "铜绿锈斑", "探照灯冷白", "荧光黄染料"],
+      "lighting": "50 米深水下近乎绝对黑暗，仅靠潜水员头灯与手电刺破浑浊水雾，以及水中缓缓散开的荧光黄染料微光",
+      "prompt_anchor_en": "pitch-dark submerged ancient bronze fortress buried deep beneath the Three Gorges reservoir canyon rock fissures, corroded verdigris-covered bronze walls embossed with agonized bas-relief faces, drowned Sanctuary Road corridor flanked by eighty-eight ancient snake-faced stone-and-bronze statues, scattered Han-dynasty armor bones, colossal submerged bronze waterwheel and grinding gears illuminated solely by diving flashlights and drifting trails of fluorescent yellow tracer dye",
+      "blueprint_doc": "world/locations/blueprints/three-gorges-baidi-bronze-city.md",
+      "blueprint_image": "world/locations/blueprints/images/three-gorges-baidi-bronze-city-blueprint.png",
+      "reference_image": "world/locations/images/three-gorges-bronze-city.png"
+    },
+    {
+      "id": "shilan-high-school",
+      "name": "仕兰中学（红砖教学楼、黑铁门与梧桐大道）",
+      "category": "shilan-china",
+      "mood_palette": ["红砖赭红", "梧桐荫绿", "塑胶跑道砖红", "暴雨铅灰"],
+      "lighting": "南方夏日午后明朗斜阳穿透梧桐叶影，或暴雨倾盆时教学楼深屋檐下的湿冷漫射灰光",
+      "prompt_anchor_en": "2000s southern Chinese key high school campus behind a black wrought-iron main gate and red-brick perimeter wall along a wide plane-tree-lined boulevard, standard 400-meter red rubber running track surrounding a green soccer pitch and outdoor basketball courts, multi-story red-brick teaching buildings with deep sheltered rainy-day eaves corridors and red academic honor roll boards near the gate",
+      "blueprint_doc": "world/locations/blueprints/shilan-high-school-streetscape.md",
+      "blueprint_image": "world/locations/blueprints/images/shilan-high-school-streetscape-blueprint.png",
+      "reference_image": "world/locations/images/shilan-high-school.png"
+    },
+    {
+      "id": "shilan-uncle-apartment",
+      "name": "叔叔家老小区三居室与路明非深夜卧室",
+      "category": "shilan-china",
+      "mood_palette": ["老小区水泥灰", "深夜显示器幽蓝", "台灯昏黄", "夏夜闷青"],
+      "lighting": "整栋老住宅楼深夜漆黑一片，唯独路明非卧室窗台透出幽微电脑屏幕冷光与昏黄小台灯光",
+      "prompt_anchor_en": "modest late-1990s southern Chinese grey concrete walk-up apartment building with dripping exterior wall-mounted air conditioner units, inside a cramped modest teenage bedroom late at night lit only by a warm desk lamp and the pale glow of an old CRT or flat computer monitor on a wooden desk beside a single bed and curtained window",
+      "blueprint_doc": "world/locations/blueprints/shilan-high-school-streetscape.md",
+      "blueprint_image": "world/locations/blueprints/images/shilan-high-school-streetscape-blueprint.png",
+      "reference_image": "world/locations/images/shilan-uncle-apartment.png"
+    },
+    {
+      "id": "shilan-regent-hotel",
+      "name": "丽晶酒店大堂、行政面试层与总统套房",
+      "category": "shilan-china",
+      "mood_palette": ["抛光大理石米白", "香槟鎏金", "落地窗都市夜蓝", "深胡桃木"],
+      "lighting": "大堂通透挑高水晶灯呈奢华暖白光，行政层会议厅与总统套房落地窗俯瞰新旧交错的城市天际线",
+      "prompt_anchor_en": "upscale five-star city hotel in 2000s southern China, revolving glass entrance opening into a gleaming polished marble lobby, quiet executive conference floor lined with seventeen neatly arranged interview chairs outside a heavy walnut door, and an opulent presidential suite breakfast salon overlooking a rising glass-tower downtown skyline",
+      "blueprint_doc": "world/locations/blueprints/shilan-high-school-streetscape.md",
+      "blueprint_image": "world/locations/blueprints/images/shilan-high-school-streetscape-blueprint.png",
+      "reference_image": "world/locations/images/shilan-regent-hotel.png"
+    }
+  ]
+}
